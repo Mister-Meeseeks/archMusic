@@ -1,0 +1,369 @@
+---
+title: "Jazz, Modal, Chromatic, and Extended Harmony"
+volume: 3
+chapter: 7
+summary: What happens when chords grow past the seventh, when one chord stands in for another, when harmony stops moving, and when keys a third apart are spliced together. Extensions and alterations, the ii–V–I and its guide tones, tritone substitution, modal jazz, Coltrane's cycle, chromatic mediants, planing, and the jazz chords inside pop.
+status: teaching-draft
+updated: 2026-11-21
+assumes: [circle-of-fifths, interval-quality, frequency, pitch, harmonics, note-names, octave, semitone, interval, chord, root, major-minor, scale, key, tonic, mode, tonal-hierarchy, parallel-key, drone, dominant-seventh, extensions, resolution, consonance, roughness, critical-band, common-practice, diatonic-chords, chord-quality, roman-numerals, chord-symbol, seventh-chord, quartal, chord-inversion, voicing, voice-leading, harmonic-function, dominant, leading-tone, cadence, secondary-dominant, modulation, borrowed-chord, harmonic-loop, ii-v-i, phrase, motif, step-leap, ostinato, timbre, register, equal-temperament, counterpoint, groove, beat, tempo]
+lintIgnore: [ternary-form] # "Da Capo" is a publisher's name in the references
+introduces: [guide-tones, chord-scale, tritone-substitution, altered-dominant, upper-structure, reharmonization, modal-jazz, coltrane-changes, chromatic-mediant, chromatic-predominants, planing]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. One new lab, in three views: **Stacking extensions** (build a chord upward past the seventh and hear what each added note does), **Progressions** (jazz and chromatic progressions voiced like jazz piano, with the guide tones lit up), and **Same tune, new chords** (one melody under three harmonizations). There's one figure, on why two of jazz's favorite tricks work. Then write your version in `src/content/chapters/v3-07-extended-harmony.mdx`.
+
+This chapter picks up two threads. Vertical Harmony (chapter 3.5) built chords up to the seventh and stopped; here we keep stacking. Functional Harmony (chapter 3.6) explained why G7 pulls toward C; here we see what musicians did once that pull was second nature: substitute for it, decorate it, or switch it off. The material comes mostly from jazz, because jazz turned these ideas into a teachable system, but almost all of it was there in nineteenth-century concert music first, and almost all of it is in pop now.
+</Callout>
+
+## The question
+
+Play a C major chord, then play it again with a D and an A added. Nothing about where the chord wants to go has changed, yet it sounds different: richer, softer, more expensive. Now play G7, then play D♭7 in its place before C. A chord that has no business in C major works just as well, maybe better. And on Miles Davis's *Kind of Blue*, the band holds one chord for sixteen bars and nobody misses the progression.
+
+Chapter 3.6 described harmony as a system of pulls: tonic, predominant, dominant, home. This chapter is about the second layer that sits on top of that system: **color**. Extra notes that don't change a chord's function but change its sound. Substitute chords that keep the pull but reroute the path. And, at the far end, harmony that gives up on pull altogether and becomes pure color: a mode held still, or a chord shape slid around like a paint swatch.
+
+## Beyond the seventh: extensions
+
+### Stacking past the octave
+
+Chapter 3.5 built chords by stacking thirds from a scale: C–E–G is a triad, add B for Cmaj7. Keep going and the next third is D, then F, then A, and then you are back at C two octaves up. Those three notes are the <Term id="extensions">extensions</Term>: the **9th** (D), the **11th** (F), and the **13th** (A). They're numbered as if counting up the scale from the root across two octaves, which is why the 9th is "the 2nd an octave up," the 11th is the 4th, and the 13th is the 6th.
+
+In jazz the added notes are called **tensions**, a slightly misleading name: most of them don't make the chord want to move any more than it already did. A Cmaj9 is still a tonic chord, and a G13 is still a dominant. What changes is the color. The extensions add notes from the key's scale that the triad and seventh left out, so the chord comes to contain more of the scale at once. Stack all six thirds above C and you have every note of C major sounding together; a thirteenth chord is the whole scale folded into one vertical sonority.
+
+This is the first big idea of the chapter: **the third and seventh carry a seventh chord's function; the extensions carry its color.** You can add or remove extensions freely without changing where the progression is going. That's why jazz musicians treat them as optional, played or not depending on taste, register, and who else is playing.
+
+### Natural and altered tensions
+
+On most chords the extensions come straight from the scale: on G7 in C major, the 9th is A and the 13th is E. On a **dominant** chord, though, jazz musicians routinely bend them a half step up or down: a **♭9** (A♭), a **♯9** (A♯, usually written as B♭ in practice), a **♯11** (C♯), a **♭13** (E♭). These are **altered tensions**, and a dominant seventh loaded with them is an <Term id="altered-dominant">altered dominant</Term>, written G7alt.
+
+Why only on dominants? Because the dominant is the chord whose job is to be unstable. Each alteration sits a half step from a note of the chord the dominant is heading to (here Cmaj7): A♭ falls to G, E♭ rises to E, C♯ falls to C, A♯ rises to B. The bent notes behave like extra leading tones, and the chord's pull toward home gets stronger, not weaker. On a tonic chord the same alterations would just sound wrong, because nothing is supposed to pull away from home.
+
+<DataTable title="Extensions on three seventh chords" caption="In C major. 'Natural' tensions come from the key's scale; altered ones are bent a half step. The avoid notes are tensions that sit a minor ninth above a chord tone in a close voicing and clash with it.">
+
+| Chord | Function | Natural tensions | Altered tensions | Avoid note |
+|---|---|---|---|---|
+| **Cmaj7** (I) | Tonic | 9 (D), 13 (A) | ♯11 (F♯) as a color, not a pull | 11 (F), a half step above the 3rd (E) |
+| **Dm7** (ii) | Predominant | 9 (E), 11 (G) | rare | 13 (B) is debated: it implies G7 |
+| **G7** (V) | Dominant | 9 (A), 13 (E) | ♭9, ♯9, ♯11, ♭13 (G7alt) | 11 (C), a half step above the 3rd (B), unless the 3rd is dropped (G7sus4) |
+
+</DataTable>
+
+<JazzLab modes={['stack']} />
+
+<Callout kind="try">
+1. With **G7** selected, start from **none** on all three tensions and play. Add the **9**, then the **13**: the chord gets richer, but it's still obviously a dominant that wants to go somewhere. Watch the chord symbol change to **G13**.
+2. Now switch the 9th to **♭9** and the 13th to **♭13**. The symbol becomes G7(♭9, ♭13), the darker, more urgent dominant of minor keys and of flamenco. The roughness readout jumps.
+3. Switch to **Cmaj7** and add a natural **11**. A warning appears: the F sits a minor ninth above E, the chord's third, and the stack sounds muddy and unsure whether it's C major or F. Change it to **♯11**. This is the "Lydian" major chord of film scores and modern jazz.
+4. Try **Dm7** with **9** and **11**: Dm11. Even with five notes, a minor eleventh sounds open rather than crowded, because no tension sits a half step above a chord tone. That's why the minor eleventh was such a natural chord for modal jazz (below).
+</Callout>
+
+### Which notes to leave out
+
+A thirteenth chord has seven notes. A pianist has ten fingers, but the more notes you add the more pairs of them collide (chapter 1.5's roughness, piling up inside critical bands), and in a band the bass and guitar are also playing. So real voicings drop notes. The order of expendability is roughly:
+
+1. **The root**, if a bass player is playing it (chapter 3.5's rootless voicings).
+2. **The fifth**, which adds almost nothing: it's the strongest harmonic of the root anyway.
+3. Never the **third and seventh**, unless the point is to blur the chord's quality on purpose.
+
+Pianists also use a shortcut for big chords: an <Term id="upper-structure">upper structure</Term>, a plain triad played on top of a seventh chord so that its notes are the tensions. A D major triad (D F♯ A) over C7 supplies the 9, ♯11, and 13 in one familiar shape. It's written as a fraction, D/C7, and it's one reason jazz pianists think in triads even when playing very dense chords.
+
+<Callout kind="check">
+A guitarist reads "G13" on a chart but has only four strings free for the chord. Which four notes should they keep, and why?
+
+<Answer>
+The root only if nobody else is playing it; otherwise drop it. Drop the fifth (D) first in any case: it adds nothing the root's harmonics don't. Keep the third (B) and seventh (F), because they define the chord as a dominant seventh. Keep the 13th (E), because it names the chord: without it, it's just a G7 or G9. A common four-note G13 is G (or no root), F, B, E: root, seventh, third, thirteenth.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="extensions and avoid notes">
+Check the avoid-note conventions against a standard jazz-theory text (Levine 1995, chapter on chord–scale theory) and the claim that the natural 13 on a minor seventh is "debated." Check the spelling convention for ♯9 (theoretically A♯ on G7; usually written B♭ on charts).
+</Callout>
+
+## The ii–V–I
+
+### Jazz's basic unit
+
+Chapter 3.6 listed the <Term id="ii-v-i">ii–V–I</Term> as "the core cadence of jazz": Dm7–G7–Cmaj7 in C, predominant, dominant, tonic, with every root falling a fifth. It's hard to overstate how central it is. Much of the standard jazz repertoire (the songs collected in "fake books," mostly Broadway and Tin Pan Alley tunes from the 1920s to 1950s) can be read as a chain of ii–Vs, each one pointing at a different temporary key. A soloist who has internalized the ii–V in all twelve keys has internalized most of the harmony they'll meet. Jazz educators drill it accordingly.
+
+The ii–V also travels. A ii–V can point at any chord, not just at home: Em7♭5–A7 is a ii–V into D minor, and a tune can move through three or four of these, each a brief visit to a new key, before returning. This is chapter 3.6's tonicization, done with two chords instead of one.
+
+### Guide tones
+
+Here's the voice-leading secret of the ii–V–I. Look only at each chord's **third and seventh**:
+
+- Dm7: F (third) and C (seventh)
+- G7: B (third) and F (seventh)
+- Cmaj7: E (third) and B (seventh)
+
+The F of Dm7 *stays* as the seventh of G7, then falls a half step to E, the third of Cmaj7. The C of Dm7 falls a half step to B, the third of G7, which then stays as the seventh of Cmaj7. Two lines, each moving by a half step or not at all, alternating third and seventh. These are the <Term id="guide-tones">guide tones</Term>, and they are why the progression sounds so smooth: it's chapter 3.5's voice leading reduced to its two essential voices. A bass player playing roots and a pianist playing only these two notes give you the whole progression; horn sections and big-band arrangers write background lines out of exactly this.
+
+<JazzLab modes={['changes']} presets={['iiVI', 'extended', 'minor', 'turnaround']} />
+
+<Callout kind="try">
+1. Play **ii–V–I**. Each chord is voiced like jazz piano: root in the bass, the rest in the middle. The <span class="jz-k jz-g3">thirds</span> and <span class="jz-k jz-g7">sevenths</span> are colored, and the links between them are solid where a guide tone holds or moves by a step. The upper voices move only 3 semitones per change.
+2. Play **With extensions**. The same skeleton, with ninths and a thirteenth hanging off it. Notice the guide-tone lines are unchanged: the extensions decorate, the guide tones steer.
+3. Play **Minor ii–V–i**. A half-diminished ii (Dm7♭5) and a dominant with a ♭9, into C minor: darker, and the ♭9 (A♭) is the same note as the ♭6 of C minor, borrowed from the minor scale.
+4. Play **Turnaround**: I–VI7–ii–V. The A7 is a secondary dominant (V of ii), so the progression is really two ii–V-ish pulls in a row, ending on a dominant that leads back to the top. Jazz musicians use it to fill the last two bars before a tune repeats.
+</Callout>
+
+<Callout kind="verify" title="ii–V prevalence">
+I've avoided giving a number. Check whether a corpus study quantifies ii–V frequency in the standard repertoire: Broze & Shanahan (2013) analyzed a large corpus of jazz standards (the iRb corpus) and may give figures for ii–V and root motion by fifth. Also check the description of fake-book repertoire.
+</Callout>
+
+### Chord–scale theory
+
+How does an improviser know which notes to play over all these chords? From the 1950s on, jazz teaching converged on an answer called <Term id="chord-scale">chord–scale theory</Term>: each chord implies a scale, usually one of the modes from Tonal Centers (chapter 3.4). Over Dm7, play D Dorian; over G7, G Mixolydian; over Cmaj7, C major or C Lydian. Over G7alt, a scale with every alteration in it, the "altered scale." Notes of the scale that clash with the chord (like F over Cmaj7) are the avoid notes from the table above.
+
+The idea was developed by George Russell in *The Lydian Chromatic Concept of Tonal Organization* (1953) and codified in jazz schools, notably Berklee, from the 1960s on. It's useful and widely taught, but it's worth knowing its limits, which jazz scholars have pointed out:
+
+- **It describes rather than explains.** Notice that over the ii–V–I in C, the three "different" scales (D Dorian, G Mixolydian, C major) are the same seven notes. The theory names a fact about the key; it doesn't say which notes to play or why.
+- **The bebop players didn't think this way.** Players of the 1940s, like Charlie Parker, thought more in terms of chord tones, arpeggios, and approach notes (chromatic notes that lead into a chord tone) and of melodic patterns over the ii–V, according to historians of the style. Chord–scale theory was largely a later teaching tool.
+- **It fits modal jazz best**, where one scale really is held for many bars (below).
+
+<Callout kind="verify" title="chord–scale history">
+Check Russell 1953 and the Berklee codification (Levine 1995 gives a history; see also Berliner 1994 on how players actually learned). Check the claim that bebop improvisers thought in chord tones and approach notes rather than scales (Berliner 1994; Martin 1996 on Parker).
+</Callout>
+
+## Substitution
+
+### The tritone substitute
+
+Chapter 3.6 found the engine of the dominant seventh in one interval: the tritone between its third and seventh (B and F in G7), which squeezes inward to C and E. Now look at D♭7: D♭, F, A♭, and C♭, which is B spelled differently. It contains **the same tritone**, F and B (C♭). The two notes that do the pulling are identical; only the root and fifth differ.
+
+So D♭7 can stand in for G7. This is the <Term id="tritone-substitution">tritone substitution</Term>, so called because D♭ is a tritone away from G. The ii–V–I becomes Dm7–D♭7–Cmaj7, and something nice happens in the bass: D, D♭, C, a smooth chromatic descent instead of two leaps of a fifth. The guide tones move exactly as before.
+
+<PitchClock />
+
+The tritone splits the octave exactly in half, which is why it's the same interval upside down and why it shows up as a diameter of the pitch clock. That symmetry is what makes the substitution work: every dominant seventh has a "twin" six semitones away that shares its tritone. Twelve-note equal temperament (chapter 3.2) makes the twins exact.
+
+### Altered dominants, again
+
+The tritone substitute and the altered dominant turn out to be relatives. D♭7's root, fifth, and ninth (D♭, A♭, E♭) are G7's ♯11 (the same note as its ♭5), ♭9, and ♭13. A G7alt voicing and a D♭7 voicing share most of their notes. Jazz players move between them freely, and the line between "altered dominant" and "tritone substitute" is often a matter of which note the bass plays.
+
+<JazzLab modes={['changes']} presets={['tritone', 'altered', 'bossa']} />
+
+<Callout kind="try">
+1. Play **Tritone substitute** and compare it with the plain **ii–V–I** above. Read the **Bass line** readout: D → D♭ → C. The upper voices move just as smoothly as before.
+2. Play **Altered dominant**: G7alt in place of G7. The pull into Cmaj7 is more intense. Every colored "altered tension" bar sits a half step from a note of the next chord.
+3. Play **I II7 ii ♭II7 I**. This is a staple of bossa nova and many standards: a secondary dominant (D7, chapter 3.6), then a ii whose dominant is replaced by its tritone twin (D♭7), sliding down to home.
+</Callout>
+
+<ListeningCue track="getz-gilberto-ipanema" start="0:00" end="0:50">
+João Gilberto's guitar and voice open the track. The opening melody's harmony is close to the **I II7 ii ♭II7 I** preset: home, a bright secondary dominant, a minor chord, then a chord a half step above home that slides back down into it. Listen for that last slide.
+</ListeningCue>
+
+<Callout kind="verify" title="Ipanema">
+Confirm the progression under the opening melody (usually given as Fmaj7–G7–Gm7–G♭7–Fmaj7 in lead sheets, i.e. I–II7–ii–♭II7–I) and the key of the Getz/Gilberto recording, which may differ from F. Check the cue time.
+</Callout>
+
+### Reharmonization
+
+Substitution generalizes. If a chord can be replaced by another that shares its essential notes, then a whole melody can be given new chords. <Term id="reharmonization">Reharmonization</Term> is a core jazz arranging skill and a favorite trick of pop and film composers. The melody stays the same, but each note takes on a different role: the same G can be the fifth of a C chord, the flat seventh of A7, or the major seventh of A♭maj7. Each role colors it differently.
+
+<JazzLab modes={['reharm']} />
+
+<Callout kind="try">
+1. Play **Plain**: "Twinkle" over the three-chord harmonization a songbook would give it. The labels on the melody notes are almost all R, 3, and 5: the melody is made of chord tones.
+2. Switch to **Jazz** and play again. The tune is identical, but the pair of Gs is now the ♭7 of A7, and the Es near the end are the 13th of G13. The **color tones** count goes up.
+3. Switch to **Film score**. Chromatic chords: A♭maj7 under the G (now a major seventh), D♭maj7 under the F (now a third), A major under the E. The melody sounds as if it's been relit.
+</Callout>
+
+<Callout kind="check">
+Why does D♭7 work as a substitute for G7 leading to C, but D♭maj7 doesn't work as well?
+
+<Answer>
+D♭7 contains F and C♭ (= B), the same tritone as G7, and that tritone is what pulls toward C (B up to C, F down to E). D♭maj7 is D♭ F A♭ C: it has the F but not the B, and it has a C, the very note the dominant is supposed to deliver. There's no tritone, so no squeeze toward home. (D♭maj7 can still lead to C as a chromatic color chord, like the Neapolitan below, but not as a dominant.)
+</Answer>
+</Callout>
+
+## Modal harmony: stopping the clock
+
+By the late 1950s, some jazz musicians felt boxed in by the ii–V. Tunes had become dense thickets of chords changing every two beats, and soloing over them meant racing through scales. Miles Davis's answer, on *Kind of Blue* (1959), was to slow harmony almost to a stop. Chapter 3.4 already introduced "So What" as Dorian held for sixteen bars; this is the harmonic side of that same idea, called <Term id="modal-jazz">modal jazz</Term>.
+
+In modal harmony the unit isn't a progression but a **mode** held for a long stretch, often over one chord or a short vamp. "So What" is sixteen bars of D Dorian, eight bars of E♭ Dorian (the same mode a half step up), then D Dorian again. There's no dominant, no cadence, and nothing pulling. Interest comes from the melody, the rhythm section's groove, and the soloist's choice of notes within the mode; chord–scale theory finally fits exactly.
+
+Modal jazz also needed a different kind of chord. A chord built in thirds always implies some function: a dominant seventh wants to move. Chords built in fourths, the quartal voicings of chapter 3.5, don't: they're ambiguous, open, and sit still happily. The "So What" chord (fourths with a third on top) and the voicings of pianist McCoy Tyner in John Coltrane's quartet in the early 1960s made quartal harmony the sound of modal jazz.
+
+<JazzLab modes={['changes']} presets={['modal']} />
+
+<Callout kind="try">
+Play **Modal vamp**. A minor eleventh chord voiced in fourths, held, then the whole thing lifted a half step and brought back down. No chord pulls toward any other; the half-step shift is a change of color, not a cadence. Compare the readout: zero motion while the chord is held.
+</Callout>
+
+<ListeningCue track="miles-so-what" start="0:30" end="2:00">
+The bass melody and the answering two-chord figure from chapter 3.5, then Miles's solo over the D Dorian section. Listen for how long the harmony sits still, and for the shift up a half step to E♭ Dorian at the bridge (the cue may need moving to catch it).
+</ListeningCue>
+
+Modal thinking spread well beyond jazz. Funk vamps on a single minor-seventh chord, the one- and two-chord jams of 1960s and 70s rock, and much electronic dance music share it: harmony as a held backdrop rather than a narrative.
+
+<Callout kind="verify" title="So What and modal jazz">
+Check the form of "So What" (32 bars: 16 bars D Dorian, 8 bars E♭ Dorian, 8 bars D Dorian), the timing of the first bridge, and the McCoy Tyner quartal-voicing attribution (Levine 1989; Kahn 2000 for the *Kind of Blue* sessions).
+</Callout>
+
+## Coltrane's cycle
+
+At the opposite extreme from modal jazz is "Giant Steps," which John Coltrane recorded in 1959 and released in 1960, the same year Kind of Blue was released. Instead of slowing the harmony down, it sped it up, and moved it in a way no standard did.
+
+Most progressions move their roots around the circle of fifths. "Giant Steps" moves its **keys** by major thirds: from B major to G major to E♭ major and back to B, each reached through its own dominant seventh. Since three major thirds make an octave (4 + 4 + 4 = 12 semitones), the three keys divide the octave into three equal parts: on the pitch clock above, they form an equilateral triangle. These <Term id="coltrane-changes">Coltrane changes</Term> have no single home key; each key center is as stable as the others, and the music keeps tipping from one to the next at a tempo that made the piece a famous test for improvisers.
+
+<JazzLab modes={['changes']} presets={['coltrane']} />
+
+<ListeningCue track="coltrane-giant-steps" start="0:00" end="0:30">
+The head, played twice. Even without following the chords, you can hear the music lurch into a new key every bar or two, and the melody outline each new home briefly before the next lurch.
+</ListeningCue>
+
+The same symmetry shows up again and again. The tritone splits the octave into two equal parts; major thirds split it into three; minor thirds into four (which is why the diminished seventh chord from chapter 3.5 sounds the same in four inversions). Composers from Liszt to Coltrane to film scorers have treated these equal divisions as exits from the circle of fifths.
+
+<Callout kind="verify" title="Giant Steps">
+Check the recording and release dates (recorded May 1959, released early 1960 on Atlantic), the key centers (B, G, E♭), and the claim that Coltrane applied the same cycle to other tunes ("Countdown," a reharmonization of "Tune Up"; Porter 1998; Demsey 1991).
+</Callout>
+
+## Chromatic harmony before jazz
+
+Almost everything above has a nineteenth-century ancestor. Romantic composers pushed the common-practice system with chords from outside the key, and their tricks became the language of film scoring, which is where most listeners hear them today.
+
+### Chromatic mediants
+
+In C major, the chords whose roots are a third away (E minor, A minor) share two notes with C and sound like close relatives. Change their quality and they become strangers: **E major** or **A♭ major** after C. Each still shares one note with C (E with E major; C with A♭ major), and the other notes move by half or whole steps. But the move is outside the key. These are <Term id="chromatic-mediant">chromatic mediants</Term>, and the effect is a sudden change of light rather than a step in a story: bright and sudden going up (C to E), dark and sudden going down (C to A♭).
+
+Schubert and Liszt used them constantly; Beethoven's "Waldstein" sonata answers its C major opening with a big new tune in E major. Film composers took them over wholesale, because they're perfect for wonder, menace, and sudden scale. Music theorist Frank Lehman has documented how pervasive they are in Hollywood scores.
+
+<JazzLab modes={['changes']} presets={['mediant']} />
+
+<ListeningCue track="williams-imperial-march" start="0:00" end="0:25">
+The ostinato under the march: a minor chord alternating with another minor chord whose root is a major third lower. Two minor chords, one shared note, no key that contains both. It's menacing because it refuses to sit in one key.
+</ListeningCue>
+
+<Callout kind="verify" title="mediants">
+Check the Imperial March chords (commonly analyzed as Gm alternating with E♭m, a chromatic-mediant pair; Lehman 2018 discusses it). Check the Waldstein key scheme (C major opening, then a contrasting tune in E major).
+</Callout>
+
+### Two chromatic predominants
+
+Classical harmony had two other chromatic chords important enough to get names, both used as predominants (the PD slot of chapter 3.6). They're grouped here as <Term id="chromatic-predominants">the Neapolitan and augmented sixth chords</Term>:
+
+<DataTable title="Chromatic chords of the classical tradition" caption="In C major or C minor. All lead to the dominant (G), approaching it by half steps.">
+
+| Chord | Notes | How it works | Where you hear it |
+|---|---|---|---|
+| **Neapolitan** (♭II, usually with F in the bass) | D♭ F A♭ | A major chord on the lowered second degree; its D♭ falls to C or B over the dominant | Baroque and Classical minor-key pieces; laments; film tragedy |
+| **Augmented sixth** (Italian, French, German types) | A♭ C F♯ (+ D or E♭) | A♭ in the bass and F♯ above it expand outward by half steps onto G octaves | Mozart, Beethoven, Schubert, Romantic opera; the "German sixth" sounds like a dominant seventh, which makes it a pivot for modulations |
+| **Chromatic mediant** | E major or A♭ major after C | Roots a third apart, same quality, one shared note | Schubert, Liszt, Wagner; film scores |
+
+</DataTable>
+
+The German augmented sixth (A♭ C E♭ F♯) sounds exactly like A♭7, a dominant seventh, and it's the tritone substitute of D7. The augmented sixth and the tritone sub are the same sound, theorized a century and a half apart.
+
+### The Tristan chord
+
+The most famous chord in nineteenth-century music arrives in the second bar of the Prelude to Wagner's *Tristan und Isolde* (1859): F, B, D♯, G♯. It can be spelled as a half-diminished seventh chord, but it doesn't act like one. It resolves to a dominant seventh, and then the dominant doesn't resolve either. Wagner keeps that pattern going, with the expected tonic withheld for most of a four-hour opera. It's often taken as the point where functional harmony starts to come apart, which is the story of the post-tonal chapter (chapter 3.9).
+
+<ListeningCue track="wagner-tristan-prelude" start="0:00" end="0:45">
+The cellos' rising phrase, then the chord, then a resolution that turns out to be another question. Listen for how the music keeps implying a home it never reaches.
+</ListeningCue>
+
+### Planing
+
+Chapter 3.5 explained why classical part-writing avoided parallel fifths: voices moving together in perfect intervals fuse and lose their independence. Debussy did it on purpose, and at scale. In **planing**, a whole chord shape slides up or down with every voice moving in parallel, so the chord stops being a member of a progression and becomes a single, thick line of color. <Term id="planing">Planing</Term> treats the chord the way an organ stop treats a note.
+
+<JazzLab modes={['changes']} presets={['planing']} />
+
+<ListeningCue track="debussy-cathedrale" start="0:00" end="1:00">
+The opening of "The Sunken Cathedral": open, bell-like chords move up and down in parallel, all their voices together. Nothing resolves; the harmony moves like light on water.
+</ListeningCue>
+
+Planing became a staple of jazz arranging (whole sections moving in parallel chords under a melody) and of film and video-game music.
+
+<Callout kind="verify" title="Tristan and Debussy">
+Check the Tristan chord's spelling and resolution (F–B–D♯–G♯ resolving to E7 in bar 3), and the description of Debussy's planing in *La cathédrale engloutie* (the opening uses parallel open fifths and octaves; check the cue time against the recording).
+</Callout>
+
+## Extended harmony in pop
+
+Pop absorbed all of this, mostly through jazz-trained songwriters and session musicians.
+
+- **Bossa nova** (late 1950s on) put major sevenths, ninths, and tritone substitutes into soft, intimate songs. Through Antônio Carlos Jobim's songs it reached easy listening, then pop.
+- **Steely Dan** built 1970s rock songs on jazz chords. Their signature is an added-ninth major chord with the 9th voiced right next to the 3rd, which the band's songbook nicknamed the **"mu major"** chord, and progressions full of slash chords and sudden key shifts.
+- **Soul, R&B, and neo-soul** (Stevie Wonder, Marvin Gaye, then D'Angelo and Erykah Badu) made minor ninths, major sevenths, and chromatic passing chords the sound of sophistication.
+- **Film and video-game music** run on chromatic mediants, planing, and Lydian ♯11 chords.
+
+<ListeningCue track="steely-dan-peg" start="0:00" end="0:45">
+The opening minute. Listen to the chords rather than the melody: clean, close-voiced chords with added ninths, and changes that keep landing somewhere slightly unexpected. Later, the stacked backing vocals sing similar chords.
+</ListeningCue>
+
+<Callout kind="verify" title="pop examples">
+Check the "mu major" description and source (Steely Dan songbooks; Fagen interviews) and confirm that "Peg" is a fair example of it. Check the general claims about bossa nova and neo-soul harmony against a source.
+</Callout>
+
+## The architecture of color
+
+<DataTable title="Extended harmony at a glance" caption="Each technique either adds color to a progression, reroutes it, or stops it.">
+
+| Technique | What it does | What stays the same | Typical home |
+|---|---|---|---|
+| **Extensions** (9, 11, 13) | Add color from the scale | Function (carried by 3rd and 7th) | Jazz, bossa, soul, film |
+| **Altered tensions** | Bend the dominant's upper notes by a half step | The dominant's pull, strengthened | Bebop and later jazz |
+| **Guide tones** | Reduce a progression to two smooth lines | The function of each chord | Jazz comping, horn backgrounds |
+| **Tritone substitution** | Swap V7 for the dominant a tritone away | The tritone, so the pull | Jazz, bossa |
+| **Reharmonization** | New chords under a fixed melody | The melody; the notes' roles change | Jazz arranging, film |
+| **Modal harmony** | Holds one mode for many bars | Nothing pulls; color only | Modal jazz, funk, rock jams |
+| **Coltrane changes** | Moves between three keys a major third apart | Each key's own ii–V-style pull | Post-bop jazz |
+| **Chromatic mediants** | Jump to a chord a third away, out of key | One shared note | Romantic music, film |
+| **Planing** | Slides one chord shape in parallel | The chord's shape | Debussy, jazz arranging, film |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Extensions: how stacking thirds past the seventh yields the 9th, 11th, and 13th, and why they color a chord without changing its function.
+2. Altered tensions: why they belong on dominants, and what an altered dominant does.
+3. Voicing big chords: what to leave out (root, fifth), what never to leave out (third, seventh), avoid notes, upper structures.
+4. The ii–V–I and its guide tones: the two stepwise lines inside it.
+5. Chord–scale theory: what it says, where it came from, and its limits.
+6. Tritone substitution: why the shared tritone makes it work, and the chromatic bass it creates.
+7. Reharmonization: how one note changes role under different chords.
+8. Modal harmony: why stopping the progression was a liberation, and why quartal chords suited it.
+9. Coltrane changes and the symmetric divisions of the octave.
+10. The nineteenth-century roots: chromatic mediants, the Neapolitan and augmented sixths, the Tristan chord, planing.
+
+**Decisions for your rewrite:**
+
+- **Jazz-centric or not.** This draft frames the chapter around jazz because jazz built the vocabulary. You could instead frame it around film music (chromatic mediants and planing first, jazz second), or around pop, which most readers know best.
+- **How much classical chromaticism.** The Neapolitan and augmented sixths get a table and a paragraph. A classically minded version would give them full sections with examples; a pop-minded one could cut them to a sentence.
+- **Tristan.** It's here as a bridge to the post-tonal chapter. You could move it there entirely.
+- **Examples.** Swap in your own: "Autumn Leaves" for ii–Vs, Herbie Hancock's "Maiden Voyage" for modal jazz, a Radiohead or Beatles chromatic mediant, Stevie Wonder for extended pop.
+
+**Misconceptions to watch for:**
+
+- "Extensions make a chord more dissonant, so more tense." They add roughness and color, but a Cmaj9 is as restful a tonic as C.
+- "Chord–scale theory is how jazz musicians think." It's one teaching system, mostly later than bebop.
+- "The tritone substitute is a different chord." It shares the two notes that matter.
+- "Modal jazz has no harmony." It has harmony; it doesn't have progressions.
+- "Jazz invented chromatic harmony." The Romantics had most of it; jazz systematized it.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Levine, M. (1989). *The Jazz Piano Book*. Sher Music.
+- Levine, M. (1995). *The Jazz Theory Book*. Sher Music.
+- Russell, G. (1953). *The Lydian Chromatic Concept of Tonal Organization*. Concept Publishing.
+- Berliner, P. F. (1994). *Thinking in Jazz: The Infinite Art of Improvisation*. University of Chicago Press.
+- Martin, H. (1996). *Charlie Parker and Thematic Improvisation*. Scarecrow Press.
+- Strunk, S. (1979). The harmony of early bop: A layered approach. *Journal of Jazz Studies*, 6(1), 4–53.
+- Broze, Y., & Shanahan, D. (2013). Diachronic changes in jazz harmony: A cognitive perspective. *Music Perception*, 31(1), 32–45.
+- Kahn, A. (2000). *Kind of Blue: The Making of the Miles Davis Masterpiece*. Da Capo Press.
+- Porter, L. (1998). *John Coltrane: His Life and Music*. University of Michigan Press.
+- Demsey, D. (1991). Chromatic third relations in the music of John Coltrane. *Annual Review of Jazz Studies*, 5, 145–180.
+- Aldwell, E., & Schachter, C. (2011). *Harmony and Voice Leading* (4th ed.). Schirmer.
+- Cohn, R. (2012). *Audacious Euphony: Chromatic Harmony and the Triad's Second Nature*. Oxford University Press.
+- Lehman, F. (2018). *Hollywood Harmony: Musical Wonder and the Sound of Cinema*. Oxford University Press.
+- Tymoczko, D. (2011). *A Geometry of Music: Harmony and Counterpoint in the Extended Common Practice*. Oxford University Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially Strunk 1979 (volume and pages), Demsey 1991, Martin 1996, and the Russell 1953 publisher and edition.
+</Callout>

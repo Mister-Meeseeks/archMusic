@@ -1,0 +1,86 @@
+---
+// Two jazz tricks that work because twelve divides evenly, drawn on the
+// chromatic "pitch clock" (C at the top, one semitone per hour, clockwise).
+// Left: G7 and D♭7 share the tritone B–F, a diameter of the clock, which is
+// why one can stand in for the other. Right: Coltrane's three tonics (B, G,
+// E♭) split the octave into three equal major thirds, an equilateral
+// triangle; their dominants (F♯, D, B♭) make a second triangle.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const NAMES = ['C', 'D♭', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'];
+const R = 92;
+const at = (cx: number, cy: number, pc: number, rad = R) => {
+  const a = -Math.PI / 2 + (pc * Math.PI) / 6;
+  return { x: r(cx + rad * Math.cos(a)), y: r(cy + rad * Math.sin(a)) };
+};
+const poly = (cx: number, cy: number, pcs: number[]) => pcs.map((pc) => at(cx, cy, pc)).map((p) => `${p.x},${p.y}`).join(' ');
+
+const A = { cx: 170, cy: 150 };
+const B = { cx: 510, cy: 150 };
+const g7 = [7, 11, 2, 5]; // G B D F
+const db7 = [1, 5, 8, 11]; // D♭ F A♭ C♭(=B)
+const tonics = [11, 7, 3]; // B G E♭
+const doms = [6, 2, 10]; // F♯ D B♭
+const nameA: Record<number, string> = { 11: 'B / C♭' };
+const lit = (pc: number, set: number[][]) => set.some((s) => s.includes(pc));
+---
+
+<Figure
+  title="Symmetry on the pitch clock"
+  caption="The twelve pitch classes as a clock, one semitone per hour. Left: G7 (solid outline) and its tritone substitute D♭7 (dashed outline) are different chords, but both contain the same tritone, B and F, which sits exactly across the clock. Since the tritone is what pulls toward C (B rises to C, F falls to E), either chord can lead home. Right: Coltrane's major-third cycle. Its three keys, B, G and E♭, are four hours apart, an equilateral triangle that divides the octave into three equal parts; the dominants that lead into them (F♯7, D7, B♭7) form a second triangle."
+>
+  <svg viewBox="0 0 680 300" role="img" aria-label="Two pitch clocks: G7 and D-flat 7 sharing the tritone B–F; and the B, G, E-flat triangle of Coltrane's major-third cycle">
+    {[A, B].map((c) => (
+      <g>
+        <circle cx={c.cx} cy={c.cy} r={R} class="fig-thin" />
+        {NAMES.map((n, pc) => {
+          const p = at(c.cx, c.cy, pc, R + 18);
+          const on = c === A ? lit(pc, [g7, db7]) : lit(pc, [tonics, doms]);
+          return (
+            <text x={p.x} y={p.y + 4} text-anchor="middle" class={on ? 'fig-t' : 'fig-s'}>
+              {c === A ? (nameA[pc] ?? n) : n}
+            </text>
+          );
+        })}
+        {NAMES.map((_, pc) => {
+          const p = at(c.cx, c.cy, pc);
+          return <circle cx={p.x} cy={p.y} r="2.2" class="fig-head" />;
+        })}
+      </g>
+    ))}
+
+    {/* left: the two dominant sevenths */}
+    <polygon points={poly(A.cx, A.cy, g7)} class="pc-g7" />
+    <polygon points={poly(A.cx, A.cy, db7)} class="pc-db7" />
+    <line x1={at(A.cx, A.cy, 11).x} y1={at(A.cx, A.cy, 11).y} x2={at(A.cx, A.cy, 5).x} y2={at(A.cx, A.cy, 5).y} class="pc-tt" />
+    <text x={A.cx + 10} y={A.cy - 4} class="fig-s pc-ttl fig-halo">shared tritone</text>
+    <text x={A.cx - 150} y="22" class="fig-h">Tritone substitution</text>
+    <g transform={`translate(${A.cx - 150}, 278)`}>
+      <line x1="0" x2="18" y1="-4" y2="-4" class="pc-g7" />
+      <text x="24" y="0" class="fig-s">G7 (G B D F)</text>
+      <line x1="120" x2="138" y1="-4" y2="-4" class="pc-db7" />
+      <text x="144" y="0" class="fig-s">D♭7 (D♭ F A♭ C♭)</text>
+    </g>
+
+    {/* right: the major-third cycle */}
+    <polygon points={poly(B.cx, B.cy, doms)} class="pc-dom" />
+    <polygon points={poly(B.cx, B.cy, tonics)} class="pc-ton" />
+    <text x={B.cx - 150} y="22" class="fig-h">The major-third cycle</text>
+    <g transform={`translate(${B.cx - 150}, 278)`}>
+      <line x1="0" x2="18" y1="-4" y2="-4" class="pc-ton" />
+      <text x="24" y="0" class="fig-s">tonics: B, G, E♭</text>
+      <line x1="140" x2="158" y1="-4" y2="-4" class="pc-dom" />
+      <text x="164" y="0" class="fig-s">their dominants</text>
+    </g>
+  </svg>
+</Figure>
+
+<style>
+  .pc-g7 { fill: color-mix(in srgb, var(--tone-a) 10%, transparent); stroke: var(--tone-a); stroke-width: 2; }
+  .pc-db7 { fill: color-mix(in srgb, var(--tone-b) 10%, transparent); stroke: var(--tone-b); stroke-width: 2; stroke-dasharray: 6 4; }
+  .pc-tt { stroke: var(--rough); stroke-width: 4; stroke-linecap: round; opacity: 0.85; }
+  .pc-ton { fill: color-mix(in srgb, var(--tone-a) 12%, transparent); stroke: var(--tone-a); stroke-width: 2.4; }
+  .pc-dom { fill: none; stroke: var(--tone-b); stroke-width: 1.6; stroke-dasharray: 6 4; }
+  line.pc-g7, line.pc-db7, line.pc-ton, line.pc-dom { fill: none; }
+</style>

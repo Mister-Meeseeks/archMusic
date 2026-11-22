@@ -1,0 +1,340 @@
+---
+title: "Other Pitch Grammars: Rāg, Maqām, Gamelan"
+volume: 3
+chapter: 10
+summary: A scale says which notes are available. A pitch grammar says what to do with them. Three great traditions, Hindustani rāg, Arabic and Turkish maqām, and Javanese and Balinese gamelan, show how much more than a scale a musical system specifies, and how differently it can be organized.
+status: teaching-draft
+updated: 2026-11-21
+assumes: [frequency, pitch, harmonics, note-names, octave, octave-equivalence, semitone, interval, frequency-ratio, cents, just-intonation, equal-temperament, scale, microtone, edo, neutral-interval, slendro-pelog, ombak, beats, tonic, tonal-hierarchy, mode, drone, pentatonic, ornament, phrase, motif, modulation, heterophony, auditory-stream, beat, tempo, meter, subdivision, harmonic-function, categorical-perception, gamaka, interval-quality]
+lintIgnore: [chord-quality] # "augmented" here is the augmented second (an interval), not a chord
+introduces: [raga, vadi-samvadi, pakad, thaat, maqam, jins, sayr, taqsim, balungan, colotomic-structure, pathet]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the others. One new lab with three traditions: **Rāg** (two rāgs with exactly the same notes, played as characteristic phrases over a drone), **Maqām** (maqāmāt assembled from building blocks on a ruler that shows the piano's keys behind them), and **Gamelan** (one turn of a sixteen-beat gong cycle, layer by layer). Everything the lab plays is a simplified sketch, and the captions say so. Use it to hear the *principles*; use the recordings to hear the music.
+
+This chapter collects threads from earlier ones: neutral intervals and gamelan tunings from chapter 3.2, the drone and the tonal hierarchy from chapter 3.4, ornament as identity from chapter 3.3, interlocking parts from chapter 1.4, heterophony from chapter 3.8. It's also the chapter where the book is most at risk of flattening living traditions into museum exhibits. Each of these is a whole world with its own theorists, regional styles, and arguments. I've tried to describe each on its own terms, credit its own scholars, and say where Western ears tend to mishear. Your rewrite should keep that care.
+</Callout>
+
+## The question
+
+Chapter 3.2 described scales from many traditions as sets of pitches: a piano's twelve equal steps, maqām's neutral third, gamelan's slendro. That's a useful comparison, but it misses most of what these systems are.
+
+Try this thought experiment. Hand a skilled Western musician the five notes C, D, E, G, A and ask for "something in this scale." You'll get a folk tune, a pop riff, a blues lick. Hand the same five notes to a Hindustani singer and ask for **Bhupali**, then for **Deshkar**. You'll get two different rāgs, which no trained listener would confuse, *built from exactly the same notes*. The difference is not in the pitch set. It's in which notes are leaned on, how phrases move, how notes are approached, and when and where the music belongs.
+
+That's what this chapter means by a **pitch grammar**: the rules, explicit or absorbed by ear, that turn a set of pitches into music of a particular kind. Western tonal music has one too (chapter 3.6's harmonic functions are a big part of it). This chapter looks at three others that work very differently.
+
+## What a grammar specifies beyond the scale
+
+<DataTable title="What a pitch grammar specifies" caption="A rough map, not a definition: each tradition contains far more variety than one row can show.">
+
+| Layer | Hindustani rāg | Arabic and Turkish maqām | Javanese gamelan |
+|---|---|---|---|
+| Pitch set | Five to seven notes from a flexible set of twelve-ish positions | Seven notes, often including neutral intervals | Five (slendro) or seven (pelog) notes, tuned uniquely per ensemble |
+| Hierarchy | Home note sounded by a drone; a most important note (vādī) | A tonic plus a secondary center where the upper building block starts | Mode (pathet) decides which notes end phrases |
+| Characteristic motion | Set phrases; separate ascending and descending paths | A conventional path through the range (sayr) | A skeleton melody elaborated by other instruments |
+| Ornament | Slides and oscillations are part of the identity | Inflections and microtonal shading | Elaboration is a whole layer of the ensemble |
+| Time | Unmetered opening, then metered cycles (tāl) | Unmetered solo (taqsīm) and metered songs | Strict gong cycles |
+| Context | Times of day, seasons, moods | Moods; associations vary by region | Times of night in shadow-puppet plays; ceremonies |
+
+</DataTable>
+
+Before looking at each tradition, here's the "scale" layer alone, drawn on one ruler. It's the part the earlier chapters already covered, and the least interesting part of the story.
+
+<OctaveMaps />
+
+## Rāg
+
+### Same notes, different rāg
+
+A **rāg** (in Sanskrit-derived spelling, *rāga*) is the melodic framework of Indian classical music. North Indian (Hindustani) and South Indian (Carnatic) music both use the idea, with different repertoires and theory; this section mostly describes the Hindustani version.
+
+A rāg gives a performer:
+
+- **A set of notes**, named by the syllables *Sa Re Ga Ma Pa Dha Ni* (abbreviated S R G M P D N), the Indian counterpart of do re mi. Sa is home and never changes; most other notes come in two versions (natural or flat, and for Ma, natural or raised).
+- **Ascending and descending paths** (*āroh* and *avaroh*), which can differ: a note may be skipped going up and used coming down.
+- **A hierarchy.** The **vādī** is the most important note, dwelt on and returned to; the **samvādī** is the second, usually a fourth or fifth away.
+- **Characteristic phrases.** The **pakad** ("grip") is a short phrase that identifies the rāg; the **chalan** is its general way of moving.
+- **Ornaments** belonging to particular notes: a slow sway on one, a slide into another.
+- **Associations**: a time of day, sometimes a season, a mood (*rasa*).
+
+Bhupali and Deshkar are the classic demonstration that the pitch set is the least of it. Both use S R G P D, the same five notes as the white-key pentatonic scale of chapter 3.4. Bhupali's vādī is Ga: its phrases circle the lower half and come home through Re to Sa, often dipping to the low Dha first. Deshkar's vādī is Dha: its phrases lean on the upper half, G P D, and Re is touched only in passing. Bhupali belongs to the evening, Deshkar to the morning.
+
+<PitchGrammarLab initialMode="raga" modes={['raga']} ragas={['bhupali', 'deshkar']} />
+
+<Callout kind="try">
+1. Play **Bhupali** and watch the pitch path and the bars. Ga gets the most time; phrases end on Sa, often arriving from Re.
+2. Switch to **Deshkar** without changing anything else. Same five lines on the plot, but the path lives near the top, Dha is now the longest bar, and Re barely appears.
+3. Turn off **Slides**. The notes are identical, but the music sounds more like a scale exercise and less like singing. In a rāg, how you reach a note is part of which note it is.
+4. Turn off the **Drone**. Without Sa sounding underneath, the two rāgs drift toward the same sound: five notes with no clear home. Turn it back on.
+</Callout>
+
+<ListeningCue track="kumar-gandharva-bhoopali" start="0:00" end="2:00">
+Kumar Gandharva sings Bhupali. Listen for how often phrases settle onto Ga, and how they come home through Re to Sa.
+</ListeningCue>
+
+<ListeningCue track="kumar-gandharva-deshkar" start="0:00" end="2:00">
+The same singer in Deshkar, with the same five notes. This is a composed song with a beat, so it moves faster than an ālāp, but listen for where the phrases go: up toward Dha and high Sa, with Re slipped past.
+</ListeningCue>
+
+<Callout kind="verify" title="Bhupali and Deshkar">
+Check: the vādī and samvādī of each (Bhupali Ga/Dha; Deshkar Dha/Ga, though some sources give Deshkar's vādī as Dha and samvādī as Ga, others differ), the times of day, Deshkar's sparing use of Re and its ascent S G P D Ṡ, and the lab's phrases against a teaching source (Bhatkhande's *Kramik Pustak Mālikā*, or Bor et al., *The Raga Guide*). The lab's phrases are simplified sketches built from commonly cited movements, not quotations. Check that the Deshkar track's composition is in Deshkar throughout.
+</Callout>
+
+<Callout kind="check">
+If a computer counted how often each note occurs in performances of Bhupali and Deshkar and ignored the order of the notes, could it tell them apart? What would it miss?
+
+<Answer>
+Partly. The counts would differ: Ga would come out on top in Bhupali and Dha in Deshkar, much as chapter 3.4's key-finding algorithm uses counts to find a key. But the counts would miss the order and direction of phrases (Bhupali's G R S endings, Deshkar's G P D climbs), the slides, and which notes start and end phrases. Two rāgs could in principle have similar counts and still be distinct, because the identity lives in motion, not just in proportions.
+</Answer>
+</Callout>
+
+### The drone and the shape of a performance
+
+Every Hindustani performance happens over a drone, usually from a *tanpura*: a long-necked lute whose four strings are plucked in a slow cycle, typically tuned to Pa (or another note chosen for the rāg), two Sas, and a low Sa. A curved bridge makes each string buzz with a cloud of harmonics. As chapter 3.4 explained, a drone makes home audible all the time, so every other note is heard as a precise distance from Sa. It also exposes tuning: against a steady Sa, an out-of-tune Ga is obvious.
+
+A full performance typically grows in stages:
+
+1. **Ālāp**: an unmetered, slow exploration of the rāg, one region at a time, starting low and gradually reaching higher notes.
+2. **Jor** and **jhālā** (in instrumental music): a steady pulse appears and speeds up, without a drum.
+3. **Composition**: a fixed melody (*bandish* in vocal music, *gat* for instruments) set in a *tāl*, a repeating cycle of beats kept by the tabla, with improvisation between returns to the composition.
+
+Chapter 5.5 described this as a process form: it grows rather than returning. Chapter 2.6 will cover tāl properly.
+
+<ListeningCue track="sahasrabuddhe-yaman-alap" start="0:00">
+A short sung ālāp in rāg **Yaman**, which uses all seven notes with a raised Ma (S R G M′ P D N). Listen for the drone, the unhurried pace, and the characteristic approach to Ga from the low Ni below Sa (Ṇ R G), skipping Sa on the way up.
+</ListeningCue>
+
+<PitchGrammarLab initialMode="raga" modes={['raga']} raga="yaman" ragas={['yaman']} title="Rāg Yaman: seven notes and a habit" />
+
+<Callout kind="verify" title="tanpura and performance structure">
+Check: the tanpura's usual tuning (Pa Sa Sa low-Sa, with Ma or Ni substituted for some rāgs) and the role of the *jawārī* bridge; the ālāp–jor–jhālā sequence (more typical of instrumental and dhrupad styles; khayāl vocal performances usually have a shorter ālāp); Yaman's āroh skipping Sa and Pa (Ṇ R G M′ D N Ṡ) and its pakad.
+</Callout>
+
+### Ornament as identity
+
+Chapter 3.3 introduced the idea that in some traditions an ornament isn't decoration added to a melody: it *is* part of the melody. Rāg is the clearest case. Indian theory names many kinds of **gamaka**: the slide (*mīnd*) that glides between notes, oscillations of several speeds, the slow sway called *āndolan*. Particular ornaments belong to particular notes in particular rāgs. In rāg Darbari Kanada, for example, the flat Ga is never sung as a steady pitch but always as a slow, wide oscillation; sing it straight and you've left the rāg.
+
+This has a consequence for tuning. If a note is a movement rather than a point, there's no single frequency to measure. Studies that track the pitch of recorded performances find that the "same" note can sit at different average heights in different rāgs, and that many notes are spread over a range.
+
+### Naming and sorting rāgs
+
+There are hundreds of rāgs in use, and theorists have long tried to organize them.
+
+- **Thāt.** In the early twentieth century the musicologist **V. N. Bhatkhande** sorted Hindustani rāgs into ten parent scales called **thāts** (Kalyan, Bilawal, Khamaj, Bhairav, and others). Yaman belongs to Kalyan thāt; Bhupali and Deshkar are both filed under Kalyan or Bilawal depending on the source, which shows the system's limit: a thāt records the notes, not the grammar. Bhatkhande knew this. The system was meant as a teaching and filing tool, part of a broader project to document and systematize a tradition passed down orally within families of musicians (*gharānās*).
+- **Melakarta.** Carnatic music uses a systematic scheme of 72 parent scales (*melakarta*), worked out by the seventeenth-century theorist Venkatamakhin and later reorganized. Carnatic Kalyani is a close relative of Hindustani Yaman.
+- **Time of day.** The association of rāgs with times (*samay*) is old and widely taught, and many musicians feel it strongly. It was also systematized relatively late, the assignments vary between sources, and concerts and recordings regularly break it. It's best understood as a powerful convention, not a law.
+
+### What about the twenty-two shrutis?
+
+You'll often read that Indian music divides the octave into 22 **shrutis**, microtonal steps, rather than 12. The idea comes from ancient treatises, especially Bharata's *Nāṭyaśāstra* (dated variously around the turn of the first millennium), where shrutis were units for describing interval sizes within a scale. Whether those 22 units ever corresponded to fixed pitches, and how they relate to today's practice, has been argued for centuries. Measurements of modern performances don't show a fixed 22-note grid. They show twelve-ish note positions whose exact intonation varies with the rāg, the phrase, and the musician. The shruti idea is better read as "there are more than twelve correct tunings, depending on context" than as "there are 22 notes."
+
+<Callout kind="verify" title="ornament, thāt, melakarta, shruti">
+Check: Darbari Kanada's oscillating komal Ga (and komal Dha); the claim that measured intonation of the same svara varies by rāg (e.g. Jairazbhoy & Stone 1963; Krishnaswamy 2003; Serrà et al. 2011 on pitch histograms); Bhatkhande's thāt list and dates (*Hindustani Sangeet Paddhati*, 1909–1932); which thāt Bhupali and Deshkar are assigned to; Venkatamakhin's *Caturdaṇḍi Prakāśikā* (c. 1620s–1660) and the later melakarta reorganization (Govindacharya); Kalyani ≈ Yaman; the dating of the *Nāṭyaśāstra* (estimates range from about 200 BCE to 200 CE) and the 22-shruti scheme.
+</Callout>
+
+## Maqām
+
+### Built from building blocks
+
+The **maqām** (plural *maqāmāt*; Turkish *makam*) is the modal system of Arabic music, and in related forms of Turkish, Persian (as *dastgāh*, a separate but related system), Central Asian, and Jewish and Christian liturgical traditions across the region. Like a rāg, a maqām is far more than a scale. Unlike a rāg, it's usually explained as an assembly of parts.
+
+The parts are **ajnās** (singular **jins**): groups of three to five adjacent notes with a fixed pattern of steps. A jins spanning a fourth, for instance, has three steps that add up to 500¢. Each has a name and a character:
+
+<DataTable title="Some common ajnās" caption="Step sizes in the 24-per-octave framework used in modern Arabic theory (50¢ units). In practice the neutral steps are placed by ear and vary by region and performer.">
+
+| Jins | Steps (cents) | Example notes from its tonic | Character, roughly |
+|---|---|---|---|
+| Rast | 200 · 150 · 150 | C D E½♭ F | Bright but not major; the "home" jins of Arabic theory |
+| Bayati | 150 · 150 · 200 | D E½♭ F G | Soft, plaintive; very common in folk and religious music |
+| Hijaz | 100 · 300 · 100 | D E♭ F♯ G | The wide middle step; the sound many outsiders call "Eastern" |
+| Nahawand | 200 · 100 · 200 | C D E♭ F | Like the start of a Western minor scale |
+| Ajam | 200 · 200 · 100 | C D E F | Like the start of a Western major scale |
+| Kurd | 100 · 200 · 200 | D E♭ F G | Like the start of the Phrygian mode |
+
+</DataTable>
+
+A maqām is typically a **lower jins** on the tonic plus an **upper jins** starting on a note called the *ghammāz*, usually the fourth or fifth degree, which acts as a secondary center. Maqām Rast is jins Rast on C plus jins Rast on G. Maqām Bayati is jins Bayati on D plus jins Nahawand on G. Because the blocks are shared, related maqāmāt share whole regions, and that's what makes modulation between them natural.
+
+<PitchGrammarLab initialMode="maqam" modes={['maqam']} />
+
+<Callout kind="try">
+1. Start with **Ajam**, the maqām with the same notes as the Western major scale. Every dot sits on a gray piano tick.
+2. Switch to **Rast**. The lower jins changes shape: its third note, E½♭, sits halfway between two keys, and so does the seventh. Play it and listen to the third: it should sound neither happy nor sad, and on first hearing perhaps simply out of tune.
+3. With Rast playing, drag **Rast's third** to 300 (minor) and then to 400 (major), and back to 350. Most people hear the extremes as "familiar" and the middle as "strange". A listener raised on Arabic music hears 350 as normal, and Western major as the odd one.
+4. Try **Hijaz** and **Bayati**. Watch the colored brackets: same building blocks, rearranged.
+</Callout>
+
+<ListeningCue track="bashir-taqsim-rast" start="0:00">
+Chapter 3.2 used this recording to hear Rast's neutral third. Listen again with the lab's ruler in mind: a **taqsīm**, an unmetered solo improvisation on the oud, unfolding maqām Rast. Notice how long the player stays in the lower jins before climbing to the upper one.
+</ListeningCue>
+
+### The path through a maqām
+
+A maqām also has a **sayr**: a conventional path. Typically a performance starts around the tonic, explores the lower jins, rests on its notes, then climbs to the ghammāz and the upper jins, perhaps touches the octave, and works its way back down, sometimes using different notes on the way down (Rast's seventh usually drops to a B♭ in descent). The lab's melody follows a sketch of that path.
+
+Modulation is central. Arabic music prizes the art of moving from one maqām to related ones mid-performance, by pivoting on a shared jins or note, and returning home. A taqsīm can be heard as a guided tour of the neighborhood around its main maqām. Western tonal music modulates by moving its whole key; maqām modulation more often swaps one building block for another while keeping the rest.
+
+### Theory and practice
+
+Chapter 3.2 noted that the 24-quarter-tone division was adopted as a *theoretical framework* in Arabic music in the twentieth century, prominently discussed at the 1932 Cairo Congress of Arab Music. It's a notation and teaching grid, not a description of how musicians actually tune. Measured neutral thirds in Arabic performance vary, often somewhat above 350¢, and differ between regions (Egypt, the Levant, Iraq). Ottoman and modern Turkish theory uses a different framework, dividing the whole tone into nine small units (commas) in a 53-per-octave system; there, the third of Rast (*segâh*) is noticeably higher than the Arabic one. Musicologists from within these traditions, such as Scott Marcus's teachers and colleagues in Cairo and the theorists of the Turkish Arel–Ezgi–Uzdilek system, have written extensively about this gap between theory and practice.
+
+<ListeningCue track="dick-dale-misirlou" start="0:00" end="0:40">
+A maqām melody's afterlife in rock. "Misirlou" came from the eastern Mediterranean (an early recording is from 1927; its exact origins are disputed), and Dick Dale's surf-guitar version made it famous. Its scale has the wide augmented second of jins Hijaz. On an equal-tempered electric guitar, the neutral shadings are gone, but the Hijaz shape survives, and it's the reason the tune sounds "exotic" to Western ears.
+</ListeningCue>
+
+<Callout kind="verify" title="maqām facts">
+Check: the ajnās table (step sizes and example notes) against maqamworld.com and Marcus 2007 (*Music in Egypt*) or Touma 1996 (*The Music of the Arabs*); the lower/upper jins and ghammāz of each maqām in the lab (Bayati's upper jins Nahawand on G; Hijaz's upper jins Rast or Nahawand on G; Nahawand's upper jins Hijaz or Kurd on G); Rast's descending B♭; the 1932 Cairo Congress and the 24-tone framework; measured neutral-third sizes (e.g. Marcus 1992 on intonation; Abou Mrad on neutral intervals); the Turkish Arel–Ezgi–Uzdilek system (24 unequal pitches drawn from 53-comma divisions) and segâh's size; the history of "Misirlou" (1927 recording by Tetos Demetriades or Michalis Patrinos; disputed Greek, Arabic, Jewish, Turkish claims) and whether its scale is better called Hijaz or Hijaz Kar.
+</Callout>
+
+## Gamelan
+
+### An orchestra tuned as one
+
+A **gamelan** is an ensemble, mostly of bronze gongs and metallophones (keyed metal instruments, struck with mallets), with drums, and often voices, flute, and bowed and plucked strings. The main traditions are on the Indonesian islands of Java and Bali, with others in Sunda (West Java), Lombok, and beyond.
+
+Chapter 3.2 introduced gamelan's two tuning systems, **slendro** (five notes per octave, in steps near 240¢) and **pelog** (seven unequal steps, of which a piece typically uses five). The crucial point for this chapter: there's no standard pitch. A gamelan is made and tuned as a set, by a smith, and its instruments don't mix with another gamelan's. Two Javanese gamelan both "in slendro" can differ noticeably. Many Javanese gamelan are actually two sets in one, a slendro set and a pelog set, side by side.
+
+Within each tuning, Javanese music also has modes called **pathet**: three per tuning, distinguished by which notes are important and where phrases come to rest, and associated with different parts of the night in the shadow-puppet theater (*wayang kulit*), where a performance moves through the pathets as the night goes on. Like the rāg's time of day, it's a tradition of context as much as of pitch.
+
+### A skeleton and its elaborations
+
+Javanese gamelan music is built in layers that move at different speeds.
+
+- **The balungan** ("skeleton") is the core melody, usually played on metallophones called *saron* at a steady pace, one note per beat. It's written in a cipher notation of numbers: 1 2 3 5 6 for slendro's five notes (the numbering skips 4), with dots for higher and lower octaves.
+- **Elaborating instruments** play versions of the balungan at two, four, or more notes per beat: the small, high *peking* doubles each note and anticipates the next, the *bonang* (rows of small kettle gongs) plays patterns around it, and in softer pieces voices, flute, *rebab* (bowed lute), and *gendèr* (metallophones) weave freer lines.
+- **The gongs** mark the structure.
+
+Each layer realizes the same melodic idea at its own density. Chapter 3.8 called this kind of texture **heterophony**: several simultaneous versions of one line. The ensemble can also change gear, slowing the balungan while the elaborating parts fill each beat with more notes, so the music gets slower and denser at the same time. Javanese musicians call these levels *irama*.
+
+### Gongs as punctuation
+
+Gamelan music is organized in cycles, each ending with a stroke on the great gong. Smaller gongs divide the cycle into halves, quarters, and eighths, like punctuation in a sentence: the big gong is the full stop, the *kenong* (large kettle gongs) the semicolons, the *kempul* (smaller hanging gongs) the commas, and the *kethuk* (a small, damped kettle gong) marks the gaps between. This system is called **colotomic structure**. Each form has its own pattern: a *lancaran* has gongs crowded densely into a short cycle, a *ketawang* spreads fewer strokes over its cycle, and longer forms stretch the cycle to 64, 128, or more beats.
+
+Two things are striking to a Western listener. First, the most important point in a cycle is its *end*, where the gong falls, not its start; Javanese musicians count toward the gong. Second, the gong cycle is the form. Chapter 5.5's forms are built from contrasting sections; a gamelan piece is built from a cycle repeated, varied in tempo and density, and eventually brought to a close.
+
+<PitchGrammarLab initialMode="gamelan" modes={['gamelan']} />
+
+<Callout kind="try">
+1. Play with only **Balungan** on. A slow, plain melody in slendro, one note per beat.
+2. Add **Peking**. Each note now arrives twice, the first stroke half a beat early. The skeleton has gained flesh.
+3. Add **Gongs**. Watch the outer ring: t, N, P, and G at the top. Listen for how the gong at beat 16 makes everything before it feel like an approach.
+4. Switch the gong pattern to **Ketawang**. The same melody, with sparser, statelier punctuation.
+5. Switch the tuning to **Pelog**. The same cipher numbers, now with pelog's mix of small and large steps (the readout shows them). The melody's shape survives; its color changes completely. Some Javanese pieces do exist in both tunings.
+6. Turn on **Paired tuning (ombak)**. Each metallophone note now beats at about five times a second, the shimmer chapter 1.5 described. This is a Balinese practice, not a Javanese one: Javanese gamelan are tuned without it.
+</Callout>
+
+<ListeningCue track="puspawarna" start="0:00">
+*Ketawang: Puspawarna* ("Kinds of Flowers"), played by the court gamelan of the Paku Alaman in Yogyakarta. In 1977 this recording was chosen for the Voyager Golden Record, which is still traveling out of the solar system. Listen for the deep gong closing each cycle, and above the steady balungan, the soft elaborating instruments, voices, and drum.
+</ListeningCue>
+
+### Bali: speed and shimmer
+
+Balinese gamelan, especially the twentieth-century style called *gong kebyar*, sounds very different: fast, explosive, with sudden stops and starts. Two features stand out. Chapter 1.4 described **kotekan**, interlocking parts in which two players each play only half the notes of a rapid figuration, which the ear fuses into one line too fast for either player alone. And chapter 1.5 described **ombak**: instruments come in pairs, one tuned slightly higher than the other, so every note beats. Javanese court gamelan aims for calm; Balinese kebyar aims for brilliance.
+
+<ListeningCue track="gamelan-oleg-kotekan" start="0:00">
+A Balinese gong kebyar ensemble, from chapters 1.4 and 3.2. Compare it with *Puspawarna*: the same family of instruments, organized for an entirely different effect.
+</ListeningCue>
+
+<Callout kind="verify" title="gamelan facts">
+Check: the lab's colotomic patterns (lancaran: kethuk on odd beats, kenong on 4, 8, 12, 16, kempul on 6, 10, 14, gong on 16; ketawang: kethuk on 2, 6, 10, 14, kenong on 8 and 16, kempul on 12, gong on 16) against Sumarsam or Spiller, and how these depend on irama and on whether beats are counted in balungan beats or half-beats; the peking's doubling-and-anticipating pattern; three pathets per laras (slendro nem, sanga, manyura; pelog lima, nem, barang) and their night-time order in wayang; the claim that some pieces exist in both laras; the lab's example tunings (slendro 0/231/474/717/955¢; pelog 0/120/258/539/675/785/943¢), against published measurements (Surjodiningrat, Sudarjana & Susanto 1972); *Puspawarna*'s recording date (1971, Robert E. Brown) and its usual laras/pathet; kebyar's emergence (north Bali, 1910s); ombak beating rates (pengumbang/pengisep pairs, roughly 5–8 Hz in kebyar).
+</Callout>
+
+<Callout kind="check">
+In a gamelan piece, why might it make sense to think of the cycle as ending on the gong rather than starting on it? How is that different from how Western music usually counts a bar?
+
+<Answer>
+In Western notation the strongest beat is the first of the bar, the downbeat, and phrases are often heard as departing from it. In Javanese practice the gong falls on the last beat of the cycle, and the melody's important notes also fall at the ends of its four-beat groups (where the kenong strikes), so the music is heard as moving *toward* a goal. The goal is also the start of the next cycle, so the difference is partly a matter of perspective, but it changes what feels like arrival and what feels like anticipation. It's a useful reminder that "strong beat" in chapter 2.2's sense is learned, not given.
+</Answer>
+</Callout>
+
+## Hearing another grammar
+
+Everything in chapter 1.6 and chapter 3.4 about learned expectation applies here, and the research on cross-cultural listening bears it out.
+
+- **The surface is shared; the grammar is learned.** Castellano, Bharucha, and Krumhansl (1984), discussed in chapter 3.4, found that Western listeners hearing rāgs picked up which notes were emphasized in what they heard, but only Indian listeners also heard the deeper hierarchy of the rāg. Kessler, Hansen, and Shepard (1984) found similar results with Balinese and Western listeners hearing each other's music.
+- **Familiar categories pull.** A listener raised on equal temperament tends to hear Rast's neutral third as an out-of-tune major or minor third; a listener raised on maqām hears it as a stable category of its own. Chapter 3.1's categorical perception works within a learned set of categories.
+- **Learning is possible, and fairly quick.** People exposed to an unfamiliar scale for half an hour start to form expectations about it (Loui and colleagues, discussed in chapter 3.4). Deep fluency in a grammar takes years, as it does for native musicians.
+
+Two traps to avoid when listening, and when writing about this music:
+
+1. **"Exotic" is a description of the listener, not the music.** The augmented second of Hijaz sounds "Eastern" to Western ears because of a long history of Western composers and filmmakers using it as a shorthand for the "Orient." To someone raised on maqām, it's simply Hijaz, and equal-tempered major is the odd one out.
+2. **Tradition is not timeless.** Bhatkhande's thāts, the 24-tone Arabic framework, and kebyar are all twentieth-century developments. These traditions are as historical, argumentative, and changing as Western music.
+
+<Callout kind="verify" title="cross-cultural listening">
+Check: Castellano, Bharucha & Krumhansl 1984 (method and the exact difference between groups); Kessler, Hansen & Shepard 1984 (Balinese pelog/slendro and Western listeners); any study of Western vs Arab listeners' perception of neutral intervals (e.g. Ayari & McAdams 2003 on Arabic improvisation; studies of categorical perception of Arabic scales); the history of the augmented second as an "Orientalist" signifier (Scott 2003, *From the Erotic to the Demonic*; Locke 2009, *Musical Exoticism*).
+</Callout>
+
+## The architecture of a pitch grammar
+
+<DataTable title="Three pitch grammars at a glance">
+
+| Question | Rāg | Maqām | Gamelan |
+|---|---|---|---|
+| Where is home? | Sa, made audible by the drone | The tonic of the lower jins, with the ghammāz as a second center | Shifting with the pathet; phrase endings and the gong |
+| What's the unit of identity? | Phrases and note behaviors (pakad, chalan, gamaka) | Building blocks (ajnās) and the path (sayr) | The balungan and its layered realizations |
+| How does it move in time? | From unmetered ālāp to metered tāl cycles | Unmetered taqsīm and metered songs, with modulation | Repeating gong cycles, changing density (irama) |
+| What does tuning mean? | Context-dependent intonation around twelve-ish positions | Neutral intervals placed by ear; theory grids differ by region | Every ensemble its own; Bali adds deliberate beating |
+| Who wrote it down? | Bhatkhande, Venkatamakhin, ancient treatises; mostly oral | Medieval theorists through the 1932 Congress; mostly oral | Cipher notation (late 19th century on); mostly oral |
+
+</DataTable>
+
+The lesson running through all three: **a scale is an inventory; a grammar is a way of speaking.** Chapter 3.4's tonal hierarchy, chapter 3.3's melodic expectations, and chapter 3.6's harmonic functions are Western tonal music's grammar. Rāg, maqām, and gamelan build theirs from other materials: phrase and ornament over a drone, interchangeable building blocks and a path, layered elaboration inside a gong cycle. None of them needs functional harmony, and none is a "simpler" version of something else.
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Why a scale is not a grammar: Bhupali and Deshkar as same notes, different rāg.
+2. What a rāg specifies: notes, āroh/avaroh, vādī and samvādī, pakad and chalan, gamaka, time; the drone; the shape of a performance.
+3. Why ornament and intonation in rāg are context-dependent, and what the 22-shruti idea does and doesn't mean.
+4. How maqāmāt are built from ajnās, what the ghammāz and sayr are, the neutral third, and modulation by swapping building blocks.
+5. Theory versus practice in maqām tuning (24-tone grid, Turkish 53-comma theory, regional intonation).
+6. Gamelan as an ensemble tuned as one; pathet; balungan and elaboration as heterophony; colotomic structure and counting toward the gong.
+7. What cross-cultural listening research shows, and the "exotic" trap.
+
+**Decisions for your rewrite:**
+
+- **Scope.** Three traditions in one chapter is a lot. You could cut to two and go deeper, or keep three and treat each more briefly. Carnatic music, Persian dastgāh, and Chinese, Japanese, and African systems are absent; decide whether to say so explicitly or add a short "and many more" section.
+- **Spelling.** I used *rāg* (the common Hindustani form) with *rāga* noted once, and *maqām* with diacritics. Pick a convention and use it everywhere (the glossary entry is "Rāg (raga)").
+- **Your own listening.** Recordings here are reasonable starting points, not definitive choices. If you find a favorite performance of Yaman or a maqām Bayati song (a Fairuz or Umm Kulthum track, say), swap it in, with verified IDs.
+
+**Misconceptions to watch for:**
+
+- "A rāg is a scale" (or "a maqām is a scale"). The scale is one layer of several.
+- "Indian music uses 22 notes per octave." It uses twelve-ish positions with context-dependent intonation; 22 shrutis is an ancient theoretical concept.
+- "Arabic music uses quarter tones." The 24-tone grid is a framework; real neutral intervals vary and are rarely exactly 350¢.
+- "Gamelan is out of tune." Each gamelan is in tune with itself; Balinese beating is deliberate.
+- "These traditions are ancient and unchanging." Much of their current theory and repertoire is modern.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Bor, J. (Ed.), Rao, S., van der Meer, W., & Harvey, J. (1999). *The Raga Guide: A Survey of 74 Hindustani Ragas*. Nimbus Records / Rotterdam Conservatory of Music.
+- Bhatkhande, V. N. (1909–1932). *Hindustani Sangeet Paddhati* (4 vols.). [Marathi; Hindi translations widely available.]
+- Jairazbhoy, N. A. (1971). *The Rāgs of North Indian Music: Their Structure and Evolution*. Faber & Faber.
+- Jairazbhoy, N. A., & Stone, A. W. (1963). Intonation in present-day North Indian classical music. *Bulletin of the School of Oriental and African Studies*, 26(1), 119–132.
+- Ruckert, G. E. (2004). *Music in North India: Experiencing Music, Expressing Culture*. Oxford University Press.
+- Serrà, J., Koduri, G. K., Miron, M., & Serra, X. (2011). Assessing the tuning of sung Indian classical music. *Proceedings of the 12th International Society for Music Information Retrieval Conference (ISMIR)*, 157–162.
+- Marcus, S. (2007). *Music in Egypt: Experiencing Music, Expressing Culture*. Oxford University Press.
+- Marcus, S. (1992). Modulation in Arab music: Documenting oral concepts, performance rules and strategies. *Ethnomusicology*, 36(2), 171–195.
+- Touma, H. H. (1996). *The Music of the Arabs* (L. Schwartz, Trans.). Amadeus Press.
+- Farraj, J., & Abu Shumays, S. (2019). *Inside Arabic Music: Arabic Maqam Performance and Theory in the 20th Century*. Oxford University Press.
+- Signell, K. (1977). *Makam: Modal Practice in Turkish Art Music*. Asian Music Publications.
+- Sumarsam. (1995). *Gamelan: Cultural Interaction and Musical Development in Central Java*. University of Chicago Press.
+- Perlman, M. (2004). *Unplayed Melodies: Javanese Gamelan and the Genesis of Music Theory*. University of California Press.
+- Spiller, H. (2008). *Gamelan Music of Indonesia* (2nd ed.). Routledge.
+- Tenzer, M. (2000). *Gamelan Gong Kebyar: The Art of Twentieth-Century Balinese Music*. University of Chicago Press.
+- Surjodiningrat, W., Sudarjana, P. J., & Susanto, A. (1972). *Tone Measurements of Outstanding Javanese Gamelans in Jogjakarta and Surakarta*. Gadjah Mada University Press.
+- Castellano, M. A., Bharucha, J. J., & Krumhansl, C. L. (1984). Tonal hierarchies in the music of North India. *Journal of Experimental Psychology: General*, 113(3), 394–412.
+- Kessler, E. J., Hansen, C., & Shepard, R. N. (1984). Tonal schemata in the perception of music in Bali and in the West. *Music Perception*, 2(2), 131–165.
+- Ayari, M., & McAdams, S. (2003). Aural analysis of Arabic improvised instrumental music (taqsīm). *Music Perception*, 21(2), 159–216.
+- Scott, D. B. (2003). *From the Erotic to the Demonic: On Critical Musicology*. Oxford University Press.
+- Locke, R. P. (2009). *Musical Exoticism: Images and Reflections*. Cambridge University Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially Jairazbhoy & Stone (1963) pages, the Serrà et al. ISMIR pages, Marcus (1992) (title and whether it's the best Marcus source for intonation, versus his 1989 dissertation), Farraj & Abu Shumays (year and subtitle), and Ayari & McAdams (2003) pages.
+</Callout>

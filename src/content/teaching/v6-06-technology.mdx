@@ -1,0 +1,351 @@
+---
+title: "How Instruments and Technology Shape Composition"
+volume: 6
+chapter: 6
+summary: Every piece of music is made with tools, and the tools leave fingerprints. How the piano, the electric guitar, the harmonium, the 78-rpm disc, the tape recorder, the drum machine, the sampler, the DAW grid, and the streaming counter each made some music easy and other music hard, and why "the technology did it" is almost always too simple.
+status: teaching-draft
+updated: 2026-11-21
+assumes: [cyclic-form, waveform, pitch, harmonics, timbre, spectrum, resonance, roughness, consonance, masking, vibrato, register, dynamics, chord, root, major-minor, interval, octave, semitone, power-chord, ornament, drone, strophic, tension, mastering, subdivision, breakbeat, equal-temperament, temperament, microtone, raga, beat, tempo, drum-kit, backbeat, swing, groove, microtiming, quantize, sequencer, synthesizer, filter, envelope, subtractive-synthesis, multitrack-recording, mixing, compressor, loudness-normalization, click-track, song-sections, musical-borrowing, pitch-correction]
+introduces: [affordance, technological-determinism, phonograph-effect, recording-format, daw, midi, sampler, turntablism, attention-economy]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+This is the first chapter of Volume VI, so it is also a test of what that volume should feel like. The earlier volumes could lean on physics, perception experiments, and audible demonstrations. Volume VI is about music as a human system, where the evidence is mostly historical, and the temptation is to tell good stories ("the 78 created the three-minute song") as if they were laws. The draft tries to keep the same standard as the rest of the book: every claim of the form *technology X caused musical change Y* is weighed, and the strongest exhibits are things you can hear or measure.
+
+There is one lab, on the grid and quantizing, plus a figure, three tables, and recordings. Then write your version in `src/content/chapters/v6-06-technology.mdx`.
+
+The chapter leans on many earlier ones by name: synthesis, mixing, groove and microtiming, scales and tuning, and the acoustic-instruments chapter.
+</Callout>
+
+## The question
+
+The pop songs on the radio in 1960 were mostly under three minutes long. Jazz records from the same years often ran past ten. A typical hit of the late 2010s got its voice in within a few seconds; one from the mid-1980s often let the band play for twenty seconds first. Hip-hop is built from loops of other people's records. Much of today's music is played by no one in real time: it is assembled on a screen divided into bars and beats.
+
+Each of these facts has a technology standing next to it: the 78-rpm disc, the long-playing record, the streaming service that pays only after 30 seconds, the turntable and sampler, the digital audio workstation. It is tempting to say the technology *caused* the music. Sometimes that is close to true. Often it is not, and the interesting cases are the ones where musicians took a machine and used it for something its makers never imagined.
+
+This chapter asks how the tools of music (instruments, recording media, studios, machines, software, and the systems that distribute music) shape what gets composed, and how to tell a real influence from a just-so story.
+
+## Affordances, not destiny
+
+Two easy positions are both wrong.
+
+The first is **technological determinism**: new machines arrive, and culture changes to fit them. On this view, the 78 made songs short, the drum machine made beats mechanical, and streaming is making songs shorter still. The trouble is that the same technology is used very differently in different places and by different people. The electric guitar gave us both Wes Montgomery's warm, clean jazz lines and the distorted roar of heavy metal. The drum machine that sounded stiff in one producer's hands sounded loose and human in another's.
+
+The second is the opposite: that tools are neutral, and the music would have happened anyway. That is just as hard to defend. Nobody wrote for a sustain pedal before there were pianos with one, and nobody looped a drum break before there were records to loop.
+
+The useful middle ground is the idea of an **affordance**, a term the psychologist James Gibson coined for what an environment offers an animal: a flat surface affords standing, a handle affords pulling. Applied to music (the music psychologist Eric Clarke, among others, has done this), it asks: what does this tool make easy, what does it make hard, and what does it make possible for the first time? A piano affords sustained, many-voiced harmony played by one person. A 78-rpm disc affords about three minutes. A step sequencer affords exact, endless repetition. What people then *do* with those affordances depends on who they are, what they want, and what they already know.
+
+The musicologist Mark Katz gave a name to one big family of these influences. A **phonograph effect** is any change in making, performing, or hearing music that arises from recording: writing to fit the length of a disc, playing more cleanly because a record repeats every flaw forever, learning a style from records instead of from a teacher.
+
+<DataTable title="How to weigh a &quot;technology changed music&quot; claim" caption="A reading tool for the rest of this chapter (and the rest of Volume VI). None of these questions settles a claim alone; together they separate a mechanism from a coincidence.">
+
+| Question | What to look for | Example |
+|---|---|---|
+| Timing | Did the musical change follow the technology, or was it already under way? | Short popular songs existed before the 78; the 78 standardized them |
+| Mechanism | Which affordance does the work: a time limit, a new sound, a cost, a habit? | The LP's side length allowed long jazz solos on record |
+| Variation | Did other places or genres with the same tool do something different? | The harmonium settled into North Indian music but was banned from its radio for decades |
+| Agency | Did musicians use the tool as designed, or against its design? | The TB-303 was meant to accompany guitarists; it became acid house |
+| Economics | Who paid, and what did they pay for? | Streaming pays per play of 30 seconds or more, not per album |
+
+</DataTable>
+
+## The instrument shapes the idiom
+
+An idiom is the set of things that lie naturally under a player's hands. Each instrument has one, and composers write into it. (The acoustic-instruments chapter covered how instruments make their sounds; here the question is what those sounds and mechanisms invite.)
+
+### The piano in the parlour
+
+The piano of 1800 was a light, wooden instrument with a modest sound. Over the next half-century it gained an iron frame, thicker strings under higher tension, a much wider range, and a more powerful sustain pedal, which lifts the dampers so that every struck string keeps ringing. Those changes afforded a new kind of keyboard writing: a singing melody in the right hand over wide, pedalled arpeggios in the left that blur into a halo of harmony. The nocturnes of Chopin are the classic example. You can't play them on a harpsichord, which has no sustain and no dynamics.
+
+<ListeningCue track="chopin-nocturne-op9-2" start="0:00" end="1:00">
+Listen to the left hand: it jumps across a wide span on every beat, and the pedal holds the notes so they merge into one sustained chord under the melody. That texture is an affordance of the nineteenth-century piano.
+</ListeningCue>
+
+The piano also became a piece of furniture. By the late nineteenth century a piano was a fixture of middle-class homes in Europe and North America, and with it came a huge market for sheet music that amateurs could play and sing at home. That market shaped the popular song: short, strophic or verse-and-refrain, in comfortable keys, with an accompaniment a moderately skilled player could manage. New York's Tin Pan Alley publishers were in the business of selling paper, not records.
+
+The piano carried its tuning with it. Fixed-pitch keyboards are the main reason equal temperament (the scales-and-tuning chapter) won out: an instrument that can't adjust its pitch needs one compromise that works in every key.
+
+### The fretboard and the amplifier
+
+On a guitar, a chord shape can slide up and down the neck without changing: move your hand two frets and the same fingering plays the same chord a whole step higher. Keyboard players have to relearn every chord in every key; guitarists move one shape. That affordance shows up all over rock: riffs built from one shape sliding chromatically, and the **power chord** (root and fifth, often with the octave) moved around as a block.
+
+The amplifier added a second affordance, by accident. Push a small tube amplifier or a damaged speaker past its limits and it clips the waveform, adding a dense spray of extra harmonics. To an audio engineer this is distortion, a fault. To guitarists from the early 1950s on it became a sound worth chasing. Distortion also explains why the power chord took over: a distorted fifth adds harmonics that mostly reinforce the chord, while a distorted major or minor triad produces a muddy wash of clashing extra tones (the consonance chapter's roughness, multiplied). The writer Robert Walser argued that distortion is the core of heavy metal's sound and meaning: the audible sign of power pushed beyond its limits.
+
+<ListeningCue track="kinks-you-really-got-me" start="0:00" end="0:40">
+The opening riff: two power-chord shapes, distorted until they buzz. The guitar sound is said to have come from a small amplifier whose speaker cone had been slit with a razor. Whatever its origin, the fault is the point.
+</ListeningCue>
+
+<Callout kind="verify" title="piano and guitar">
+Check: the dates of the iron frame and the modern sustain pedal (Babcock's 1825 frame patent, Steinway's cross-stringing in the 1850s); piano ownership figures for late-19th-century homes (Loesser's *Men, Women and Pianos*, Ehrlich's *The Piano: A History*); Tin Pan Alley as a sheet-music business. The "Rocket 88" (1951) damaged-amplifier story and the Dave Davies razor story are widely repeated; confirm in a reliable band history. The claim that distorted thirds sound muddier than distorted fifths is acoustically sound (intermodulation products), but find a citation (e.g. Lilja, "Theory and Analysis of Classic Heavy Metal Harmony"). Walser 1993 for the meaning of distortion.
+</Callout>
+
+### The harmonium in India
+
+The hand-pumped harmonium came to India from Europe in the nineteenth century, and a portable, hand-pumped version was built in Calcutta in the 1870s. It spread fast: it was cheap, loud enough, easy to learn, and could drone and double a singer at once. Today it accompanies qawwali, bhajans, film songs, and much Hindustani vocal music.
+
+But the harmonium has fixed pitches tuned to a European keyboard, while North Indian music bends and slides between notes and uses intonation that a fixed keyboard can't match (the scales-and-tuning chapter on **microtones**; the chapter on other pitch grammars on **raga**). In 1940 All India Radio banned it from broadcasts, at the urging of its British music adviser, John Foulds, who argued it couldn't reproduce the music's finer intervals. The ban lasted, in some form, until 1971. Musicians kept playing it anyway.
+
+The harmonium is the clearest case in this chapter of a technology meeting a musical system that resisted it. It didn't turn Hindustani music into Western music. Singers kept their ornaments, and harmonium players learned to suggest slides with grace notes and quick figures. The instrument was adopted, and changed by the people adopting it, as much as it changed them.
+
+<ListeningCue track="nusrat-allah-hoo-womad" start="0:00" end="3:00">
+Nusrat Fateh Ali Khan's qawwali party, live in 1985. The harmonium plays along with the lead voice, shadowing the melody, while the singers slide around and between its fixed pitches. Listen for the moments when the voice and the keyboard disagree, and notice that nobody seems bothered.
+</ListeningCue>
+
+<Callout kind="verify" title="harmonium">
+Check: the date and maker of the first Indian hand-pumped harmonium (Dwarkanath Ghose, Calcutta, 1875, is the usual claim); the ban's dates (1940–1971) and Foulds's role, against Rahaim 2011 ("That Ban(e) of Indian Music"), which is the best source; whether some AIR stations kept the ban after 1971.
+</Callout>
+
+## Records and the length of a song
+
+### Three minutes a side
+
+The first discs played at around 78 revolutions per minute. A 10-inch disc held about three minutes a side; a 12-inch disc, about four to five. If you wanted your music on a record, it had to fit.
+
+Musicians adapted in several ways. Long classical works were cut into sides, with breaks where the listener had to turn or change discs, and performers sometimes sped up or made cuts so a movement would fit. Some composers wrote to the limit on purpose: Igor Stravinsky said he composed the four movements of his *Serenade in A* for piano (1925) so that each would fill one side of a 78. Popular songs settled into a length of around three minutes.
+
+This is the most famous phonograph effect, and it is worth applying the reading tool to it. *Timing*: short popular songs existed long before the 78 (a parlour song or a dance tune was already a few minutes long), so the disc didn't invent brevity. *Mechanism*: the side length was a hard ceiling, and radio, jukeboxes, and the 7-inch single later reinforced it. *Variation*: when the LP removed the limit, popular singles stayed short for decades, because radio programmers and jukebox operators liked them that way. So the three-minute song is better described as a format that the 78 standardized and other institutions kept, rather than a pure product of the disc.
+
+Katz identifies other, subtler effects. Records repeat every detail identically, so a small slip that would pass in a concert becomes an annoyance on the hundredth hearing; performers began to value precision more. He also suggests that violinists' adoption of continuous vibrato in the early twentieth century may partly reflect recording, since vibrato helped a violin's tone register on early acoustic recordings and masked small intonation flaws. He presents that one as a hypothesis, not a finding.
+
+### The LP, the single, and the album
+
+In 1948 Columbia introduced the 12-inch long-playing record, turning at 33⅓ rpm and holding about 20 minutes a side. RCA answered in 1949 with the 7-inch 45-rpm single. The industry split in two: singles for hits, jukeboxes, and teenagers; LPs for classical music, cast albums, jazz, and adults.
+
+The LP afforded long performances on record. Jazz musicians who had squeezed solos into three-minute 78 sides could now stretch out. John Coltrane's "My Favorite Things" (recorded 1960) runs nearly fourteen minutes, most of it improvisation over a two-chord vamp, which no 78 could have held. By the mid-1960s rock musicians were treating the LP side as a unit too: the "concept album," an album planned as a whole rather than a set of singles.
+
+<ListeningCue track="coltrane-favorite-things" start="0:00">
+Pick any five minutes. There is no three-minute shape here: the band keeps a vamp going while Coltrane and McCoy Tyner explore it at length. The LP's side length made this kind of record possible; whether jazz musicians would have played this long in clubs anyway is a different question (they did).
+</ListeningCue>
+
+### Cassettes, CDs, and files
+
+The compact cassette (introduced by Philips in 1963) was the first format that ordinary people could record onto easily. It gave us the home taping and the mixtape, and in some parts of the world it upended the music business. The ethnomusicologist Peter Manuel showed how cheap cassettes in 1980s North India broke the near-monopoly of film music on a single record label, letting hundreds of small producers record regional devotional and folk genres for local markets. The same technology that in Britain mostly meant home taping meant, in India, a burst of musical diversity.
+
+The compact disc (1982) held up to 74 minutes, later 80. Albums grew longer to fill it, and reissues added bonus tracks. MP3 files, file sharing (Napster, 1999), and digital stores (iTunes, 2003) then unbundled the album: listeners could buy, or take, one song at a time.
+
+<DataTable title="Recording formats and what they rewarded" caption="Typical playing times in round numbers; every format had variants. The last column is the affordance in short, not a claim that the format alone produced the practice.">
+
+| Format | Introduced | Playing time | What it rewarded |
+|---|---|---|---|
+| 10-inch 78-rpm disc | 1890s–1900s (shellac standard by c. 1910) | about 3 min a side | Songs of about three minutes; long works cut into sides |
+| 12-inch 78-rpm disc | 1900s | about 4–5 min a side | Classical movements, prestige recordings |
+| 12-inch LP (33⅓ rpm) | 1948 | about 20–25 min a side | Long jazz performances, complete symphonies, the album as a whole |
+| 7-inch single (45 rpm) | 1949 | about 3–5 min a side | The hit single, jukeboxes, radio |
+| Compact cassette | 1963 | 30–45 min a side (C60–C90) | Home recording, mixtapes, cheap local labels |
+| Compact disc | 1982 | up to 74, later 80 min | Longer albums, bonus tracks, jumping straight to any track |
+| Downloads and streaming | 1999–2008 | unlimited | The single track; playlists; getting to the point fast |
+
+</DataTable>
+
+<Callout kind="verify" title="formats">
+Check: the playing times (sources vary; Katz 2010 and Millard's *America on Record* give typical figures); Stravinsky's *Serenade in A* claim (Katz cites Stravinsky's own account; confirm the wording in *An Autobiography*, 1936); Katz's vibrato hypothesis, worded as he words it; the LP and 45 launch dates; Philips cassette 1963; the 74-minute CD and the oft-told story that it was sized to fit Beethoven's Ninth (treat as legend unless sourced); Manuel 1993's specific claims about HMV/Gramophone Company dominance.
+</Callout>
+
+## The studio as an instrument
+
+Magnetic tape, adopted by American studios after 1948, could be cut, spliced, sped up, and, crucially, recorded over in layers. The guitarist Les Paul built a career on it. Using a tape machine modified with an extra playback head, he could play along with what he had just recorded and record the combination, over and over: sound on sound. One guitarist became an orchestra of guitars, and one singer, Mary Ford, a choir.
+
+<ListeningCue track="les-paul-how-high-moon" start="0:00" end="1:00">
+Every guitar part is Les Paul, and every voice is Mary Ford, layered at home on tape. Some guitar lines were recorded at half speed and played back at full speed, which is why they sound impossibly fast and bright. This is a record no live performance preceded.
+</ListeningCue>
+
+Multitrack recording (the mixing chapter) turned that trick into a standard practice. By the mid-1960s, the Beatles and the Beach Boys were composing in the studio: building songs part by part, using tape loops, varying the tape speed, and combining takes recorded weeks apart. The record stopped being a document of a performance and became the work itself. The producer and theorist Brian Eno called this "the studio as compositional tool."
+
+<ListeningCue track="beatles-day-in-the-life" start="1:40" end="2:20">
+The first orchestral rise: forty players told to slide from their lowest to their highest note over 24 bars, recorded several times and layered. It was written for the studio, and it was assembled there.
+</ListeningCue>
+
+## Machines that keep time
+
+### Drum machines
+
+The first drum machines were rhythm boxes for home organs, playing preset bossa novas and waltzes. Programmable machines arrived around 1980. Roland's TR-808 (1980) made its drum sounds from analog circuits rather than recordings, and they sounded nothing like real drums: a deep, booming, slowly decaying kick, a ticking hi-hat, a hand clap like a burst of static. As a product it failed. Musicians wanted realism, and Roland stopped making it in 1983 after about 12,000 units.
+
+Cheap on the second-hand market, the 808 became the foundation of electro, Miami bass, and a large part of hip-hop, and decades later its long, pitched kick is the bass of trap. Its "fake" sound turned out to be its value: a drum kit that could only be a machine.
+
+<ListeningCue track="bambaataa-planet-rock" start="0:00" end="1:00">
+"Planet Rock" (1982): the 808's booming kick and dry claps, with a melody borrowed from the German band Kraftwerk. Nothing here pretends to be a drummer.
+</ListeningCue>
+
+<ListeningCue track="marvin-sexual-healing" start="0:00" end="0:45">
+The same machine in a soul ballad, the same year: the ticking 808 hi-hat and soft claps under Marvin Gaye's voice. Two very different musics from one box.
+</ListeningCue>
+
+### The 303 and acid house
+
+The Roland TB-303 Bass Line (1981) was meant to give solo guitarists and organists a bass player to practise with. It was hard to program and sounded little like a bass guitar, and it too was discontinued after a few years. In Chicago in the mid-1980s, the group Phuture got hold of one and did something its designers hadn't planned: they left a pattern running and turned the filter's cutoff and resonance knobs by hand, so the same notes went from muffled to screaming. The result, "Acid Tracks," named a genre. You can try the move on the synthesis chapter's lab, set up as an acid bass:
+
+<SynthLab preset="acid" presets={['acid', 'seqbass', 'fmbass']} title="An acid bass pattern" />
+
+<Callout kind="try">
+Start the repeating pattern, then slowly sweep **Cutoff** up and down while raising **Resonance**. Nothing about the notes changes; the whole performance is in the filter. That is the 303 move: treating a knob as the instrument.
+</Callout>
+
+### Turntables and samplers
+
+A record player was built to play records. In the Bronx in the early 1970s, DJ Kool Herc noticed that dancers went wildest during a record's "break," the stretch where the band dropped out and only the drums played. With two copies of the same record on two turntables, he could play the break on one, then cue it up on the other, and extend a few seconds into minutes. The breakbeat (the chapter on cyclic forms) and the art that grew from it, **turntablism** (including scratching, moving the record back and forth under the needle), turned a playback machine into an instrument.
+
+<ListeningCue track="bongo-band-apache" start="2:10" end="3:00">
+The Incredible Bongo Band's "Apache" (1973) was barely noticed as a single. Its bongo-and-drum break (around here; check the exact time) became one of the most-looped breaks in hip-hop, first by DJs with two copies, later by producers with samplers.
+</ListeningCue>
+
+The **sampler** made the same move digital. A sampler records short snippets of sound and plays them back from pads or keys, at any pitch and in any order. Instruments like the E-mu SP-1200 (1987) and Akai's MPC60 (1988) let hip-hop producers build tracks from pieces of old records: a drum break here, a horn stab there, a bass line from a third. That raised musical questions (what makes a borrowed fragment into a new piece?) and legal ones; the chapter on repetition and development covered the first, and courts in the early 1990s settled the second in the copyright holders' favour, which changed how sample-based music was made.
+
+### MIDI and the grid
+
+In 1983 the major instrument makers agreed on **MIDI**, a standard way for keyboards, drum machines, sequencers, and computers to send each other performance instructions: which note, how hard, when. MIDI doesn't carry sound. It carries a score-like stream of events, and once music is events, it can be edited like text: moved, copied, shifted up or down in pitch, and snapped to a grid.
+
+Software sequencers grew into the **digital audio workstation** (DAW): Pro Tools, Logic, Cubase, FL Studio, Ableton Live. By the 2000s a laptop could do what a studio full of equipment had done. The DAW's main screen is a timeline divided into bars and beats, and that grid is its strongest affordance. Loops are a drag and a click away; so is exact repetition; so is **quantizing**, snapping every note to the nearest grid line.
+
+## The grid and the player
+
+The groove chapter showed that groove lives partly in microtiming: a snare a little behind the beat, hi-hats swung, a bass player sitting slightly late. Quantizing removes those deviations along with the mistakes. Whether that is a cure or a loss depends on what the deviations were doing. The lab below lets you hear the difference.
+
+<QuantizeLab />
+
+<Callout kind="try">
+1. Play it at **0%**. This is the "recording": swung hi-hats, a snare that sits behind the beat, and some random scatter. Turn on **Click on the beat** to hear how late the snare is against the grid.
+2. Raise **Quantize** to 100% with **Straight sixteenths**. Every dot goes to the middle line. The hi-hats go from long-short to even, the snare snaps forward, and the groove turns rigid. Not wrong; different.
+3. Switch the grid to **Swung sixteenths**. At 100%, the swing comes back (that's how drum machines like the MPC offered swing: a grid template), but the snare is still on the grid. The per-instrument feel is gone.
+4. Try **Eighth notes** at 100%. The off-beat sixteenths are dragged into the wrong slots and pile up on top of other notes. Choosing the right grid is part of the job.
+5. Back at 100% straight, raise **Random humanize** to 10 ms. Random scatter makes it looser but not grooving: the snare isn't consistently late, it's randomly wrong. Feel is systematic; randomness is not.
+6. Try 50%, a common real-world setting: halfway between the player and the grid.
+</Callout>
+
+<Callout kind="check" title="Why doesn't &quot;humanize&quot; put the groove back?">
+After quantizing to 100%, a producer adds ±10 ms of random timing to make the drums sound human. Why does that not recreate the feel of the original performance?
+
+<Answer>
+Because the original deviations weren't random. The snare was late *every time*, the hi-hats were swung *in a pattern*, and the bass sat consistently behind. Those systematic placements are the feel (the groove chapter). Random humanizing adds scatter around the grid instead of shifting each part to its own place, so it sounds less precise without sounding like anyone in particular.
+</Answer>
+</Callout>
+
+The grid's influence is real but not total. One of the most influential hip-hop producers, J Dilla, made a style out of switching quantize off on his MPC and placing hits by hand, slightly early or late, so that the drums seemed to stagger. Live drummers then learned to imitate the machine imitating a human, and his uneven timing spread into neo-soul and jazz drumming.
+
+<ListeningCue track="slum-village-fall-in-love" start="0:00" end="0:45">
+J Dilla's drum programming on Slum Village's "Fall in Love": the kick and snare drift against the hi-hat in a way no quantize setting would produce. A grid-based machine, used against its grain.
+</ListeningCue>
+
+<Callout kind="verify" title="machines">
+Check: TR-808 dates and the unit count (about 12,000 is the usual figure; Roland's own history); TB-303 intended use and production run; Phuture's account of discovering the acid sound (DJ Pierre interviews) and the recording date of "Acid Tracks" (c. 1985–86, released 1987); Kool Herc's "merry-go-round" technique and dates (1973 party at 1520 Sedgwick Avenue); Grand Wizzard Theodore and the invention of scratching (c. 1975); "Apache" break timing and its history (Will Hermes, Jeff Chang's *Can't Stop Won't Stop*); SP-1200 and MPC60 dates; *Grand Upright v. Warner* (1991) and its effect on sampling; MIDI 1983 and its inventors (Dave Smith, Ikutaro Kakehashi); Dilla's MPC3000 and quantize-off method (Dan Charnas, *Dilla Time*, 2022); Danielsen 2010 on digital groove.
+</Callout>
+
+## Correction and exaggeration
+
+Pitch-correction software, introduced in the late 1990s, was designed to be invisible: it nudged a singer's wayward notes toward the nearest note of the scale, gently enough that nobody would notice (the intervals chapter). Its makers included a setting that corrected instantly. That setting erased every slide between notes and made the voice jump in steps like a keyboard, and producers heard it as a sound, not a flaw.
+
+<ListeningCue track="cher-believe" start="0:00" end="1:00">
+"Believe" (1998): the instant-correction setting used as an effect. Later artists (T-Pain in the mid-2000s, then much of hip-hop and pop) made that sound a voice of its own.
+</ListeningCue>
+
+The pattern recurs throughout this chapter. A tool designed to remove a trace of the technology (distortion, the drum machine's unrealism, the correction artifact) becomes valued precisely for that trace. The musicologists Ragnhild Brøvig-Hanssen and Anne Danielsen call these audible traces "digital signatures": moments where the technology is heard and meant to be heard.
+
+## Streaming and the attention economy
+
+On the major streaming services, a play counts toward royalties only after about 30 seconds. Listening is abundant and attention is scarce: if you don't hook the listener before they skip, the play doesn't count. Economists and media scholars call this situation an **attention economy**.
+
+What has happened to songs? The best-known study is by the music psychologist Hubert Léveillé Gauvin, who measured more than 300 US top-10 singles from 1986 to 2015.
+
+<DataTable title="Hits got faster to the point" caption="Approximate values from Léveillé Gauvin (2018), top-10 US singles 1986–2015, as reported in the paper and its press coverage. Check the paper's exact means before citing.">
+
+| Measure | Mid-1980s | Mid-2010s |
+|---|---|---|
+| Length of the instrumental intro | about 20 seconds | about 5 seconds |
+| Time until the voice enters | later | earlier |
+| Time until the song's title is sung | later | earlier |
+| Tempo | about 90 BPM (average) | about 100 BPM |
+
+</DataTable>
+
+He interprets the results through the attention-economy idea: songs evolved to grab attention sooner. Separate analyses of the charts have reported that the average hit also got shorter between the early 2000s and the late 2010s, and that more hits begin with the chorus, or a piece of it.
+
+Apply the reading tool. *Timing*: the intro was shrinking well before streaming dominated (his data run from 1986, and much of the decline predates Spotify), so streaming can't be the only cause; radio, MTV, and digital downloads all rewarded fast hooks. *Mechanism*: the 30-second threshold is a plausible pressure, and so is playlist placement, where songs are heard among strangers. *Variation*: plenty of successful music ignores the trend (long ambient tracks, ten-minute hip-hop songs, film scores). *Agency and economics*: songwriters say openly that they write for the skip button; payment rules shape what labels ask for.
+
+<ListeningCue track="lil-nas-x-old-town-road" start="0:00" end="0:30">
+The original "Old Town Road" (2018–19): under two minutes, the hook almost immediately, built on a beat its producer sold online. It became a hit through short video clips and streaming. It is a good example of the short-and-direct trend, and a reminder that this is also how songs worked on 1950s jukeboxes.
+</ListeningCue>
+
+<Callout kind="verify" title="streaming">
+Check: the 30-second royalty threshold (Spotify's published rules); Léveillé Gauvin's exact figures, sample, and five measured features (the paper is in *Musicae Scientiae* 22(3), 2018, published online 2017); song-length trend analyses (several data-journalism pieces from 2018–2019 reported a fall of about 20–40 seconds; find one with a clear method); chorus-first openings (find a corpus study); "Old Town Road" beat history (producer YoungKio, bought online, samples Nine Inch Nails).
+</Callout>
+
+## Musicians bend machines
+
+Line up the stories in this chapter and a pattern appears. The makers of a device have one use in mind; the musical breakthrough is often another.
+
+<InventionToUse />
+
+That doesn't make technology irrelevant. Each of these devices made something possible that was impossible or hard before: overdubbing yourself, sustaining a feedback-laden chord, looping a break, programming a bass line no human would play. What musicians chose to do with the possibility depended on the genres they came from, the scenes they played for, and what they could afford. The 808 became hip-hop's drum kit partly *because* it had failed and was cheap.
+
+So the best short answer to this chapter's question is: technologies change what is easy, cheap, and possible, and musicians decide which of those possibilities become music.
+
+## The architecture of a technology
+
+<DataTable title="Technology through the layers of the book">
+
+| Layer | How tools shape it | Earlier chapter |
+|---|---|---|
+| Sound | Instruments' physics fix which spectra are easy to make; electronics make any spectrum possible | Acoustic instruments; synthesis |
+| Pitch | Fixed-pitch instruments favour equal temperament and resist microtones | Scales and tuning; other pitch grammars |
+| Rhythm | Sequencers and quantize favour the grid; swing templates and hand placement push back | Groove and microtiming |
+| Texture | Multitrack recording lets one person layer an ensemble; mixing places it | Mixing and mastering |
+| Form | Disc sides and streaming thresholds pressure length and openings | Form; repetition and development |
+| Meaning | Distortion, drum machines, and pitch correction become signs of genre and attitude | Tension and release |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Why neither technological determinism nor "tools are neutral" works, and what an affordance is.
+2. How instruments shape idioms: the nineteenth-century piano and the parlour song; the fretboard, the power chord, and distortion; the harmonium in North Indian music and its radio ban.
+3. Phonograph effects: the 78's side length and the three-minute song (with the reasons it is only partly a phonograph effect), Stravinsky's *Serenade*, precision and repetition.
+4. How the LP, the single, the cassette, and the CD each rewarded different kinds of music, including Manuel's cassette culture.
+5. The studio as an instrument: overdubbing, multitrack, music that no performance preceded.
+6. Drum machines, the 303, turntables, samplers, MIDI, and the DAW grid, with at least one case of a machine used against its design.
+7. What quantizing does to a performance, and why random humanizing doesn't restore feel.
+8. The attention-economy argument about streaming, and how to weigh it.
+
+**Decisions for your rewrite:**
+
+- **How much history.** This draft covers a century and a half in one chapter. You could narrow to two or three deep case studies (the 78, the 808, the DAW) and keep the rest as a table.
+- **The Volume VI format.** Decide whether the "how to weigh a claim" table should become a recurring feature of the volume. It keeps historical chapters honest, but it could get formulaic.
+- **Examples.** Swap in your own: a technology that changed music you love (the Hammond organ and gospel; the Fender Rhodes; the wah pedal; the loop pedal and solo performers; GarageBand and bedroom pop).
+
+**Misconceptions to watch for:**
+
+- "The 78 invented the three-minute song." It enforced a length that already suited popular songs, and other institutions kept it.
+- "Drum machines killed human feel." Some producers used them to invent new feels; drummers then copied the machines.
+- "Streaming made songs short." The trend began earlier; streaming is one pressure among several.
+- "Technology is Western and spreads outward unchanged." The harmonium and the cassette were reshaped by the musics that adopted them.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Katz, M. (2010). *Capturing Sound: How Technology Has Changed Music* (rev. ed.). University of California Press.
+- Gibson, J. J. (1979). *The Ecological Approach to Visual Perception*. Houghton Mifflin.
+- Clarke, E. F. (2005). *Ways of Listening: An Ecological Approach to the Perception of Musical Meaning*. Oxford University Press.
+- Théberge, P. (1997). *Any Sound You Can Imagine: Making Music/Consuming Technology*. Wesleyan University Press.
+- Sterne, J. (2003). *The Audible Past: Cultural Origins of Sound Reproduction*. Duke University Press.
+- Sterne, J. (2012). *MP3: The Meaning of a Format*. Duke University Press.
+- Milner, G. (2009). *Perfecting Sound Forever: An Aural History of Recorded Music*. Faber and Faber.
+- Pinch, T., & Trocco, F. (2002). *Analog Days: The Invention and Impact of the Moog Synthesizer*. Harvard University Press.
+- Manuel, P. (1993). *Cassette Culture: Popular Music and Technology in North India*. University of Chicago Press.
+- Rahaim, M. (2011). That ban(e) of Indian music: Hearing politics in the harmonium. *Journal of Asian Studies*, 70(3), 657–682.
+- Walser, R. (1993). *Running with the Devil: Power, Gender, and Madness in Heavy Metal Music*. Wesleyan University Press.
+- Danielsen, A. (Ed.). (2010). *Musical Rhythm in the Age of Digital Reproduction*. Ashgate.
+- Brøvig-Hanssen, R., & Danielsen, A. (2016). *Digital Signatures: The Impact of Digitization on Popular Music Sound*. MIT Press.
+- Charnas, D. (2022). *Dilla Time: The Life and Afterlife of J Dilla, the Hip-Hop Producer Who Reinvented Rhythm*. MCD/Farrar, Straus and Giroux.
+- Chang, J. (2005). *Can't Stop Won't Stop: A History of the Hip-Hop Generation*. St. Martin's Press.
+- Léveillé Gauvin, H. (2018). Drawing listener attention in popular music: Testing five musical features arising from the theory of attention economy. *Musicae Scientiae*, 22(3), 291–304.
+- Morris, J. W. (2015). *Selling Digital Music, Formatting Culture*. University of California Press.
+- Hracs, B. J. (2012). A creative industry in transition: The rise of digital technology and its impact on the music industry. *Growth and Change*, 43(3), 442–461.
+- Eno, B. (1979/2004). The studio as compositional tool. In C. Cox & D. Warner (Eds.), *Audio Culture: Readings in Modern Music* (pp. 127–130). Continuum.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially page ranges (Rahaim 2011; Léveillé Gauvin 2018; Hracs 2012), the edition and pages of the Eno reprint, and whether Clarke 2005 is the right citation for affordances in music (DeNora 2000, *Music in Everyday Life*, is the other common one).
+</Callout>

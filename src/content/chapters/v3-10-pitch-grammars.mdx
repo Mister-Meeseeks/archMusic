@@ -1,0 +1,34 @@
+---
+title: Other Pitch Grammars
+volume: 3
+chapter: 10
+summary: (Write your one-sentence summary.)
+status: not-started
+# Copied from the teaching draft; adjust as your version changes. `npm run concepts` checks them.
+assumes: [frequency, pitch, harmonics, note-names, octave, octave-equivalence, semitone, interval, frequency-ratio, cents, just-intonation, equal-temperament, scale, microtone, edo, neutral-interval, slendro-pelog, ombak, beats, tonic, tonal-hierarchy, mode, drone, pentatonic, ornament, phrase, motif, modulation, heterophony, auditory-stream, beat, tempo, meter, subdivision, harmonic-function, categorical-perception, gamaka, interval-quality]
+lintIgnore: [chord-quality] # "augmented" here is the augmented second (an interval), not a chord
+introduces: [raga, vadi-samvadi, pakad, thaat, maqam, jins, sayr, taqsim, balungan, colotomic-structure, pathet]
+---
+
+{/*
+  YOUR VERSION of Vol 3 ch. 10. Teaching draft: src/content/teaching/v3-10-pitch-grammars.mdx
+
+  Lab (one widget, three traditions; pass `modes` to show only some):
+    <PitchGrammarLab initialMode="raga" modes={['raga']} ragas={['bhupali', 'deshkar']} />
+                                         same five notes, two rāgs: phrase pitch path, vādī/samvādī, time-on-note bars;
+                                         toggles: slides (mīnd), tanpura-like drone. props: raga, ragas (bhupali|deshkar|yaman)
+    <PitchGrammarLab initialMode="maqam" modes={['maqam']} maqam="rast" />
+                                         ajnās brackets on a cents ruler over the piano's keys; Rast's third slider (300–400¢)
+                                         props: maqam, maqamat (rast|bayati|hijaz|nahawand|ajam)
+    <PitchGrammarLab initialMode="gamelan" modes={['gamelan']} laras="slendro" form="lancaran" />
+                                         16-beat gong cycle: balungan, peking, colotomic gongs; slendro/pelog; lancaran/ketawang;
+                                         Balinese-style paired tuning (ombak); tempo
+    title="..." overrides the lab's title.
+  Figure:
+    <OctaveMaps />                       piano, rāg Yaman, maqām Rast, slendro, pelog on one cents axis
+
+  Recordings (tracks.yaml): kumar-gandharva-bhoopali, kumar-gandharva-deshkar (Spotify only),
+  sahasrabuddhe-yaman-alap, puspawarna, dick-dale-misirlou; reused: bashir-taqsim-rast, gamelan-oleg-kotekan.
+*/}
+
+Start writing here.

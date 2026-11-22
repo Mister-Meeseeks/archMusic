@@ -1724,3 +1724,377 @@
     find the exact time). Tubular bells are metal tubes struck at the top;
     their pitch is a strike note that no single mode supplies. Check which mix
     the 2009 box-set listing is (original 1973 or the 2009 remix).
+
+# ---------- v5-06: cyclic and process forms ----------
+- id: riley-in-c
+  title: In C
+  artist: Terry Riley
+  year: 1968
+  youtube: null               # no official upload of the 1968 Columbia recording found; the "Release - Topic" upload (GA3Gw3iuFRs, 1:16:17) is a different, longer performance
+  spotify: 721Bhq1T2rHTCFNbrgLY53  # "In C - Instrumental", Terry Riley: In C (1968), 42:01
+  search: Terry Riley In C 1968 Columbia
+  rights: embed-official
+  listened: false
+  notes: >-
+    53 short melodic figures. Each player repeats a figure as often as they
+    like before moving to the next, over a steady pulse on the top C of a
+    piano. The texture shifts slowly as players drift through the figures at
+    their own pace. The first few minutes are enough to hear the method.
+
+- id: glass-einstein-knee-1
+  title: "Einstein on the Beach: Knee Play 1"
+  artist: Philip Glass Ensemble (Michael Riesman)
+  year: 1979
+  youtube: FowSeDVoV48        # Michael Riesman - Topic, 3:53
+  spotify: 2WGGP8dkbHANSCTA4eDoQa  # Glass: Einstein on the Beach (1979 recording), 3:52
+  search: Philip Glass Einstein on the Beach Knee Play 1
+  rights: embed-official
+  listened: false
+  notes: >-
+    An organ figure repeats while a chorus counts numbers aloud and a speaker
+    recites text. Repetition with small changes of length and grouping, the
+    Glass hallmark. Check by ear how clearly the additive process is audible
+    here; another Einstein section or Music in Twelve Parts may show it better.
+
+- id: eno-airports-2-1
+  title: 2/1 (Ambient 1 - Music for Airports)
+  artist: Brian Eno
+  year: 1978
+  youtube: pgnZ4wylW8k        # Brian Eno - Topic, "2/1 (Remastered 2004)", 8:55
+  spotify: 1Qr6LFKNBFNNa2y6nMDO31  # "2/1 - Remastered 2004", 8:54
+  search: Brian Eno 2/1 Music for Airports
+  rights: embed-official
+  listened: false
+  notes: >-
+    Wordless sung notes on tape loops of different lengths. Each note returns
+    on its own cycle, so the combinations keep changing. The loop details
+    (how many, how long) are a verify item in the chapter.
+
+- id: winstons-amen-brother
+  title: Amen, Brother
+  artist: The Winstons
+  year: 1969
+  youtube: HrrWhCbZAyY        # The Winstons - Topic, 2:37
+  spotify: 101TiT741uIR5hk3rMydgf  # Color Him Father (1969), 2:37
+  search: The Winstons Amen Brother
+  rights: embed-official
+  listened: false
+  notes: >-
+    The B-side whose four-bar drum break (G. C. Coleman, around 1:26) became the
+    most sampled break in recorded music: the basis of jungle and drum and bass.
+    Check the cue time by ear.
+
+- id: bongo-band-apache
+  title: Apache
+  artist: Incredible Bongo Band
+  year: 1973
+  youtube: -Udnb6F1A0g        # Incredible Bongo Band - Topic, 4:54
+  spotify: 7Ki0YQMT9QsNGA2BTGOXwE  # Bongo Rock (1973), 4:53
+  search: Incredible Bongo Band Apache
+  rights: embed-official
+  listened: false
+  notes: >-
+    A cover of a 1960 instrumental, little noticed as a single, that became a
+    staple of early hip-hop DJs, who looped its bongo-and-drums break on two
+    copies of the record. Find the first break by ear (estimates vary, about
+    2:10 to 2:20). The 4:54 Topic upload matches the 4:53 album length.
+
+- id: jeff-mills-the-bells
+  title: The Bells
+  artist: Jeff Mills
+  year: 1997
+  youtube: S-BlgAQ7uRQ        # Jeff Mills - Topic, 4:50
+  spotify: 3hvBwTnQFcTvDvcabMw985  # The Bells (2006 release), 4:49
+  search: Jeff Mills The Bells
+  rights: embed-official
+  listened: false
+  notes: >-
+    Detroit techno built from a few looping layers, the chiming bell riff
+    entering over a driving kick and hi-hats. Form comes from layers entering
+    and leaving rather than from chord changes. Check the original release year
+    (1996 or 1997) and that this is the original mix.
+
+# ---------- v4-02: the human voice ----------
+- id: pavarotti-nessun-dorma
+  title: "Turandot, Act III: Nessun dorma!"
+  artist: Luciano Pavarotti, London Philharmonic Orchestra, Zubin Mehta (Puccini)
+  year: 1972
+  youtube: fbfy3RzmjsM        # Luciano Pavarotti - Topic
+  spotify: 74WjYdm3Lvbwnds4thYPUU  # Puccini, Turandot - Highlights (Decca), 2:57
+  search: Pavarotti Nessun dorma Mehta London Philharmonic Decca
+  rights: embed-official
+  listened: false
+  notes: >-
+    The Decca studio recording (sessions 1972, released 1973). One
+    unamplified tenor voice over a full orchestra; the climactic "Vincerò" on
+    a sustained high B near the end. Confirm the YouTube upload is the same
+    Mehta recording (the Topic listing credits the John Alldis Choir, as the
+    Decca set does) and the climax cue (about 2:35).
+
+- id: crosby-white-christmas
+  title: White Christmas
+  artist: Bing Crosby
+  year: 1947
+  youtube: t_xq3Bj_tas        # Bing Crosby - Topic, "White Christmas (1947 Version)"
+  spotify: 1dvPUp1YBS7RrFKwooQsIb  # Bing Crosby Sings Christmas Songs, 3:05
+  search: Bing Crosby White Christmas 1947
+  rights: embed-official
+  listened: false
+  notes: >-
+    The 1947 re-recording (the 1942 master wore out), the version usually
+    heard. Soft, close, conversational crooning with the microphone doing the
+    projecting. Confirm the Spotify track is also the 1947 version.
+
+- id: damrau-queen-of-night
+  title: "Die Zauberflöte: Der Hölle Rache kocht in meinem Herzen"
+  artist: Diana Damrau, Le Cercle de l'Harmonie, Jérémie Rhorer (Mozart)
+  year: 2008
+  youtube: Th9bXOQmvkI        # Diana Damrau - Topic
+  spotify: 6PoNeVRCQtL6a1yo0Y4qRY  # Damrau / Rhorer, 3:03
+  search: Diana Damrau Der Hölle Rache Rhorer
+  rights: embed-official
+  listened: false
+  notes: >-
+    The Queen of the Night's second aria, with runs up to F6 (about 1,400
+    Hz). On those notes the harmonics are so far apart that the vowels are
+    hard to tell apart. From Damrau's Arie di bravura album (Virgin, 2008);
+    confirm the YouTube upload is the same recording and the cue for the
+    first run of high staccato notes (about 0:30).
+
+- id: mariah-emotions
+  title: Emotions
+  artist: Mariah Carey
+  year: 1991
+  youtube: NrJEFrth27Q        # MariahCareyVEVO, official video
+  spotify: 0cELvuwJW1acISUHYB6suj  # Emotions (1991), 4:08
+  search: Mariah Carey Emotions
+  rights: embed-official
+  listened: false
+  notes: >-
+    Famous for its whistle-register notes, above the normal head voice.
+    The video edit may differ slightly from the album track; find the whistle
+    passages by ear (the first is near the start, more near the end).
+
+# ---------- v6-06: how instruments and technology shape composition ----------
+- id: les-paul-how-high-moon
+  title: How High the Moon
+  artist: Les Paul and Mary Ford
+  year: 1951
+  youtube: DLweGCkQcOg        # Les Paul - Topic (The Hit Makers; ℗1951 Capitol)
+  spotify: 0onHzLoj8yQbjbHtJzwjBx  # The Hit Makers, 2:07
+  search: Les Paul Mary Ford How High the Moon 1951
+  rights: embed-official
+  listened: false
+  notes: >-
+    Recorded at home on tape by overdubbing: Les Paul's several guitar parts and Mary Ford's
+    stacked harmony voices are one player and one singer layered many times, some parts sped up.
+    A #1 record in 1951. Listen for the bright, too-fast guitar runs and the multiplied voice.
+
+- id: kinks-you-really-got-me
+  title: You Really Got Me
+  artist: The Kinks
+  year: 1964
+  youtube: fTTsY-oz6Go        # The Kinks official channel, official audio
+  spotify: 00xR9dHhuaNznqB4FSzOlr  # Kinks (Deluxe Edition), mono mix, 2:14
+  search: The Kinks You Really Got Me 1964
+  rights: embed-official
+  listened: false
+  notes: >-
+    The fuzzy, distorted two-chord guitar riff from the first second. Dave Davies is said to have
+    slit his small amplifier's speaker cone with a razor to get the sound (a much-repeated story;
+    verify). Distortion here is a feature, not a fault, and it suits the riff's bare power chords.
+
+- id: bambaataa-planet-rock
+  title: Planet Rock
+  artist: Afrika Bambaataa and the Soulsonic Force
+  year: 1982
+  youtube: nGsQT3DAo7M        # Afrika Bambaataa - Topic
+  spotify: 4FupIlegZgvXUuK79qcoKW  # Planet Rock, 1982, 5:20
+  search: Afrika Bambaataa Soulsonic Force Planet Rock 1982
+  rights: embed-official
+  listened: false
+  notes: >-
+    Built on a Roland TR-808 drum machine (programmed with producer Arthur Baker and keyboardist
+    John Robie), with a melody borrowed from Kraftwerk. The booming 808 kick and handclaps are
+    machine sounds that make no attempt to imitate a drummer.
+
+- id: marvin-sexual-healing
+  title: Sexual Healing
+  artist: Marvin Gaye
+  year: 1982
+  youtube: 9LxPoJ4QoSk        # Marvin Gaye - Topic (Midnight Love, ℗1982 Columbia)
+  spotify: 6x34WhEVk8047BzCd8I5N9  # Midnight Love, 3:59
+  search: Marvin Gaye Sexual Healing 1982
+  rights: embed-official
+  listened: false
+  notes: >-
+    A soul ballad over an 808 drum-machine groove, one of the first big hits to use the machine.
+    The soft, ticking hi-hats and dry handclaps under Gaye's voice. Album version.
+
+- id: lil-nas-x-old-town-road
+  title: Old Town Road
+  artist: Lil Nas X
+  year: 2019
+  youtube: 9YpvNgCSaCU        # Lil Nas X - Topic (7 EP)
+  spotify: 0F7FA14euOIX8KcbEturGH  # 7 (EP), 1:53
+  search: Lil Nas X Old Town Road original
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original solo version, under two minutes, built on a purchased online beat that samples a
+    Nine Inch Nails banjo part. Its rise ran through TikTok and streaming. The hook arrives almost
+    at once (check: the first line is sung within the first few seconds).
+
+- id: nusrat-allah-hoo-womad
+  title: Allah Hoo Allah Hoo (live at WOMAD 1985)
+  artist: Nusrat Fateh Ali Khan
+  year: 1985
+  youtube: HJIrIwqlwjA        # Nusrat Fateh Ali Khan - Topic (Real World)
+  spotify: 6mKlZh1E2FXo67COXvr0QP  # Live at WOMAD 1985, 21:00
+  search: Nusrat Fateh Ali Khan Allah Hoo live WOMAD 1985
+  rights: embed-official
+  listened: false
+  notes: >-
+    A qawwali performance with the hand-pumped harmonium (a European import) doubling and
+    shadowing the voice, alongside tabla and handclaps. Listen to how the singers bend and slide
+    around the harmonium's fixed pitches. Cue: the opening minutes.
+
+# ---------- Vol III ch. 10: other pitch grammars (v3-10) ----------
+
+- id: kumar-gandharva-bhoopali
+  title: Raga Bhoopali
+  artist: Kumar Gandharva (vocal)
+  year: 1993
+  youtube: YJAmCSoM6OU        # Pt. Kumar Gandharva - Topic, 9:53
+  spotify: 3hQBKqFYUtFO9D07YqpFge  # Sangeet Sataj Vol. 1 & 2 (1993 release), 9:52
+  search: Kumar Gandharva Raga Bhoopali
+  rights: embed-official
+  listened: false
+  notes: >-
+    Paired with kumar-gandharva-deshkar: the same singer in two rāgs that use the
+    same five notes (Sa Re Ga Pa Dha). Listen for Bhupali's weight on Ga and its
+    descents home through Re. The 1993 date is the compilation's; the recording
+    date needs checking, as does whether YouTube and Spotify are the same take
+    (durations match to one second).
+
+- id: kumar-gandharva-deshkar
+  title: "Raga Deshkar: Aayo Milawe Ko Ji (madhyalaya jhaptal)"
+  artist: Kumar Gandharva (vocal)
+  year: 1999
+  youtube: null               # no label upload found (only fan uploads); Spotify only
+  spotify: 0ctQ1q33FsBhtRoh41t74X  # Classical Vocal: Pt. Kumar Gandharva (1999 compilation), 11:01
+  search: Kumar Gandharva Raga Deshkar Aayo Milawe Ko Ji
+  rights: embed-official
+  listened: false
+  notes: >-
+    The same five notes as Bhupali, but the music leans on Dha and the upper half,
+    and Re is touched only lightly. This is a composed song (bandish) in a
+    ten-beat cycle (jhaptal), so it has a beat, unlike an ālāp. Recording date
+    unknown. Find a label YouTube upload before going public.
+
+- id: sahasrabuddhe-yaman-alap
+  title: "Raga Yaman: Alap"
+  artist: Veena Sahasrabuddhe (vocal)
+  year: 1999
+  youtube: 9RuX9H28NAI        # Veena Sahasrabuddhe - Topic, 2:10
+  spotify: 2wFixIxiE02hqaAteRhXoW  # Bandish, Vol. 2 (1999), 2:10
+  search: Veena Sahasrabuddhe Raga Yaman Alap Bandish
+  rights: embed-official
+  listened: false
+  notes: >-
+    A short sung ālāp in Yaman: the whole track is barely two minutes, so it's a
+    compact way to hear the rāg's raised Ma and its habit of approaching Ga from
+    the low Ni. Check by ear that the opening phrases include Ṇ R G.
+
+- id: puspawarna
+  title: "Ketawang: Puspawarna"
+  artist: Gamelan of the Paku Alaman court, Yogyakarta (Nonesuch Explorer Series)
+  year: 1971
+  youtube: tFFs81tAQhw        # Nonesuch Explorer Series - Topic, 4:45
+  spotify: 0Mz16xLPsMP9e6FnoUVluD  # Explorer Series: Indonesia - Java: Court Gamelan (2006 reissue), 4:45
+  search: Nonesuch Explorer Java Court Gamelan Ketawang Puspawarna
+  rights: embed-official
+  listened: false
+  notes: >-
+    The Javanese piece chosen for the Voyager Golden Record (1977). A ketawang:
+    a cycle of sixteen beats per gong in its basic form, with kenong strokes
+    dividing it in half. Recorded by Robert E. Brown in 1971 (verify the date and
+    the laras/pathet usually given, slendro manyura). Listen for the big gong
+    ending each cycle and the dense elaborating instruments over the slow
+    balungan. The 1971 year is the recording's, not the reissue's.
+
+- id: dick-dale-misirlou
+  title: Misirlou
+  artist: Dick Dale and His Del-Tones
+  year: 1962
+  youtube: nF1ryEfC2gA        # DICK DALE & HIS DEL-TONES - Topic (UMG), ℗ 1962 Dick Dale Records, 2:14
+  spotify: 4ybLSjImCIEpV0RaYlgiBk  # "Misirlou - Single Version", The Tarantino Connection (1997 compilation), 2:15
+  search: Dick Dale Misirlou single version
+  rights: embed-official
+  listened: false
+  notes: >-
+    A song from the eastern Mediterranean (recorded as a rebetiko/Greek tune in
+    1927; its origins are disputed) turned into surf rock. Its melody uses a scale
+    with an augmented second, close to maqam Hijaz (some call it Hijaz Kar, or the
+    "double harmonic" scale); verify which by ear and against a source. A pop
+    example of a maqām-derived melody played on equal-tempered guitar, with the
+    neutral notes gone.
+
+# ---------- v3-07: jazz, modal, chromatic, and extended harmony ----------
+- id: coltrane-giant-steps
+  title: Giant Steps
+  artist: John Coltrane
+  year: 1960
+  youtube: GaF-bu_0RG8        # John Coltrane - Topic (Rhino Atlantic), 2020 remaster
+  spotify: 1ZXu0ib26kWfQQngREMcU2  # Giant Steps (60th Anniversary Super Deluxe), 2020 remaster, 4:48
+  search: John Coltrane Giant Steps 1960 Atlantic
+  rights: embed-official
+  listened: false
+  notes: >-
+    The head states the major-third cycle (B, G, E♭ centers) twice at a very
+    fast tempo, then Coltrane solos over the same changes. The opening seconds
+    are enough to hear the keys shift every bar or two.
+
+- id: getz-gilberto-ipanema
+  title: The Girl From Ipanema
+  artist: Stan Getz, João Gilberto, Astrud Gilberto
+  year: 1964
+  youtube: N-TKOh0zsvU        # Stan Getz - Topic (UMG), Getz/Gilberto album version, 5:25
+  spotify: 58TnktmMKygKvmKEHInhuc  # Getz/Gilberto (1964), 5:25
+  search: Getz Gilberto The Girl From Ipanema 1964 album version
+  rights: embed-official
+  listened: false
+  notes: >-
+    The verse's harmony is a textbook I–II7–ii7–♭II7 pattern: a secondary
+    dominant, then a ii with its tritone-substitute dominant sliding down by
+    half step to home. João Gilberto's guitar and vocal open the track; Astrud
+    sings the English verse later. Key of the recording to be confirmed.
+
+- id: steely-dan-peg
+  title: Peg
+  artist: Steely Dan
+  year: 1977
+  youtube: 5hGmqpQ_vkA        # Steely Dan - Topic (UMG), Aja album upload
+  spotify: 5emxp4RqsF6QoAWXW2Afrk  # Aja (1977), 3:57
+  search: Steely Dan Peg Aja 1977
+  rights: embed-official
+  listened: false
+  notes: >-
+    Pop song built on jazz-derived chords: added-ninth ("mu major") voicings,
+    slash chords, and sudden key shifts, with Michael McDonald's stacked
+    backing vocals in the chorus.
+
+- id: williams-imperial-march
+  title: The Imperial March (Darth Vader's Theme)
+  artist: John Williams, London Symphony Orchestra
+  year: 1980
+  youtube: s3SZ5sIMY6o        # John Williams - Topic (UMG)
+  spotify: 2bw4WgXyXP90hIex7ur58y  # The Empire Strikes Back (Original Motion Picture Soundtrack), 3:00
+  search: John Williams Imperial March London Symphony Orchestra Empire Strikes Back
+  rights: embed-official
+  listened: false
+  notes: >-
+    The ostinato alternates a minor chord with a minor chord whose root is a
+    major third lower (often analyzed as Gm–E♭m), a chromatic-mediant pair;
+    the march melody enters over it. Confirm the chords by ear and against a
+    published analysis.

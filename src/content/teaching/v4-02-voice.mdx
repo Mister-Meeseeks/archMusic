@@ -1,0 +1,397 @@
+---
+title: "The Human Voice: Formants, Breath, Expression"
+volume: 4
+chapter: 2
+summary: The oldest instrument is a buzz and a filter. How the vocal folds make a source, how the throat and mouth shape it into vowels, how singers change both to be heard over an orchestra, to whisper into a microphone, or to sing two notes at once, and why the voice carries emotion so directly.
+status: teaching-draft
+updated: 2026-11-21
+assumes: [frequency, pitch, sine-wave, waveform, sound-wave, amplitude, harmonics, spectrum, timbre, resonance, formant, standing-wave, octave, semitone, interval, cents, register, note-names, decibel, spectral-centroid, attack-transient, masking, fusion, auditory-stream, vibrato, singers-formant, overtone-singing, ornament, exciter-resonator, reed, middle-c, chord, auditory-scene-analysis, grouping, drone, mode-locking, open-closed-pipe, pitch-correction]
+introduces: [source-filter-theory, glottal-source, phonation-type, vowel-space, formant-tuning, head-voice, belting, voice-type, crooning]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. One new lab, **VoiceLab**, has three views: a vowel synthesizer you steer around a vowel chart, a voice against an orchestra with and without the singer's formant, and overtone singing. There's also a figure computed from the same model, and a return of the microphone spectrum from the chapter on harmonics, so you can look at your own vowels. Use headphones or decent speakers; the singer's-formant demonstration lives above 2 kHz, where laptop speakers are fine but phone speakers can be harsh.
+
+This chapter deepens three ideas that earlier chapters introduced in passing: formants (harmonics and spectra), vibrato and the singer's formant (scene analysis), and overtone singing (harmonics again). It sits right after the chapter on acoustic instruments on purpose: the voice is an exciter and a resonator too, and the comparison is worth making explicit. Then write your version in `src/content/chapters/v4-02-voice.mdx`.
+</Callout>
+
+## The question
+
+Say "ah," then "ee," on the same note. The pitch didn't change. Nothing about the buzz in your throat changed either. Yet everyone who heard you knows which vowel you sang, instantly, and so would a listener who speaks a different language and has never heard your voice before.
+
+Now sing "ah" on a low note and then a high one. The pitch changed completely; the vowel didn't.
+
+Those two experiments contain most of what this chapter is about. The voice has two parts that you can change independently: a **source** that sets the pitch, and a **filter** that sets the vowel. Almost everything singers do, from opera to whispering into a microphone to Tuvan throat singing, is a way of controlling one or the other. And the same split explains things that seem unrelated: why sopranos' words are hard to make out on their highest notes, how one unamplified tenor can be heard over a hundred players, and why talk boxes and vocoders can make a guitar or a synthesizer "speak."
+
+## A buzz and a filter
+
+The chapter on acoustic instruments described every instrument as an <Term id="exciter-resonator">exciter driving a resonator</Term>. The voice fits that pattern, with one twist: in most instruments the resonator also controls the pitch (the string's length, the air column's length). In the voice it doesn't. The pitch comes from the source alone, and the resonator is free to do something else: make vowels.
+
+This is the **source–filter theory** of the voice, worked out most completely by the Swedish engineer Gunnar Fant in 1960. It's also the design of the classic analog synthesizer, as the chapter on synthesis will show: a tone rich in harmonics, then a filter that shapes it.
+
+### The source: the vocal folds
+
+In your larynx (the "Adam's apple") are two small folds of muscle and tissue, the vocal folds. The gap between them is the **glottis**. When you breathe, they're held apart. When you sing or speak, you bring them together and push air up from your lungs.
+
+What happens next is a self-sustaining cycle, a little like the lips of a brass player. Air pressure builds under the closed folds until it blows them apart. A puff of air escapes. The folds' own elasticity, plus a fall in pressure in the fast-moving air between them, pulls them shut again. Pressure builds again. The cycle repeats, 100 to 1,000 times a second, and each cycle releases one puff: a train of **glottal pulses**.
+
+The rate of that cycle is the pitch you sing. Tighter, thinner folds vibrate faster; longer, heavier folds vibrate slower. That's most of why men's voices, with folds roughly 60% longer on average, sit about an octave below women's and children's.
+
+A train of sharp pulses, like any repeating wave, is a stack of <Term id="harmonics">harmonics</Term>. The glottal buzz contains every harmonic of its pitch, from the fundamental up past 5,000 Hz, each a little weaker than the one before (on average about 12 decibels weaker per octave). By itself it sounds like a buzz, a kazoo-like drone with no vowel at all.
+
+### The filter: the vocal tract
+
+The buzz then passes through the throat, mouth, and (for some sounds) nose: the **vocal tract**, a bent tube about 17 cm long in an adult man, a little shorter in women, much shorter in children. Like any air space, it has natural <Term id="resonance">resonances</Term>, frequencies at which it vibrates most readily. For a uniform tube closed at the glottis and open at the lips, they'd sit at odd multiples of a quarter-wavelength, roughly 500, 1,500, and 2,500 Hz for a 17 cm tube (the same physics as the closed pipe in the chapter on instruments).
+
+But the tube isn't uniform, and you can change its shape continuously with your jaw, tongue, lips, and soft palate. Every change moves the resonances. They're the <Term id="formant">formants</Term>, numbered from the bottom: F1, F2, F3, and so on. Whatever harmonics of the buzz happen to fall near a formant come out strong; harmonics between formants come out weak.
+
+So the spectrum that leaves your lips is the source multiplied by the filter. Change the source (sing a different pitch) and the harmonics move along under a fixed filter. Change the filter (sing a different vowel) and the same harmonics are reweighted.
+
+<SourceFilter />
+
+<Callout kind="check">
+A man and a child both sing "ee." The child's pitch is an octave higher and their vocal tract is about a third shorter. Which parts of the figure change for the child, and in which direction?
+
+<Answer>
+Both. The source's harmonics are an octave higher, so they're twice as far apart (a harmonic every 250 Hz instead of 125). And the filter's peaks all move up, because a shorter tube resonates at higher frequencies: every formant rises by roughly a third. The vowel is still recognizable because the *pattern* of formants, the relationship between F1 and F2, is roughly the same; listeners adjust for the speaker's size, mostly without noticing.
+</Answer>
+</Callout>
+
+## Vowels
+
+### The vowel space
+
+Two formants do most of the work of telling vowels apart, and each is controlled mainly by one part of the mouth:
+
+- **F1 rises as the jaw opens.** "Ee" and "oo," with the jaw nearly closed, have a low F1 (around 300 Hz for a man). "Ah," with the jaw wide open, has a high one (around 700 Hz).
+- **F2 rises as the tongue moves forward.** "Ee," with the tongue pushed up and forward, has a high F2 (over 2,000 Hz). "Oo," with the tongue pulled back and the lips rounded, has a low one (under 1,000 Hz).
+
+Plot every vowel by its F1 and F2 and you get a map, the **vowel space**, in which each vowel of a language occupies its own region. The classic measurements are from Gordon Peterson and Harold Barney at Bell Labs, who in 1952 recorded 76 speakers saying ten words of the form "h-vowel-d" ("heed," "hid," "head," "had," and so on). Their chart is in the lab below, oriented the way phoneticians draw it: front vowels on the left, open vowels at the bottom. It ends up looking like a rough picture of the inside of the mouth.
+
+<DataTable title="Formants of ten English vowels" caption="Average first and second formants from Peterson &amp; Barney (1952), in hertz. Women's formants are about 15% higher than men's, children's higher still, because their vocal tracts are shorter. Individual speakers vary widely around these averages, and the regions for neighboring vowels overlap.">
+
+| Vowel | As in | F1, men | F2, men | F1, women | F2, women |
+|---|---|---|---|---|---|
+| i | heed | 270 | 2290 | 310 | 2790 |
+| ɪ | hid | 390 | 1990 | 430 | 2480 |
+| ɛ | head | 530 | 1840 | 610 | 2330 |
+| æ | had | 660 | 1720 | 860 | 2050 |
+| ɑ | hod | 730 | 1090 | 850 | 1220 |
+| ɔ | hawed | 570 | 840 | 590 | 920 |
+| ʊ | hood | 440 | 1020 | 470 | 1160 |
+| u | who'd | 300 | 870 | 370 | 950 |
+| ʌ | hud | 640 | 1190 | 760 | 1400 |
+| ɝ | heard | 490 | 1350 | 500 | 1640 |
+
+</DataTable>
+
+<VoiceLab initialMode="vowels" modes={['vowels']} title="A vowel synthesizer" />
+
+<Callout kind="try">
+1. Press **Sing**, then click "heed" and "who'd" in turn. Watch the spectrum: the bars (the harmonics) stay exactly where they are; only their heights change. Then drag the dot slowly between them. You'll hear the vowel glide continuously, passing through sounds that aren't quite any English vowel.
+2. Drag from "heed" straight down to "had." Only F1 changes: you're opening the jaw. Then from "heed" across to "who'd": mostly F2, the tongue moving back.
+3. Switch **Source** to **Whisper**. There are no harmonics now, just breath noise, but the vowels are still perfectly clear. The vowel lives in the filter, not the source.
+4. Move the **Pitch** slider up and down on one vowel. The harmonics slide along under the filter curve, and the vowel stays the same.
+5. Choose **Child**. Every formant moves up, the pitch rises, and it still sounds like the same vowel, spoken by a smaller person.
+</Callout>
+
+<Callout kind="note" title="Try it with your own voice">
+The microphone spectrum from the chapter on harmonics is below. Hold one note and change vowels: "ee," "eh," "ah," "oh," "oo." Watch the harmonics stay in place while the peaks of the envelope move. You'll see your own F1 and F2.
+</Callout>
+
+<MicSpectrum />
+
+<Callout kind="verify" title="vowel numbers">
+Check the Peterson &amp; Barney (1952) averages in the table, especially the women's values (I may have them slightly off), and the "about 15%" scaling between men and women. Hillenbrand et al. (1995) re-measured the same vowels and found some shifts in American English since 1952; consider citing both. The vocal-tract lengths (about 17 cm for men, 14–15 for women) and the "60% longer vocal folds" figure need sources (Titze's *Principles of Voice Production* is a good one).
+</Callout>
+
+### Consonants, briefly
+
+Vowels are the voice's sustained notes; consonants are its percussion. Some are bursts of noise made by narrowing the tract somewhere (the hiss of "s," the "sh," the "f"). Some are short silences followed by a pop ("p," "t," "k"). Many are recognized partly by how they bend the formants of the vowels next to them: "ba," "da," and "ga" differ mainly in which way F2 glides in the first few hundredths of a second. Singers mostly stretch vowels and compress consonants, which is one reason sung words are harder to understand than spoken ones.
+
+### When vowels blur: high notes and formant tuning
+
+A formant can only boost harmonics that exist. At a low pitch, harmonics are close together (every 110 Hz for a man's A2), so the filter's shape is sampled densely and the vowel comes through clearly. As the pitch rises, the harmonics spread apart. By the top of a soprano's range, around 1,000 Hz, there may be only two or three harmonics below 3,000 Hz. The fundamental alone sits above the F1 of almost every vowel. There's simply no harmonic in the right place to show where the formants are, and the vowels collapse toward one another.
+
+That's a physical limit, not a failure of diction. Listening tests find that vowel identification in sung tones falls off sharply above about 500–700 Hz, and that on the highest soprano notes listeners do little better than chance.
+
+Trained sopranos respond with a trick. When the note rises above the vowel's normal F1, they open the jaw and spread the lips to raise F1 along with it, keeping the resonance sitting right on the fundamental. That's **formant tuning**. The vowel gets even less distinct (everything drifts toward "ah"), but the fundamental gets a large boost from the resonance, and the voice gets louder without extra effort. Measurements of sopranos' vocal tracts while they sing (Joliveau, Smith and Wolfe, 2004) show exactly this: above roughly C5, F1 tracks the pitch.
+
+<Callout kind="try">
+In the lab, choose **Soprano, high** (880 Hz). Look at the spectrum: the harmonics are 880 Hz apart, and the filter's peaks fall between them. Click around the vowel chart; the differences are much smaller than at a man's pitch. Now turn on **Tune F1 to the note**: F1 jumps up to sit on the fundamental, and the readout shows how much louder the voice gets.
+</Callout>
+
+<ListeningCue track="damrau-queen-of-night" start="0:25" end="1:00">
+The Queen of the Night's revenge aria, the most famous high soprano writing in opera, with runs up to F6, about 1,400 Hz (start time estimated). On the highest notes, try to tell what vowel she's singing. Mozart set these passages on a single "ah," and the reason is above.
+</ListeningCue>
+
+<Callout kind="verify" title="high notes and formant tuning">
+Check: the vowel-identification results (Smith &amp; Scott 1980; Hollien et al. 2000 on vowel intelligibility in high-pitched singing; Benolken &amp; Swanson 1990), and the "close to chance" claim; Joliveau, Smith &amp; Wolfe (2004), *Nature* 427, 116, and the pitch above which F1 tracks f0. The lab's "gain from tuning" comes from an idealized model (fixed bandwidths, no losses at the glottis) and is much larger than measured gains for some vowels (up to +30 dB for "oo" at 880 Hz); find a measured figure to quote, and say the lab plays at most +6 dB. Confirm the aria's top note (F6) and that the coloratura runs are on "ah" (they're on the vowel of "Nein" / "Rache"? check the score).
+</Callout>
+
+## Changing the source
+
+The filter isn't the only thing a singer controls. The source changes too, in three ways: how firmly the folds close, which mode of vibration they use, and how steadily the pitch is held.
+
+### Breathy, normal, pressed
+
+How tightly the folds close on each cycle, the **phonation type**, changes the color of the buzz:
+
+- **Breathy.** The folds never close completely. Air leaks through on every cycle, adding audible breath noise, and the pulses are rounded, so the upper harmonics are weak and the fundamental is relatively strong. Soft, airy, intimate.
+- **Normal.** The folds close cleanly once per cycle. A full, balanced buzz.
+- **Pressed.** The folds squeeze together hard and stay closed for much of each cycle. The pulses are sharp, so the upper harmonics are strong. Bright, edgy, effortful.
+
+A whisper takes breathiness to the end: the folds don't vibrate at all, and the source is pure turbulence. As the lab showed, that's enough for vowels, but not for pitch.
+
+These choices are a large part of what distinguishes singing styles. Billie Eilish's close-miked near-whisper and a gospel singer's pressed, ringing tone can sing the same pitches with the same vowels and still sound like different instruments.
+
+<ListeningCue track="billie-bad-guy" start="0:13" end="0:45">
+A breathy, near-whispered vocal recorded very close to the microphone (start time estimated). Listen for the breath noise riding along with each note, and how little edge there is in the tone.
+</ListeningCue>
+
+<ListeningCue track="bulgarian-polegnala">
+The Bulgarian women's choir style at the other extreme: bright, forward, pressed chest voice, with almost no vibrato. Compare the tone color with a classical choir's.
+</ListeningCue>
+
+### Registers
+
+Sing from the bottom of your range to the top, and somewhere around the middle your voice will probably "break": an abrupt change in sound, sometimes with a jump in pitch. You've crossed from one **vocal register** to another.
+
+Registers are different modes of vibration of the vocal folds. In **chest voice**, the folds are short, thick, and vibrate along their whole depth, closing firmly; the sound is full and rich in upper harmonics, and you feel buzzing in your chest. In **head voice** and **falsetto**, the folds are stretched long and thin and only their edges vibrate; the closure is lighter, the upper harmonics weaker, and the sound lighter and purer. Classical singers train for years to blend the two so the change can't be heard; yodelers flip between them on purpose, and the flip is the style.
+
+<DataTable title="Vocal registers" caption="Voice scientists number the folds' vibration modes M0–M3 (Henrich, 2006); singers' names for them vary by tradition and are not used consistently. Ranges overlap and differ from singer to singer.">
+
+| Register (mechanism) | What the folds do | Sound | Where you hear it |
+|---|---|---|---|
+| Vocal fry (M0) | Short, slack, irregular; closed for most of each cycle | Low creak, popping | The ends of spoken sentences; some metal and pop vocals |
+| Chest voice (M1) | Thick, whole depth vibrates, firm closure | Full, strong, rich upper harmonics | Speech; rock, pop, gospel; low and middle classical singing |
+| Head voice / falsetto (M2) | Stretched thin, edges vibrate, lighter closure | Lighter, purer, weaker upper harmonics | Pop falsetto; classical sopranos; yodeling (flipping M1↔M2) |
+| Whistle (M3) | Very tense, tiny vibrating portion | Flute-like, extremely high | Mariah Carey's top notes; the very top of coloratura |
+
+</DataTable>
+
+<ListeningCue track="mariah-emotions">
+Mariah Carey's whistle register, the highest notes most people have heard a voice make, above even head voice. Find the whistle passages by ear (one near the start, more toward the end). Notice how pure, almost sine-like, they are: at these pitches there are very few harmonics within hearing's best range.
+</ListeningCue>
+
+### Belting
+
+Musical theater, gospel, and much pop use a sound classical singing avoids: **belting**, carrying a loud, bright, chest-like quality high into the range where a classical singer would switch to head voice. Belters keep the folds closed for a large part of each cycle (a strong, pressed source) and open the mouth wide, raising F1 until it sits near the *second* harmonic, boosting it. The result is loud and speech-like, with a characteristic brassy edge. It's demanding, and singers who belt eight shows a week work hard to do it safely.
+
+<ListeningCue track="whitney-always" start="3:05" end="3:45">
+The final section after the famous pause, sung a step higher (start time estimated). Whitney Houston's sound here is a gospel-trained belt: full, bright, chest-dominant high in the range. Compare with the soft, breathy, unaccompanied opening.
+</ListeningCue>
+
+<Callout kind="verify" title="registers and belting">
+Check the M0–M3 framework and descriptions against Henrich (2006); vocal-fold behavior in each register (Titze); the "F1 near the second harmonic" account of belting (Sundberg, Gramming &amp; LoVetri 1993; Bourne &amp; Garnier 2012), which is debated; the cue times in "Emotions" and "I Will Always Love You."
+</Callout>
+
+### Vibrato
+
+The chapter on scene analysis introduced **vibrato**, the regular wobble in pitch that trained singers add to sustained notes. Measured, it's remarkably consistent: about 5 to 7 cycles a second, and roughly ±50 to ±100 cents wide in operatic singing (narrower in most pop, and nearly absent in some styles, such as early-music choirs and the Bulgarian choir above).
+
+Two things about vibrato are surprising. First, listeners don't hear the wobble as a change of pitch. A note with vibrato is heard at the *middle* of its wobble, as one pitch with a shimmering quality. Speed it up past about 8 per second and it starts to sound nervous, like a bleat; slow it below 4 and it sounds like a wobble, or a drunk singer. Second, as that chapter showed, vibrato moves every harmonic of the voice together, in step, and that **common fate** binds them into one sound and separates the voice from the instruments around it.
+
+<Callout kind="try">
+In the vowel lab, turn on **Vibrato**. Start at about 5.5 per second and ±50 cents: a classical singer's shimmer. Then try 8.5 per second (a bleat), 3.5 per second (a wobble), and ±150 cents (an exaggerated, wide vibrato, the sound of an aging voice). Notice that at normal settings you hear one pitch, not a sweep.
+</Callout>
+
+<Callout kind="verify" title="vibrato">
+Check: rate (Prame 1994, about 5.5–6.5 Hz in professional singers) and extent (±0.5–1 semitone in opera; Sundberg); perceived pitch at the mean of the vibrato (Shonle &amp; Horan 1980 found it near the mean; some studies find the geometric mean); the rates at which vibrato starts to sound bleating or wobbly.
+</Callout>
+
+## Cutting through
+
+### The singer's formant
+
+Here is a puzzle that the chapter on scene analysis raised. An orchestra of eighty players produces far more sound than one singer. Yet an opera singer, without any amplification, can be heard clearly over it. How?
+
+Part of the answer is vibrato. The rest is in the spectrum. An orchestra's average spectrum peaks around 400–500 Hz and falls off steadily above that; by 3,000 Hz it's much weaker. Ordinary speech has the same shape, so a speaking voice is buried. But trained classical singers have an extra peak, the **singer's formant**, around 2.5–3 kHz. They make it by lowering the larynx and widening the throat just above it, which pulls the third, fourth, and fifth formants close together. Resonances that close reinforce one another, and the result is a strong peak in exactly the band where the orchestra is weakest. The ear hears it as the "ring" or "ping" in an operatic voice. (The Swedish voice scientist Johan Sundberg worked this out in the 1970s.)
+
+The singer's formant is strongest in male classical voices and in altos. Sopranos rely more on formant tuning; their high fundamentals are loud enough to compete on their own.
+
+<VoiceLab initialMode="singer" modes={['singer']} title="Heard over an orchestra" />
+
+<Callout kind="try">
+1. Press **Sing** with the orchestra on and the singer's formant off. The voice is there, but blended in, a part of the texture. Compare the readouts: the orchestra dominates below 1 kHz, and is close to the voice in the 2–4 kHz band.
+2. Turn on **Singer's formant**. Look at the shaded band: a new peak rises where the orchestra is weak, and the voice suddenly has an edge, a ring that sits on top of the orchestra. The readout shows how far the voice now exceeds the orchestra between 2 and 4 kHz.
+3. Turn the orchestra off and toggle the formant again. On its own, the singer's formant just sounds brighter, a little metallic. Its value only appears in context.
+</Callout>
+
+<ListeningCue track="pavarotti-nessun-dorma" start="2:00">
+Luciano Pavarotti with a full orchestra and no microphone in the hall (the recording has its own balance, but the voice was made to carry; start time estimated). Listen for the ring in his tone, a bright edge above the orchestra's warmth. That's the singer's formant.
+</ListeningCue>
+
+<Callout kind="verify" title="the singer's formant">
+Check: Sundberg (1974), "Articulatory interpretation of the 'singing formant'," *JASA* 55, 838–844; the frequency range (about 2.8 kHz for basses, higher for tenors, and debated for sopranos); the orchestra's long-term average spectrum peak (around 450 Hz in Sundberg's figures); the larynx-lowering mechanism. The lab's orchestra is a stand-in (a darkened chord, not a recording), and its exact level is my choice; say so in your version.
+</Callout>
+
+### The microphone changes everything: crooning
+
+The singer's formant, belting, and large vibrato are all, in part, solutions to one problem: being heard without amplification. The electric microphone, arriving in recording studios and on radio in the mid-1920s, removed the problem, and a new kind of singing appeared almost immediately.
+
+**Crooning** is singing softly, close to the microphone, at roughly the level of conversation, and letting the amplifier do the projecting. It lets a singer use a breathy source, small vibrato, and subtle shading of tone and timing that would vanish in a concert hall. Listeners heard it as intimacy: a voice that seemed to sing to them personally. Bing Crosby was the first great star of the style; Frank Sinatra refined it. Critics at the time found it unmanly and even indecent, which says something about how new the sound was.
+
+The line from Crosby to Billie Eilish's near-whisper is direct: once the microphone does the work of carrying, the voice's whole expressive range opens up, down to breath and lip noise.
+
+<ListeningCue track="crosby-white-christmas" start="0:00" end="0:50">
+The best-selling single of all time, in its 1947 re-recording. Crosby barely raises his voice: a warm, low, close sound, with gentle vibrato and no ring at all. Compare with Pavarotti.
+</ListeningCue>
+
+<ListeningCue track="sinatra-fly-me" start="0:00" end="0:45">
+Sinatra in 1964, in front of the Count Basie band. A big band is loud, but the microphone lets him sit on top of it at speaking level, with conversational timing and phrasing.
+</ListeningCue>
+
+<Callout kind="verify" title="crooning">
+Check: the dates of electrical recording and the condenser microphone (Western Electric, 1925); the "unmanly" criticism and its sources (McCracken 2015, *Real Men Don't Sing*); "best-selling single of all time" for "White Christmas" (Guinness); why it was re-recorded in 1947 (the master wore out from pressings).
+</Callout>
+
+## Two notes at once: overtone singing
+
+The chapter on harmonics introduced **overtone singing**: holding one low note while a second, whistling melody floats above it. Now the mechanism is easy to describe. The singer narrows a formant so much (by pressing the tongue to divide the mouth into two tightly coupled spaces) that it boosts *one single harmonic* of the drone far above its neighbors. That harmonic is heard as a separate pitch. Moving the formant up and down plays a melody, but only on the notes of the drone's harmonic series.
+
+<VoiceLab initialMode="overtone" modes={['overtone']} title="One voice, two notes" />
+
+<Callout kind="try">
+1. Press **Sing** and drag **Narrow formant at** slowly upward. A whistle rises above the drone, but in steps, not smoothly: it jumps from one harmonic to the next. Between harmonics, there's nothing to boost.
+2. Press **Play a tune of harmonics**. The melody uses harmonics 6 to 12 of C3. Those are close to the notes G, C, D, E, and G two and three octaves above the drone (the 10th, E, is noticeably flat of the piano's E, as the chapter on harmonics explained), which is why Tuvan overtone melodies have their particular scale.
+3. Watch the readout of how far the boosted harmonic stands above its neighbors. Real overtone singers manage similar boosts with their tongue and lips alone.
+</Callout>
+
+<ListeningCue track="huun-huur-tu">
+Huun-Huur-Tu, from Tuva. In *sygyt*, the whistle is so focused it sounds like a separate flute. Listen also for *kargyraa*, an extremely low growl made by vibrating the false vocal folds above the real ones along with them, an octave below the normal pitch.
+</ListeningCue>
+
+<ListeningCue track="hefele-overtone">
+Anna-Maria Hefele, a Western overtone singer, demonstrating the technique slowly. Here you can hear the formant sweep across the harmonics one by one.
+</ListeningCue>
+
+<Callout kind="verify" title="overtone singing">
+Check: the tongue mechanism and the narrow formant (Bloothooft et al. 1992, *JASA* 91, 1827–1836; Levin &amp; Edgerton 1999, *Scientific American*); kargyraa and the false (ventricular) folds (Lindestad et al. 2001); the lab's boost readout compared with measured overtone-singing spectra.
+</Callout>
+
+## Expression
+
+Why does the voice carry emotion so directly? Partly because we've all spent our lives decoding the voices of people around us. The cues that signal emotion in speech are mostly source cues, things the vocal folds and breath do:
+
+- **Pitch level and range.** Excitement and joy raise the voice and widen its range; sadness lowers and narrows it.
+- **Loudness and phonation.** Anger presses the folds (bright, loud, edgy); tenderness and sadness let them leak (soft, breathy).
+- **Timing.** Fast, regular speech sounds happy or angry; slow speech with pauses sounds sad.
+- **Onsets.** A hard, sudden start to a note sounds forceful; a soft, breathy start sounds gentle.
+
+Patrik Juslin and Petri Laukka (2003) reviewed over a hundred studies and found that performers on instruments use largely the same code to express the same emotions, with the same cues. Their suggestion: instruments are heard as expressive partly because they imitate the voice. That's one reason violinists talk about "singing" a phrase, and why the saxophone, which can scoop, growl, and breathe, has so often been described as vocal.
+
+Singers add their own devices on top: scooping up to a note from below; sliding between notes; ornaments, from gospel melisma to the Baroque trill; a crack or a catch in the voice at an emotional peak; a sigh. Most of these are hard to notate and easy to hear.
+
+<Callout kind="verify" title="expression">
+Check: Juslin &amp; Laukka (2003), *Psychological Bulletin* 129(5), 770–814: the number of studies, and the "same code" conclusion; the specific cue patterns for each emotion (their Table 7 or equivalent); Scherer's earlier work on vocal emotion.
+</Callout>
+
+## Machines that talk and sing
+
+Because the source and filter are separable, you can swap either one for a machine, and engineers and musicians have done both.
+
+- **Replace the source.** In a **talk box**, an instrument's sound (usually a guitar or synthesizer) is piped through a tube into the player's mouth. The player shapes vowels silently, the mouth filters the instrument, and a microphone picks up the result: a guitar that talks. Peter Frampton and Roger Troutman made it famous.
+- **Replace both.** A **vocoder**, invented at Bell Labs in the 1930s by Homer Dudley to compress speech for telephone lines, measures the formant envelope of a voice in many frequency bands and imposes it on another sound, usually a synthesizer chord. The result is a voice made of a chord: the robot voice of electronic music.
+- **Correct the source.** Pitch-correction software retunes the fundamental of a recorded voice. Set gently, it's inaudible; set to snap instantly from note to note, it becomes a new timbre, the stepped, warbling sound first heard on Cher's "Believe" and now everywhere in pop, hip-hop, and Afrobeats.
+
+<ListeningCue track="daft-punk-around-the-world" start="0:30" end="1:10">
+The title phrase, repeated through the whole track, sung through a heavily processed robotic voice effect (start time estimated). Listen for the formants of a voice, moving with each syllable, carried on a buzzy synthetic source.
+</ListeningCue>
+
+<ListeningCue track="cher-believe" start="0:35" end="1:05">
+The passage where the stepped pitch correction is most exposed (start time estimated). The formants are still Cher's; it's the source's pitch that's being made inhuman.
+</ListeningCue>
+
+<Callout kind="verify" title="voice machines">
+Check: Dudley's vocoder (patented 1939; the voder at the 1939 World's Fair is a different device); talk-box history (Alvino Rey, Pete Drake, Frampton's *Frampton Comes Alive!*, Troutman/Zapp); whether "Around the World" uses a vocoder or a talk box (sources disagree); the cue times.
+</Callout>
+
+## Voice types
+
+Classical singing sorts voices into **voice types** by range and color. The ranges below are rough; color, weight, and where the voice sounds best (its *tessitura*) matter as much as the extremes. The German opera system, the *Fach*, subdivides each type further: a light, agile "soubrette" soprano and a heavy "dramatic" soprano sing very different roles.
+
+<DataTable title="Classical voice types" caption="Approximate ranges in classical training. Popular singers are rarely classified this way, and many sing comfortably across these boundaries, especially with microphones and falsetto.">
+
+| Voice type | Approximate range | Character | Famous roles or singers |
+|---|---|---|---|
+| Soprano | C4–C6 (higher for coloratura) | Highest; bright to dramatic | Queen of the Night; Mimì (*La Bohème*) |
+| Mezzo-soprano | A3–A5 | Darker, warmer | Carmen |
+| Alto (contralto) | F3–F5 | Lowest female; rich, dark | Marian Anderson, Kathleen Ferrier |
+| Tenor | C3–C5 | Highest common male; bright, heroic | Calaf (*Turandot*, "Nessun dorma") |
+| Baritone | A2–A4 | Middle; warm | Figaro (*The Barber of Seville*) |
+| Bass | E2–E4 | Lowest; dark, heavy | Sarastro (*The Magic Flute*) |
+
+</DataTable>
+
+<Callout kind="verify" title="voice types">
+Check the ranges against a standard source (e.g. the *Grove* entries on each voice type; ranges vary a lot by source), and the role examples.
+</Callout>
+
+## The voice at a glance
+
+<DataTable title="The voice as a system" caption="The two independent parts of the voice, what controls each, and what each is responsible for.">
+
+| | Source (vocal folds) | Filter (vocal tract) |
+|---|---|---|
+| What it is | Folds in the larynx, blown open and snapping shut | The throat, mouth, and nose: a bendable tube |
+| What it makes | A buzz: every harmonic, weakening upward; or breath noise | Resonances (formants) that boost some harmonics, weaken others |
+| What it controls | Pitch, loudness, breathiness, register, vibrato | Vowels; the singer's formant; formant tuning |
+| What singers change | Fold tension and closure, breath pressure | Jaw, tongue, lips, larynx height |
+| Swapped by a machine in | Pitch correction; the talk box (instrument as source) | The vocoder (voice's filter on another sound) |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. The source–filter idea: the vocal folds make a harmonic buzz whose pitch is set by their vibration rate; the vocal tract filters it, and its resonances, the formants, make the vowel. The two are independent.
+2. How the folds vibrate (the self-sustaining cycle), and why the buzz contains every harmonic.
+3. The vowel space: F1 tracks jaw opening, F2 tongue position; Peterson &amp; Barney; why vowels survive changes of pitch and speaker size.
+4. Why high notes blur vowels (sparse harmonics) and what sopranos do about it (formant tuning).
+5. Phonation types, registers, and belting, as changes to the source.
+6. Vibrato: its typical rate and width, how it's heard, and why it helps the voice stand out.
+7. The singer's formant: what it is, how it's made, and why it lets a voice carry over an orchestra; and how the microphone made crooning possible instead.
+8. Overtone singing as a narrow formant on a single harmonic.
+9. Vocal expression cues, and the idea that instruments are expressive partly by imitating the voice.
+
+**Decisions for your rewrite:**
+
+- **The hook.** I opened with the "ah/ee on one note" experiment, which the chapter on harmonics already used. Alternatives: open with Pavarotti over the orchestra (a puzzle), or with a whisper (vowels with no pitch at all).
+- **How much physiology.** I kept anatomy light: folds, glottis, tract. You could add more (the arytenoids, the false folds, the soft palate and nasal vowels), or less.
+- **Opera vs pop.** The singer's formant and formant tuning are classical topics; crooning, belting, and pitch correction are popular ones. The balance here is roughly even. Consider whether to lead with whichever voice you know better.
+- **Machines.** The vocoder and talk box section could move to the chapter on sampling and effects (4.6) and be only foreshadowed here.
+
+**Misconceptions to watch for:**
+
+- "Vocal cords are like guitar strings." They're more like lips blown apart by air; their pitch comes from a cycle of pressure and elasticity, and the tract, not the folds, makes the vowel.
+- "Formants are harmonics." Formants are properties of the filter; harmonics are properties of the source. A formant is a region; harmonics pass through it.
+- "A higher voice means a higher formant." Pitch and formants are independent; a man's falsetto has a high pitch and a man's formants.
+- "Opera singers are just louder." They're louder in a particular frequency band, where the orchestra is weak.
+- "Vibrato is heard as pitch going up and down." At normal rates it's heard as one pitch with a shimmer.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Fant, G. (1960). *Acoustic Theory of Speech Production*. Mouton.
+- Peterson, G. E., &amp; Barney, H. L. (1952). Control methods used in a study of the vowels. *Journal of the Acoustical Society of America*, 24(2), 175–184.
+- Hillenbrand, J., Getty, L. A., Clark, M. J., &amp; Wheeler, K. (1995). Acoustic characteristics of American English vowels. *Journal of the Acoustical Society of America*, 97(5), 3099–3111.
+- Sundberg, J. (1974). Articulatory interpretation of the "singing formant." *Journal of the Acoustical Society of America*, 55(4), 838–844.
+- Sundberg, J. (1987). *The Science of the Singing Voice*. Northern Illinois University Press.
+- Titze, I. R. (1994). *Principles of Voice Production*. Prentice Hall.
+- Joliveau, E., Smith, J., &amp; Wolfe, J. (2004). Tuning of vocal tract resonance by sopranos. *Nature*, 427, 116.
+- Henrich, N. (2006). Mirroring the voice from Garcia to the present day: Some insights into singing voice registers. *Logopedics Phoniatrics Vocology*, 31(1), 3–14.
+- Sundberg, J., Gramming, P., &amp; LoVetri, J. (1993). Comparisons of pharynx, source, formant, and pressure characteristics in operatic and musical theatre singing. *Journal of Voice*, 7(4), 301–310.
+- Prame, E. (1994). Measurements of the vibrato rate of ten singers. *Journal of the Acoustical Society of America*, 96(4), 1979–1984.
+- Bloothooft, G., Bringmann, E., van Cappellen, M., van Luipen, J. B., &amp; Thomassen, K. P. (1992). Acoustics and perception of overtone singing. *Journal of the Acoustical Society of America*, 91(4), 1827–1836.
+- Levin, T. C., &amp; Edgerton, M. E. (1999). The throat singers of Tuva. *Scientific American*, 281(3), 80–87.
+- Juslin, P. N., &amp; Laukka, P. (2003). Communication of emotions in vocal expression and music performance: Different channels, same code? *Psychological Bulletin*, 129(5), 770–814.
+- McCracken, A. (2015). *Real Men Don't Sing: Crooning in American Culture*. Duke University Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially Bloothooft et al. 1992 (volume 91?), Henrich 2006, and Prame 1994.
+</Callout>

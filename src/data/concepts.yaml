@@ -1730,14 +1730,18 @@
     can be added one at a time (overdubbing) and balanced later in the mix.
 
 - id: head-voice
-  term: Head voice and chest voice
-  category: Sound
-  introducedIn: v7-01
-  aliases: [head voice, chest voice, falsetto]
+  term: Vocal registers (chest voice, head voice, falsetto)
+  category: Voice
+  introducedIn: v4-02 # v4-02: moved from v7-01
+  deepIn: v7-01
+  aliases: [head voice, chest voice, falsetto, vocal register, vocal registers, vocal fry, whistle register, chest register, head register]
   def: >-
-    Two ways of using the vocal folds. Chest voice, the normal speaking
-    register, is full and strong; head voice, higher up, is lighter, with fewer
-    strong upper harmonics. Falsetto is a still lighter head-voice sound.
+    Different ways the vocal folds can vibrate, each covering its own range
+    with its own color. Chest voice, the normal speaking register, uses thick,
+    fully vibrating folds and sounds full and strong; head voice and falsetto,
+    higher up, use thinned, stretched folds and sound lighter, with weaker
+    upper harmonics. Vocal fry lies below chest voice, the whistle register
+    above head voice.
 
 # ---------- v3-05: vertical harmony ----------
 - id: diatonic-chords
@@ -1876,7 +1880,7 @@
   term: Borrowed chord (modal mixture)
   category: Harmony & style
   introducedIn: v3-06
-  aliases: [borrowed chord, borrowed chords, modal mixture]
+  aliases: [borrowed chord, borrowed chords, modal mixture, modal interchange]  # "modal interchange" added by v3-07
   def: >-
     A chord taken from the parallel minor key or a neighboring mode while
     staying in a major key: in C major, F minor (iv), A♭ (♭VI), or B♭ (♭VII).
@@ -2602,3 +2606,606 @@
     idiophones (the body itself: bells, bars, rattles), and electrophones
     (electronic sound), added later. Devised by Erich von Hornbostel and Curt
     Sachs in 1914.
+
+# ---------- v4-02: the human voice ----------
+- id: source-filter-theory
+  term: Source–filter theory
+  category: Voice
+  introducedIn: v4-02
+  aliases: [source-filter theory, source–filter theory, source-filter model, source–filter model]
+  def: >-
+    The standard model of the voice (Fant, 1960): a sound source (the buzz of
+    the vocal folds, or breath noise) passes through a filter (the throat and
+    mouth), and the two can be changed independently. The source sets the
+    pitch; the filter's resonances, the formants, set the vowel.
+
+- id: glottal-source
+  term: Glottis and the glottal pulse
+  category: Voice
+  introducedIn: v4-02
+  aliases: [glottis, glottal, glottal pulse, glottal pulses, glottal source, glottal buzz]
+  def: >-
+    The glottis is the gap between the vocal folds in the larynx. When you
+    sing, air pressure blows the folds apart and they snap shut again, once per
+    cycle, releasing a train of puffs of air: the glottal pulses. Its spectrum
+    is a full harmonic series that weakens steadily toward the top.
+
+- id: phonation-type
+  term: Phonation type (breathy, normal, pressed)
+  category: Voice
+  introducedIn: v4-02
+  aliases: [phonation, phonation type, pressed voice, pressed phonation, breathy phonation]
+  def: >-
+    How firmly the vocal folds close. Loosely closed folds leak air: a breathy
+    voice, with a strong fundamental, weak upper harmonics, and audible breath
+    noise. Firmly pressed folds give a brighter, edgier sound with strong upper
+    harmonics. A whisper uses breath noise alone, with no buzz at all.
+
+- id: vowel-space
+  term: Vowel space (F1 and F2)
+  category: Voice
+  introducedIn: v4-02
+  aliases: [vowel space, vowel chart, vowel triangle, first formant, second formant, F1, F2]
+  def: >-
+    A map of vowels by their first two formants. The first formant (F1) rises
+    as the jaw opens ("ee" is low, "ah" is high); the second (F2) rises as the
+    tongue moves forward ("oo" is low, "ee" is high). Every vowel of a language
+    occupies its own region of the map.
+
+- id: formant-tuning
+  term: Formant tuning
+  category: Voice
+  introducedIn: v4-02
+  aliases: [formant tuning, tune the first formant, tunes the first formant, tuning the first formant]
+  def: >-
+    Adjusting the vocal tract so that a formant sits on a harmonic of the note
+    being sung, which makes that harmonic, and the voice, much louder for the
+    same effort. Sopranos singing above the normal first formant raise it to
+    follow the fundamental, at the cost of a less distinct vowel.
+
+- id: belting
+  term: Belting
+  category: Voice
+  introducedIn: v4-02
+  aliases: [belting, belted, belt voice, belter, belters]
+  def: >-
+    A loud, bright way of singing high notes with a chest-voice quality, used
+    in musical theater, gospel, and pop. Belters keep the vocal folds closed
+    for a large part of each cycle and open the mouth to raise the first
+    formant toward the second harmonic.
+
+- id: voice-type
+  term: Voice types
+  category: Voice
+  introducedIn: v4-02
+  aliases: [voice type, voice types, voice classification, fach]
+  def: >-
+    Classical singing sorts voices by range and color: soprano, mezzo-soprano,
+    and alto (contralto) for higher voices; tenor, baritone, and bass for
+    lower ones. The German opera system (Fach) subdivides further, by weight
+    and agility as well as range.
+
+- id: crooning
+  term: Crooning
+  category: Voice
+  introducedIn: v4-02
+  aliases: [crooning, crooner, crooners, croon, croons, crooned]
+  def: >-
+    A soft, intimate singing style made possible by the electric microphone
+    in the late 1920s. Instead of projecting to the back of a hall, the singer
+    sings close to the microphone at conversational level, and the amplifier
+    does the rest. Bing Crosby is the classic example.
+
+- id: vibrato
+  term: Vibrato
+  category: Voice
+  introducedIn: v1-04 # v4-02: registered here; v1-04 already defines it
+  deepIn: v4-02
+  aliases: [vibrato, vibratos]
+  def: >-
+    A regular wobble in pitch, typically five to seven times a second and
+    tens of cents wide, used by singers and string and wind players. Because
+    every harmonic of the note wobbles together, vibrato binds them into one
+    sound and helps a voice stand out from other instruments.
+
+- id: singers-formant
+  term: Singer's formant
+  category: Voice
+  introducedIn: v1-04 # v4-02: registered here; v1-04 already defines it
+  deepIn: v4-02
+  aliases: [singer's formant, singers' formant, singer’s formant, singing formant]
+  def: >-
+    A strong peak in the spectrum of trained operatic voices around 2.5 to
+    3.2 kHz, made by clustering the third, fourth, and fifth formants
+    together. An orchestra is relatively weak there, so the peak lets a
+    single unamplified voice carry over it.
+
+- id: overtone-singing
+  term: Overtone singing
+  category: Voice
+  introducedIn: v1-02 # v4-02: registered here; v1-02 already explains it
+  deepIn: v4-02
+  aliases: [overtone singing, overtone singer, overtone singers, throat singing, throat singer, throat singers]
+  def: >-
+    Singing in which one formant is made so narrow and strong that it picks
+    out a single harmonic of a held note, which is heard as a second, whistling
+    pitch above the drone. By moving the formant, the singer plays melodies
+    made of harmonics. Best known from Tuva and Mongolia.
+
+
+# ---------- v5-06: cyclic and process forms ----------
+- id: cyclic-form
+  term: Cyclic form
+  category: Form & tension
+  introducedIn: v5-06
+  aliases: [cyclic form, cyclic forms, cyclic structure, cyclic structures]
+  def: >-
+    Form built from a repeating cycle (a loop, a chord pattern, a rhythmic
+    cycle) rather than from a sequence of contrasting sections. What changes
+    is what's layered on top of the cycle, not the cycle itself. Gamelan
+    pieces, the blues chorus, and most dance music work this way.
+
+- id: minimalism
+  term: Minimalism (music)
+  category: Form & tension
+  introducedIn: v5-06
+  aliases: [minimalist music, musical minimalism, minimalist composer, minimalist composers]
+  def: >-
+    A style that grew up in the United States in the 1960s (La Monte Young,
+    Terry Riley, Steve Reich, Philip Glass) built from short patterns repeated
+    many times, a steady pulse, static or slowly changing harmony, and gradual
+    change you can follow as it happens.
+
+- id: process-music
+  term: Process music
+  category: Form & tension
+  introducedIn: v5-06
+  aliases: [process music, process piece, process pieces, musical process, musical processes]
+  def: >-
+    Music whose form is a rule worked out in sound: start the pattern, apply
+    the process (phasing, adding notes, letting players move at their own
+    pace), and the piece is what results. Reich's ideal was a process slow
+    enough that the listener hears it happening.
+
+- id: additive-process
+  term: Additive process
+  category: Form & tension
+  introducedIn: v5-06
+  aliases: [additive process, additive processes, additive structure, subtractive process]
+  def: >-
+    Philip Glass's method of growing a figure by adding notes to it (two
+    notes, then three, then four, each group repeated), and often shrinking it
+    again. The material never changes, only its length, which shifts where the
+    accents fall.
+
+- id: loop-arrangement
+  term: Arranging by layers
+  category: Production
+  introducedIn: v5-06
+  aliases: [arranging by layers, arrangement by layers, arrangement view, layer-based arrangement]
+  def: >-
+    Building a track's form by switching the layers of a loop on and off over
+    time (drums alone, then bass, then chords, then everything, then a
+    breakdown) rather than by writing new sections. Standard in dance music,
+    hip-hop and much pop production, and the way a producer sees a track in a
+    DAW's arrangement view.
+
+- id: breakbeat
+  term: Breakbeat
+  category: Rhythm
+  introducedIn: v5-06
+  aliases: [breakbeat, breakbeats, break beat, break beats, Amen break, merry-go-round]
+  def: >-
+    The break in a funk or soul record (a passage where everything drops out
+    but the drums) taken out and looped. DJs first did it by playing two
+    copies of a record and switching between them; producers later sampled
+    breaks and looped them. The foundation of hip-hop, jungle and drum and bass.
+
+- id: sampling
+  term: Sampling
+  category: Production
+  introducedIn: v5-06
+  deepIn: v4-06
+  aliases: [sampled loop, sampled loops, sampled break, sampled breaks]
+  def: >-
+    Recording a piece of existing sound (a drum break, a chord, a vocal
+    phrase) and reusing it as material in a new track, usually looped,
+    chopped, or repitched.
+
+- id: dj-mixing
+  term: DJ mixing and beatmatching
+  category: Production
+  introducedIn: v5-06
+  aliases: [beatmatching, beatmatch, beatmatched, DJ set, DJ sets]
+  def: >-
+    Playing records continuously, blending the end of one into the start of
+    the next. Beatmatching means adjusting the speed of the incoming record so
+    its beats line up with the one already playing. Dance tracks often begin
+    and end with drum-heavy passages made for this.
+# ---------- v6-06: how instruments and technology shape composition ----------
+- id: affordance
+  term: Affordance
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [affordance, affordances]
+  def: >-
+    What a tool makes easy, hard, or possible for the person using it. The
+    psychologist James Gibson coined the term; in music it names the middle
+    ground between "the technology made us do it" and "technology doesn't
+    matter": a piano affords sustained chords, a 78-rpm disc affords about
+    three minutes, a sequencer affords exact repetition.
+
+- id: technological-determinism
+  term: Technological determinism
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [technological determinism, technologically determined, technological determinist]
+  def: >-
+    The view that new technologies cause cultural change more or less
+    directly. Historians of music and media mostly treat it as an error to
+    avoid: the same device is used very differently in different places, and
+    musicians often repurpose a machine against its makers' intentions.
+
+- id: phonograph-effect
+  term: Phonograph effect
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [phonograph effect, phonograph effects]
+  def: >-
+    Mark Katz's term for any change in how music is made, performed, or heard
+    that arises from recording: writing to fit the length of a disc, playing
+    with less vibrato or more precision because the record repeats every flaw,
+    learning a style from records instead of teachers.
+
+- id: recording-format
+  term: Recording formats (78, 45, LP, cassette, CD)
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [78 rpm, 78-rpm, 78s, 45 rpm, 45-rpm, long-playing record, long-playing records, compact cassette, cassettes, compact disc, compact discs]
+  def: >-
+    The physical carriers of recorded music, each with its own playing time:
+    the 10-inch 78-rpm disc (about three minutes a side), the 7-inch 45-rpm
+    single (a few minutes), the 12-inch long-playing record or LP (about 20
+    minutes a side), the compact cassette, and the compact disc (up to 74, later
+    80, minutes).
+
+- id: daw
+  term: Digital audio workstation (DAW)
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [digital audio workstation, digital audio workstations, DAW, DAWs]
+  def: >-
+    Software that records, edits, sequences, and mixes music on a computer,
+    such as Pro Tools, Logic, Ableton Live, or FL Studio. Its main screen is a
+    timeline divided into bars and beats: a grid that every part can be
+    snapped to.
+
+- id: midi
+  term: MIDI
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [MIDI]
+  def: >-
+    Musical Instrument Digital Interface, a 1983 standard that lets keyboards,
+    drum machines, sequencers, and computers send each other performance
+    instructions (which note, how hard, when) rather than sound. It turned
+    music into editable data on a grid.
+
+# Sampler: belongs in chapter 4.6 (sampling) once that is written; move introducedIn there.
+- id: sampler
+  term: Sampler
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [sampler, samplers]
+  def: >-
+    An instrument that records short snippets of sound (samples) and plays them
+    back from keys or pads, at any pitch and in any order. Hip-hop producers
+    used samplers such as the E-mu SP-1200 and Akai MPC to build tracks from
+    pieces of old records.
+
+- id: turntablism
+  term: Turntablism
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [turntablism, turntablist, turntablists, scratching] # v5-06: breakbeat aliases moved to the breakbeat concept (introduced in v5-06)
+  def: >-
+    Using record players as instruments. It grew from the DJ's breakbeat
+    (looping a record's drum break with two copies, credited to DJ Kool Herc in
+    1970s New York) into techniques such as scratching: moving the record back
+    and forth under the needle, rhythmically, as a sound in its own right.
+
+- id: pitch-correction
+  term: Pitch correction (Auto-Tune)
+  category: Culture & technology
+  introducedIn: v3-01
+  deepIn: v6-06
+  aliases: [pitch correction, pitch-correction, Auto-Tune, autotune]
+  def: >-
+    Software that measures a singer's pitch and moves it toward the nearest
+    note of a scale. Set gently, it is meant to be inaudible; set to correct
+    instantly, it makes the voice jump between notes with no glide, a sound
+    first made famous by Cher's "Believe" (1998).
+
+- id: attention-economy
+  term: Attention economy
+  category: Culture & technology
+  introducedIn: v6-06
+  aliases: [attention economy]
+  def: >-
+    The idea that when content is abundant, listeners' attention is the scarce
+    resource that media compete for. Applied to streaming, where a play counts
+    (and pays) only after about 30 seconds, it predicts music that grabs the
+    ear sooner.
+
+
+# ---------- v3-10: other pitch grammars (raga, maqam, gamelan) ----------
+- id: raga
+  term: Rāg (raga)
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [raga, ragas, rāga, rāgas, rāg, rāgs, raag, raags]
+  def: >-
+    The melodic framework of Indian classical music. A rāg specifies a set of
+    notes, but also which notes are most important, the characteristic phrases
+    and ways of approaching each note, its ornaments, and traditional
+    associations such as a time of day. Two rāgs can share exactly the same
+    notes and still be different rāgs.
+
+- id: vadi-samvadi
+  term: Vādī and samvādī
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [vādī, vadi, samvādī, samvadi]
+  def: >-
+    In Hindustani music, a rāg's most important note (vādī) and its
+    second most important (samvādī), usually a fourth or fifth apart. They are
+    dwelt on, returned to, and used to end phrases.
+
+- id: thaat
+  term: Thāt
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [thāt, thāts, thaat, thaats]
+  def: >-
+    One of ten parent scales into which V. N. Bhatkhande sorted Hindustani
+    rāgs in the early twentieth century. A useful filing system rather than a
+    complete description: many rāgs share a thāt, and some fit none well.
+
+- id: pakad
+  term: Pakad and chalan
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [pakad, pakads, pakaḍ, chalan, chalans]
+  def: >-
+    A rāg's identifying phrase (pakad, "grip") and its characteristic way of
+    moving through its notes (chalan). Hearing a pakad is often how a listener
+    recognizes the rāg.
+
+- id: gamaka
+  term: Gamaka (gamak, mīnd)
+  category: Pitch grammars
+  introducedIn: v3-03
+  deepIn: v3-10
+  aliases: [gamaka, gamakas, gamak, gamaks, meend, mīnd, andolan, āndolan]
+  def: >-
+    Ornamental movement on or between notes in Indian music: slides from one
+    note to another (mīnd, meend), oscillations (gamak), slow sways (āndolan).
+    In a rāg they are part of the melody's identity, not optional decoration.
+
+- id: maqam
+  term: Maqām
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [maqam, maqām, maqams, maqāms, maqamat, maqāmāt, makam, makams]
+  def: >-
+    The melodic modes of Arabic, Turkish (makam), and related musics. A maqām
+    is built from smaller units (ajnās), has a characteristic path through its
+    range (sayr) and important notes, often uses neutral intervals between the
+    piano's keys, and can modulate to related maqāmāt during a performance.
+
+- id: jins
+  term: Jins (plural ajnās)
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [jins, ajnas, ajnās]
+  def: >-
+    A building block of maqām: a group of three to five adjacent notes with a
+    fixed pattern of steps, such as Rast, Bayati, or Hijaz. A maqām is usually
+    a lower jins on the tonic plus an upper jins starting a fourth or fifth
+    higher.
+
+- id: sayr
+  term: Sayr
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [sayr]
+  def: >-
+    The conventional melodic path of a maqām: where a performance starts,
+    which notes it rests on, how it climbs to the upper register and comes
+    back down, and where it may modulate.
+
+- id: taqsim
+  term: Taqsīm
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [taqsim, taqsīm, taqasim, taqāsīm, taksim]
+  def: >-
+    A solo, unmetered improvisation that unfolds a maqām, often as a prelude.
+    The rough counterpart of the ālāp of a rāg performance.
+
+- id: neutral-interval
+  term: Neutral interval
+  category: Tuning
+  introducedIn: v3-02
+  deepIn: v3-10
+  aliases: [neutral third, neutral thirds, neutral second, neutral seconds, neutral seventh, neutral sevenths, neutral interval, neutral intervals]
+  def: >-
+    An interval roughly halfway between the piano's minor and major versions,
+    such as a third of about 350 cents. Central to many maqāmāt (Rast's third
+    and seventh); its exact size varies with region and performer.
+
+- id: balungan
+  term: Balungan
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [balungan]
+  def: >-
+    The "skeleton" melody of a Javanese gamelan piece, played on the
+    metallophones (saron) and written in cipher notation (1 2 3 5 6). Other
+    instruments elaborate it at faster speeds; the gongs punctuate it.
+
+- id: colotomic-structure
+  term: Colotomic structure (gong cycle)
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [colotomic, colotomy, gong cycle, gong cycles, gongan]
+  def: >-
+    The way gongs of different sizes mark a gamelan piece's repeating cycle:
+    the largest gong ends each cycle, and smaller gongs (kenong, kempul,
+    kethuk) divide it into halves, quarters, and smaller units, like
+    punctuation.
+
+- id: pathet
+  term: Pathet
+  category: Pitch grammars
+  introducedIn: v3-10
+  aliases: [pathet, patet]
+  def: >-
+    In Javanese gamelan, a mode within a tuning system: which notes are
+    important and where phrases end, with associations of mood and time of
+    night in shadow-puppet performances.
+
+- id: ombak
+  term: Ombak
+  category: Tuning
+  introducedIn: v1-05
+  deepIn: v3-10
+  aliases: [ombak]
+  def: >-
+    "Wave": the shimmer of beating produced in Balinese gamelan by tuning
+    paired instruments a few hertz apart on purpose.
+
+# ---------- v3-07: jazz, modal, chromatic, and extended harmony ----------
+- id: ii-v-i
+  term: ii–V–I
+  category: Chords
+  introducedIn: v3-06
+  deepIn: v3-07
+  aliases: ["ii–V–I", "ii-V-I", "ii–V", "ii-V", "ii–V–i", two-five-one]
+  def: >-
+    The predominant–dominant–tonic progression built from seventh chords on
+    the second, fifth, and first degrees (Dm7–G7–Cmaj7 in C). The basic unit
+    of jazz harmony: standards are largely chains of ii–Vs in different keys.
+
+- id: guide-tones
+  term: Guide tones
+  category: Chords
+  introducedIn: v3-07
+  aliases: [guide tone, guide tones, guide-tone]
+  def: >-
+    The third and seventh of a seventh chord, which define its quality
+    (major, minor, dominant). Through a ii–V–I they move by step or hold
+    still, tracing smooth lines that outline the harmony with just two notes.
+
+- id: tritone-substitution
+  term: Tritone substitution
+  category: Chords
+  introducedIn: v3-07
+  aliases: [tritone substitution, tritone substitutions, tritone substitute, tritone substitutes, tritone sub, tritone subs]
+  def: >-
+    Replacing a dominant seventh with the dominant seventh a tritone away
+    (D♭7 for G7). Both chords contain the same tritone, so the pull to the
+    tonic survives, while the bass now moves by half step (D–D♭–C).
+
+- id: altered-dominant
+  term: Altered dominant
+  category: Chords
+  introducedIn: v3-07
+  aliases: [altered dominant, altered dominants, altered chord, altered chords, altered tension, altered tensions, altered scale]
+  def: >-
+    A dominant seventh whose fifth and ninth are raised or lowered (♭9, ♯9,
+    ♯11, ♭13; written "7alt"). Each altered note lies a half step from a note
+    of the target chord, so the tension and the pull both increase.
+
+- id: chord-scale
+  term: Chord–scale theory
+  category: Chords
+  introducedIn: v3-07
+  aliases: [chord-scale, chord scale, chord scales, avoid note, avoid notes]
+  def: >-
+    The jazz-pedagogy idea that each chord implies a scale (a mode) whose
+    notes an improviser may use: Dorian on a minor seventh, Mixolydian on a
+    dominant, Lydian on a major seventh. Notes that clash with a chord tone
+    are "avoid notes." Codified in the 1950s–70s (George Russell, Berklee).
+
+- id: modal-jazz
+  term: Modal jazz
+  category: Chords
+  introducedIn: v3-07
+  aliases: [modal jazz]
+  def: >-
+    Jazz built on one mode held for many bars (often a single chord or vamp)
+    instead of fast-moving functional progressions, as on Miles Davis's Kind
+    of Blue (1959). Color and melody replace the pull of the cadence.
+
+- id: chromatic-mediant
+  term: Chromatic mediant
+  category: Chords
+  introducedIn: v3-07
+  aliases: [chromatic mediant, chromatic mediants, third relation, third relations, common-tone modulation]
+  def: >-
+    Two chords of the same quality whose roots are a third apart but which
+    don't belong to one key (C major and E major, or C and A♭). They share
+    one note and move the rest by half or whole steps: a bright, sudden,
+    cinematic shift beloved of Romantic composers and film scores.
+
+- id: chromatic-predominants
+  term: Neapolitan and augmented sixth chords
+  category: Chords
+  introducedIn: v3-07
+  aliases: [Neapolitan, Neapolitan sixth, augmented sixth, augmented sixths, augmented-sixth, German sixth, Italian sixth, French sixth]
+  def: >-
+    The classical tradition's chromatic predominants. The Neapolitan is a
+    major chord on the lowered second degree (D♭ in C). Augmented sixth
+    chords put ♭6 in the bass and ♯4 above it, an interval that expands
+    outward by half steps onto the octave of the dominant.
+
+- id: planing
+  term: Planing
+  category: Chords
+  introducedIn: v3-07
+  aliases: [planing, planed]
+  def: >-
+    Moving a whole chord shape in parallel, every voice by the same interval,
+    so the harmony slides as a block of color rather than progressing by
+    function. Associated with Debussy; common in jazz and film scoring.
+
+- id: upper-structure
+  term: Upper structure
+  category: Chords
+  introducedIn: v3-07
+  aliases: [upper structure, upper structures, upper-structure, polychord, polychords]
+  def: >-
+    A simple triad played above a different chord so that its notes supply
+    the tensions (a D major triad over C7 gives 9, ♯11, 13). Written as a
+    fraction (D/C7); a compact way to voice complex extended chords.
+
+- id: coltrane-changes
+  term: Coltrane changes
+  category: Chords
+  introducedIn: v3-07
+  aliases: [Coltrane changes, major-third cycle, major-third cycles]
+  def: >-
+    John Coltrane's progression on "Giant Steps" (1960): three tonal centers
+    a major third apart (B, G, E♭), each reached through its own dominant,
+    dividing the octave into three equal parts.
+
+- id: reharmonization
+  term: Reharmonization
+  category: Chords
+  introducedIn: v3-07
+  aliases: [reharmonization, reharmonizations, reharmonize, reharmonized, reharmonizing]
+  def: >-
+    Keeping a melody while changing the chords under it, so each melody note
+    takes on a new role (root in one chord, ninth or thirteenth in another).
+    A core skill of jazz arranging.

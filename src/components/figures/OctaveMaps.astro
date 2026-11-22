@@ -1,0 +1,57 @@
+---
+// Five ways to fill an octave, on one cents axis. All positions are computed
+// from src/lib/grammars.ts (the same data the lab plays): the piano's twelve
+// equal steps, rāg Yaman's notes as just ratios over Sa, maqām Rast in the
+// 24-per-octave framework, and example slendro and pelog tunings. Vertical
+// lines are the piano's keys, so every distance from them is visible.
+import Figure from '../ui/Figure.astro';
+import { LARAS_CENTS, MAQAMAT, PELOG7, SVARA_CENTS, maqamCents, offPiano, ragaById } from '../../lib/grammars';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const X0 = 150, X1 = 660;
+const x = (c: number) => r(X0 + (c / 1200) * (X1 - X0));
+const yaman = ragaById('yaman').svaras.map((s) => SVARA_CENTS[s]);
+const rast = maqamCents(MAQAMAT.find((m) => m.id === 'rast')!).slice(0, 7);
+const slendro = Object.values(LARAS_CENTS.slendro);
+type Row = { name: string; sub: string; cents: number[]; cls: string };
+const rows: Row[] = [
+  { name: 'Piano', sub: '12 equal steps', cents: Array.from({ length: 12 }, (_, i) => i * 100), cls: 'fig-thin-dot' },
+  { name: 'Rāg Yaman', sub: 'just ratios over Sa', cents: yaman, cls: 'fig-a' },
+  { name: 'Maqām Rast', sub: '24-per-octave theory', cents: rast, cls: 'fig-b' },
+  { name: 'Slendro', sub: 'one example gamelan', cents: slendro, cls: 'fig-a' },
+  { name: 'Pelog', sub: 'one example gamelan', cents: PELOG7, cls: 'fig-b' },
+];
+const Y0 = 52, DY = 46;
+const far = (c: number) => Math.abs(offPiano(c)) >= 25; // a quarter of a semitone
+---
+
+<Figure
+  title="Five ways to fill an octave"
+  caption="Each row places one system's notes on the same scale of cents, from the home note (left) to just below its octave (right). The faint vertical lines are the piano's keys. Rāg Yaman's just-tuned notes all sit within about 16¢ of a key; Rast's neutral third and seventh fall halfway between keys; slendro and pelog follow their own spacing, so a few of their notes land near a key by chance and most don't. Ringed dots are 25¢ (a quarter of a semitone) or more from the nearest key. The gamelan rows show one possible tuning: no two gamelan are tuned alike. A scale only says where the notes are; the chapter is about everything else a grammar specifies."
+>
+  <svg viewBox="0 0 680 290" role="img" aria-label="Notes of the piano, rag Yaman, maqam Rast, slendro and pelog on a common cents axis">
+    {Array.from({ length: 13 }, (_, i) => (
+      <g>
+        <line x1={x(i * 100)} x2={x(i * 100)} y1={Y0 - 22} y2={Y0 + DY * (rows.length - 1) + 16} class="fig-grid" />
+        <text x={x(i * 100)} y={Y0 - 28} text-anchor="middle" class="fig-s">{i * 100}</text>
+      </g>
+    ))}
+    <text x={X1} y={Y0 + DY * (rows.length - 1) + 40} text-anchor="end" class="fig-s">cents above the home note →</text>
+    {rows.map((row, i) => {
+      const y = Y0 + i * DY;
+      return (
+        <g>
+          <text x="12" y={y - 1} class="fig-t">{row.name}</text>
+          <text x="12" y={y + 14} class="fig-s">{row.sub}</text>
+          <line x1={X0} x2={X1} y1={y} y2={y} class="fig-thin" />
+          {row.cents.map((c) => (
+            <g>
+              {i > 0 && far(c) && <circle cx={x(c)} cy={y} r="9" class="fig-ring" />}
+              <circle cx={x(c)} cy={y} r={i === 0 ? 3 : 5.5} class={i === 0 ? 'fig-key-tick' : row.cls} />
+            </g>
+          ))}
+        </g>
+      );
+    })}
+  </svg>
+</Figure>

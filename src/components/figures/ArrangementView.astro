@@ -1,0 +1,82 @@
+---
+// A typical dance track drawn the way a producer sees it in a DAW's
+// arrangement view: layers as rows, time running left to right in 16-bar
+// blocks, each bar showing where a layer plays. Illustrative, not a
+// transcription of any one track: it follows the conventions Butler (2006)
+// describes (intros and outros built for DJs to mix over, layers entering in
+// multiples of 8 or 16 bars, a breakdown and build before the drop).
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const BLOCKS = 12; // × 16 bars = 192 bars ≈ 6 minutes at 124 BPM
+const layers: { label: string; color: string; on: string }[] = [
+  { label: 'Kick', color: 'var(--ink)', on: 'xxxxxx..xxxx' },
+  { label: 'Hi-hats', color: 'var(--muted)', on: '.xxxxx..xxx.' },
+  { label: 'Percussion', color: 'var(--muted)', on: '..xxxx..xx..' },
+  { label: 'Bass', color: 'var(--tone-a)', on: '..xxxx..xxx.' },
+  { label: 'Chords / stabs', color: 'var(--c-check)', on: '...xxxxxxx..' },
+  { label: 'Hook', color: 'var(--tone-b)', on: '....xx.xxx..' },
+  { label: 'Pad and risers', color: 'var(--match)', on: '.....xxx.x..' },
+];
+const sections: { label: string; from: number; to: number }[] = [
+  { label: 'Intro', from: 0, to: 2 },
+  { label: 'Groove', from: 2, to: 4 },
+  { label: 'Main', from: 4, to: 6 },
+  { label: 'Breakdown', from: 6, to: 7 },
+  { label: 'Build', from: 7, to: 8 },
+  { label: 'Drop', from: 8, to: 10 },
+  { label: 'Outro', from: 10, to: 12 },
+];
+const X0 = 118, X1 = 668, Y0 = 46, RH = 24;
+const cw = (X1 - X0) / BLOCKS;
+const yEnd = Y0 + layers.length * RH;
+// density: layers per block
+const dens = Array.from({ length: BLOCKS }, (_, b) => layers.filter((l) => l.on[b] === 'x').length);
+---
+
+<Figure
+  title="A dance track in blocks"
+  caption="A typical club track as a producer lays it out: each row a layer, each column 16 bars (about 30 seconds at 124 BPM). Almost nothing in the harmony or melody changes from start to finish; the form is made of layers entering and leaving. The intro and outro are mostly drums so a DJ can blend this track with the previous and next one. The breakdown strips the beat away, the build piles tension back up, and the drop brings everything back at once. Illustrative, not a transcription of a particular record."
+>
+  <svg viewBox="0 0 680 306" role="img" aria-label="Arrangement view of a dance track: layers as rows across twelve 16-bar blocks, with sections from intro to outro">
+    {sections.map((s) => {
+      const w = (s.to - s.from) * cw;
+      const cx = r(X0 + ((s.from + s.to) / 2) * cw);
+      const split = w < s.label.length * 6.6 && s.label === 'Breakdown';
+      return (
+        <g>
+          <rect x={r(X0 + s.from * cw + 1)} y="10" width={r(w - 2)} height="30" rx="4" class="fig-box" />
+          {split ? (
+            <>
+              <text x={cx} y="22" text-anchor="middle" class="fig-s">Break-</text>
+              <text x={cx} y="35" text-anchor="middle" class="fig-s">down</text>
+            </>
+          ) : (
+            <text x={cx} y="29" text-anchor="middle" class="fig-s">{s.label}</text>
+          )}
+        </g>
+      );
+    })}
+    {layers.map((l, li) => (
+      <g>
+        <text x={X0 - 8} y={Y0 + li * RH + 16} text-anchor="end" class="fig-s">{l.label}</text>
+        <line x1={X0} x2={X1} y1={Y0 + li * RH + RH} y2={Y0 + li * RH + RH} class="fig-thin" />
+        {l.on.split('').map((c, b) =>
+          c === 'x' ? <rect x={r(X0 + b * cw + 1.5)} y={Y0 + li * RH + 5} width={r(cw - 3)} height={RH - 8} rx="3" class="fig-lo-bar" style={`fill:${l.color}`} /> : null,
+        )}
+      </g>
+    ))}
+    {Array.from({ length: BLOCKS + 1 }, (_, b) => (
+      <line x1={r(X0 + b * cw)} x2={r(X0 + b * cw)} y1={Y0} y2={yEnd} class="fig-thin" stroke-dasharray="2 3" />
+    ))}
+    <text x={X0 - 8} y={yEnd + 34} text-anchor="end" class="fig-s">Layers playing</text>
+    {dens.map((d, b) => (
+      <rect x={r(X0 + b * cw + 6)} y={r(yEnd + 50 - d * 6)} width={r(cw - 12)} height={r(d * 6)} class="fig-band" style="fill: var(--muted); opacity: 0.4" />
+    ))}
+    <text x={X0} y={yEnd + 68} class="fig-s">0:00</text>
+    <text x={r(X0 + 6 * cw)} y={yEnd + 68} text-anchor="middle" class="fig-s">about 3:00</text>
+    <text x={X1} y={yEnd + 68} text-anchor="end" class="fig-s">about 6:00 (192 bars)</text>
+    <text x={r(X0 + cw)} y={yEnd + 84} text-anchor="middle" class="fig-s">← DJ mixes in</text>
+    <text x={r(X0 + 11 * cw)} y={yEnd + 84} text-anchor="middle" class="fig-s">DJ mixes out →</text>
+  </svg>
+</Figure>

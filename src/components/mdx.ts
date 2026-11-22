@@ -57,6 +57,12 @@ import CompressorCurve from './figures/CompressorCurve.astro';
 // v3-06
 import ProgressionLab from './embeds/ProgressionLab.astro';
 import HarmonicMap from './figures/HarmonicMap.astro';
+// v3-07
+import JazzLab from './embeds/JazzLab.astro';
+import PitchClock from './figures/PitchClock.astro';
+// v6-06
+import QuantizeLab from './embeds/QuantizeLab.astro';
+import InventionToUse from './figures/InventionToUse.astro';
 
 // v1-06
 import ExpectationLab from './embeds/ExpectationLab.astro';
@@ -75,12 +81,20 @@ import ModeLab from './embeds/ModeLab.astro';
 import ModeLadder from './figures/ModeLadder.astro';
 import ScaleTuningLab from './embeds/ScaleTuningLab.astro'; // v3-02
 import EdoErrors from './figures/EdoErrors.astro'; // v3-02
+import PitchGrammarLab from './embeds/PitchGrammarLab.astro'; // v3-10
+import OctaveMaps from './figures/OctaveMaps.astro'; // v3-10
+// v5-06
+import LoopLab from './embeds/LoopLab.astro';
+import ArrangementView from './figures/ArrangementView.astro';
 // v5-02
 import DevelopmentLab from './embeds/DevelopmentLab.astro';
 import VariationMap from './figures/VariationMap.astro';
 // v4-01
 import InstrumentLab from './embeds/InstrumentLab.astro';
 import ExciterResonator from './figures/ExciterResonator.astro';
+// v4-02
+import VoiceLab from './embeds/VoiceLab.astro';
+import SourceFilter from './figures/SourceFilter.astro';
 
 export const mdxComponents = {
   Answer,
@@ -137,6 +151,9 @@ export const mdxComponents = {
   // v3-06
   ProgressionLab,
   HarmonicMap,
+  // v3-07
+  JazzLab,
+  PitchClock,
   // v1-06
   ExpectationLab,
   ItpraTimeline,
@@ -148,6 +165,8 @@ export const mdxComponents = {
   ModeLadder,
   ScaleTuningLab, // v3-02
   EdoErrors, // v3-02
+  PitchGrammarLab, // v3-10
+  OctaveMaps, // v3-10
   // v3-08
   CounterpointLab,
   TextureTypes,
@@ -160,4 +179,13 @@ export const mdxComponents = {
   // v4-01
   InstrumentLab,
   ExciterResonator,
+  // v4-02
+  VoiceLab,
+  SourceFilter,
+  // v5-06
+  LoopLab,
+  ArrangementView,
+  // v6-06
+  QuantizeLab,
+  InventionToUse,
 };

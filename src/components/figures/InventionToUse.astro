@@ -1,0 +1,74 @@
+---
+// From invention to musical breakthrough (v6-06). Each row is one device:
+// a hollow dot where it was introduced, a filled dot at a landmark musical
+// use, coloured by whether that use was what the device was built for or
+// went against its design. Years are approximate and debated; see the
+// verify callout in the chapter. Drawn from the data below.
+import Figure from '../ui/Figure.astro';
+
+type Row = { tech: string; sub: string; made: number; use: number; what: string; repurposed: boolean };
+const rows: Row[] = [
+  { tech: 'Guitar amplifier', sub: 'electric guitar, c. 1932', made: 1932, use: 1964, what: 'distortion as a sound', repurposed: true },
+  { tech: 'Tape recorder', sub: 'Ampex Model 200, 1948', made: 1948, use: 1951, what: 'one player, many layers', repurposed: true },
+  { tech: 'Modular synthesizer', sub: 'Moog, 1964', made: 1964, use: 1968, what: 'Switched-On Bach', repurposed: false },
+  { tech: 'Direct-drive turntable', sub: 'Technics SL-1200, 1972', made: 1972, use: 1973, what: 'looped breaks, then scratching', repurposed: true },
+  { tech: 'Drum machine', sub: 'Roland TR-808, 1980', made: 1980, use: 1982, what: 'electro and hip-hop', repurposed: false },
+  { tech: 'Bass machine', sub: 'Roland TB-303, 1981', made: 1981, use: 1987, what: 'acid house', repurposed: true },
+  { tech: 'Pitch correction', sub: 'Auto-Tune, 1997', made: 1997, use: 1998, what: 'the audible stair-step', repurposed: true },
+];
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const W = 680;
+const LX = 168; // label column
+const X0 = 180;
+const X1 = 655;
+const Y0 = 44;
+const RH = 34;
+const Y1 = Y0 + rows.length * RH;
+const H = Y1 + 34;
+const YEAR0 = 1925;
+const YEAR1 = 2005;
+const xOf = (y: number) => r(X0 + ((y - YEAR0) / (YEAR1 - YEAR0)) * (X1 - X0));
+const ticks = [1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000];
+const drawn = rows.map((row, i) => {
+  const y = Y0 + i * RH + RH / 2;
+  const xm = xOf(row.made);
+  const xu = xOf(row.use);
+  const label = `${row.use}: ${row.what}`;
+  // put the label right of the use dot, unless that runs off the edge
+  const right = xu + 10 + label.length * 6.1 < W - 4;
+  return { ...row, y, xm, xu, label, lx: right ? xu + 10 : xm - 10, anchor: right ? 'start' : 'end' };
+});
+---
+
+<Figure
+  title="From invention to musical use"
+  caption="For each device, the hollow dot is when it appeared and the filled dot a landmark musical use. <strong>Blue</strong>: the use was roughly what the makers intended. <strong>Orange</strong>: musicians did something the design didn't anticipate, or treated a fault as the point. Years are approximate, and a single 'landmark' always simplifies a gradual uptake; the chapter's verify notes list the contested ones. Even this small sample shows the pattern the chapter argues for: technology offers possibilities, and musicians decide which ones matter."
+>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Timeline of seven music technologies, from when each appeared to a landmark musical use">
+    <circle cx={X0} cy="16" r="5" class="inv-invented" />
+    <text x={X0 + 10} y="20" class="fig-s">appeared</text>
+    <circle cx={X0 + 84} cy="16" r="6" class="inv-intended" />
+    <text x={X0 + 94} y="20" class="fig-s">musical use, as intended</text>
+    <circle cx={X0 + 258} cy="16" r="6" class="inv-repurposed" />
+    <text x={X0 + 268} y="20" class="fig-s">musical use, against the design</text>
+
+    {ticks.map((t) => (
+      <g>
+        <line x1={xOf(t)} x2={xOf(t)} y1={Y0 - 4} y2={Y1} class="fig-grid" />
+        <text x={xOf(t)} y={Y1 + 18} text-anchor="middle" class="fig-s">{t}</text>
+      </g>
+    ))}
+
+    {drawn.map((d) => (
+      <g>
+        <text x={LX} y={d.y - 2} text-anchor="end" class="fig-t">{d.tech}</text>
+        <text x={LX} y={d.y + 12} text-anchor="end" class="fig-s">{d.sub}</text>
+        <line x1={d.xm} x2={d.xu} y1={d.y} y2={d.y} class="inv-span" />
+        <circle cx={d.xm} cy={d.y} r="5" class="inv-invented" />
+        <circle cx={d.xu} cy={d.y} r="6" class={d.repurposed ? 'inv-repurposed' : 'inv-intended'} />
+        <text x={d.lx} y={d.y + 4} text-anchor={d.anchor} class="fig-s fig-halo">{d.label}</text>
+      </g>
+    ))}
+  </svg>
+</Figure>

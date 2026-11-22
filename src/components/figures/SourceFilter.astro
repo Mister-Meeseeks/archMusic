@@ -1,0 +1,86 @@
+---
+// Source × filter = output (Fant 1960), computed from src/lib/voice.ts: the
+// glottal source's harmonics (n^-1, a "modal" voice including lip
+// radiation), the vocal tract's response for two vowels, and the products.
+// Two rows, same pitch: the source is identical, only the filter changes.
+import Figure from '../ui/Figure.astro';
+import { VOWELS, formantsFor, sourceAmps, tract } from '../../lib/voice';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const F0 = 120;
+const FMAX = 4000;
+const PW = 190; // panel width
+const PH = 82; // panel height
+const DBR = 50; // dB shown
+const cols = [20, 245, 470];
+const src = sourceAmps(F0, 'modal').filter((_, i) => F0 * (i + 1) < FMAX);
+const dbY = (v: number, y0: number) => r(y0 + PH - Math.max(0, Math.min(DBR, DBR + v)) * (PH / DBR));
+const fx = (f: number, x0: number) => r(x0 + (f / FMAX) * PW);
+const db = (x: number) => 20 * Math.log10(Math.max(x, 1e-9));
+
+const rows = ['a', 'i'].map((id, k) => {
+  const v = VOWELS.find((x) => x.id === id)!;
+  const fm = formantsFor({ f1: v.f1, f2: v.f2, size: 1, f0: F0 });
+  const y0 = 66 + k * 150;
+  let cMax = 0;
+  const vals: number[] = [];
+  for (let j = 0; j <= 160; j++) {
+    const h = tract(Math.max(1, (j / 160) * FMAX), fm);
+    vals.push(h);
+    cMax = Math.max(cMax, h);
+  }
+  const curve = vals.map((h, j) => `${j ? 'L' : 'M'}${fx((j / 160) * FMAX, cols[1])},${dbY(db(h / cMax), y0)}`).join(' ');
+  const out = src.map((a, i) => a * tract(F0 * (i + 1), fm));
+  const oMax = Math.max(...out);
+  const sMax = Math.max(...src);
+  return {
+    label: `"${v.word}" (${v.ipa})`,
+    y0,
+    curve,
+    srcBars: src.map((a, i) => ({ x: fx(F0 * (i + 1), cols[0]), y: dbY(db(a / sMax), y0) })),
+    outBars: out.map((a, i) => ({ x: fx(F0 * (i + 1), cols[2]), y: dbY(db(a / oMax), y0) })),
+    peaks: fm.f.slice(0, 3).map((F, i, arr) => {
+      const close = i > 0 && fx(F, cols[1]) - fx(arr[i - 1], cols[1]) < 18;
+      return { x: fx(F, cols[1]) + (close ? 9 : 0), name: `F${i + 1}` };
+    }),
+  };
+});
+---
+
+<Figure
+  title="Source and filter: one buzz, two vowels"
+  caption="Left: the buzz of the vocal folds at 120 Hz, a harmonic every 120 Hz, each a little weaker than the one before. Middle: the vocal tract's filter, with its peaks (formants) set by the shape of the throat and mouth. Right: what leaves the lips, the source multiplied by the filter. The two rows have the same source; only the filter differs, and that difference is the difference between &quot;ah&quot; and &quot;ee.&quot; All three are computed from the same model as the lab below (men's average formants from Peterson &amp; Barney, 1952). Scales are in decibels, 50 dB top to bottom."
+>
+  <svg viewBox="0 0 680 368" role="img" aria-label="Source spectrum times vocal tract filter equals output spectrum, for the vowels ah and ee">
+    <text x={cols[0]} y="22" class="fig-h">Source</text>
+    <text x={cols[1]} y="22" class="fig-h">× Filter</text>
+    <text x={cols[2]} y="22" class="fig-h">= Output</text>
+    <text x={cols[0]} y="37" class="fig-s">vocal folds: the buzz</text>
+    <text x={cols[1]} y="37" class="fig-s">vocal tract: the vowel</text>
+    <text x={cols[2]} y="37" class="fig-s">what you hear</text>
+    {rows.map((row) => (
+      <g>
+        {cols.map((x) => (
+          <line x1={x} x2={x + PW} y1={row.y0 + PH} y2={row.y0 + PH} class="fig-thin" />
+        ))}
+        {row.srcBars.map((b) => (
+          <line x1={b.x} x2={b.x} y1={row.y0 + PH} y2={b.y} class="fig-line" />
+        ))}
+        <path d={row.curve} class="fig-line vx-fig-b" />
+        {row.peaks.map((p) => (
+          <text x={p.x} y={row.y0 - 4} text-anchor="middle" class="fig-s">{p.name}</text>
+        ))}
+        {row.outBars.map((b) => (
+          <line x1={b.x} x2={b.x} y1={row.y0 + PH} y2={b.y} class="fig-line" />
+        ))}
+        <text x={cols[2] + PW} y={row.y0 + PH + 34} text-anchor="end" class="fig-t">{row.label}</text>
+        {cols.map((x) => (
+          <text x={x} y={row.y0 + PH + 16} class="fig-s">0</text>
+        ))}
+        {cols.map((x) => (
+          <text x={x + PW} y={row.y0 + PH + 16} text-anchor="end" class="fig-s">4 kHz</text>
+        ))}
+      </g>
+    ))}
+  </svg>
+</Figure>
