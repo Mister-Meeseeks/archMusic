@@ -1621,8 +1621,8 @@
 - id: reverb
   term: Reverb
   category: Production
-  introducedIn: v4-08 # chapter 4.7 (recording and space) will treat it in depth
-  aliases: [reverb, reverbs, reverberation, reverberant, plate reverb, spring reverb]
+  introducedIn: v4-07 # v4-07: moved from v4-08 (recording and space treats it in depth)
+  aliases: [reverb, reverbs, reverberation, reverberant, plate reverb, spring reverb, echo chamber, echo chambers] # v4-07: + echo chamber(s)
   def: >-
     The dense wash of reflections a sound makes in a room after the direct sound
     stops. In a mix it is usually added artificially (by an echo chamber, a metal
@@ -1692,8 +1692,8 @@
 - id: delay-effect
   term: Delay (echo effect)
   category: Production
-  introducedIn: v4-08 # v4-08: moved from v7-01
-  aliases: [delay effect, delay effects, tape delay, echo effect, delayed copy]
+  introducedIn: v4-07 # v4-07: moved from v4-08 (was v7-01)
+  aliases: [delay effect, delay effects, tape delay, echo effect, delayed copy, slapback, slapback echo] # v4-07: + slapback
   def: >-
     An effect that records a sound and plays it back a fixed time later, mixed
     with the original. A single repeat set to a note value (say, a sixteenth)
@@ -1702,7 +1702,7 @@
 - id: stereo-panning
   term: Stereo and panning
   category: Production
-  introducedIn: v4-08 # v4-08: moved from v7-01
+  introducedIn: v4-07 # v4-07: moved from v4-08 (was v7-01)
   aliases: [stereo, panning, panned, pan position, hard left, hard right, stereo image, stereo width] # v4-08: + stereo image/width
   def: >-
     Stereo recordings have two channels, one per speaker or ear. Panning places
@@ -1723,7 +1723,7 @@
 - id: multitrack-recording
   term: Multitrack recording
   category: Production
-  introducedIn: v4-08 # v4-08: moved from v7-01
+  introducedIn: v4-07 # v4-07: moved from v4-08 (was v7-01)
   aliases: [multitrack, multi-track, multitrack recording, overdub, overdubs, overdubbed, overdubbing]
   def: >-
     Recording each part onto its own track of the same tape (or file), so parts
@@ -3422,3 +3422,183 @@
     its last note lands exactly on sam, the first beat of the tāla cycle. A
     cadence made of rhythm: it signals an ending (of a composition, an
     improvised passage, or a whole performance).
+
+# ---------- v4-07: recording, microphones, reverb, and space ----------
+- id: microphone-types
+  term: Microphone types (dynamic, condenser, ribbon)
+  category: Production
+  introducedIn: v4-07
+  aliases: [transducer, transducers, dynamic microphone, dynamic microphones, dynamic mic, dynamic mics, ribbon microphone, ribbon microphones, ribbon mic, ribbon mics, moving-coil, phantom power]
+  def: >-
+    A microphone is a transducer: it turns the air's pressure swings into an
+    electrical signal. A dynamic mic moves a coil in a magnet's field (rugged,
+    used on stage and on loud drums and amps). A condenser mic's light
+    diaphragm is one plate of a capacitor, and needs power (phantom power) to
+    work (detailed, sensitive, the studio vocal mic). A ribbon mic hangs a thin
+    strip of metal foil in a magnetic field (smooth, dark, fragile).
+
+- id: polar-pattern
+  term: Polar pattern
+  category: Production
+  introducedIn: v4-07
+  aliases: [polar pattern, polar patterns, cardioid, cardioids, hypercardioid, supercardioid, omnidirectional, figure-8, figure-eight, directivity factor]
+  def: >-
+    How a microphone's sensitivity depends on the direction a sound comes
+    from. An omni hears all directions equally; a figure-8 hears front and
+    back but not the sides; a cardioid (heart-shaped) hears mostly the front
+    and rejects the back. Directional mics pick up less of a room's
+    reverberation than an omni at the same spot.
+
+- id: proximity-effect
+  term: Proximity effect
+  category: Production
+  introducedIn: v4-07
+  aliases: [proximity effect]
+  def: >-
+    The bass boost a directional microphone (cardioid, figure-8) gives a
+    source very close to it, often 10 dB or more within a few centimeters.
+    Radio announcers and crooners use it for warmth; engineers fight it when
+    it turns muddy. Omni mics don't have it.
+
+- id: inverse-square-law
+  term: Inverse-square law
+  category: Sound
+  introducedIn: v4-07
+  aliases: [inverse-square law, inverse square law, inverse-square]
+  def: >-
+    In open air, a sound's intensity falls with the square of the distance
+    from its source: double the distance and the level drops by about 6 dB.
+    Close to a source, small moves make big level changes; far away, they
+    hardly matter.
+
+- id: direct-reverberant-ratio
+  term: Direct-to-reverberant ratio and critical distance
+  category: Hearing
+  introducedIn: v4-07
+  aliases: [direct-to-reverberant ratio, direct-to-reverberant, critical distance, critical distances, reverberation radius]
+  def: >-
+    How loud the sound arriving straight from a source is compared with the
+    reverberation the room adds. The direct sound weakens with distance; the
+    reverberation is about the same everywhere in the room. At the critical
+    distance the two are equal. The ratio is one of the ear's main cues for
+    how far away a sound is.
+
+- id: impulse-response
+  term: Impulse response
+  category: Sound
+  introducedIn: v4-07
+  aliases: [impulse response, impulse responses]
+  def: >-
+    What comes out of a system (a room, a microphone position, a reverb unit)
+    when you feed it a single instant click: for a room, the direct sound,
+    then each reflection, then the decaying tail. It captures everything the
+    room does to any sound, which is why it can be recorded in one room and
+    applied to a sound made elsewhere.
+
+- id: early-reflections
+  term: Early reflections and pre-delay
+  category: Sound
+  introducedIn: v4-07
+  aliases: [early reflection, early reflections, initial time gap, pre-delay, predelay]
+  def: >-
+    The first few distinct echoes off nearby surfaces (floor, walls, a
+    ceiling), arriving within roughly the first 50 to 80 milliseconds after the
+    direct sound. They aren't heard as echoes but give a room its sense of size
+    and shape. The gap before the first one (the initial time gap, or pre-delay
+    in a reverb unit) is longer in big rooms.
+
+- id: rt60
+  term: Reverberation time (RT60) and Sabine's formula
+  category: Sound
+  introducedIn: v4-07
+  aliases: [RT60, reverberation time, reverberation times, reverb time, reverb times, Sabine's formula, Sabine formula, Sabine equation]
+  def: >-
+    How long a room's reverberation takes to die away by 60 dB (to a
+    millionth of its energy) after the sound stops. Wallace Sabine found that
+    it grows with the room's volume and shrinks with how much absorbing
+    surface it has: RT60 ≈ 0.161 × volume ÷ absorption, in meters. A living
+    room is around half a second, a concert hall about two, a stone cathedral
+    can exceed six.
+
+- id: precedence-effect
+  term: Precedence effect
+  category: Hearing
+  introducedIn: v4-07
+  aliases: [precedence effect, Haas effect, law of the first wavefront]
+  def: >-
+    When a sound and its reflections arrive within a few tens of milliseconds
+    of each other, you hear one sound, located where the first arrival came
+    from. The brain suppresses the reflections' directions, which is why a
+    room's echoes don't scatter a voice across the walls.
+
+- id: comb-filtering
+  term: Comb filtering
+  category: Sound
+  introducedIn: v4-07
+  aliases: [comb filtering, comb-filtering, comb filters, comb-filtered, "3:1 rule"]
+  def: >-
+    What happens when a sound is mixed with a slightly delayed copy of itself
+    (two microphones at different distances, or a mic and a nearby reflecting
+    surface): frequencies whose cycles line up reinforce, those half a cycle
+    out cancel. The response has evenly spaced notches like the teeth of a
+    comb, and sounds hollow or phasey.
+
+- id: interaural-differences
+  term: Interaural time and level differences
+  category: Hearing
+  introducedIn: v4-07
+  aliases: [interaural time difference, interaural time differences, interaural level difference, interaural level differences, ITD, ITDs, ILD, ILDs]
+  def: >-
+    The two main cues for where a sound is, left to right. A sound from one
+    side reaches the nearer ear up to about 0.7 ms sooner (the time
+    difference, most useful at low frequencies) and louder, because the head
+    shadows the far ear (the level difference, most useful at high
+    frequencies).
+
+- id: stereo-miking
+  term: Stereo microphone techniques
+  category: Production
+  introducedIn: v4-07
+  aliases: [spaced pair, spaced pairs, XY pair, coincident pair, coincident pairs, ORTF, Blumlein pair, Blumlein, mid-side, Decca tree, binaural recording, binaural recordings, dummy head]
+  def: >-
+    Ways of capturing a scene's left-to-right layout with two or more
+    microphones. A spaced pair records time differences between the mics; a
+    coincident pair (XY, Blumlein, mid-side) puts two directional mics at one
+    point, angled apart, and records only level differences; near-coincident
+    pairs such as ORTF mix the two. Binaural recording puts mics in a dummy
+    head's ears, for headphones.
+
+- id: convolution-reverb
+  term: Artificial reverb (algorithmic and convolution)
+  category: Production
+  introducedIn: v4-07
+  aliases: [convolution reverb, convolution reverbs, algorithmic reverb, algorithmic reverbs, convolution, digital reverb, digital reverbs]
+  def: >-
+    Reverb made by computation. Algorithmic reverbs build a dense, decaying
+    wash from networks of short delays fed back into each other, with
+    controls for size, decay and pre-delay. Convolution reverbs take a
+    recorded impulse response of a real space (or a vintage unit) and apply
+    it to any sound.
+
+- id: gated-reverb
+  term: Gated reverb
+  category: Production
+  introducedIn: v4-07
+  aliases: [gated reverb, gated drums, gated drum sound, gated snare]
+  def: >-
+    A big, bright reverb on a drum (usually the snare) that is cut off
+    abruptly by a noise gate a fraction of a second after each hit, so the
+    drum sounds huge but the reverb never blurs the next beat. The signature
+    drum sound of the 1980s.
+
+- id: acoustic-recording
+  term: Acoustic and electrical recording
+  category: Culture & technology
+  introducedIn: v4-07
+  aliases: [acoustic recording, acoustic recordings, acoustic era, recording horn, recording horns]
+  def: >-
+    Before about 1925, records were made acoustically: performers played into
+    a large horn whose sound energy alone moved the cutting stylus, so only
+    loud, close sources registered well. Electrical recording, with
+    microphones and amplifiers, captured quieter sounds, a wider range of
+    frequencies, and the sound of the room.

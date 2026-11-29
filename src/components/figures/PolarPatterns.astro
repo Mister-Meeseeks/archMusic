@@ -1,0 +1,75 @@
+---
+// The four classic first-order polar patterns, drawn from their formulas:
+// sensitivity(θ) = a + b·cos θ, where a is the pressure (omni) part and b the
+// pressure-gradient (figure-8) part. Linear scale: the curve's distance from
+// the center is the mic's output for a sound arriving from that direction,
+// relative to straight ahead. Where a + b·cos θ is negative, the mic still
+// picks the sound up, with inverted polarity (dashed). The numbers underneath
+// are computed from the same a and b: the null angle, and the directivity
+// factor DF = 1 / (a² + b²/3), the share of a diffuse reverberant field the
+// mic hears relative to an omni.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const pats = [
+  { name: 'Omnidirectional', short: 'omni', a: 1, b: 0, note: 'pressure only' },
+  { name: 'Cardioid', short: 'cardioid', a: 0.5, b: 0.5, note: 'half and half' },
+  { name: 'Hypercardioid', short: 'hyper', a: 0.25, b: 0.75, note: 'mostly gradient' },
+  { name: 'Figure-8', short: 'fig8', a: 0, b: 1, note: 'gradient only' },
+];
+const PW = 170;
+const R = 52;
+const CY = 82;
+const panels = pats.map((p, i) => {
+  const cx = PW * i + PW / 2;
+  const front: string[] = [];
+  const back: string[] = [];
+  for (let k = 0; k <= 180; k++) {
+    const th = (k / 180) * 2 * Math.PI;
+    const g = p.a + p.b * Math.cos(th);
+    const rr = Math.abs(g) * R;
+    // front of the mic points up the page
+    const pt = `${r(cx + rr * Math.sin(th))},${r(CY - rr * Math.cos(th))}`;
+    (g >= -1e-9 ? front : back).push(pt);
+  }
+  const df = 1 / (p.a * p.a + (p.b * p.b) / 3);
+  const nullDeg = p.b === 0 ? null : Math.round((Math.acos(Math.max(-1, -p.a / p.b)) * 180) / Math.PI);
+  const reverbShare = Math.round(100 / df);
+  const reverbDb = Math.round(10 * Math.log10(df) * 10) / 10;
+  return {
+    ...p,
+    cx,
+    front: `M${front.join(' L')} Z`,
+    back: back.length > 2 ? `M${back.join(' L')} Z` : null,
+    df,
+    nullDeg,
+    reverbShare,
+    reverbDb,
+  };
+});
+---
+
+<Figure
+  title="Polar patterns"
+  caption="How strongly four kinds of microphone respond to sound from each direction, seen from above with the mic pointing up the page (arrow). Each curve is drawn from its formula, a + b·cos θ: an <strong>omni</strong> responds to pressure alone and hears every direction equally; a <strong>figure-8</strong> responds to the pressure <em>difference</em> across its diaphragm, so it hears front and back equally (the back with inverted polarity, dashed) and nothing from the sides; <strong>cardioid</strong> and <strong>hypercardioid</strong> are mixtures of the two. Rings mark 25, 50, 75 and 100% sensitivity. The last line is computed from the same formulas: how much of a room's diffuse reverberation each pattern picks up, relative to an omni at the same spot. Real microphones follow these shapes only roughly, and most become more directional at high frequencies."
+>
+  <svg viewBox="0 0 680 236" role="img" aria-label="Polar plots of omnidirectional, cardioid, hypercardioid and figure-8 microphones">
+    {panels.map((p) => (
+      <g>
+        {[0.25, 0.5, 0.75, 1].map((k) => (
+          <circle cx={p.cx} cy={CY} r={r(R * k)} class="pp-ring" />
+        ))}
+        <line x1={p.cx - R - 6} y1={CY} x2={p.cx + R + 6} y2={CY} class="pp-axis" />
+        <line x1={p.cx} y1={CY - R - 6} x2={p.cx} y2={CY + R + 6} class="pp-axis" />
+        <path d={p.front} class="pp-curve" />
+        {p.back && <path d={p.back} class="pp-curve is-back" />}
+        <path d={`M${p.cx - 5},${CY - R - 4} L${p.cx},${CY - R - 14} L${p.cx + 5},${CY - R - 4} Z`} class="pp-arrow" />
+        <text x={p.cx} y={160} text-anchor="middle" class="fig-t">{p.name}</text>
+        <text x={p.cx} y={176} text-anchor="middle" class="fig-s">{`${p.a} + ${p.b}·cos θ (${p.note})`}</text>
+        <text x={p.cx} y={192} text-anchor="middle" class="fig-s">{p.nullDeg === null ? 'no null' : `null at ${p.nullDeg}°`}</text>
+        <text x={p.cx} y={208} text-anchor="middle" class="fig-s">{`hears ${p.reverbShare}% of the reverb`}</text>
+        <text x={p.cx} y={224} text-anchor="middle" class="fig-s">{p.reverbDb === 0 ? '(the reference)' : `(${p.reverbDb} dB less)`}</text>
+      </g>
+    ))}
+  </svg>
+</Figure>

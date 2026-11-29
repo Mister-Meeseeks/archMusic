@@ -102,6 +102,10 @@ import RowLab from './embeds/RowLab.astro';
 import PhraseLab from './embeds/PhraseLab.astro';
 import PhraseTypes from './figures/PhraseTypes.astro';
 
+// v4-07
+import RoomLab from './embeds/RoomLab.astro';
+import PolarPatterns from './figures/PolarPatterns.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -200,4 +204,8 @@ export const mdxComponents = {
   // v5-01
   PhraseLab,
   PhraseTypes,
+
+  // v4-07
+  RoomLab,
+  PolarPatterns,
 };

@@ -1,0 +1,472 @@
+---
+title: "Recording, Microphones, Reverb, and Space"
+volume: 4
+chapter: 7
+summary: A recording is a listening position. How microphones turn air into signal and why their shape matters, why distance changes the balance between a sound and its room, how rooms, halls, and churches add their own long tails, how studios learned to build space artificially, and how each new way of recording changed how people sang, played, and wrote.
+status: teaching-draft
+updated: 2026-11-29
+lintIgnore: [frequency-ratio, meter, groove, register] # "direct-to-reverberant ratio"; the unit of length; a record's groove; sounds that "registered" on a recording
+assumes: [frequency, pitch, sine-wave, waveform, sound-wave, amplitude, wavelength, speed-of-sound, phase, interference, polarity, room-modes, standing-wave, harmonics, spectrum, timbre, formant, resonance, decibel, attack-transient, masking, auditory-scene-analysis, auditory-stream, grouping, fusion, filter, vibrato, singers-formant, crooning, chord, counterpoint, beat, tempo, drum-kit, sequencer, synthesizer]
+introduces: [microphone-types, polar-pattern, proximity-effect, inverse-square-law, direct-reverberant-ratio, impulse-response, early-reflections, rt60, precedence-effect, comb-filtering, interaural-differences, stereo-panning, stereo-miking, reverb, delay-effect, convolution-reverb, gated-reverb, acoustic-recording, multitrack-recording]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the others. The main exhibit is a new lab, **RoomLab**, with two views. **One mic in a room** puts a source and a microphone in a model room: you move the mic, change its polar pattern, and change the room's size and absorption, and you hear (and see, as an *echogram*) what reaches the mic. **Two mics** mixes a sound with a delayed copy of itself, so you can hear comb filtering. There is one figure (polar patterns, drawn from their formulas) and five tables. Headphones help: reverb tails are quiet, and you'll want to hear the end of them. Then write your version in `src/content/chapters/v4-07-recording.mdx`.
+
+This chapter sits between synthesis and sampling on one side and mixing on the other. It leans on *Vibrations and waves* (wavelength, interference, polarity, room modes) and on *Auditory scene analysis* (how the brain groups sound), and it takes over several terms the mixing chapter used to introduce in passing: reverb, delay, stereo, and multitrack recording.
+</Callout>
+
+## The question
+
+Put two microphones in a concert hall during the same performance. One hangs a meter above the conductor's head. The other sits in the last row of the balcony. The orchestra plays one performance, but you get two records. The first is close, bright, and detailed: you hear the bows biting the strings and the oboist's breath. The second is soft-edged and enveloping, and the hall's tail of reverberation rings on after every chord. Neither is "the" sound of the orchestra. Each is the sound *at a place*.
+
+That is the first idea of this chapter: **a recording is a listening position.** Every record ever made picks a spot (or several spots) in a room and keeps what a particular kind of ear would hear there. Change the spot, the ear, or the room, and the music changes.
+
+The second idea is that people learned to build those listening positions on purpose. The microphone could be placed in a singer's face, or the room could be faked with a steel plate, a spring, or a computer. Musicians then wrote and sang for the space the record would give them. Crooning, slapback rockabilly, dub, the 1980s gated snare, and whispered bedroom pop are all styles that only make sense in a particular artificial space.
+
+## Microphones
+
+### A transducer
+
+A **microphone** is a *transducer*: a device that turns one kind of energy into another. Sound reaching it is a tiny rise and fall in air pressure (*Vibrations and waves* put ordinary speech at about 0.02 pascals, two parts in ten million of normal air pressure). That pressure change pushes a thin, light membrane, the *diaphragm*, back and forth, and the microphone turns the diaphragm's motion into a voltage that follows the same waveform. Three main ways of doing that have shaped recording.
+
+<DataTable title="Three kinds of microphone" caption="The three classic designs and their usual habits. There are many exceptions: rugged condensers, bright ribbons, and dynamics that are studio favorites.">
+
+| Type | How it works | Typical character | Typical uses |
+|---|---|---|---|
+| **Dynamic** (moving coil) | The diaphragm carries a small coil of wire sitting in a magnet's field. Moving it generates a current, like a generator. | Rugged, handles very loud sound, slightly less detail at the top | On stage; close on drums, guitar amplifiers, loud voices |
+| **Condenser** (capacitor) | The diaphragm is one plate of a capacitor; the other is a fixed back plate. Motion changes the gap, and so the voltage. Needs power, usually 48-volt *phantom power* sent up the cable. | Sensitive, detailed, extended high end; can be overloaded | Studio vocals, acoustic instruments, orchestras, room sound |
+| **Ribbon** | A strip of corrugated aluminium foil a few micrometres thick hangs between magnet poles; it is its own diaphragm and conductor. | Smooth, dark, natural figure-8 pattern; fragile | 1930s–50s radio and studio vocals; brass, guitar amps, strings |
+
+</DataTable>
+
+The condenser microphone came from Bell Labs (E. C. Wente, 1916–17) and made electrical recording possible in the mid-1920s. The ribbon microphone (RCA's, from the early 1930s) became the voice of radio. Moving-coil dynamic mics such as Shure's SM57 and SM58 (mid-1960s) became the workhorses of live music.
+
+<Callout kind="verify" title="microphone history">
+Wente's condenser microphone (Bell Labs, 1916; published in *Physical Review* 1917); Western Electric's electrical recording system in 1925; RCA's ribbon microphones (Harry Olson; the RCA 44 from about 1931–32, the 77 later); the Shure SM57 (1965) and SM58 (1966). Ribbon thickness (often quoted around 2 µm; check). 48 V phantom power as the standard (DIN 45596 / IEC 61938).
+</Callout>
+
+### Pressure and pressure difference
+
+What the microphone responds to matters more than how it generates its voltage. There are two pure options.
+
+- **Pressure.** Close the back of the diaphragm off in a sealed capsule. Now only the front is exposed, and the diaphragm moves with the air pressure at that point. Pressure has no direction (a point in a room doesn't know which way the wave came from), so the mic hears every direction equally. That is an **omnidirectional** mic, or *omni*.
+- **Pressure difference.** Leave both sides of the diaphragm open. Now it moves only when the pressure in front differs from the pressure behind. A sound from straight ahead or straight behind makes the biggest difference. A sound from the side reaches both faces at once and makes none. That is a **figure-8** mic, because its sensitivity drawn around it looks like an 8. A bare ribbon is naturally a figure-8. Its back lobe picks up with inverted <Term id="polarity">polarity</Term>: a push from behind moves the diaphragm the same way a pull from the front does.
+
+Mix the two, half and half, and the back lobe of the figure-8 cancels the omni's response at the rear while their fronts add. The result is the heart-shaped **cardioid**, the most common pattern in studios and on stages. Tilt the mix toward the figure-8 and you get a *hypercardioid*: narrower in front, with a small back lobe. These are a microphone's **polar patterns**.
+
+<PolarPatterns />
+
+The patterns matter in two ways. The first is aiming: a cardioid pointed at a singer and away from the drums rejects the drums. The second is less obvious and more important. Reverberation arrives from every direction at once, so a directional mic simply hears less of it. A cardioid hears about a third of the diffuse reverberation an omni would at the same spot (about 4.8 dB less). That means a cardioid can stand about 1.7 times further back (√3 ≈ 1.7) and still capture the same balance of direct sound to room.
+
+<Callout kind="verify" title="polar pattern numbers">
+The first-order pattern formula a + b·cos θ and the directivity factors (omni 1, cardioid 3, hypercardioid 4, figure-8 3; supercardioid about 3.7), the hypercardioid null at about 110° and the figure-8 null at 90° (any acoustics text, e.g. Eargle, *The Microphone Book*). The "distance factor" (√DF: cardioid 1.7, hypercardioid 2) as the extra distance at equal direct-to-reverberant ratio.
+</Callout>
+
+### The proximity effect
+
+Directional microphones have a quirk. Get them very close to a source and the bass swells: a voice a few centimeters from a cardioid sounds warm, chesty, larger than life. That's the **proximity effect**.
+
+The cause is the shape of the wave. Far from a source, the wavefronts are nearly flat, and the pressure difference across a diaphragm comes only from the wave's phase (the front sees one point of the cycle, the back a slightly later one). Low frequencies have long wavelengths, so the two sides see almost the same part of the cycle and the difference is small. That is a built-in bass weakness, and designers correct for it. Close to a small source, though, the wavefronts are strongly curved. The pressure also falls off noticeably over the few millimeters between the front and back of the diaphragm, simply because the back is further from the source. That second contribution doesn't depend on frequency, so it no longer shrinks at low frequencies. The designer's bass correction is now too much, and the bass comes out boosted. The closer the source, the bigger the boost: often 10–15 dB at 100 Hz within a few centimeters. An omni, which senses pressure alone, has no proximity effect.
+
+Radio announcers and crooners discovered the effect almost immediately and used it: lean in to sound intimate and big, back off to sound brighter and more distant. Rappers and rock singers who "eat the mic" use it too. Engineers sometimes fight it with a bass cut, and some mics have a switch for that.
+
+<Callout kind="verify" title="proximity effect">
+The physical explanation (spherical-wave pressure-gradient term proportional to 1/(kr)); typical magnitudes (e.g. +10 to +16 dB at 100 Hz at 5 cm for a cardioid; the lab's model gives about +15 dB). Crooners' and broadcasters' exploitation of it (Lockheart 2003, "A history of early microphone singing, 1925–1939"). That figure-8 mics show the largest effect.
+</Callout>
+
+## Distance
+
+### The inverse-square law
+
+In open air, a sound spreads out over the surface of a growing sphere. The sphere's area grows with the square of its radius, so the sound's intensity falls with the **square of the distance**: double the distance and the intensity drops to a quarter, which is about 6 dB. This is the **inverse-square law**.
+
+Its consequences for recording are lopsided. Close to a source, distance changes are huge in proportion: moving from 5 cm to 10 cm from a singer's mouth is a doubling, and costs 6 dB. So a close-miked singer who sways a few centimeters changes level dramatically. Far from a source, the same few centimeters do nothing. Close miking captures a lot of the source and very little else, but is sensitive to every movement. Distant miking is stable and captures the room, but the source is buried in it.
+
+### Direct sound and the room
+
+Indoors, the inverse-square law is only half the story. A sound reaches the mic by the straight path (the **direct sound**), and also by every path that bounces off a wall, the floor, the ceiling, the furniture. Those reflections pile up into **reverb** (reverberation): a dense wash of sound that dies away after the source stops.
+
+The two halves behave differently. The direct sound obeys the inverse-square law. The reverberation, after enough bounces, is spread more or less evenly through the room, and is about equally loud everywhere in it. So as you move away from a source, the direct sound weakens and the reverberation doesn't. Somewhere in between, they're equal. That distance is the **critical distance** (or reverberation radius). Inside it, a mic hears mostly the source. Outside it, mostly the room.
+
+The **direct-to-reverberant ratio** is one of the ear's main cues for distance. Loudness is a poor cue on its own: a quiet sound could be a soft sound close by or a loud one far away. But the *balance* between a sound and its room is hard to fake in nature. A voice with little reverb around it is near you. A voice that arrives already blurred into the room is far away. (High frequencies fading over long distances, and a familiar sound's expected loudness, help too.)
+
+<RoomLab modes={['room']} room="studio" distance={0.3} />
+
+<Callout kind="try">
+1. Play the **Hand clap** with the mic at 30 cm, in the **Studio live room**. In the echogram, the orange spike is the direct sound; the blue spikes after it are the floor, ceiling and walls; then a dense, falling tail. Listen to **Direct only** and then **Room only**: that's the split the mic is mixing.
+2. Drag **Mic distance** slowly out to 10 m. Watch the orange spike fall (6 dB per doubling of distance) while the tail stays put. Watch the readout **Direct-to-reverberant** pass through 0 dB: that's when the mic crosses the dashed circle, the critical distance. Listen to what crossing it sounds like.
+3. Turn on **Fixed preamp gain**. Now the level isn't reset as you move, so you hear the inverse-square law directly: close in, the clap is loud; far away, only the room's (quieter) reverberation is left.
+4. Switch the pattern from **Omni** to **Cardioid** at 3 m. The direct sound stays the same; the tail drops; the critical distance circle grows.
+5. With the cardioid at 3 cm and the **Plucked tune**, compare with the omni at the same distance. The **Proximity boost** readout says how much extra bass the cardioid's design adds close up. Then move to 30 cm and listen to the boost fade.
+</Callout>
+
+<Callout kind="check" title="Why does a directional mic sound closer?">
+An engineer records an acoustic guitar from 2 m away in a lively room with an omni, and it sounds distant. Without moving the mic, how could they make it sound closer, and why does that work?
+
+<Answer>
+Switch to a cardioid (or hypercardioid) pointed at the guitar. The direct sound arrives from straight ahead, where all patterns are equally sensitive, so it's unchanged. The reverberation arrives from every direction, and a cardioid hears only about a third of it. The direct-to-reverberant ratio rises by about 5 dB, the same as moving the omni about 1.7 times closer, and the ear reads a higher ratio as a nearer source.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="distance and the direct-to-reverberant ratio">
+The inverse-square law (6.02 dB per doubling for a point source in a free field). The approximation that the diffuse reverberant level is roughly constant across a room (Sabine's diffuse-field theory; real rooms depart from it, especially near walls and in large halls where the reverberant level falls slowly with distance, as Barron's revised theory describes). Critical distance r_c ≈ 0.057 √(Q·V/RT60) in meters. The direct-to-reverberant ratio as a distance cue (Mershon & King 1975; Bronkhorst & Houtgast 1999; Zahorik 2002 review), and listeners' tendency to underestimate large distances.
+</Callout>
+
+## The anatomy of a room's sound
+
+### The impulse response
+
+How do you describe what a room does to sound? Make the shortest sound you can (a hand clap, a balloon pop, a starter pistol) and record what arrives at one spot. That recording is the room's **impulse response** from that source position to that listening position. It contains everything: the direct sound, then each reflection in order, then the dense tail. Because the room adds up these delayed, weakened copies in the same way whatever the sound is, the impulse response captures what the room will do to *any* sound played at that spot. Speech, a cello, or a drum is simply the impulse response repeated for every instant of the sound and added up (this operation is called *convolution*). We'll meet it again under artificial reverb.
+
+An impulse response has three parts, and the ear treats each one differently.
+
+1. **The direct sound** arrives first, by the shortest path. It tells the ear where the source is.
+2. **Early reflections** arrive over the next few tens of milliseconds: the floor bounce, the nearest walls, the ceiling. Each is still distinct on a graph, but the ear doesn't hear them as echoes. They fuse with the direct sound, color it, and tell the brain about the room's size and shape. The gap between the direct sound and the first reflection, the **initial time gap**, is short in a small room and long in a big one.
+3. **The late reverberation** follows: reflections of reflections, so dense that they merge into a smooth, decaying hiss. Its length and color are the room's signature.
+
+### The precedence effect
+
+If every reflection is a copy of the sound arriving from a different direction, why doesn't a voice in a room seem to come from all the walls at once? Because of the **precedence effect**. When two copies of a sound arrive within a short time of each other, you hear one sound, located where the *first* one came from. The later copies still add loudness and color, but their direction is suppressed. For clicks the fusion lasts a few milliseconds; for speech and music, a few tens of milliseconds. Copies arriving later than that start to be heard as separate echoes.
+
+The effect is essential to hearing in rooms, and it's why sound engineers at large venues delay the speakers at the back of the hall slightly: the sound from the stage arrives first, so the audience hears the voice coming from the stage even though most of its energy comes from a speaker beside them.
+
+<Callout kind="verify" title="early reflections and precedence">
+The precedence effect (Wallach, Newman & Rosenzweig 1949; Haas 1951; Litovsky et al. 1999 review): fusion and localization dominance roughly 1–5 ms for clicks, extending to around 30–50 ms for speech and music, depending on the material. The 50 ms (speech) and 80 ms (music) boundaries between "early" and "late" energy used in the clarity measures C50 and C80. Delayed fill loudspeakers exploiting the effect. Beranek's "initial time delay gap" (about 20 ms or less in highly rated halls).
+</Callout>
+
+### Reverberation time and Sabine's formula
+
+The tail dies away roughly exponentially: it loses the same number of decibels each second. The standard measure is the **reverberation time**, **RT60**: how long the sound takes to fall by 60 dB (to a millionth of its energy) after the source stops.
+
+The measure, and the first formula for it, came from Wallace Clement Sabine, a young Harvard physicist who in 1895 was asked to fix the university's new Fogg lecture hall, where speech was unintelligible. He and his assistants carried seat cushions in and out of rooms at night and timed by ear how long an organ pipe's note took to become inaudible. He found that the time grew in proportion to the room's volume and shrank in proportion to the amount of absorption in it. In metric units, **Sabine's formula** is:
+
+RT60 ≈ 0.161 × V ÷ A
+
+where V is the volume in cubic meters and A is the total absorption: each surface's area times its *absorption coefficient* α (the fraction of sound energy it soaks up instead of reflecting), all added up. Bare concrete and stone have α around 0.01–0.02, so they reflect nearly everything. Heavy curtains, carpet, upholstered seats, and people have α of 0.5 or more. An audience is the biggest absorber in most halls, which is why halls are designed to sound right when full. Sabine then advised on the design of Boston's Symphony Hall (1900), the first hall designed with the formula.
+
+The formula assumes a well-mixed, diffuse sound field. It's less accurate in very absorbent rooms (the Eyring formula does better there), and it ignores where the absorption is. But it captures the main point: big, hard rooms ring; small, soft rooms don't.
+
+<RoomLab modes={['room']} room="hall" distance={8} pattern="omni" />
+
+<Callout kind="try">
+1. Here the mic starts 8 m from the source in a **Concert hall**. Switch the echogram to **The whole decay** and play the clap. The dashed line is Sabine's prediction: 60 dB of decay over the RT60. The tail follows it closely; that's because the model's tail is built from the formula. (The highs die faster than the lows in the model, as in real rooms, which is why the start of the tail falls a little more steeply.)
+2. Step through the rooms: **Vocal booth**, **Living room**, **Studio live room**, **Concert hall**, **Stone cathedral**. Watch RT60, the critical distance, and the gap to the first reflection.
+3. In the cathedral, play the **Plucked tune**. Each note's tail runs into the next until the melody blurs into a chord. Then raise **Absorption** to 0.4 (hang tapestries everywhere and fill it with people) and listen to the tune come back.
+4. Shrink the cathedral with **Room size** while keeping the absorption fixed. RT60 falls in proportion to the size: volume grows with the cube of the size, but surface area only with the square.
+</Callout>
+
+<Callout kind="check" title="Doubling a room">
+A room is scaled up to twice the length, width, and height, built of the same materials. What happens to its RT60, and why?
+
+<Answer>
+It doubles. The volume grows by 2 × 2 × 2 = 8 times, and the surface area (and so the absorption, with the same materials) by 2 × 2 = 4 times. Sabine's formula is volume over absorption, so RT60 grows by 8 ÷ 4 = 2. Bigger rooms of the same materials ring longer in proportion to their size, which is why a cathedral is so much more reverberant than a stone chapel.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="Sabine">
+Sabine's Fogg Art Museum lecture-room work (1895–98) and his method (cushions from Sanders Theatre; timing an organ pipe by ear and chronograph); the 1900 Boston Symphony Hall as the first hall designed with his formula (Thompson, *The Soundscape of Modernity*, 2002, gives the story). The metric constant 0.161 s/m. Typical absorption coefficients (concrete ~0.02, heavy drapes 0.5–0.7 at mid frequencies, occupied seating ~0.8–0.9). When the Eyring formula is preferred.
+</Callout>
+
+### Room modes and small rooms
+
+Sabine's picture of a smooth, statistical wash of reflections only works where the room supports many overlapping resonances. At low frequencies, a small room has only a few. *Vibrations and waves* introduced them as <Term id="room-modes">room modes</Term>: standing waves between parallel walls, which make some bass notes boom and others vanish depending on where you sit or put the mic. Above a crossover frequency called the *Schroeder frequency* (roughly 2000 × √(RT60 ÷ V)), the modes are so closely packed that the statistical picture holds. Below it, the room is a set of separate resonances. In a living room the crossover is around 150 Hz, right in the range of bass guitars and kick drums. In a concert hall it is around 20 Hz, below almost all music. That is why bass is the hardest thing to get right in a small studio or a home, and why studios fill their corners with *bass traps*, thick absorbers designed to damp the lowest modes. The lab doesn't model modes; it reports the frequency below which they would dominate.
+
+<Callout kind="verify" title="Schroeder frequency">
+The Schroeder frequency formula f_S ≈ 2000 √(T/V) (Schroeder 1962; Schroeder & Kuttruff). Typical values: ~100–200 Hz for domestic rooms, ~20–30 Hz for halls. Bass traps' role in control rooms.
+</Callout>
+
+## Rooms, halls, and churches
+
+<DataTable title="How long spaces ring" caption="Typical mid-frequency reverberation times, rounded; individual spaces vary widely, and halls are quoted occupied. Values for named buildings are commonly cited figures and need checking.">
+
+| Space | Typical RT60 | What it's good for |
+|---|---|---|
+| Vocal booth, dead studio room | 0.1–0.3 s | Close, dry recording; the room is added later, if at all |
+| Living room | 0.3–0.6 s | Conversation; chamber music sounds intimate but dry |
+| Studio live room | 0.4–1 s | Drums and bands; enough room sound to feel alive |
+| Opera house | 1.2–1.6 s | Words and fast singing stay clear over an orchestra |
+| Symphony hall (Vienna's Musikverein, Boston) | 1.8–2.1 s | Late-Romantic orchestral music, warmth and blend |
+| Large stone church or cathedral | 4–10 s and more | Slow chant, organ, sustained choral polyphony |
+
+</DataTable>
+
+### Did buildings shape music?
+
+It is tempting to tell a tidy story: slow, sustained chant evolved for long, stony reverberation; intricate Baroque counterpoint needed drier churches; the big orchestral blends of Brahms and Bruckner needed the rich two seconds of a shoebox hall; amplified rock needed dead clubs. Something like this story is told by the architectural acoustician Michael Forsyth (*Buildings for Music*) and, more provocatively, by David Byrne (*How Music Works*), who argues that music is usually made to fit the places where it will be heard.
+
+There is a real core to it. A long tail genuinely blurs fast notes: a melody of short notes in a 7-second space turns into a smeared chord, as the lab shows. Composers and performers who worked in particular spaces adjusted tempo, texture, and the spacing of chords to them, and some said so. And instruments, ensembles, and halls grew together in the nineteenth century: bigger orchestras for bigger rooms, and halls designed for the orchestras.
+
+But the strong causal versions are contested.
+
+- **Chant and reverberation.** Plainchant developed over centuries in spaces of every size, from small monastic chapels to great basilicas, and much of its repertory is older than the Gothic cathedrals usually pictured. Long reverberation suits it, but "written for" is a guess.
+- **Venice and the divided choirs.** The *cori spezzati* (split choirs) of Willaert and the Gabrielis at St Mark's are often said to have been invented to exploit the basilica's space. Divided-choir music was also written elsewhere, and acoustic studies of St Mark's (Howard and Moretti, *Sound and Space in Renaissance Venice*) suggest that the singers' raised positions near the listeners mattered more for clarity than the echoing domes did.
+- **Bach in Leipzig.** An influential 1930 article by Hope Bagenal argued that Lutheran alterations (wooden galleries, hangings, packed congregations) cut the reverberation of Leipzig's Thomaskirche to something like a concert hall's, and that this made Bach's intricate counterpoint possible. The argument is widely repeated, the numbers are estimates, and the causal claim is hard to test.
+
+The safest summary: spaces and music co-evolved. Musicians adapt to the rooms they have, builders adapt rooms to the music people want, and neither side simply determines the other.
+
+<ListeningCue track="tallis-allegri-miserere" start="0:00" end="2:30">
+Allegri's *Miserere*, in the classic 1980 recording by the Tallis Scholars, made in a college chapel. Listen to the chords: each one blooms and hangs in the building after the singers move on, and the second, smaller choir is placed at a distance, so it sounds further off. Listen for the difference in the ratio of direct sound to room between the two groups. (Start and end times estimated.)
+</ListeningCue>
+
+<ListeningCue track="lucier-sitting-in-a-room" start="0:00">
+Back from *Vibrations and waves*: Alvin Lucier re-records his voice in the same room again and again, and the room's own resonances gradually take over. In this chapter's terms, the recording is being convolved with the same impulse response over and over, so whatever the room emphasizes is emphasized again each time.
+</ListeningCue>
+
+<Callout kind="verify" title="architecture and music">
+Typical RT60s in the table (Beranek, *Concert Halls and Opera Houses*, 2004, for halls: Musikverein about 2.0 s occupied, Boston about 1.9 s). Forsyth (1985) and Byrne (2012) as stated. The dating of plainchant repertories relative to Gothic architecture. Howard & Moretti (2009) on St Mark's: confirm what they measured and concluded about the singers' positions. Bagenal (1930), "Bach's music and church acoustics," *Music & Letters* 11(2), and later critiques; the estimated Thomaskirche reverberation times. That the 1980 Tallis Scholars *Miserere* was recorded in Merton College Chapel, Oxford, and that the semichoir was placed at a distance.
+</Callout>
+
+## Two microphones
+
+### Comb filtering
+
+Use two microphones on one source, at different distances, and something strange happens when you mix them. The further mic hears the sound a little later. Added together, the two copies line up at some frequencies and are half a cycle apart at others. That is <Term id="interference">interference</Term>, from *Vibrations and waves*. The result is a response with evenly spaced peaks and deep notches: a **comb filter**. With a delay of 1 ms (about 34 cm of extra path), the first notch falls at 500 Hz and the next at 1500 Hz, 2500 Hz, and so on, every 1000 Hz. It sounds hollow, thin, "phasey". If the delay moves (a singer swaying between two mics), the notches sweep, and you hear a whooshing like a jet: the effect called *flanging* was first made this way with two tape machines.
+
+The same thing happens with one mic and a nearby reflecting surface: a music stand, a tabletop, the floor. The reflection is just a second, delayed copy.
+
+Engineers have three main defenses. Keep the second copy much quieter: the **3:1 rule** of thumb says the second mic should be at least three times further from the first source than the first mic is, which by the inverse-square law makes the leaked copy about 9.5 dB quieter, and keeps the notches shallow. Or make the delay zero: put the two capsules at the same point (the coincident stereo techniques below). Or get the polarity right: if one mic is wired or placed so that it sees the wave inverted (a mic above and a mic below a snare drum, facing each other), its copy cancels the other at the lowest frequencies, and engineers flip its polarity to restore the bass.
+
+<RoomLab modes={['comb']} initialMode="comb" />
+
+<Callout kind="try">
+1. Play the **Noise** with the second mic at 0 dB and 50 cm further away. Toggle **Second mic on** a few times. With it on, the noise has a hollow, pitched quality: the notches are spaced 686 Hz apart.
+2. Slowly drag **Extra distance**. The pitch you hear in the noise sweeps: that's flanging.
+3. Lower **Second mic level** to −10 dB (about the 3:1 rule). The notches get shallow, and the coloring almost disappears.
+4. Set the extra distance to 0 and turn on **Flip its polarity**. Two equal copies in opposite polarity: silence. Now give it a few centimeters: the highs come back, the bass doesn't.
+</Callout>
+
+<Callout kind="check" title="Where's the first notch?">
+A kick drum is picked up by a mic inside it and by an overhead mic 1.7 m further away. Mixed equally, at what frequency is the first notch, and why is the overhead's leakage rarely a big problem in practice?
+
+<Answer>
+The delay is 1.7 ÷ 343 ≈ 5 ms, so the first notch is at 1 ÷ (2 × 5 ms) = 100 Hz, with more every 200 Hz. In practice the overhead is far further from the kick than the inside mic, so by the inverse-square law its kick is much quieter (a mic a few centimeters away versus one more than a meter away is a level difference of 30 dB or so). A copy that much quieter makes notches only a fraction of a decibel deep. The 3:1 rule is that idea in a simple form.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="comb filtering">
+Notch frequencies at odd multiples of 1/(2τ); 3:1 rule giving about 9.5 dB (20·log10(3)) and notches about 3–4 dB deep; flanging's origin with two tape machines and a finger on one reel's flange (often credited to Les Paul or to Abbey Road engineers for Lennon; check). Polarity flip on bottom snare mics as standard practice.
+</Callout>
+
+## Stereo
+
+### How we locate sounds
+
+To record left and right, you need to know how the ear tells them apart. A sound from your left reaches your left ear first and your right ear slightly later, by up to about 0.7 ms for a sound directly to one side. That's the **interaural time difference**. The head also casts an acoustic shadow, so the far ear hears the sound more quietly. That's the **interaural level difference**. The shadow only works for wavelengths shorter than the head, so it's strong at high frequencies and weak at low ones. The brain leans on time differences in the low and middle range and level differences in the high range. (For up and down, and front and back, it uses the way the outer ear's folds filter sound, which is individual to each person.)
+
+*Auditory scene analysis* noted that location is a surprisingly weak cue for grouping sounds together. It is still a strong cue for *where* each sound is once grouped, and stereo recording relies on it.
+
+### Stereo recording
+
+**Stereo** means two channels, one for each speaker or ear. Played on two speakers, a sound sent equally to both seems to come from a point midway between them, a *phantom image*. Make one channel louder or earlier and the image moves toward it. **Panning** does this with level alone: a knob that sends a single mic's signal more to one channel than the other.
+
+Stereo was invented early. Alan Blumlein, an engineer at EMI, patented a complete system in 1931, including a way to record it with two crossed figure-8 mics, and Bell Labs demonstrated stereo with Leopold Stokowski and the Philadelphia Orchestra in 1933. Stereo records went on general sale in 1958. Engineers have several ways to capture a scene in stereo, and they trade off image sharpness, spaciousness, and what happens when the two channels are added together into mono (on a mono radio, for example).
+
+<DataTable title="Stereo microphone techniques" caption="The main techniques, with typical settings. Mono compatibility matters because any time difference between the channels becomes comb filtering when they are summed.">
+
+| Technique | Setup | Cues it records | Character | Mono |
+|---|---|---|---|---|
+| **Spaced pair** (A–B) | Two mics (often omnis) 0.5–several m apart | Time (and some level) differences | Spacious, warm, enveloping; images can be vague, with a "hole in the middle" if too far apart | Comb filtering when summed |
+| **Decca tree** | Three omnis in a T, about 2 m wide, center one forward | Mostly time | The classic orchestral and film-score sound | As above, but a strong center |
+| **Near-coincident** (ORTF) | Two cardioids 17 cm apart, angled 110° | Level and time | A compromise: sharper images than a spaced pair, more air than XY | Mild coloring |
+| **Coincident** (XY) | Two cardioids, capsules at one point, angled 90–135° | Level only | Precise, narrow, less spacious | Excellent |
+| **Blumlein pair** | Two figure-8s crossed at 90° | Level only | Precise, with a lot of room from the rear lobes | Excellent |
+| **Mid-side** (M/S) | A forward mic (M) plus a sideways figure-8 (S); left = M + S, right = M − S | Level only | Width adjustable after recording by changing the amount of S | Perfect: summing cancels S, leaving M |
+| **Binaural** | Two small omnis in the ears of a dummy head | The listener's own time, level and ear-shape cues | Startlingly real on headphones; poor on speakers | — |
+
+</DataTable>
+
+<Callout kind="verify" title="stereo">
+Interaural time difference maximum (about 0.6–0.7 ms for an adult head); the duplex theory (Rayleigh 1907) with the crossover around 1.5 kHz; pinna cues for elevation and front/back. Blumlein's British patent 394,325 (filed 1931); Bell Labs' 1933 stereophonic demonstrations (Fletcher; the Philadelphia Orchestra under Stokowski, relayed from Philadelphia to Washington); stereo LPs in 1958 (Westrex 45/45 system). ORTF's 17 cm and 110° (Office de Radiodiffusion Télévision Française, 1960s); the Decca tree's origins (Roy Wallace, Arthur Haddy, 1950s); mid-side's origin (also Blumlein).
+</Callout>
+
+## Artificial space
+
+Once recordings could be made close and dry, the room became optional. Engineers wanted the warmth and depth of reverberation without the blur of an actual big room in the studio, and they wanted to choose how much, on which instrument. So they built space.
+
+### Echo chambers, plates, and springs
+
+The first answer was a real room used as a device. An **echo chamber** is a small, hard-surfaced room with a loudspeaker and one or more microphones. Send a signal to the speaker, record what the microphones hear, and mix that in with the dry sound. Bill Putnam, an engineer in Chicago, used a studio bathroom this way on the Harmonicats' "Peg o' My Heart" (1947), often called the first deliberate use of artificial reverb on a pop record. Major studios then built dedicated chambers: Capitol's, dug beneath its Hollywood tower in the mid-1950s; Abbey Road's; Gold Star's, which fed Phil Spector's Wall of Sound.
+
+Chambers took space. The German company EMT's **plate reverb** (the EMT 140, 1957) put the room in a box: a large, thin steel sheet hung under tension, with a transducer that set it vibrating and pickups that heard it ring. A damping pad set the decay time. Plates sound dense and bright, without a real room's distinct early reflections, and they became the sound of countless 1960s and 70s vocals and snare drums.
+
+The **spring reverb** is cheaper still: a signal drives one end of a coiled spring, and a pickup at the other hears the waves running back and forth along it. Hammond developed it to add reverb to its organs, and Fender built it into guitar amplifiers in the early 1960s. Springs have a recognizable boing and drip, especially on sharp attacks, and kicking an amp makes them crash. Surf guitar is drenched in them, and Jamaican dub engineers turned the spring's crash into an instrument.
+
+### Delay
+
+A **delay** is a single repeat, or a series of them, a fixed time after the original. In the 1950s the tool was tape: record onto one tape machine and play back from its playback head a moment later, and you have an echo whose time depends on the tape speed and the distance between the heads. At Sun Records in Memphis, Sam Phillips put a short single repeat, around a tenth of a second, on Elvis Presley's voice and Scotty Moore's guitar. That **slapback echo** became the sound of rockabilly. Feed some of the echo back into the input and you get repeating echoes, each a little quieter and, on tape, a little duller and noisier. Dedicated tape-echo machines followed (the Echoplex, the Binson Echorec, Roland's Space Echo). A delay timed to the beat turns into rhythm, as the Atlas entry on *I Feel Love* shows.
+
+<ListeningCue track="elvis-mystery-train" start="0:00" end="0:50">
+Sun Records slapback. Listen to the voice and the guitar: each sound has a quick, single repeat just behind it, too close to be a separate echo, which makes the small trio sound bigger and more urgent than a dry recording would.
+</ListeningCue>
+
+<ListeningCue track="dick-dale-misirlou" start="0:00" end="0:40">
+Surf guitar: the fast tremolo-picked notes are soaked in reverb, which is usually credited to Fender's spring reverb units, so each burst trails a splashy tail.
+</ListeningCue>
+
+### Digital reverb and convolution
+
+The first digital reverberation units arrived in the mid-1970s (the EMT 250 in 1976, then Lexicon's 224 in 1978). They worked on a principle Manfred Schroeder had worked out at Bell Labs in the early 1960s: feed the sound through a network of short delays that recirculate into one another, with a little loss on each pass. The echoes multiply until they're too dense to hear separately and die away exponentially, like a room's tail. These **algorithmic reverbs** don't simulate any particular room. They have controls: size, decay time, brightness, and **pre-delay** (an adjustable gap before the reverb starts, which mimics a big room's initial time gap and keeps the dry sound clear in front of its reverb).
+
+The other approach takes the impulse response literally. Record one in a real space (a starter pistol, a balloon, or, more accurately, a slow sine sweep that is then processed back into a click), and a computer can convolve any dry sound with it, as if the sound had been played there. **Convolution reverb** became practical in the late 1990s (Sony's DRE-S777 in 1999, then software such as Altiverb). Engineers now record impulse responses of famous halls, churches, and the old chambers, plates, and springs themselves, so a laptop can put a voice in Abbey Road's chamber or a cathedral that no longer exists.
+
+<Callout kind="note" title="What the lab is doing">
+RoomLab is a small convolution reverb with a synthetic impulse response. It computes the reflections a real shoebox room would produce (by mirroring the source in the walls, the *image-source* method), adds a noise tail scaled by Sabine's formula, and convolves the clap or the tune with the result using the browser's built-in convolution node. The echogram is that impulse response, drawn.
+</Callout>
+
+### Gated reverb
+
+The most famous artificial space of the 1980s was an accident turned into a style. At London's Townhouse Studios in 1979–80, working on Peter Gabriel's third album, the engineer Hugh Padgham and the drummer Phil Collins found that the studio's talkback microphone, which ran through a circuit that crushed every loud and quiet moment to nearly the same level, made the drums in the stone-walled live room sound enormous. Padgham then put a *noise gate* on that sound: a device that shuts the signal off as soon as it falls below a threshold. The result was a huge, bright burst of room on every hit that stopped dead a fraction of a second later. **Gated reverb** gives the drum the size of a cathedral and the clarity of a dry room, and it defined the drum sound of a decade.
+
+<ListeningCue track="phil-collins-in-the-air-tonight" start="3:30" end="4:10">
+For three and a half minutes the song is sparse and dry: drum machine, keyboards, voice. Then the real drums crash in with the most famous fill of the 1980s. Listen to each tom and snare hit: a huge room sound that is cut off abruptly, with no tail. (Start time estimated.)
+</ListeningCue>
+
+<DataTable title="Ways of making space" caption="Approximate dates of first commercial or well-known use; each needs checking.">
+
+| Device | Date | How it works | Sound |
+|---|---|---|---|
+| Real room | always | Mics placed far enough away to catch the room | Natural; can't be removed later |
+| Echo chamber | late 1940s | A hard room with a speaker and microphones | Natural, rich; one chamber, one sound |
+| Tape echo (slapback) | early-to-mid 1950s | Playback from tape a moment after recording | A distinct repeat; repeats get darker and noisier |
+| Plate | 1957 | A large steel sheet vibrated and picked up | Dense, bright, smooth; no early reflections |
+| Spring | 1940s (organs), early 1960s (guitar amps) | Waves along a coiled spring | Boingy, drippy; crashes when kicked |
+| Algorithmic digital | 1976 | Networks of recirculating delays | Adjustable, clean; can sound synthetic |
+| Gated | 1980 | A room sound shut off by a noise gate | Huge but instantly stopping |
+| Convolution | 1999 | A recorded impulse response applied to a dry sound | Any real space, or any vintage device |
+
+</DataTable>
+
+<Callout kind="verify" title="artificial space">
+Putnam and "Peg o' My Heart" (Universal Recording, Chicago, 1947) as the first artificial reverb in a pop hit. Capitol Studios' chambers (1956; often said to be designed with input from Les Paul; check). EMT 140 (1957); Hammond's spring reverb (patents around 1939–41; "Accutronics" later); the Fender Reverb Unit (1961) and spring reverb in Fender amps (1963). Sun Records slapback (two Ampex machines; repeat time often quoted 80–130 ms); Echoplex (c. 1959–61), Binson Echorec (1950s), Roland RE-201 Space Echo (1974). Schroeder's "Natural sounding artificial reverberation" (1962); EMT 250 (1976), Lexicon 224 (1978). Sony DRE-S777 (1999); Altiverb (2001); Farina's sine-sweep method (2000). The gated-reverb story (Gabriel's third album, 1980, "Intruder"; Townhouse's stone room; the SSL console's listen-mic circuit and the gate) and "In the Air Tonight" (1981). Whether "Misirlou" (1962) used a Fender reverb unit, an amp's built-in spring, or neither.
+</Callout>
+
+## How recording changed music
+
+Each change in how sound was captured changed what was worth playing and singing.
+
+### The acoustic era
+
+From Edison's phonograph (1877) until about 1925, records were made **acoustically**. There was no microphone and no amplifier. The performers' sound went into a large horn, and its energy alone moved a stylus that cut the groove. Only loud sounds close to the horn registered, and only a limited band of frequencies, roughly from a couple of hundred hertz to a few thousand.
+
+Music was rearranged to fit the horn. Ensembles crowded around it, with the loudest instruments at the back. A tuba often played the bass line because a double bass barely registered. Violinists sometimes used the *Stroh violin*, which replaced the body with a metal horn that aimed the sound at the recording horn. Singers leaned in for soft notes and stepped back for loud ones. Pianos were hard to record and drums nearly impossible. The voices that recorded best were big operatic ones with a strong <Term id="singers-formant">singer's formant</Term>, and Enrico Caruso became the first great recording star.
+
+<ListeningCue track="caruso-vesti-la-giubba-1907" start="0:00" end="1:30">
+An acoustic recording from 1907. Listen for what's missing: the deep bass and the high overtones are gone, and the small orchestra is thin and distant, while Caruso's voice, aimed straight into the horn, comes through loud and ringing. There is no room sound at all; the horn couldn't hear it.
+</ListeningCue>
+
+### The microphone
+
+In 1925 Western Electric's electrical system, with a condenser microphone and an amplifier driving the cutter, replaced the horn at the major labels. The frequency range widened greatly, quiet sounds registered, and, for the first time, a record could capture the room around the performers. Engineers immediately began arguing about how much room to capture.
+
+The microphone also made a new kind of singing possible: <Term id="crooning">crooning</Term>, from the chapter on the voice. A singer at speaking level, close to the mic, sounds intimate, and the proximity effect adds warmth. Bing Crosby built a career on it. The microphone had turned the record from a document of a concert into a sound that could only exist on record: no one in a concert hall ever heard Crosby as a listener at home did, from a few centimeters away.
+
+### Tape and the multitrack
+
+Magnetic tape, developed in Germany in the 1930s and adopted by American studios after 1948 (Crosby again was an early backer, to pre-record his radio show), could be cut, spliced, and recorded over. Les Paul used it to build records out of layers. He recorded a part, then played along with it while recording a new layer, a process now called *overdubbing*. Ampex later built him one of the first eight-track machines. **Multitrack recording** (each part on its own track of the same tape, so it can be recorded separately and balanced later) spread through the 1960s: four tracks, then eight, sixteen, and twenty-four by the mid-1970s.
+
+<ListeningCue track="les-paul-how-high-moon" start="0:00" end="1:00">
+Les Paul and Mary Ford, 1951. Every guitar part and every one of the stacked vocal parts is Paul or Ford, recorded one layer at a time on tape. No band ever played this together in a room.
+</ListeningCue>
+
+Multitrack changed the room's role. If parts are recorded separately, they need to be *isolated*: each mic should hear only its own instrument, or the tracks can't be balanced independently. Studios in the late 1960s and 70s grew deader, with booths, baffles between players, and close mics on everything, and the reverb was added afterwards from a plate or chamber. Many records of the 1970s have a famously dry, close, "in the box" sound. In the 1980s fashion turned back toward live rooms, partly through the gated drums of the Townhouse's stone room.
+
+### Close and intimate
+
+The line runs from Crosby to the present. Once the microphone carries the voice, a singer can use the whole range of the voice down to breath, lip noise, and whisper, and the proximity effect and a dry, close sound read as intimacy. Billie Eilish's records, made largely in a bedroom with her brother Finneas O'Connell, are the modern extreme: a voice sung very softly into a sensitive condenser a few centimeters away, with almost no room, so that it seems to be right inside your head. It's a listening position no one could ever occupy at a concert, and it's the emotional core of the music.
+
+<ListeningCue track="billie-bad-guy" start="0:00" end="0:45">
+Listen to the voice's distance: almost no room around it, every breath audible, the low end of the voice slightly full. It's sung quietly, and the recording places you closer than anyone could stand.
+</ListeningCue>
+
+<Callout kind="check" title="Acoustic versus electrical">
+Why did the tuba replace the double bass in many acoustic-era recordings, and why could a crooner not have had a career before 1925?
+
+<Answer>
+The recording horn captured only loud sound close to it, in a limited frequency band. The double bass's quiet, low tone hardly moved the stylus, while the tuba's loud, focused sound did. Crooning depends on singing at conversational level close to a microphone and letting an amplifier supply the loudness, with the proximity effect adding warmth. A horn has no amplifier, so a soft voice would barely register; only a loud, projected voice could make a record.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="recording history">
+Acoustic-era frequency range (often quoted as roughly 250–2,500 Hz or 168–2,000 Hz; check a source such as Read & Welch, or Day 2000); ensemble placement and the tuba; the Stroh violin (Augustus Stroh, patented 1899); Caruso's 1907 "Vesti la giubba" as one of the first million-selling records (often claimed; check). Western Electric's system (Maxfield & Harrison, 1925) and its adoption by Victor and Columbia. Magnetic tape: AEG Magnetophon, Ampex Model 200 (1948), Crosby's sponsorship. Les Paul's sound-on-sound and the Ampex eight-track ("the Octopus," 1957). The growth of track counts. The "dead" 1970s studio and the return of live rooms (Zak 2001; Horning 2013). Billie Eilish's recording setup (often reported as a Neumann TLM 103 in Finneas's bedroom; check).
+</Callout>
+
+## The recording chain at a glance
+
+<DataTable title="What shapes a recorded sound" caption="Each link in the chain is a choice. The perceptual column links to the earlier chapters that explain why it matters.">
+
+| Choice | Options | What it changes | Why it matters to the ear |
+|---|---|---|---|
+| Microphone type | Dynamic, condenser, ribbon | Detail, high end, robustness | Brightness and attack (*From ear to percept*) |
+| Polar pattern | Omni, cardioid, hypercardioid, figure-8 | What's rejected; how much room; proximity bass | Direct-to-reverberant ratio as distance |
+| Distance | Close to far | Level (inverse-square), room sound, proximity effect | Distance and intimacy |
+| Number of mics | One, a stereo pair, many close mics | Width, comb filtering, isolation | Localization; fusion and streams (*Auditory scene analysis*) |
+| The room | Booth to cathedral | Early reflections, RT60, room modes | Size, envelopment, blur |
+| Artificial space | Chamber, plate, spring, tape, digital, convolution, gated | Space chosen part by part, after recording | The same cues, now designed |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. What a microphone is, and how dynamic, condenser, and ribbon designs differ.
+2. Pressure versus pressure difference, and how omni, figure-8, cardioid, and hypercardioid patterns follow; why directional mics hear less reverberation.
+3. The proximity effect, why it happens, and how singers use it.
+4. The inverse-square law and the trade-off between close and distant miking.
+5. Direct sound versus reverberation, the critical distance, and the direct-to-reverberant ratio as a distance cue.
+6. The impulse response and its three parts (direct, early reflections, tail); the precedence effect.
+7. RT60 and Sabine's formula; why bigger, harder rooms ring longer; room modes below the Schroeder frequency.
+8. The architecture-shaped-music argument, with at least one claim you can state *and* qualify.
+9. Comb filtering: where it comes from, how it sounds, and the 3:1 rule.
+10. Interaural time and level differences; panning; at least three stereo techniques and their trade-offs.
+11. The artificial-space devices (chamber, plate, spring, tape delay, algorithmic, convolution, gated) and what each sounds like.
+12. How acoustic recording, the microphone, tape, and multitrack each changed performing and composing.
+
+**Decisions for your rewrite:**
+
+- **Scope.** This is a long chapter. You could split it (microphones and rooms; artificial space and history), or cut the stereo section to a summary and leave stereo's use in a mix to the mixing chapter.
+- **The hook.** I opened with two mics in one hall. Alternatives: Sabine timing cushions at night; the moment the drums come in on "In the Air Tonight"; Lucier's room; or a phone recording of your own voice in the bathroom and in a closet full of clothes.
+- **How much formula.** Sabine's formula is simple and worth keeping. The critical-distance and Schroeder formulas could go in a footnote or a table, or be left to the lab readouts.
+- **Examples.** Swap in recordings you know: a famous plate vocal, a spaced-pair orchestral recording against a close-miked one, a dub track built on spring crashes, a binaural recording on headphones, a classical record made in a church you've been in. If you find an official pair of recordings of the same piece in a dry studio and a reverberant church, that's the most direct demonstration possible.
+- **The architecture argument.** Decide how far to go. You could present it as a debate, or pick one well-documented case and go deep.
+- **Overlap with the mixing chapter.** That chapter now assumes reverb, delay, stereo and multitrack from here. Its recaps of them can be short.
+
+**Misconceptions to watch for:**
+
+- "A recording captures the sound of an instrument." It captures the sound at one or more places, through particular ears, in a particular room.
+- "Condensers are better microphones." They're different; dynamic mics win on loud, close sources and on stage.
+- "Reverb is echo." An echo is a distinct repeat you hear separately; reverb is a dense wash in which no repeat is heard separately. Early reflections fall in between and aren't heard as echoes at all.
+- "Reverberation gets quieter as you move away from the source." Roughly, it doesn't: the direct sound does.
+- "More microphones capture more of the sound." Each extra mic is a delayed copy that can comb-filter the others.
+- "Gregorian chant was written for cathedral reverb." A plausible fit, not an established cause.
+- "Stereo was invented in the 1950s." It was patented in 1931; it went on sale to the public in 1958.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Barron, M. (2010). *Auditorium Acoustics and Architectural Design* (2nd ed.). Spon Press.
+- Beranek, L. (2004). *Concert Halls and Opera Houses: Music, Acoustics, and Architecture* (2nd ed.). Springer.
+- Bagenal, H. (1930). Bach's music and church acoustics. *Music & Letters*, 11(2), 146–155.
+- Blauert, J. (1997). *Spatial Hearing: The Psychophysics of Human Sound Localization* (rev. ed.). MIT Press.
+- Byrne, D. (2012). *How Music Works*. McSweeney's.
+- Day, T. (2000). *A Century of Recorded Music: Listening to Musical History*. Yale University Press.
+- Eargle, J. (2004). *The Microphone Book* (2nd ed.). Focal Press.
+- Forsyth, M. (1985). *Buildings for Music: The Architect, the Musician, and the Listener from the Seventeenth Century to the Present Day*. MIT Press.
+- Horning, S. S. (2013). *Chasing Sound: Technology, Culture, and the Art of Studio Recording from Edison to the LP*. Johns Hopkins University Press.
+- Howard, D., & Moretti, L. (2009). *Sound and Space in Renaissance Venice: Architecture, Music, Acoustics*. Yale University Press.
+- Kuttruff, H. (2009). *Room Acoustics* (5th ed.). Spon Press.
+- Litovsky, R. Y., Colburn, H. S., Yost, W. A., & Guzman, S. J. (1999). The precedence effect. *Journal of the Acoustical Society of America*, 106(4), 1633–1654.
+- Lockheart, P. (2003). A history of early microphone singing, 1925–1939: American mainstream popular singing at the advent of electronic microphone amplification. *Popular Music and Society*, 26(3), 367–385.
+- Sabine, W. C. (1922). *Collected Papers on Acoustics*. Harvard University Press.
+- Schroeder, M. R. (1962). Natural sounding artificial reverberation. *Journal of the Audio Engineering Society*, 10(3), 219–223.
+- Thompson, E. (2002). *The Soundscape of Modernity: Architectural Acoustics and the Culture of Listening in America, 1900–1933*. MIT Press.
+- Zahorik, P., Brungart, D. S., & Bronkhorst, A. W. (2005). Auditory distance perception in humans: A summary of past and present research. *Acta Acustica united with Acustica*, 91(3), 409–420.
+- Zak, A. (2001). *The Poetics of Rock: Cutting Tracks, Making Records*. University of California Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially Bagenal 1930's pages, Lockheart 2003's volume and pages, Schroeder 1962's issue, and whether Zahorik et al. 2005 or Zahorik 2002 (*JASA*) is the better citation for direct-to-reverberant distance cues. The text also cites Allen & Berkley (1979) implicitly for the image-source method; add it if the lab is described in the final chapter.
+</Callout>

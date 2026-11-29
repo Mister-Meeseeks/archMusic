@@ -1233,3 +1233,22 @@ main { padding: 0 1rem 6rem; }
   .ph-mlabel { width: auto; font-size: 0.58rem; }
   .ph-mrow { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* ---------- v4-07: RoomLab and PolarPatterns ---------- */
+.rm-room { fill: var(--surface); stroke: var(--ink); stroke-width: 1.5; }
+.rm-rc { fill: color-mix(in srgb, var(--tone-b) 8%, transparent); stroke: var(--tone-b); stroke-width: 1; stroke-dasharray: 4 3; }
+.w-plot .rm-refl { stroke: var(--tone-a); stroke-width: 0.9; opacity: 0.55; }
+.w-plot .rm-direct { stroke: var(--tone-b); stroke-width: 2; }
+.w-plot .rm-polar { fill: color-mix(in srgb, var(--tone-a) 22%, transparent); stroke: var(--tone-a); stroke-width: 1.2; }
+.w-plot .rm-polar.is-back { stroke-dasharray: 2 2; fill: color-mix(in srgb, var(--tone-a) 8%, transparent); }
+.rm-mic { fill: var(--tone-a); }
+.rm-src { fill: var(--tone-b); }
+.w-plot .rm-bin { stroke: var(--tone-a); opacity: 0.8; stroke-linecap: butt; }
+.w-plot .rm-dbin { stroke: var(--tone-b); stroke-width: 3; stroke-linecap: butt; }
+.w-plot .rm-decay { stroke: var(--ink); stroke-width: 1.3; stroke-dasharray: 5 4; opacity: 0.7; }
+.rm-note { margin: 0; font-size: 0.82rem; color: var(--muted); }
+.pp-curve { fill: color-mix(in srgb, var(--tone-a) 18%, transparent); stroke: var(--tone-a); stroke-width: 1.8; }
+.pp-curve.is-back { fill: color-mix(in srgb, var(--tone-b) 14%, transparent); stroke: var(--tone-b); stroke-dasharray: 4 3; }
+.pp-ring { fill: none; stroke: var(--rule); stroke-width: 0.8; }
+.pp-axis { stroke: var(--rule); stroke-width: 0.8; }
+.pp-arrow { fill: var(--ink); }
