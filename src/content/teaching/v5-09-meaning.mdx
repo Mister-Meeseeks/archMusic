@@ -1,0 +1,605 @@
+---
+title: "Narrative, Lyrics, Emotion, and Meaning"
+volume: 5
+chapter: 9
+summary: Most of the world's music is sung, and almost all of it is heard as being about something. How words are fitted to rhythm and melody, when music paints its words and when analysts only think it does, how rhyme, lines, verse, and chorus carry a song's argument, what the voice and the rapper's flow add, what music without words can mean (programs, topics, leitmotifs, narrative), how listeners recognize emotion in music and how much of that is learned, and what happens when the words and the music disagree.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [pitch, note-names, octave, semitone, interval, chord, major-minor, scale, key, tonic, dominant, cadence, roman-numerals, beat, meter, tempo, subdivision, syncopation, accent, metrical-hierarchy, rhythmic-anticipation, anacrusis, hypermeter, phrase, motif, contour, step-leap, melodic-transformation, ornament, register, timbre, dynamics, tension, emotion-mechanisms, expectation-types, predictive-processing, song-sections, strophic, musical-form, sonata-form, hookline, ostinato, phonation-type, crooning, formant-tuning, vowel-space, resolution, counterpoint, imitation, fugue, formant, twelve-bar-blues, reverb, note-values, drone, simple-compound-meter, raga, atonality]
+lintIgnore: [consonance, spectrum] # "consonant" and "consonance" here mean speech sounds and a rhyme type, not consonance between notes; "Spectrum" only in a journal title (Music Theory Spectrum)
+introduces: [prosody, syllabic-setting, word-painting, rhyme-types, rap-flow, vocal-persona, mondegreen, program-music, musical-topic, lament-bass, leitmotif, musical-narrative, valence-arousal, emotion-cues]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. Two new labs. **Words on the beat** puts a line of text on a metrical grid and marks where the words' stresses fight the meter; one of its lines shows how moving the beat changes what a sentence means. **Six dials on one tune** changes mode, tempo, register, loudness, articulation, and timbre independently and shows where a simple model of the research puts the result. Hide the model and decide by ear first. There are also four tables and a lot of listening. Then write your version in `src/content/chapters/v5-09-meaning.mdx`.
+
+This is the last chapter of Volume V and the first to deal with words. It leans on the *Phrase* chapter (lines, rhymes, and the hook), on *Form* (verse and chorus), on *The human voice* (expression), and on *Attention, memory, expectation, and emotional response*, which already covered perceived versus felt emotion and the eight routes by which music induces feeling. Here we build on those rather than repeat them. The chapter is long because its subject is three subjects. Decide in your rewrite whether to keep all of them (see the end).
+
+**On lyrics and copyright.** Song lyrics are copyrighted, so this draft quotes at most a few words of any modern song and otherwise describes. The longer quotations are public domain: Elizabethan verse, the King James Bible, Goethe, hymns, nursery rhymes. Keep to the same rule in your version.
+</Callout>
+
+## The question
+
+Most of the world's music is sung. Most of the music people choose to listen to has words, and the words are often the first thing they'll tell you a song is "about." Yet the words of a hit song, written out on paper, can look thin or even silly. Something happens when they are sung.
+
+That raises three questions this chapter takes in turn.
+
+- **How do words and music fit?** Language has its own rhythm and its own melody. Setting words to music means negotiating between the two, and listeners notice at once when it goes wrong. This is the craft side: prosody, rhyme, line, verse and chorus, the voice, and the rapper's flow.
+- **What can music mean without words?** Instrumental music clearly isn't meaningless; a funeral march isn't mistaken for a dance. But what exactly does it mean, and how? This is an old argument, and it isn't settled.
+- **What do words and music do to each other?** Listeners recognize emotions in music partly by cues it shares with the voice. When the words say one thing and the music says another, which wins?
+
+## Words in time
+
+### Speech has a rhythm
+
+Say "record" as a noun (a REC-ord) and as a verb (to re-CORD). Same letters, different word, and the only difference is which syllable is **stressed**: louder, longer, and higher or more pitch-moving than its neighbors. English words have fixed stress patterns, and English speech arranges stressed and unstressed syllables into a loose rhythm. Linguists call the rhythm, stress, and intonation of speech its **prosody**.
+
+Songwriters use the same word for a related thing. In song, good prosody means the music respects the language's prosody: stressed syllables fall on strong beats and get longer notes, unstressed ones fall in between. The Berklee songwriting teacher Pat Pattison widens the term to mean any fit between what a song says and how it's built (a line about being off balance set in an unbalanced line length, for instance), and we'll come back to that wider sense. Start with the narrow one.
+
+### Stress meets meter
+
+The *Musical time* and *Beat* chapters described the metrical hierarchy: in 4/4, the downbeat is strongest, beat 3 next, beats 2 and 4 weaker, the eighth notes between beats weaker still. A line of verse has its own hierarchy of stresses. A good setting lines the two up.
+
+That's not just a teaching rule. Palmer and Kelly (1992) found that in English songs, stressed syllables fall on strong metrical positions far more often than chance would predict, and that singers given new words to fit to a tune move stresses onto strong beats without being told to. Halle and Lerdahl (1993) turned the intuition into a formal model of text setting whose core constraint is the one this chapter's lab uses: a stressed syllable shouldn't sit on a weaker metrical position than the unstressed syllable next to it. There's evidence that listeners process the mismatch, too: in an EEG study, sung words whose stress fell on the wrong beat produced different brain responses from well-set ones (Gordon, Magne & Large, 2011).
+
+This explains a feature of melodies you've met before: the <Term id="anacrusis">pickup</Term>. Many lines of English verse begin with an unstressed syllable ("A-MA-zing GRACE"). To put the first stress on the downbeat, the tune has to start on the beat before it. Tunes start with pickups because sentences do.
+
+<ProsodyLab line="twinkle" />
+
+<Callout kind="try">
+1. Play **Twinkle, twinkle** as sung, then **One beat late**, and speak the words along with the highlighted syllables each time. The late version isn't wrong in pitch or rhythm; it's wrong in English. Most people hear "twin-KLE" at once.
+2. Try **Pushed**. Three stresses now arrive an eighth note early, as in a lot of pop singing. The lab doesn't flag them as clashes, because nothing stronger sits next to them: the <Term id="rhythmic-anticipation">anticipation</Term> is heard as belonging to the beat it leans into. Syncopation and bad prosody are different things.
+3. Switch to **Amazing grace** and choose **No pickup**. Count the clashes. Then put it back to **As sung** and move "A" onto the downbeat yourself with the arrows.
+</Callout>
+
+<Callout kind="verify" title="stress and meter">
+Check Palmer & Kelly (1992), *Journal of Memory and Language* 31(4): what corpus they used, and the design of the production task. Check Halle & Lerdahl (1993), *Current Musicology* 55: that the main constraint is stated roughly as here (they also deal with line-length and phrasing; Hayes & Kaun 1996 is a later refinement). Check Gordon, Magne & Large (2011), *Frontiers in Psychology* 2:352: the design (I believe sung sentences with stress aligned or misaligned with meter) and the finding. The lab's rule is a simplification: it ignores phrase-level stress, rests, and length.
+</Callout>
+
+### Moving the beat moves the meaning
+
+Not every syllable has a fixed stress. In "I never said she stole my money," only "nev-" and "mon-" are fixed. The other words can each carry the main emphasis, and the sentence means something different each time. Linguists use it to show that emphasis carries meaning: "I never said she stole my money" (someone else did); "I never said *she* stole my money" (someone else stole it).
+
+In a song, the meter decides. Whatever word lands on the strongest, longest position is the one the listener hears as emphasized, whether the writer meant it or not.
+
+<ProsodyLab line="never" lines={['never']} />
+
+<Callout kind="try">
+Play each setting (**SHE**, **I**, **SAID**, **MONEY**) and say the line along with it. Does the meaning really change? Then build your own: put "stole" on the downbeat of bar 2. What does the line mean now?
+</Callout>
+
+This is why songwriters sweat over which word sits on the downbeat of the chorus, and why a cover version that shifts the rhythm of a line can change what it means. It is also the craft's main pitfall: setting "the" or "and" on the strongest beat of a bar gives emphasis to a word that can't use it.
+
+### Other languages, other rules
+
+The English rule isn't universal, because the languages aren't. French has no fixed word stress in the English sense: prominence falls at the end of a phrase. French songs follow that pattern less strictly than English songs follow theirs (Temperley & Temperley, 2013). In tone languages such as Cantonese, where the pitch contour of a syllable is part of the word, songwriters have a different constraint: the melody's ups and downs tend to follow the tones of the words, so the words stay intelligible. Cantonese pop does this closely; Mandarin pop much less, and the reasons are still debated (Schellenberg, 2012). Latin chant, Arabic poetry, and Sanskrit verse count syllable *length* rather than stress, and their music follows quantity instead.
+
+<Callout kind="verify" title="other languages">
+Check Temperley & Temperley (2013), "Stress-meter alignment in French vocal music," *JASA* 134(1): the corpus and the finding (that French shows weaker alignment than English, and where alignment occurs). For tone languages, check Murray Schellenberg (2012), "Does language determine music in tone languages?" *Ethnomusicology* 56(2), and Wong & Diehl (2002) on Cantonese. Check the claim about quantitative meter in Latin, Arabic, and Sanskrit verse and its musical settings; I'm confident about the poetry, less about how strictly the music follows it.
+</Callout>
+
+<Callout kind="check">
+A songwriter's chorus begins "and I will always..." with "and" on the downbeat of the chorus. What's wrong, and what are two ways to fix it without changing the words?
+
+<Answer>
+"And" is unstressed and the downbeat is the strongest position, so the setting gives emphasis to the least important word, and the stress pattern of the line is out of step with the meter. Fixes: make "and" a pickup, so "I" (or "al-") lands on the downbeat; or keep the start but push the stressed syllable early with an anticipation so the stress takes the beat's weight; or lengthen the important word so it gets an agogic accent.
+</Answer>
+</Callout>
+
+### One note or many
+
+How many notes each syllable gets is the other basic choice. A **syllabic** setting gives each syllable one note: words go by quickly and clearly, which suits narrative ballads, patter songs, and most verses. A **melismatic** setting stretches one syllable over many notes, a **melisma**. The words slow almost to a stop and the voice takes over. Medieval chant called the middle ground, two to a handful of notes per syllable, **neumatic**.
+
+Melisma tends to fall on the words that matter most, or on the words that matter least because everyone knows them. In chant, the "Alleluia" carries long melismas on its final syllable. In Handel, a single word such as "exalted" can run for bars. In gospel and the R&B tradition that grew from it, melisma is an expressive signature: a singer like Whitney Houston can spend a whole bar on one vowel, and the run *is* the meaning.
+
+Melisma also costs intelligibility. The *Human voice* chapter showed why very high notes blur vowels: the singer has to tune the first formant to the pitch, so all vowels drift toward "ah." Add fast runs, loud bands, and reverb, and listeners miss a lot of words. In one study listeners transcribed short excerpts from twelve genres, and their accuracy varied widely between genres, with substantial loss even in the clearest (Condit-Schultz & Huron, 2015).
+
+Misheard lyrics have a name. In 1954 the writer Sylvia Wright recalled hearing a line from the Scottish ballad "The Bonnie Earl o' Moray" as a child: "They hae slain the Earl o' Moray, and Lady Mondegreen." The real line is "and laid him on the green." A **mondegreen** is a mishearing that makes a different sense. Mondegreens are good evidence that listening to lyrics is active: listeners build words out of half-heard sounds using what they expect to hear, the same predictive listening the *Expectation* chapter described.
+
+<Callout kind="verify" title="melisma and intelligibility">
+Check Condit-Schultz & Huron (2015), "Catching the lyrics," *Music Perception* 32(5): the genres, the overall intelligibility figure, and which genres were best and worst. Check that "neumatic" is the standard chant term for the middle category. Check the Wright story: "The Death of Lady Mondegreen," *Harper's Magazine*, November 1954, and the ballad text.
+</Callout>
+
+## Painting the words
+
+### Madrigalisms
+
+The most literal way for music to mean something is to imitate it. **Word painting** sets a word so the music depicts it: a rising line on "ascend," a fast run on "flying," a single voice on "alone." English writers call it **madrigalism**, because the Italian and English madrigal of the late sixteenth century made a game of it.
+
+The classic example is Thomas Weelkes's "As Vesta Was from Latmos Hill Descending," published in 1601 in *The Triumphs of Oriana*, a collection in praise of Queen Elizabeth I. The text practically dictates the music: Vesta descends ("descending" falls), a maiden queen climbs the hill ("ascending" rises), Diana's nymphs come running "first two by two, then three by three together" (two voices, then three, then all), leaving their goddess "all alone" (one voice).
+
+<ListeningCue track="weelkes-vesta" start="0:00">
+Follow the text (it's public domain and easy to find). Listen for the falling line on "descending," the rising line on "ascending," the voices pairing off on "two by two" and grouping on "three by three," and the single voice on "all alone." The final section repeats "Long live fair Oriana" in imitation for over a minute: a different kind of painting, of a crowd cheering. Note the times as you hear them.
+</ListeningCue>
+
+### Handel
+
+Baroque composers inherited the habit. Handel's *Messiah* (1742) sets Isaiah: "Every valley shall be exalted, and every mountain and hill made low; the crooked straight, and the rough places plain." The tenor's "exalted" climbs in long melismas; "low" drops; "crooked" zigzags between two notes; "straight" is a single held note; "plain" is level.
+
+<ListeningCue track="handel-every-valley" start="0:00">
+The tenor aria from the same *Messiah* recording as the "Hallelujah" in the *Function* chapter. Listen for "exalted" (a long rising melisma), the hill made "low," the zigzag on "crooked," and the held note on "straight." Which ones would you have noticed without the words in front of you?
+</ListeningCue>
+
+### Schubert: painting the scene
+
+Schubert's songs show a subtler kind of painting. In "Gretchen am Spinnrade" (1814), from Goethe's *Faust*, Gretchen sits at her spinning wheel thinking about Faust. The piano's endless circling figure is the wheel and her obsessive thoughts at once. When she recalls his kiss, the figure stops; then it starts again, haltingly, as if she has to restart the wheel. In "Erlkönig" (1815), on Goethe's ballad of a father riding through the night with his dying son, the piano's hammering repeated notes are the gallop, and one singer plays four characters: the narrator in the middle of the voice, the father low and steady, the terrified son high and rising, the Erlking seductive and sweet, in major.
+
+<ListeningCue track="schubert-gretchen" start="0:00">
+Listen for the moment the spinning figure stops, at the memory of the kiss, and how it restarts. Then listen to the end: does the wheel ever really stop?
+</ListeningCue>
+
+<ListeningCue track="schubert-erlkonig" start="0:00">
+Four characters, one singer. Track the son's cries of "Mein Vater, mein Vater!" Each one is pitched higher than the last. At the end the gallop stops and the last line ("in his arms the child was dead") is almost spoken.
+</ListeningCue>
+
+This is painting at the level of the scene, not the single word. It also shows how prosody and painting interact: Schubert sets the narrator's last line as recitative, in speech rhythm, because the story has run out of music.
+
+### Lament
+
+Some depictions harden into conventions. From the early seventeenth century, a bass line falling step by step through a fourth, from tonic down to dominant and often filling in every semitone, became a sign of grief: the **lament bass**. Ellen Rosand (1979) traced it from Monteverdi's Venetian operas into the rest of Europe. Repeated as a <Term id="ostinato">ground bass</Term>, it underpins the most famous lament in English, Dido's "When I am laid in earth" from Purcell's *Dido and Aeneas* (around 1689).
+
+<ListeningCue track="purcell-dido-lament" start="0:00">
+Find the ground: the bass falls by semitones and then cadences, and the pattern repeats under the whole aria. Notice how Dido's phrases don't line up with the ground's: her lines start and end at different points in its cycle, so the voice seems to struggle against a fate that keeps turning. Listen for "Remember me," repeated.
+</ListeningCue>
+
+Here the line between depiction and convention blurs. A falling line plausibly *resembles* sinking, sighing, or weeping. But after Purcell, a falling chromatic bass also *refers* to a tradition of laments, and a knowing listener hears both.
+
+### In popular song
+
+Popular songwriters paint too, usually more lightly. The octave leap on "Some-where" in "Over the Rainbow" (the *Melody* chapter) is often described as an arc reaching over the rainbow. Cole Porter's "Ev'ry Time We Say Goodbye" (1944) sings of the change "from major to minor" while the harmony makes that change under the words. Leonard Cohen's "Hallelujah" (1984) goes further: its opening verse describes its own chord progression, naming "the fourth, the fifth" as the band plays IV and V, then a minor chord "falling" and a major one "lifting" as they arrive.
+
+<ListeningCue track="cohen-hallelujah" start="0:00">
+Listen to the first verse with the chord numbers in mind: IV and V as the words name them, then a minor chord and a major one. (The exact time of the line is an estimate; it's within the first minute.) Is this word painting, or a joke about word painting?
+</ListeningCue>
+
+<ListeningCue track="ella-every-time-goodbye" start="0:00">
+Wait for the line about the change "from major to minor." What happens in the harmony underneath? (Time estimated; it's in the second half of the first chorus.)
+</ListeningCue>
+
+### The real and the overclaimed
+
+Once you start looking, you can find word painting everywhere, and that's the problem. A melody moves up or down at almost every note, and almost every line has a word that can be read as going up or down. Some tests separate the real cases from the overclaimed ones:
+
+- **Is the gesture unusual for its context?** Phrases rise toward the middle and fall at the end anyway (the *Melody* chapter's arch). A falling line on "fall" at a phrase ending proves nothing.
+- **Does it survive the strophic test?** In a strophic song, every verse is sung to the same music. A gesture that "paints" a word in verse 1 is sung to different words in verse 2, so it can only be painting if it was written for one verse, which is unusual in strophic songs.
+- **Is it local and literal?** The convincing cases (Weelkes, Handel) are short, specific, and obvious once pointed out.
+- **Is there evidence of intent?** Composers' letters, sketches, and the conventions of the time can tell you whether a device was expected. Madrigal composers were explicitly expected to paint; most pop songwriters weren't, and some say plainly that they don't.
+
+Word painting is real, and it's a good tool. But claims that a particular rock song "paints" its lyrics deserve the same scrutiny as any other claim of hidden meaning.
+
+<Callout kind="verify" title="word painting">
+Check: the Weelkes text and publication (*The Triumphs of Oriana*, ed. Thomas Morley, 1601); the Handel text and the setting of each word, and Messiah's premiere date (Dublin, April 1742); the Gretchen (1814) and Erlkönig (1815) dates and the details (where the spinning figure stops; the son's cries rising; the Erlking in major; the final recitative). Check Rosand (1979), *Musical Quarterly* 65(3), on the descending tetrachord, and the Dido ground (I believe a five-bar ground in G minor descending chromatically from G to D before cadencing). Check the Porter line and the harmony beneath it, and the chords under Cohen's first verse (in the original key, I believe C: F, G, Am, F). Find a source where a songwriter disclaims word painting, or drop that claim.
+</Callout>
+
+<Callout kind="check">
+In a strophic hymn, the melody of every verse leaps up on the third word. In verse 2 the third word is "heaven." Is that word painting?
+
+<Answer>
+Probably not. The same leap is sung to different words in every other verse, so it wasn't written for "heaven"; the match is a coincidence of that verse. (A hymn singer may still *feel* it as painting, which is a real effect on the listener, but it isn't evidence of the composer's intent.)
+</Answer>
+</Callout>
+
+## Lines, rhyme, and the hook
+
+### Rhyme and the line
+
+The *Phrase* chapter showed that a new line of lyrics is one of the cues that marks a phrase boundary, and that rhymes tie lines into pairs. Rhyme does two jobs at once. It marks the end of a unit, like a cadence, and it makes the words easier to remember and to predict: once you have heard the first line of a couplet, you're already guessing the last word of the second.
+
+Not all rhymes are equal. Pattison and other songwriting teachers sort them by strength:
+
+<DataTable title="Rhyme types" caption="Ordered from most to least closed. Examples invented or public domain. After Pattison's Songwriting: Essential Guide to Rhyming (1991), simplified.">
+
+| Type | What matches | Example | Effect |
+|---|---|---|---|
+| Perfect | The stressed vowel and everything after it | *love / glove*, *descending / ascending* | Strong closure; can sound predictable |
+| Family | Vowel the same, final consonants from the same phonetic family | *rub / mud* (two voiced stops) | Nearly as closed, less obvious |
+| Assonance | Vowel only | *love / run* | Open; the ear hears a connection, not an ending |
+| Consonance | Final consonants only | *love / move* | Weaker still |
+| Internal | Rhymes inside the line, not just at the end | "The ship was *cheered*, the harbour *cleared*" (Coleridge) | Density, momentum |
+| Multisyllabic | Two or more syllables matched at once | *ascending / descending* | Virtuosity; central to rap |
+
+</DataTable>
+
+The practical point, in Pattison's terms, is **stability**. Perfect rhyme, even numbers of lines, and matching line lengths sound settled; slant rhymes, odd numbers of lines, and lines of unequal length sound unsettled. A songwriter can use that the way a composer uses a half cadence versus a full one: an unresolved verse for an unresolved situation, a perfectly closed chorus for a conclusion. That's prosody in the wide sense: the structure supporting the meaning.
+
+<Callout kind="verify" title="rhyme and stability">
+Check Pattison's rhyme categories and names (perfect, family, assonance, consonance, and the rest) in *Songwriting: Essential Guide to Rhyming* (Berklee Press, 1991) and *Writing Better Lyrics* (2nd ed., 2009), and his stable/unstable structure argument. The examples in the table are mine, except the internal rhyme, from Coleridge's "The Rime of the Ancient Mariner" (1798). Check that "rub / mud" fits Pattison's definition of family rhyme (voiced plosives b, d, g as one family).
+</Callout>
+
+### Verse as story, chorus as thesis
+
+The *Form* chapter described the verse–chorus song as alternation with return. Lyrics give the two sections different jobs.
+
+The **verse** carries the narrative. Its words change each time, so it holds the specifics: who, where, what happened. Songwriting teachers push writers toward concrete detail in verses, things the listener can see. The **chorus** is the thesis: the same words every time, usually including the title, usually a general statement the verses have earned. The <Term id="hookline">hook</Term> sits there, typically on the first or last line, often on the highest or longest notes, so that prosody at the scale of the whole song puts the most important words in the most prominent place.
+
+Because the chorus repeats and the verses don't, the chorus's meaning can change as the song goes on. Each verse gives the same words a new context. The extreme case is the "twist" chorus, a country-music specialty. George Jones's "He Stopped Loving Her Today" (1980, written by Bobby Braddock and Curly Putman) spends its verses on a man who has kept loving a woman for decades after she left. The title line only turns up late, and when it does it means something you didn't expect.
+
+<ListeningCue track="george-jones-stopped-loving" start="0:00">
+Listen for how the verses build up the man's devotion, and for what the title line turns out to mean when it finally arrives. Notice the spoken passage near the end: the song briefly stops being sung at exactly the point where its story ends.
+</ListeningCue>
+
+Older forms divide the work differently. In a strophic ballad like "Blowin' in the Wind" (the *Form* chapter), each verse asks questions and the refrain answers them in the same words every time. In the 12-bar blues, the AAB lyric (the *Form* chapter again) states a line, repeats it, and caps it with a rhyming answer: a joke's setup, setup, punchline.
+
+<DataTable title="What each section of a song does with words" caption="Tendencies in Anglo-American popular song, not rules. Many great songs break them.">
+
+| Section | Words | Typical job | Typical setting |
+|---|---|---|---|
+| Verse | Change each time | Narrative, detail, scene | Syllabic, speech-like rhythm, lower and narrower range |
+| Pre-chorus | Change or repeat | Raise the stakes; set up the chorus | Rising, shorter phrases, more tension |
+| Chorus | Same each time | Thesis, summary, the title | Higher, longer notes on key words, the hook |
+| Bridge | New, once | A new angle: a turn, a confession, a doubt | Contrasting key, chords, or rhythm |
+| Refrain (in strophic form) | Same each time | A fixed answer or comment | Often the tune's cadence |
+
+</DataTable>
+
+### Repetition beyond sense
+
+Sometimes the most meaningful words are the ones repeated until they stop meaning anything. In Bill Withers's "Ain't No Sunshine" (1971), the middle of the song is the phrase "I know" sung over and over, many times in a row. Withers reportedly meant to write a verse there and was talked out of it. The *Expectation* chapter's speech-to-song illusion helps explain why it works: a repeated phrase stops sounding like speech and starts sounding like rhythm and pitch. The words drain of their dictionary meaning and fill with the singer's feeling.
+
+<ListeningCue track="withers-aint-no-sunshine" start="0:45">
+Count the repetitions in the middle of the song (the start time is an estimate). At what point does "I know" stop being words?
+</ListeningCue>
+
+<Callout kind="verify" title="verse, chorus, and repetition">
+Check Braddock and Putman's credit and the 1980 release; that the title line appears only near the end and that the spoken section is where I place it. Check the Withers story (the "I know" count, usually given as 26, and that he intended to write lyrics there and was persuaded by the musicians to leave it). Check common songwriting advice on title placement (Pattison; Jimmy Webb's *Tunesmith*, 1998). The section-roles table is a summary of songwriting textbooks, not of a corpus study; if you want data, look at de Clercq's or Temperley's work on rock form.
+</Callout>
+
+## The voice as character
+
+### Who is singing?
+
+When a singer says "I," who is speaking? Simon Frith (1996) distinguished three layers in a pop vocal: the singer as a real person, the singer's public image or star persona, and the character in the song. The musicologist Allan Moore (2012) calls the "I" of the song its **persona**. A listener hears a persona less through the words than through the voice: its <Term id="phonation-type">phonation</Term> (breathy, pressed), its register, its timing, its accent. The *Human voice* chapter showed how a breathy, close-miked voice became the sound of intimacy (crooning); a shouted, distorted one sounds like defiance. The same words in two voices can be two different statements, which is one reason cover versions can change a song's meaning without changing a word. Cohen's own "Hallelujah" sounds wry and weary; many later covers made it reverent or heartbroken.
+
+<Callout kind="verify" title="persona">
+Check Frith (1996), *Performing Rites*, chapter on the voice, for his layers (I believe: person, persona or star image, character), and Moore (2012), *Song Means*, for his use of "persona." The claim about covers of "Hallelujah" is a common critical observation (Jeff Buckley's 1994 version especially); find a source, such as Light (2012), *The Holy or the Broken*.
+</Callout>
+
+### Flow
+
+Rap makes the rhythm of words its main material, and the word rappers use for that rhythm is **flow**: how the syllables are placed against the beat. Music theorists have analyzed flow with the same tools this book used for rhythm.
+
+Kyle Adams (2009) described flow by where syllables, accents, and rhymes fall in the bar, and by how a rapper's phrases line up with the four-bar <Term id="hypermeter">hypermeter</Term> of the beat, or cut across it. Mitchell Ohriner (2019) measured hundreds of verses and showed that rappers have characteristic rhythmic profiles, and that flows can be grouped by how syllables are spaced and accented against the beat, from steady even streams of sixteenth notes to syncopated patterns in groups of three that run across the beat. Adam Krims (2000) earlier sorted flow into broad styles, from a sung, regular delivery to "effusive" styles that spill across bar lines.
+
+**Rhyme density** is one measurable feature. Hirjee and Brown (2010) wrote software to find rhymes, including internal and multisyllabic ones, in thousands of rap lyrics, and found that rhyme density and the use of multisyllabic rhyme increased across the history of the genre.
+
+<ListeningCue track="rakim-aint-no-joke" start="0:10">
+Rakim's flow in 1987 was a turning point. Listen to where the rhymes fall: inside lines as well as at the ends, sometimes several syllables long, and the sentences often run across the end of the bar instead of stopping there. Compare with the regular end-of-bar rhymes of earlier rap if you know some. (Start time estimated.)
+</ListeningCue>
+
+Flow is where the rhythm chapters and this one meet. The <Term id="syncopation">syncopation</Term> of a flow against the beat is the same tension between grouping and meter that the *Syncopation* chapter described. And the stress rule from earlier in this chapter applies, with a twist: rappers often place stresses deliberately off the beat, and the play between the stress pattern of the words and the meter of the beat is much of the art.
+
+<Callout kind="verify" title="flow">
+Check Adams (2009), "On the metrical techniques of flow in rap music," *Music Theory Online* 15(5): his categories (I've summarized loosely). Check Ohriner (2019), *Flow: The Rhythmic Voice in Rap Music*: the size of his corpus and his groupings of flow (the "groups of three" claim especially). Check Krims (2000) for his three styles ("sung," "percussion-effusive," "speech-effusive"). Check Hirjee & Brown (2010), *Empirical Musicology Review* 5(4): what they measured and the trend over time. Check that Rakim is commonly credited with popularizing internal and multisyllabic rhyme, and the start time.
+</Callout>
+
+## What music without words can mean
+
+### Hanslick's challenge
+
+In 1854 the Viennese critic Eduard Hanslick published *On the Musically Beautiful*, a short book that started an argument still running. Music, he said, can't represent definite feelings such as love or anger, because it can't represent the thoughts and objects that make a feeling *that* feeling (love of someone, anger at something). What it can represent is the *dynamics* of feeling: rising, falling, speeding up, swelling, fading. The content of music, in his famous phrase, is "forms moved in sound." Its beauty lies in those forms, not in the emotions listeners attach to them.
+
+Hanslick was writing against the music of the future, as its supporters called it: Liszt's **symphonic poems** and Wagner's music dramas, which tied instrumental music to stories and ideas. The argument gave us two terms. **Program music** is instrumental music with an external subject the composer supplies: a story, a scene, a poem. **Absolute music** is instrumental music heard as music alone.
+
+The model of program music is Berlioz's *Symphonie fantastique* (1830). Berlioz distributed a written program: a young artist, in love and in despair, poisons himself with opium and dreams. A melody representing the beloved, the **idée fixe**, returns in every movement, transformed. In the fourth, the artist dreams he has killed his beloved and is marched to the scaffold.
+
+<ListeningCue track="berlioz-fantastique-march" start="6:05">
+The end of the "March to the Scaffold." Just before the end, the idée fixe returns on a solo clarinet, and a loud orchestral chord cuts it off: the guillotine. Then the crowd cheers. (Start time estimated; listen for the lone clarinet.) Would you hear an execution without the program?
+</ListeningCue>
+
+That question is the heart of the argument. Without the program, you'd hear a march, a quiet melody, a violent interruption, a loud ending. You might well hear danger and violence. You wouldn't hear the guillotine. The program supplies specifics; the music supplies something the program can't, which is how it feels.
+
+### Expression theories
+
+Philosophers since Hanslick have tried to explain how music can be sad without anyone in it being sad. Three answers stand out.
+
+- **Analogy.** Susanne Langer (1942) argued that music is a "tonal analogue of emotive life": it shares the shape of feeling (tension, release, growth, fading) without its content. This is close to Hanslick's "dynamics," with a friendlier conclusion.
+- **Vocabulary.** Deryck Cooke (1959) proposed that particular intervals and melodic figures carry particular emotions across centuries of Western music. Most scholars now think he picked examples to fit and ignored context, but his catalogue shows how strong some associations are.
+- **Resemblance.** Peter Kivy (1980) and Stephen Davies (1994) argued that music sounds sad the way a weeping willow or a basset hound's face looks sad: its contour resembles the outward behavior of a sad person (slow, low, drooping, quiet), and we hear the resemblance as expression, without anybody feeling anything.
+
+The resemblance view fits the psychology best. The *Expectation* chapter noted that much perceived emotion in music comes from cues it shares with the voice (Juslin & Laukka, 2003). Sad music is sad the way a sad voice is: slow, quiet, low, dark. We'll test that later in this chapter.
+
+### Topics: a shared vocabulary
+
+Between the literal (word painting) and the abstract (Hanslick's forms) lies a middle ground: conventional styles that listeners recognized as signs of something outside the piece. Leonard Ratner (1980) called them **topics** and showed that eighteenth-century writers and listeners took them for granted. A horn call in 6/8 meant the hunt; dotted rhythms and fanfares meant the military; a drone with a lilting compound meter meant shepherds and the pastoral; strict counterpoint meant the learned style of the church; each dance (minuet, gavotte, gigue) brought its social class with it.
+
+<DataTable title="Some musical topics" caption="After Ratner (1980), Allanbrook (1983), Agawu (1991), and Monelle (2006). The film column is a later inheritance, not part of Ratner's list.">
+
+| Topic | Musical signs | What it signified | Its descendants in film and pop |
+|---|---|---|---|
+| Hunt | Horn calls, 6/8, galloping rhythm | The aristocratic hunt; outdoors, vigor | Heroic horn themes |
+| Military | March rhythm, dotted figures, fanfares, drums | Soldiers, ceremony, heroism | Battle and villain marches (the Imperial March) |
+| Pastoral | Drones, compound meter, parallel thirds, simple harmony | Shepherds, nature, innocence, Christmas | Open-air "landscape" scoring |
+| Learned style | Counterpoint, fugue | The church, seriousness, tradition | "Old" or sacred-sounding cues |
+| Singing style | Lyrical melody over simple accompaniment | The voice; sincerity | Love themes |
+| Sturm und Drang | Minor key, tremolo, sudden loud chords, syncopation | Storm, terror, passion | Suspense and horror stings |
+| Lament | Falling semitone "sigh" figures; the lament bass | Grief | Descending chromatic lines in ballads |
+
+</DataTable>
+
+Topics let a piece without words tell you, moment by moment, what world you're in. Mozart's Piano Sonata in F, K. 332, is a favorite example among topic theorists: its first movement moves through a singing melody, a passage of learned counterpoint, a hunting-horn figure, and a stormy minor-key outburst within about a minute.
+
+<ListeningCue track="mozart-k332-uchida" start="0:00" end="1:30">
+Try naming the topics as they go by: a songlike opening, then counterpoint, then horn calls, then a sudden storm in minor. Mark the times. Did the changes feel like a series of scenes?
+</ListeningCue>
+
+Topic theory is honest about what kind of meaning this is: learned, conventional, and historical. Raymond Monelle (2000, 2006) insisted that a topic only means something to listeners who share the culture that made it, and that its history (where horn calls came from, what shepherds meant to city dwellers) is part of its meaning. Many topics survive in film scoring, which is why a film audience recognizes "the West" or "outer space" from a few seconds of music. Philip Tagg and Bob Clarida (2003) tested this directly, playing short television and film title tunes to hundreds of listeners and collecting the scenes and characters they imagined. The answers agreed to a striking degree.
+
+<Callout kind="verify" title="topics">
+Check Ratner (1980) for his list and terms; Allanbrook (1983) on dance topics and social class; Agawu (1991); Monelle (2000, 2006) on topics needing cultural history; Mirka (ed., 2014), *The Oxford Handbook of Topic Theory*, as a general source. Check that K. 332's first movement is a standard topic-theory example (Allanbrook discusses it, I believe), and which topics appear where. Check Tagg & Clarida (2003), *Ten Little Title Tunes*: number of tunes and listeners, and how they quantify agreement. "Pianto" is Monelle's name for the sigh figure; decide whether to use it.
+</Callout>
+
+### Leitmotif
+
+A topic is shared across a culture. A **leitmotif** is defined inside one work: a short idea tied to a character, an object, or an idea, which comes back whenever its subject appears or is meant. Wagner built his four-opera *Ring* cycle on dozens of them. (The term was popularized by his admirer Hans von Wolzogen's guide to the *Ring* in 1876; Wagner himself rarely used it.) Leitmotifs can be <Term id="melodic-transformation">transformed</Term> as their subjects change, and they can comment: the orchestra can play a character's motif while another character is singing, telling the audience what the singer is thinking about.
+
+Film scoring inherited the technique wholesale. John Williams's *Star Wars* scores tie themes to characters and to the Force; the *Imperial March*, from *The Empire Strikes Back* (1980), is Darth Vader's, and it draws on the military topic as well.
+
+<ListeningCue track="williams-imperial-march" start="0:00" end="0:40">
+A leitmotif built from a topic. Which signs of the military march can you hear? Then imagine the same melody played slowly and softly on a solo instrument, as the films sometimes do at moments of weakness. Same motif, different meaning.
+</ListeningCue>
+
+Psychologically, a leitmotif works by association learned within the piece: the *evaluative conditioning* route of the *Expectation* chapter's list, compressed into a single evening. Film music research shows how strong the effect can be. When the same ambiguous film clip is shown with different scores, viewers interpret the characters and the outcome differently and even remember different details (Boltz, 2001).
+
+<Callout kind="verify" title="leitmotif">
+Check the Wolzogen attribution (*Thematischer Leitfaden*, 1876) and whether the term was used earlier (by F. W. Jähns about Weber, I believe); Wagner's own terms. Check the Boltz (2001) design, *Music Perception* 18(4), and Cohen's Congruence-Association Model (Cohen, 2013) as the standard framework for music in film.
+</Callout>
+
+### Can music tell a story?
+
+Beyond topics and motifs lies the most ambitious claim: that instrumental music can be a narrative. Beethoven's Fifth Symphony, which moves from a stormy C minor first movement to a blazing C major finale, is routinely described as a story of struggle and victory. Since the 1980s, music theorists have tried to make such readings rigorous. Anthony Newcomb (1987) argued that listeners follow a symphony with the same "plot" expectations they bring to novels. Robert Hatten (1994) described **expressive genres** such as the tragic-to-triumphant, and Byron Almén (2008) mapped musical narratives onto literary archetypes (romance, tragedy, irony, comedy).
+
+Others push back. Jean-Jacques Nattiez (1990) argued that music on its own can't narrate: it has no past tense, no narrator, and no way to say who did what to whom. It can imitate the shape of a story and prompt the listener to make one up. Carolyn Abbate (1991) argued that genuinely narrating moments in music are rare and special, not the norm.
+
+Experiments suggest both sides are partly right. Elizabeth Margulis and colleagues (2022) played short instrumental excerpts to listeners in two American cities and in a rural village in China. Most listeners spontaneously imagined stories, and listeners from the same place often imagined strikingly similar ones: the same kind of scene, the same events. Across places, the stories diverged. So music reliably prompts stories, but which story depends on the culture the listener brings. The music supplies the shape (conflict, approach, arrival, collapse) and the listener supplies the characters.
+
+<Callout kind="verify" title="musical narrative">
+Check Newcomb (1987), *19th-Century Music* 11(2); Maus (1988), "Music as drama," *Music Theory Spectrum* 10, if you want the "agents" view; Hatten (1994) on expressive genres; Almén (2008) and his use of Northrop Frye's archetypes; Nattiez (1990), *Journal of the Royal Musical Association* 115(2); Abbate (1991), *Unsung Voices*. Check Margulis, Wong, Turnbull, Kubit & McAuley (2022), *PNAS* 119(4): the sites (I believe Arkansas, Michigan, and Dimen, China), the stimuli, and how story similarity was measured. This is the most contested section of the chapter; say so in your version.
+</Callout>
+
+<Callout kind="check">
+A friend says the opening of Beethoven's Fifth "means fate knocking at the door." Using this chapter, what kinds of meaning could the opening actually carry, and which of them is the "fate" reading?
+
+<Answer>
+It carries the dynamics of feeling (a loud, abrupt, insistent gesture) that Hanslick would grant; resemblance to expressive behavior (forceful, urgent) in Kivy's sense; Sturm und Drang topic signs (minor key, sudden loud unisons); and its place in an expressive genre (the start of a minor-to-major, struggle-to-victory plot). "Fate knocking" is a program: a specific story attached from outside. It comes from an anecdote by Beethoven's secretary Schindler, who is an unreliable source, so it isn't even good evidence of Beethoven's intent. The music supports the shape of the reading, not its specifics.
+</Answer>
+</Callout>
+
+## Emotion: recognizing and feeling
+
+The *Expectation* chapter separated the emotion music **expresses** (what you recognize: "this sounds sad") from the emotion it **induces** (what you feel), and listed eight routes by which music induces feeling. This section is about the first half: how listeners recognize emotion, and how much of that recognition is learned.
+
+### Cues
+
+Listeners recognize emotion from a handful of **emotion cues**. None of them is decisive; each shifts the odds. Patrik Juslin (2000) borrowed a model from perception research, the lens model, to describe how this works: a performer encodes an emotion in many partly redundant cues, and a listener decodes it by combining whichever cues are present. Two performances can use different cues and still be heard as the same emotion. That redundancy is why recognition is robust: take one cue away and the others carry it.
+
+Reviews of the research agree on the main cues (Gabrielsson & Lindström, 2010; Juslin & Laukka, 2003):
+
+<DataTable title="Cues for five emotions" caption="Typical cue patterns in Western music, after Juslin & Laukka (2003) and Gabrielsson & Lindström (2010). Each is a tendency; real music mixes them.">
+
+| Emotion | Tempo | Mode | Loudness | Pitch | Articulation | Timbre |
+|---|---|---|---|---|---|---|
+| Happy | Fast | Major | Medium to loud | High | Staccato, light | Bright |
+| Sad | Slow | Minor | Soft | Low | Legato | Dark, dull |
+| Tender | Slow | Major | Soft | Medium | Legato | Soft, dark |
+| Angry | Fast | Minor (or atonal) | Loud | Low to medium | Mixed, sharp attacks | Sharp, bright, rough |
+| Fearful | Fast or irregular | Minor | Soft, or sudden changes | High | Staccato | Thin |
+
+</DataTable>
+
+Notice how much of this is shared with speech. A happy voice is fast, high, and bright; a sad one slow, low, and soft. The voice analogy explains the arousal cues especially well: tempo, loudness, and pitch height track how energetic a speaker is. Mode is the odd one out. There is no obvious "major" or "minor" in a speaking voice.
+
+Tuomas Eerola, Anders Friberg, and Roberto Bresin (2013) tested the cues directly by building versions of short pieces in which six cues (mode, tempo, register, dynamics, articulation, and timbre) were varied independently, and asking listeners to rate the emotions. Mode and tempo had the largest effects, and the cues combined mostly by simple addition. The lab below does a small version of their experiment on you.
+
+<EmotionCueLab hide />
+
+<Callout kind="try">
+1. With the model hidden, play the **Neutral** preset. Change one dial at a time and play again. Which single change moves the feeling most? Then show the model and compare.
+2. Play **Sad**, then change only the mode to major. Is it still sad? Then put the mode back and change only the tempo to fast.
+3. Play **Minor but fast**. The model puts it close to the middle on valence. What do you hear: sad, angry, excited, something else? Many folk dances and much of rock sound like this, and nobody hears them as sad.
+4. Look at the bars on the right. Which cues move arousal (orange) without moving valence (blue)?
+</Callout>
+
+### Two axes
+
+Many studies describe emotions not as separate categories but as points on two axes, **valence** (unpleasant to pleasant) and **arousal** (calm to energetic), the "circumplex" layout introduced by the psychologist James Russell (1980). It's the plane in the lab. Happy is pleasant and energetic; sad, unpleasant and calm; tender, pleasant and calm; anger and fear, unpleasant and energetic. Two axes can't separate anger from fear, which is a known weakness; some researchers add a third (tension) and others prefer categories. Eerola and Vuoskoski (2011) compared the approaches on film-music excerpts and found the two-axis description slightly more reliable, especially for ambiguous music.
+
+When people describe what music makes them *feel*, rather than what it expresses, they use many more categories. Cowen and colleagues (2020) had listeners in the United States and China rate thousands of music samples and found at least thirteen distinct dimensions of felt experience (amusing, annoying, beautiful, calm, dreamy, energizing, erotic, triumphant, and so on), most of them shared between the two cultures.
+
+### Across cultures
+
+If emotion recognition rested on the voice, it should cross cultures well. It partly does.
+
+- Balkwill and Thompson (1999) played Hindustani rāga excerpts to Canadian listeners who had never heard the music. They recognized joy, sadness, and anger at well above chance, apparently from tempo and melodic complexity, not from knowledge of the rāgas.
+- Fritz and colleagues (2009) took Western piano pieces made to sound happy, sad, or scary to the Mafa people of northern Cameroon, who had no previous exposure to Western music. Pointing to photographs of faces, Mafa listeners identified all three emotions above chance, though less accurately than Germans. Both groups relied on tempo and mode in the same direction.
+- Egermann and colleagues (2015) played music from Canada and from the Mbenzélé (a Congolese forest people) to both groups and measured both ratings and bodily responses. Arousal, both rated and physiological, was largely shared across the two groups. Valence wasn't: what sounded pleasant to one group didn't reliably sound pleasant to the other.
+
+A reasonable summary: the arousal cues (tempo, loudness, pitch height, density) travel well, because they're shared with the voice and the body. The valence cues, especially mode and harmony, travel much less well. Recognition across cultures is real but limited.
+
+### Is minor sad?
+
+The association of major with happy and minor with sad is one of the most reliable findings in Western listeners. Kate Hevner showed it in the 1930s, and the lab presumably showed it to you. But how much of it is built in?
+
+- **Children learn it late.** Dalla Bella and colleagues (2001) found that five-year-olds already use tempo to tell happy from sad, but use mode only from about six to eight. Younger children used neither. Gerardi and Gerken (1995) found a similar pattern. Tempo, the voice-like cue, comes first; mode comes with exposure to the music.
+- **It's weak or absent without Western exposure.** Smit and colleagues (2022) tested listeners in a remote village in Papua New Guinea and found little effect of major versus minor on rated emotion, except among listeners with more exposure to Western music through church and school.
+- **It isn't universal even in Western music.** Minor-key dance music is everywhere, from Klezmer and Balkan dances to rock riffs and much electronic dance music, and nobody hears it as sad. Tempo and loudness override mode easily, as the lab shows.
+- **But the association is old.** European writers linked the minor third with sadness at least since Gioseffo Zarlino in 1558. There are plausible built-in contributions: a minor scale lowers some of its pitches compared with major, and lower pitch is a sad-voice cue (Huron); one study found that the intervals of excited and subdued speech resemble those of major and minor music respectively (Bowling and colleagues, 2010).
+
+Richard Parncutt (2014), reviewing the evidence, concluded that the association has several origins at once, some learned and some perhaps grounded in speech, and that its strength in Western listeners is mostly a product of familiarity. That's the most defensible position: a cultural convention, built on top of a weak, voice-like tendency, then reinforced by centuries of music that uses it.
+
+<Callout kind="verify" title="emotion recognition">
+Check Juslin (2000), *Journal of Experimental Psychology: Human Perception and Performance* 26(6), for the lens model. Check the cue table against Juslin & Laukka (2003, their Table 7 or equivalent) and Gabrielsson & Lindström (2010, chapter 14 of the *Handbook of Music and Emotion*); I've simplified, and the "fearful" row is the least certain. Check Eerola, Friberg & Bresin (2013), *Frontiers in Psychology* 4:487: the six cues, the levels, the ranking of effects, and the additivity claim; the lab's weights are mine and only follow the direction and rough ranking. Check Russell (1980); Eerola & Vuoskoski (2011), *Psychology of Music* 39(1); Cowen et al. (2020), *PNAS* 117(4) (the number of dimensions and samples). Check Balkwill & Thompson (1999), *Music Perception* 17(1); Fritz et al. (2009), *Current Biology* 19(7) (the stimuli were, I believe, computer-generated piano pieces; whether "scared/fearful" is the right label; whether Mafa used mode); Egermann et al. (2015), *Frontiers in Psychology* 5:1341. Check Hevner (1935); Dalla Bella et al. (2001), *Cognition* 80(3); Gerardi & Gerken (1995), *Music Perception* 12(3); Smit et al. (2022), *PLOS ONE* 17(6); Zarlino (1558) on the minor third; Huron & Davis (2012); Bowling et al. (2010), *JASA* 127(1); Parncutt (2014), *Musicae Scientiae* 18(3).
+</Callout>
+
+### From recognizing to feeling
+
+Recognizing sadness in music is not the same as feeling sad, and the *Expectation* chapter's distinction matters here. People choose sad music, often when they're already sad, and report enjoying it. Proposed explanations include the pleasure of being moved, comfort from a sense of shared feeling, safe rehearsal of an emotion with no real-world cost, and aesthetic appreciation; a review by Sachs, Damasio, and Habibi (2015) found support for several and proof of none. The routes from the *Expectation* chapter's list (contagion, memory, expectation, aesthetic judgment) can pull in different directions at once, which is why a sad song can be a pleasure.
+
+<Callout kind="verify" title="sad music">
+Check Sachs, Damasio & Habibi (2015), "The pleasures of sad music: a systematic review," *Frontiers in Human Neuroscience* 9:404, and the list of explanations. Vuoskoski & Eerola's work on who enjoys sad music (trait empathy) is another good source.
+</Callout>
+
+## Words against music
+
+### Do listeners hear the words?
+
+Not always, and not all of them. Intelligibility is often poor (the transcription study above), and listeners differ widely in how much attention they give lyrics. Some say the words are the reason they listen; others admit they don't know the words of songs they've loved for decades. Surveys of streaming listeners find both groups in large numbers. Lyrics are also often taken in gradually: the chorus first, because it repeats, and the verses later, if ever.
+
+That matters because a song's meaning, as most of its audience understands it, may rest on the hook, the title, and the sound, not on the verses.
+
+### Which wins?
+
+Experiments that pit lyrics against music get mixed results, but a pattern emerges. Ali and Peynircioğlu (2006) paired melodies and lyrics of matching and mismatching emotions. The music had the larger effect on listeners' ratings overall; lyrics strengthened the effect of sad and angry music but weakened that of happy and calm music. A brain-imaging study found that sad music with lyrics and happy music without lyrics engaged emotion-related areas more than the reverse (Brattico and colleagues, 2011). Words, in other words, seem to matter more for negative emotions. That fits the long tradition of the sad song: the sadness is often in the words.
+
+### Happy music, sad words
+
+Popular music is full of deliberate mismatches. OutKast's "Hey Ya!" (2003) is one of the most exuberant records of its decade; its verses are about a couple staying together out of habit, maybe for the wrong reasons. The music is a party; the words are a worry. Listeners who don't follow the verses hear only the party.
+
+<ListeningCue track="outkast-hey-ya" start="0:00" end="1:00">
+Listen once to the music only: tempo, key, the hand claps. Then listen again following the verses (look them up). Does knowing the words change how the music sounds, or do they just sit side by side?
+</ListeningCue>
+
+The famous case of a mismatch going wrong is Bruce Springsteen's "Born in the U.S.A." (1984). Its verses tell the story of a working-class Vietnam veteran who comes home to no job and no help. Its chorus shouts the title over a huge, anthemic band. In 1984 the columnist George Will, and then President Reagan in a campaign speech, praised Springsteen's patriotism, apparently on the strength of the chorus. Springsteen was dismayed. The song had done what pop songs do: the chorus, repeated and sung loudest, became the meaning.
+
+<ListeningCue track="springsteen-born-in-usa" start="0:00" end="1:10">
+Listen to the first verse and the first chorus. If you only heard the chorus, what would you think the song was about? What in the music (tempo, mode, drums, the shout of the vocal) supports that reading?
+</ListeningCue>
+
+Mismatches may be getting more common. Schellenberg and von Scheve (2012) found that Top 40 hits from the 1960s to the 2000s became slower and more often minor, with more songs mixing happy and sad cues; Brand, Acerbi, and Mesoudi (2019) found that the lyrics of popular songs grew more negative over a similar span. A song that is upbeat and sad at once is no contradiction for listeners; it can be the meaning. Irony, bittersweetness, and the brave face are emotions too, and they're hard to express in words or music alone.
+
+<Callout kind="verify" title="lyrics and music">
+Check Ali & Peynircioğlu (2006), *Psychology of Music* 34(4): the design and the asymmetry between positive and negative emotions. Check Brattico et al. (2011), *Frontiers in Psychology* 2:308: which contrasts produced which activations (my summary may be too neat). Check survey evidence on attention to lyrics (Demetriou et al., 2018, ISMIR, on how listeners describe the importance of vocals and lyrics); add a sound reference for "both groups in large numbers" or soften it. Check the Springsteen story: George Will's column (August or September 1984) and Reagan's speech in Hammonton, New Jersey (September 1984). Check Schellenberg & von Scheve (2012), *Psychology of Aesthetics, Creativity, and the Arts* 6(3), and Brand, Acerbi & Mesoudi (2019), *Evolutionary Human Sciences* 1, e11. Check that the "Hey Ya!" lyric reading is fair (describe, don't quote).
+</Callout>
+
+<Callout kind="check">
+A film director wants a scene of a funeral to feel unsettling rather than sad. Using this chapter, suggest two things the music could do, and explain each.
+
+<Answer>
+Mismatch the cues: for example, a bright, major-key, moderately fast piece, which a listener recognizes as happy, set against images of grief. The clash between recognized emotion and context reads as irony or unease, as with happy-sounding songs with sad words. Or use a topic against its grain: a cheerful dance or a children's tune (pastoral or innocent signs) where a lament would be expected. A third option is to use fear cues (high register, thin timbre, irregular rhythm, soft with sudden changes) instead of sadness cues (slow, low, soft, legato). In each case the music works by recognized emotion and convention, and the unsettling effect comes from what the listener expects at a funeral.
+</Answer>
+</Callout>
+
+## The architecture of meaning
+
+Music means in several ways at once, and they're worth keeping apart, because the evidence for each is very different.
+
+<DataTable title="Ways music means" caption="From the most literal to the most abstract. The last column is my judgment of how firm the research is.">
+
+| Route | How it works | Example | How well established |
+|---|---|---|---|
+| Prosody | Words' stresses aligned with the meter; emphasis set by placement | "Amazing Grace" starting on a pickup | Strong: corpus, production, and EEG evidence |
+| Word painting | The music imitates the word | Weelkes's "descending," Handel's "exalted" | Real, but often overclaimed |
+| Rhyme and structure | Closure and stability support or work against the words | A closed chorus after open verses | Craft knowledge; little experimental work |
+| Persona and flow | The voice gives the "I" a character; the rhythm of the words is material | Crooning intimacy; Rakim's internal rhymes | Good analysis; rhyme density measurable |
+| Topic | A conventional style signifies a world | Horn calls for the hunt; a march for the military | Strong historically; tested for film music |
+| Lament bass | A conventionalized depiction | Dido's Lament | Strong historically |
+| Leitmotif | An association learned within the work | Wagner; the Imperial March | Strong; film studies show its power |
+| Program | A text supplied from outside | Symphonie fantastique | A fact about the piece, not the sound |
+| Narrative | The shape of a story, filled in by the listener | Struggle to victory in Beethoven's Fifth | Contested; listeners do imagine stories, culturally shaped |
+| Emotion recognition | Voice-like cues, plus learned conventions like mode | Fast, loud, high, major = happy | Strong for Western listeners; arousal cues cross cultures, valence cues less |
+| Words against music | Lyrics and music can agree or clash | "Born in the U.S.A." | Mixed results; music often wins, lyrics matter more for sad songs |
+
+</DataTable>
+
+Volume V started with the phrase, the unit you can hold in mind, and has worked outward: repetition and development, tension, form, cycles, texture, and open forms. This chapter adds what all of that is for, at least as most listeners hear it. The architecture serves words, characters, stories, and feelings. But the meaning isn't simply *in* the notes. Some of it comes from the body and the voice, some from convention, and some from the listener's own culture and history. Volume VI takes up music as a human system, where that last part becomes the main subject.
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Prosody in the narrow sense (stress on strong beats) and the wide one (structure that supports meaning); why tunes start with pickups; the difference between a clash and a syncopation.
+2. How the placement of emphasis changes a sentence's meaning, and why songwriters care which word gets the downbeat.
+3. Syllabic, neumatic, and melismatic setting; why melisma and high notes cost intelligibility; what mondegreens show about listening.
+4. Word painting, with two or three solid examples, and the tests for telling real cases from overclaimed ones.
+5. The lament bass as a depiction that became a convention.
+6. Rhyme types and Pattison's stability idea; verse as story and chorus as thesis; how the chorus's meaning changes as verses accumulate.
+7. Persona, and flow as rhythm (Adams, Ohriner, rhyme density).
+8. Hanslick's position; program and absolute music; the expression theories (analogy, vocabulary, resemblance).
+9. Topics, leitmotifs, and musical narrative, with an honest account of how contested narrative is.
+10. Emotion cues and the lens model; valence and arousal; what crosses cultures and what doesn't; why the major–minor association is mostly learned.
+11. What the research says about lyrics versus music, and why mismatches can be the point.
+
+**Decisions for your rewrite:**
+
+- **Scope.** This chapter is three chapters: words and music, instrumental meaning, and emotion. Options: keep all three but cut each; split it in two (a chapter on song and text setting, and one on meaning and emotion); or move the emotion-recognition material back into the *Expectation* chapter and keep this chapter about words and meaning.
+- **The spine.** I organized from literal (prosody) to abstract (narrative), then emotion, then the clash between words and music. An alternative spine: one song, followed through every layer (its prosody, its painting, its rhyme, its persona, its cues, its reception).
+- **Your examples.** The word-painting examples here are textbook ones. Find two in music you know, and apply the four tests to them honestly. Do the same for a happy-sounding sad song you love.
+- **How much philosophy.** Hanslick, Langer, Cooke, and Kivy could be a page or a paragraph. Decide based on whether the reader needs the argument or only its conclusion.
+- **The labs.** Try writing a line of your own for the prosody lab (you'll need to add it to `src/lib/prosody.ts`, or ask me), and decide whether the emotion lab's hand-set weights need a stronger warning.
+
+**Misconceptions to watch for:**
+
+- "Good prosody means every stress on a downbeat." Syncopated stresses are fine; clashes, where an unstressed neighbor takes the stronger beat, are the problem.
+- "Word painting is everywhere once you look." Most of what you find is the melody doing what melodies do.
+- "Minor is sad, everywhere and always." It's a strong association for Western listeners, learned in childhood, weak elsewhere, and easily overridden by tempo.
+- "Music expresses emotions, so it makes you feel them." Recognizing and feeling are different, and often diverge.
+- "Instrumental music either means nothing or tells a definite story." Most of its meaning lies in between: dynamics of feeling, conventions, associations, and shapes that listeners fill in.
+- "The lyrics are what a song is about." For many listeners, the hook, the voice, and the music carry the meaning, and the verses go unheard.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Abbate, C. (1991). *Unsung Voices: Opera and Musical Narrative in the Nineteenth Century*. Princeton University Press.
+- Adams, K. (2009). On the metrical techniques of flow in rap music. *Music Theory Online*, 15(5).
+- Agawu, V. K. (1991). *Playing with Signs: A Semiotic Interpretation of Classic Music*. Princeton University Press.
+- Ali, S. O., & Peynircioğlu, Z. F. (2006). Songs and emotions: Are lyrics and melodies equal partners? *Psychology of Music*, 34(4), 511–534.
+- Allanbrook, W. J. (1983). *Rhythmic Gesture in Mozart: Le nozze di Figaro and Don Giovanni*. University of Chicago Press.
+- Almén, B. (2008). *A Theory of Musical Narrative*. Indiana University Press.
+- Balkwill, L.-L., & Thompson, W. F. (1999). A cross-cultural investigation of the perception of emotion in music: Psychophysical and cultural cues. *Music Perception*, 17(1), 43–64.
+- Boltz, M. G. (2001). Musical soundtracks as a schematic influence on the cognitive processing of filmed events. *Music Perception*, 18(4), 427–454.
+- Bowling, D. L., Gill, K., Choi, J. D., Prinz, J., & Purves, D. (2010). Major and minor music compared to excited and subdued speech. *Journal of the Acoustical Society of America*, 127(1), 491–503.
+- Brand, C. O., Acerbi, A., & Mesoudi, A. (2019). Cultural evolution of emotional expression in 50 years of song lyrics. *Evolutionary Human Sciences*, 1, e11.
+- Brattico, E., Alluri, V., Bogert, B., Jacobsen, T., Vartiainen, N., Nieminen, S., & Tervaniemi, M. (2011). A functional MRI study of happy and sad emotions in music with and without lyrics. *Frontiers in Psychology*, 2, 308.
+- Cohen, A. J. (2013). Congruence-association model of music and multimedia: Origin and evolution. In S.-L. Tan, A. J. Cohen, S. D. Lipscomb, & R. A. Kendall (Eds.), *The Psychology of Music in Multimedia*. Oxford University Press.
+- Condit-Schultz, N., & Huron, D. (2015). Catching the lyrics: Intelligibility in twelve song genres. *Music Perception*, 32(5), 470–483.
+- Cooke, D. (1959). *The Language of Music*. Oxford University Press.
+- Cowen, A. S., Fang, X., Sauter, D., & Keltner, D. (2020). What music makes us feel: At least 13 dimensions organize subjective experiences associated with music across different cultures. *Proceedings of the National Academy of Sciences*, 117(4), 1924–1934.
+- Dalla Bella, S., Peretz, I., Rousseau, L., & Gosselin, N. (2001). A developmental study of the affective value of tempo and mode in music. *Cognition*, 80(3), B1–B10.
+- Davies, S. (1994). *Musical Meaning and Expression*. Cornell University Press.
+- Eerola, T., Friberg, A., & Bresin, R. (2013). Emotional expression in music: Contribution, linearity, and additivity of primary musical cues. *Frontiers in Psychology*, 4, 487.
+- Eerola, T., & Vuoskoski, J. K. (2011). A comparison of the discrete and dimensional models of emotion in music. *Psychology of Music*, 39(1), 18–49.
+- Egermann, H., Fernando, N., Chuen, L., & McAdams, S. (2015). Music induces universal emotion-related psychophysiological responses: Comparing Canadian listeners to Congolese Pygmies. *Frontiers in Psychology*, 5, 1341.
+- Frith, S. (1996). *Performing Rites: On the Value of Popular Music*. Harvard University Press.
+- Fritz, T., Jentschke, S., Gosselin, N., Sammler, D., Peretz, I., Turner, R., Friederici, A. D., & Koelsch, S. (2009). Universal recognition of three basic emotions in music. *Current Biology*, 19(7), 573–576.
+- Gabrielsson, A., & Lindström, E. (2010). The role of structure in the musical expression of emotions. In P. N. Juslin & J. A. Sloboda (Eds.), *Handbook of Music and Emotion* (pp. 367–400). Oxford University Press.
+- Gerardi, G. M., & Gerken, L. (1995). The development of affective responses to modality and melodic contour. *Music Perception*, 12(3), 279–290.
+- Gordon, R. L., Magne, C. L., & Large, E. W. (2011). EEG correlates of song prosody: A new look at the relationship between linguistic and musical rhythm. *Frontiers in Psychology*, 2, 352.
+- Halle, J., & Lerdahl, F. (1993). A generative textsetting model. *Current Musicology*, 55, 3–23.
+- Hanslick, E. (1854/1986). *On the Musically Beautiful* (G. Payzant, Trans.). Hackett.
+- Hatten, R. S. (1994). *Musical Meaning in Beethoven: Markedness, Correlation, and Interpretation*. Indiana University Press.
+- Hevner, K. (1935). The affective character of the major and minor modes in music. *American Journal of Psychology*, 47(1), 103–118.
+- Hirjee, H., & Brown, D. G. (2010). Using automated rhyme detection to characterize rhyming style in rap music. *Empirical Musicology Review*, 5(4), 121–145.
+- Huron, D., & Davis, M. (2012). The harmonic minor provides an optimum way of reducing average melodic interval size, consistent with sad affect cues. *Empirical Musicology Review*, 7(3–4), 103–117.
+- Juslin, P. N. (2000). Cue utilization in communication of emotion in music performance: Relating performance to perception. *Journal of Experimental Psychology: Human Perception and Performance*, 26(6), 1797–1813.
+- Juslin, P. N., & Laukka, P. (2003). Communication of emotions in vocal expression and music performance: Different channels, same code? *Psychological Bulletin*, 129(5), 770–814.
+- Kivy, P. (1980). *The Corded Shell: Reflections on Musical Expression*. Princeton University Press.
+- Krims, A. (2000). *Rap Music and the Poetics of Identity*. Cambridge University Press.
+- Langer, S. K. (1942). *Philosophy in a New Key*. Harvard University Press.
+- Margulis, E. H., Wong, P. C. M., Turnbull, C., Kubit, B. M., & McAuley, J. D. (2022). Narratives imagined in response to instrumental music reveal culture-bounded intersubjectivity. *Proceedings of the National Academy of Sciences*, 119(4), e2110406119.
+- Mirka, D. (Ed.). (2014). *The Oxford Handbook of Topic Theory*. Oxford University Press.
+- Monelle, R. (2000). *The Sense of Music: Semiotic Essays*. Princeton University Press.
+- Monelle, R. (2006). *The Musical Topic: Hunt, Military and Pastoral*. Indiana University Press.
+- Moore, A. F. (2012). *Song Means: Analysing and Interpreting Recorded Popular Song*. Ashgate.
+- Nattiez, J.-J. (1990). Can one speak of narrativity in music? *Journal of the Royal Musical Association*, 115(2), 240–257.
+- Newcomb, A. (1987). Schumann and late eighteenth-century narrative strategies. *19th-Century Music*, 11(2), 164–174.
+- Ohriner, M. (2019). *Flow: The Rhythmic Voice in Rap Music*. Oxford University Press.
+- Palmer, C., & Kelly, M. H. (1992). Linguistic prosody and musical meter in song. *Journal of Memory and Language*, 31(4), 525–542.
+- Parncutt, R. (2014). The emotional connotations of major versus minor tonality: One or more origins? *Musicae Scientiae*, 18(3), 324–353.
+- Pattison, P. (1991). *Songwriting: Essential Guide to Rhyming*. Berklee Press.
+- Pattison, P. (2009). *Writing Better Lyrics* (2nd ed.). Writer's Digest Books.
+- Ratner, L. G. (1980). *Classic Music: Expression, Form, and Style*. Schirmer.
+- Rosand, E. (1979). The descending tetrachord: An emblem of lament. *Musical Quarterly*, 65(3), 346–359.
+- Russell, J. A. (1980). A circumplex model of affect. *Journal of Personality and Social Psychology*, 39(6), 1161–1178.
+- Sachs, M. E., Damasio, A., & Habibi, A. (2015). The pleasures of sad music: A systematic review. *Frontiers in Human Neuroscience*, 9, 404.
+- Schellenberg, E. G., & von Scheve, C. (2012). Emotional cues in American popular music: Five decades of the Top 40. *Psychology of Aesthetics, Creativity, and the Arts*, 6(3), 196–203.
+- Schellenberg, M. (2012). Does language determine music in tone languages? *Ethnomusicology*, 56(2), 266–278.
+- Smit, E. A., Milne, A. J., Sarvasy, H. S., & Dean, R. T. (2022). Emotional responses in Papua New Guinea show negligible evidence for a universal effect of major versus minor music. *PLOS ONE*, 17(6), e0269597.
+- Tagg, P., & Clarida, B. (2003). *Ten Little Title Tunes: Towards a Musicology of the Mass Media*. Mass Media Music Scholars' Press.
+- Temperley, N., & Temperley, D. (2013). Stress-meter alignment in French vocal music. *Journal of the Acoustical Society of America*, 134(1), 520–527.
+- Wong, P. C. M., & Diehl, R. L. (2002). How can the lyrics of a song in a tone language be understood? *Psychology of Music*, 30(2), 202–209.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (volume, issue, pages, year, publisher). Least certain: Huron & Davis (2012) pages; Cohen (2013) chapter title; Juslin (2000) pages; Gabrielsson & Lindström (2010) pages; Smit et al. (2022) article number; Margulis et al. (2022) article number; Temperley & Temperley (2013) pages; Schellenberg (2012) pages; Hirjee & Brown (2010) pages; Tagg & Clarida (2003) publisher. Add Zarlino (1558), *Le istitutioni harmoniche*, and Wright (1954) if you keep those stories.
+</Callout>
