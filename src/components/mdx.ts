@@ -127,6 +127,10 @@ import SyncLab from './embeds/SyncLab.astro';
 import CouplingLab from './embeds/CouplingLab.astro';
 import BodyMeter from './figures/BodyMeter.astro';
 
+// v4-04
+import OrchestraLab from './embeds/OrchestraLab.astro';
+import OrchestraMap from './figures/OrchestraMap.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -250,4 +254,8 @@ export const mdxComponents = {
   SyncLab,
   CouplingLab,
   BodyMeter,
+
+  // v4-04
+  OrchestraLab,
+  OrchestraMap,
 };

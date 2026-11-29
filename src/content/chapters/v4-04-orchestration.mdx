@@ -1,0 +1,31 @@
+---
+title: "Orchestration: How Sources Combine"
+volume: 4
+chapter: 4
+summary: (Write your one-sentence summary.)
+status: not-started
+# Copied from the teaching draft; adjust as your version changes. `npm run concepts` checks them.
+assumes: [bow-strokes, frequency, pitch, harmonics, spectrum, timbre, timbre-space, klangfarbenmelodie, spectral-centroid, attack-transient, decibel, critical-band, register, octave, interval, semitone, cents, note-names, middle-c, chord, voicing, root, major-minor, equal-temperament, auditory-scene-analysis, fusion, grouping, auditory-stream, masking, vibrato, singers-formant, formant, roughness, texture, homophony, polyphony, monophony, voice-leading, exciter-resonator, open-closed-pipe, reed, drum-kit, sine-wave, beats, backbeat, sound-wave, resonance, heterophony, fugue]
+lintIgnore: [missing-fundamental, figure-ground] # only in a reference title ("virtual pitch"); "foreground and background" only as a pointer to chapter 5.7
+introduces: [orchestration, doubling, timbral-blend, tutti]
+---
+
+{/*
+  YOUR VERSION of Vol 4 ch. 4. Teaching draft: src/content/teaching/v4-04-orchestration.mdx
+
+  Figure:
+    <OrchestraMap />                                   every instrument's sounding range on one pitch axis, most-used register darker
+
+  Lab (a four-bar tune over four chords on modeled instruments; melody, doubling, and chords all adjustable):
+    <OrchestraLab modes={['doubling']} initialMode="doubling" preset="solo" />    harmonic-series picture: does a doubling fuse?
+    <OrchestraLab modes={['doubling']} initialMode="doubling" preset="bolero" />  horn + celesta + piccolos on the horn's harmonics
+    <OrchestraLab modes={['balance']} preset="buried" />                           masking picture: is the tune heard over the chords?
+    <OrchestraLab />                                                               both views
+    Props: modes ('balance' | 'doubling'), initialMode, preset, title
+    Presets: buried, quiet, register, oboe, spread (balance); solo, unison, octave, loose, bolero (doubling)
+
+  Reused from chapter 3.5:
+    <VoicingLab initialMode="voicing" modes={['voicing']} />                     spacing a chord: close vs wide low, close high
+*/}
+
+Start writing here.
