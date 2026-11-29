@@ -131,6 +131,10 @@ import BodyMeter from './figures/BodyMeter.astro';
 import OrchestraLab from './embeds/OrchestraLab.astro';
 import OrchestraMap from './figures/OrchestraMap.astro';
 
+// v6-03
+import TransmissionLab from './embeds/TransmissionLab.astro';
+import NotationStack from './figures/NotationStack.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -258,4 +262,8 @@ export const mdxComponents = {
   // v4-04
   OrchestraLab,
   OrchestraMap,
+
+  // v6-03
+  TransmissionLab,
+  NotationStack,
 };
