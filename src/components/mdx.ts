@@ -95,6 +95,9 @@ import ExciterResonator from './figures/ExciterResonator.astro';
 // v4-02
 import VoiceLab from './embeds/VoiceLab.astro';
 import SourceFilter from './figures/SourceFilter.astro';
+// v4-07
+import RoomLab from './embeds/RoomLab.astro';
+import PolarPatterns from './figures/PolarPatterns.astro';
 
 export const mdxComponents = {
   Answer,
@@ -188,4 +191,7 @@ export const mdxComponents = {
   // v6-06
   QuantizeLab,
   InventionToUse,
+  // v4-07
+  RoomLab,
+  PolarPatterns,
 };
