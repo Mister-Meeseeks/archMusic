@@ -1444,3 +1444,19 @@ main { padding: 0 1rem 6rem; }
 .sf-matrix tbody th { text-align: left; }
 .sf-matrix td { background: color-mix(in srgb, var(--tone-a) var(--sf-a, 0%), transparent); }
 .sf-matrix td.is-diag { background: color-mix(in srgb, var(--match) var(--sf-a, 0%), transparent); font-weight: 600; }
+
+/* v4-09: SpectralLab, TimbreSeqLab */
+.sp-model { fill: var(--surface-2); }
+.sp-bar { fill: var(--accent); }
+.sp-bar.is-low { fill: var(--tone-b); }
+.sp-bar.is-mid { fill: var(--match); }
+.sp-bar.is-high { fill: var(--tone-a); }
+.sp-key.is-low { color: var(--tone-b); }
+.sp-key.is-mid { color: var(--match); }
+.sp-key.is-high { color: var(--tone-a); }
+.sp-legend { font-size: 0.8rem; color: var(--muted); margin: 0.2rem 0; }
+.ts-hit { fill: transparent; cursor: pointer; }
+.ts-hit:hover { fill: var(--band); }
+.ts-dot { fill: var(--tone-a); stroke: var(--bg); stroke-width: 2; }
+.ts-dot.is-b { fill: var(--tone-b); }
+.ts-dot.is-hidden { fill: var(--grid); stroke: var(--muted); stroke-width: 1; }

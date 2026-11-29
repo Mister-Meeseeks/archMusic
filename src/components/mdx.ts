@@ -145,6 +145,10 @@ import EmotionCueLab from './embeds/EmotionCueLab.astro';
 // v6-01
 import SongFunctionQuiz from './embeds/SongFunctionQuiz.astro';
 
+// v4-09
+import SpectralLab from './embeds/SpectralLab.astro';
+import TimbreSeqLab from './embeds/TimbreSeqLab.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -286,4 +290,8 @@ export const mdxComponents = {
 
   // v6-01
   SongFunctionQuiz,
+
+  // v4-09
+  SpectralLab,
+  TimbreSeqLab,
 };

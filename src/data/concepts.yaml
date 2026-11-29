@@ -4616,3 +4616,109 @@
     (by pager, phone, or text) to record what they're doing and feeling.
     Applied to music, it shows that music is present in roughly a third to
     half of waking episodes, but is rarely the main activity.
+
+
+# ---------- v4-09: timbre-driven composition ----------
+- id: musique-concrete
+  term: Musique concrète
+  category: Production
+  introducedIn: v4-09
+  aliases: [musique concrète, musique concrete, sound object, sound objects, objet sonore, reduced listening, acousmatic]
+  def: >-
+    Music composed directly from recorded sounds (trains, voices, piano
+    noises) by cutting, looping, speeding up, reversing, and layering them,
+    founded by Pierre Schaeffer in Paris in 1948. Schaeffer asked listeners to
+    hear each "sound object" for its own shape and color ("reduced
+    listening"), not for what made it.
+
+- id: elektronische-musik
+  term: Elektronische Musik
+  category: Production
+  introducedIn: v4-09
+  aliases: [elektronische Musik, elektronische musik, Cologne studio, WDR studio]
+  def: >-
+    The Cologne school of electronic music (from the early 1950s, at the West
+    German Radio studio): sounds built from scratch out of sine tones and
+    filtered noise, so that the timbre itself is composed, partial by partial.
+    Stockhausen's Studien are the classic examples.
+
+- id: spectral-music
+  term: Spectral music (spectralism)
+  category: Harmony & style
+  introducedIn: v4-09
+  aliases: [spectral music, spectralism, spectralist, spectralists, spectral composer, spectral composers, musique spectrale]
+  def: >-
+    A way of composing that began in Paris in the 1970s (Gérard Grisey,
+    Tristan Murail) and takes its harmony and form from the analysis of
+    sounds' spectra: chords are built from partials, and pieces move along a
+    continuum between timbre and harmony, and between harmonic spectra,
+    inharmonic ones, and noise.
+
+- id: instrumental-synthesis
+  term: Instrumental synthesis
+  category: Harmony & style
+  introducedIn: v4-09
+  aliases: [instrumental synthesis]
+  def: >-
+    Additive synthesis done with an ensemble: each partial of an analysed
+    sound is given to a different instrument, at its pitch and relative
+    loudness, so the ensemble rebuilds the sound. Because each instrument has
+    its own harmonics and its own player, the result hovers between one fused
+    timbre and a chord. The opening of Grisey's Partiels is the classic case.
+
+- id: micropolyphony
+  term: Micropolyphony
+  category: Form & tension
+  introducedIn: v4-09
+  deepIn: v5-06
+  aliases: [micropolyphony, micropolyphonic]
+  def: >-
+    Ligeti's name for a texture of many closely packed lines (dozens of
+    individual string parts, say), each too close to the others to follow, so
+    that the ear hears one slowly changing mass of sound instead of
+    counterpoint.
+
+- id: timbral-analogy
+  term: Timbre intervals (timbral analogies)
+  category: Hearing
+  introducedIn: v4-09
+  aliases: [timbral analogy, timbral analogies, timbre interval, timbre intervals]
+  def: >-
+    The idea that the step from one timbre to another can be "transposed"
+    like a pitch interval: if A is to B as C is to D, then D should sit where
+    the A-to-B step lands when started from C in timbre space. Tested by
+    Ehresman and Wessel (1978) and McAdams and Cunibile (1992), with partial,
+    listener-dependent success.
+
+- id: sonic-signature
+  term: Sonic signature
+  category: Production
+  introducedIn: v4-09
+  aliases: [sonic signature, sonic signatures]
+  def: >-
+    A sound (a synthesizer patch, a drum sound, a vocal effect, a mix) that
+    identifies a record, an artist, or a genre on its own, often within a
+    fraction of a second, before any melody has had time to unfold.
+
+- id: supersaw
+  term: Supersaw and Reese bass
+  category: Synthesis
+  introducedIn: v4-09
+  aliases: [supersaw, supersaws, super saw, Reese bass, Reese basses]
+  def: >-
+    Two dance-music sounds made by stacking slightly detuned sawtooth
+    oscillators so that they beat against each other. The supersaw (several
+    saws, spread wide; Roland JP-8000, late 1990s) is the shimmering lead and
+    pad sound of trance; the Reese bass (two or so saws in the bass, named
+    after Kevin Saunderson's Reese records) is the growling, phasing bass of
+    drum and bass.
+
+- id: wobble-bass
+  term: Wobble bass
+  category: Synthesis
+  introducedIn: v4-09
+  aliases: [wobble bass, wobble basses]
+  def: >-
+    A bass sound whose filter cutoff (and often other settings) is swept by an
+    LFO locked to the tempo, so that a held note pulses "wub-wub" at a
+    rhythmic rate the producer automates. The signature sound of dubstep.
