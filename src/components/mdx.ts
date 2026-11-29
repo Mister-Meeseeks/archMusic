@@ -118,6 +118,10 @@ import KeyPatterns from './figures/KeyPatterns.astro';
 import EnvelopeLab from './embeds/EnvelopeLab.astro';
 import EnvelopeShapes from './figures/EnvelopeShapes.astro';
 
+// v5-07
+import LayerLab from './embeds/LayerLab.astro';
+import TextureCurves from './figures/TextureCurves.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -232,4 +236,8 @@ export const mdxComponents = {
   // v4-03
   EnvelopeLab,
   EnvelopeShapes,
+
+  // v5-07
+  LayerLab,
+  TextureCurves,
 };
