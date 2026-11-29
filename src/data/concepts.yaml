@@ -171,6 +171,7 @@
   term: Spectral centroid (brightness)
   category: Hearing
   introducedIn: v1-03
+  deepIn: v4-03
   aliases: [spectral centroid, spectral centroids]
   def: >-
     The balance point of a spectrum: the amplitude-weighted average frequency
@@ -181,6 +182,7 @@
   term: Attack transient
   category: Hearing
   introducedIn: v1-03
+  deepIn: v4-03
   aliases: [attack transient, attack transients, onset transient, onset transients]
   def: >-
     The brief, often noisy and irregular start of a note (a bow's scrape, a
@@ -191,6 +193,7 @@
   term: Timbre space
   category: Hearing
   introducedIn: v1-03
+  deepIn: v4-03
   aliases: [timbre space, timbre spaces, multidimensional scaling]
   def: >-
     A map built from listeners' similarity ratings of instrument sounds, in
@@ -1510,7 +1513,7 @@
 - id: envelope
   term: Envelope (ADSR)
   category: Synthesis
-  introducedIn: v4-05
+  introducedIn: v4-03 # v4-03: was v4-05
   aliases: [ADSR, envelopes, amplitude envelope, filter envelope, envelope generator]
   def: >-
     How a sound's loudness (or brightness, or any other setting) changes over
@@ -3803,3 +3806,74 @@
     In Carnatic music, how each beat of the tāla is subdivided: in four
     (chatusra), three (tisra), five, seven, or nine. The cycle of beats stays
     the same; only the pulse inside each beat changes.
+
+# ---------- v4-03: envelopes and spectral evolution ----------
+- id: spectral-flux
+  term: Spectral flux
+  category: Hearing
+  introducedIn: v1-03 # named in v1-03's timbre-space table; v4-03 teaches it properly
+  deepIn: v4-03
+  aliases: [spectral flux]
+  def: >-
+    How much a sound's spectrum changes from moment to moment during a note.
+    A piano note darkening as its high partials die, or brass brightening as
+    it swells, has high flux; an organ pipe's steady tone has almost none. One
+    of the recurring dimensions of timbre space.
+
+- id: spectrogram
+  term: Spectrogram
+  category: Sound
+  introducedIn: v4-03
+  aliases: [spectrogram, spectrograms, sonogram, sonograms, short-time Fourier transform]
+  def: >-
+    A picture of sound with time running left to right, frequency upward, and
+    strength shown as darkness or color. It is made by taking the spectrum of
+    many short, overlapping slices of a recording. Short slices show timing
+    sharply but blur frequency; long slices do the reverse.
+
+- id: two-stage-decay
+  term: Two-stage decay (prompt sound and aftersound)
+  category: Instruments
+  introducedIn: v4-03
+  aliases: [two-stage decay, double decay, prompt sound, aftersound]
+  def: >-
+    A piano note fades at two speeds: a fast initial drop (the prompt sound),
+    then a much slower tail (the aftersound). Gabriel Weinreich traced it to
+    the two or three strings of each note, and the string's two directions of
+    vibration, drifting out of step and trading energy through the bridge.
+
+- id: noise-component
+  term: Noise component
+  category: Instruments
+  introducedIn: v4-03
+  aliases: [noise component, noise components, bow noise, hammer noise]
+  def: >-
+    The part of an instrument's sound that is not a set of steady partials:
+    the thump of a piano hammer, the click of a pick, the scrape of a bow
+    catching the string, the hiss of breath in a flute. It is concentrated at
+    the start of a note and is a large part of what makes the attack sound
+    real.
+
+- id: perceptual-attack-time
+  term: Perceptual attack time (P-center)
+  category: Hearing
+  introducedIn: v4-03
+  aliases: [perceptual attack time, perceptual onset, P-center, P-centers]
+  def: >-
+    The moment a note seems to start, which for a slow attack falls well after
+    the moment sound begins. Notes with slow attacks have to start early to
+    sound in time with crisp ones, which is why players of slow-speaking
+    instruments learn to play slightly ahead.
+
+- id: bow-strokes
+  term: Bow strokes and pizzicato
+  category: Instruments
+  introducedIn: v4-03
+  aliases: [pizzicato, détaché, martelé, spiccato, sul ponticello, sul tasto]
+  def: >-
+    The string player's palette of envelopes. Détaché is a smooth separate
+    stroke for each note; martelé ("hammered") starts each note with a bitten
+    accent and then releases; spiccato bounces the bow off the string;
+    pizzicato plucks instead of bowing. Bowing near the bridge (sul
+    ponticello) brightens the tone; over the fingerboard (sul tasto) darkens
+    it.

@@ -2532,3 +2532,54 @@
     improvise within the cycle. The YouTube and Spotify releases are on
     different albums and may be different recordings; confirm, or replace one
     so both match. Check the recording date.
+
+# ---------- v4-03: envelopes and spectral evolution ----------
+- id: van-halen-cathedral
+  title: Cathedral
+  artist: Van Halen
+  year: 1982
+  youtube: Nz7FDHlu52U        # Van Halen - Topic, "Cathedral (2015 Remaster)"
+  spotify: 3fXFhoffpzywnfHC3BpyuX  # Diver Down (Remastered), "Cathedral - 2015 Remaster", 1:23
+  search: Van Halen Cathedral Diver Down
+  rights: embed-official
+  listened: false
+  notes: >-
+    A short instrumental from Diver Down. Eddie Van Halen picks each note with
+    the guitar's volume knob turned down, then rolls it up, so the pick's
+    attack never sounds; a delay smears the swells together. The result sounds
+    more like an organ than a guitar. Check how the effect was produced
+    (volume knob versus pedal; the delay settings) against an interview or a
+    reliable gear history.
+
+- id: beatles-im-only-sleeping
+  title: I'm Only Sleeping
+  artist: The Beatles
+  year: 1966
+  youtube: BT5j9OQ7Sh0        # The Beatles - Topic, Remastered 2009
+  spotify: 2ylCrFiBu98SC0vFfaCent  # Revolver (Remastered 2009), 3:00
+  search: The Beatles I'm Only Sleeping remastered 2009
+  rights: embed-official
+  listened: false
+  notes: >-
+    George Harrison's guitar solo was played and recorded so that it could be
+    run backward on the record: each note swells in and cuts off abruptly,
+    the reverse of a plucked note's envelope. The solo is in the middle of the
+    song (around 1:25 to 1:45, estimated); backward guitar also appears
+    elsewhere. Check the recording story (Harrison is usually said to have
+    worked out a solo that was then reversed) in Lewisohn's Recording Sessions.
+
+- id: britten-playful-pizzicato
+  title: "Simple Symphony, Op. 4: II. Playful Pizzicato"
+  artist: Benjamin Britten; English Chamber Orchestra
+  year: 1969
+  youtube: DP4qLloLZaQ        # English Chamber Orchestra - Topic (℗ 1969 Decca), 3:07
+  spotify: 1pFtsRVaYEcpStQ8nnodXX  # "Britten: The Young Person's Guide to the Orchestra; Simple Symphony, etc." (1969), 3:07
+  search: Britten Simple Symphony Playful Pizzicato English Chamber Orchestra Britten
+  rights: embed-official
+  listened: false
+  notes: >-
+    A whole movement for string orchestra played pizzicato (plucked), with no
+    bowing at all, conducted by the composer. Every note has a plucked
+    envelope: an instant attack and a quick decay. Compare a bowed string
+    passage for the swell-and-hold envelope. Both IDs are the 1969 Decca
+    recording conducted by Britten (same label year and duration).

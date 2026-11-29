@@ -1,0 +1,111 @@
+---
+// The engineer's envelope (ADSR) beside three schematic real ones. The ADSR
+// is four straight segments; real envelopes curve, change gear, wobble, and
+// differ wildly in time scale. Shapes are drawn from simple formulas, not
+// measurements: piano = fast "prompt" decay plus a slow "aftersound";
+// violin = swell with a small overshoot, a gently uneven sustain, a quick
+// release when the bow stops; snare = a few milliseconds up, gone in a
+// couple of hundred.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+
+// ---- left panel: ADSR ----
+const AX = 40;
+const AY = 40;
+const AW = 270;
+const AH = 150;
+const ax = (u: number) => r(AX + u * AW); // u in 0..1
+const ay = (v: number) => r(AY + (1 - v) * AH);
+const A = 0.12;
+const D = 0.26;
+const OFF = 0.72;
+const S = 0.6;
+const adsr = `M${ax(0)},${ay(0)} L${ax(A)},${ay(1)} L${ax(D)},${ay(S)} L${ax(OFF)},${ay(S)} L${ax(0.96)},${ay(0)}`;
+const segs = [
+  { a: 0, b: A, l: 'A', s: 'attack (a time)' },
+  { a: A, b: D, l: 'D', s: 'decay (a time)' },
+  { a: D, b: OFF, l: 'S', s: 'sustain (a level)' },
+  { a: OFF, b: 0.96, l: 'R', s: 'release (a time)' },
+];
+
+// ---- right panel: three schematic real envelopes, one time axis (0–2 s) ----
+const RX = 380;
+const RW = 280;
+const ROW_H = 52;
+const ROWS_Y = [40, 110, 180];
+const T = 2;
+const N = 220;
+function path(f: (t: number) => number, y0: number): string {
+  const pts: string[] = [];
+  for (let i = 0; i <= N; i++) {
+    const t = (i / N) * T;
+    const v = Math.max(0, Math.min(1.05, f(t)));
+    pts.push(`${i ? 'L' : 'M'}${r(RX + (t / T) * RW)},${r(y0 + ROW_H - v * ROW_H)}`);
+  }
+  return pts.join('');
+}
+const rise = (t: number, a: number) => (t <= 0 ? 0 : t >= a ? 1 : 0.5 - 0.5 * Math.cos((Math.PI * t) / a));
+const shapes = [
+  {
+    name: 'Piano',
+    note: 'instant; two-speed decay',
+    d: path((t) => rise(t, 0.004) * (0.82 * Math.exp(-t / 0.22) + 0.18 * Math.exp(-t / 2.5)), ROWS_Y[0]),
+    cls: 'fig-sb',
+  },
+  {
+    name: 'Violin',
+    note: 'swells, holds, stops',
+    d: path((t) => {
+      let v = rise(t, 0.16) * (0.85 + 0.15 * Math.exp(-Math.max(0, t - 0.16) / 0.08)) * (1 + 0.04 * Math.sin(2 * Math.PI * 1.3 * t));
+      if (t > 1.6) v *= Math.exp(-(t - 1.6) / 0.06);
+      return v;
+    }, ROWS_Y[1]),
+    cls: 'fig-sa',
+  },
+  {
+    name: 'Snare drum',
+    note: 'over in a blink',
+    d: path((t) => rise(t, 0.002) * Math.exp(-t / 0.05), ROWS_Y[2]),
+    cls: 'fig-sb',
+  },
+];
+---
+
+<Figure
+  title="The engineer's envelope and three real ones"
+  caption="Left: the ADSR envelope that synthesizers use, four straight segments. Attack, decay and release are times; sustain is a level, held for as long as the key is down. Right: schematic amplitude envelopes of three real instruments on one two-second time axis. A piano note starts instantly and decays at two speeds: a fast &ldquo;prompt sound&rdquo;, then a slow &ldquo;aftersound&rdquo;. A bowed violin note swells in over a tenth of a second or more, holds with small irregularities, and stops quickly when the bow does. A snare hit is over in a fraction of a second. The real shapes are drawn from simple formulas to show their character, not measured from recordings."
+>
+  <svg viewBox="0 0 680 262" role="img" aria-label="ADSR envelope with its four stages labeled, beside schematic amplitude envelopes of a piano, a violin, and a snare drum">
+    <text x={AX} y="22" class="fig-h">Synthesizer: ADSR</text>
+    <line x1={AX} y1={AY + AH} x2={AX + AW + 10} y2={AY + AH} class="fig-thin" />
+    <line x1={AX} y1={AY - 6} x2={AX} y2={AY + AH} class="fig-thin" />
+    <text x={AX - 8} y={AY + 4} text-anchor="end" class="fig-s">peak</text>
+    <text x={AX - 8} y={ay(S) + 4} text-anchor="end" class="fig-s">S</text>
+    <line x1={AX} y1={ay(S)} x2={ax(D)} y2={ay(S)} class="fig-grid" stroke-dasharray="3 3" />
+    {segs.map((s) => (
+      <g>
+        <line x1={ax(s.b)} y1={AY - 4} x2={ax(s.b)} y2={AY + AH} class="fig-grid" stroke-dasharray="2 3" />
+        <text x={(ax(s.a) + ax(s.b)) / 2} y={AY + AH + 18} text-anchor="middle" class="fig-t">{s.l}</text>
+      </g>
+    ))}
+    <path d={adsr} class="fig-sa" stroke-width="2.6" />
+    <text x={ax(0)} y={AY + AH + 36} class="fig-s">key down ↑</text>
+    <text x={ax(OFF)} y={AY + AH + 36} text-anchor="middle" class="fig-s">↑ key up</text>
+    <text x={AX} y={AY + AH + 56} class="fig-s">A, D, R are times; S is a level.</text>
+
+    <text x={RX} y="22" class="fig-h">Acoustic instruments</text>
+    {shapes.map((s, i) => (
+      <g>
+        <line x1={RX} y1={ROWS_Y[i] + ROW_H} x2={RX + RW} y2={ROWS_Y[i] + ROW_H} class="fig-thin" />
+        <path d={s.d} class={s.cls} />
+        <text x={RX + RW} y={ROWS_Y[i] + 12} text-anchor="end" class="fig-t">{s.name}</text>
+        <text x={RX + RW} y={ROWS_Y[i] + 26} text-anchor="end" class="fig-s">{s.note}</text>
+      </g>
+    ))}
+    {[0, 0.5, 1, 1.5, 2].map((t) => (
+      <text x={RX + (t / T) * RW} y={ROWS_Y[2] + ROW_H + 16} text-anchor="middle" class="fig-s">{t}</text>
+    ))}
+    <text x={RX + RW + 4} y={ROWS_Y[2] + ROW_H + 16} class="fig-s">s</text>
+  </svg>
+</Figure>

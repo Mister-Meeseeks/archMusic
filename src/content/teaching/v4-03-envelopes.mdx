@@ -1,0 +1,371 @@
+---
+title: "Envelopes and Spectral Evolution"
+volume: 4
+chapter: 3
+summary: A note is an event, not a state. How a sound's loudness rises and falls (its envelope), why every partial has an envelope of its own, what happens in the first few hundredths of a second, how a spectrogram makes all of it visible, how players shape envelopes as expression, and why the synthesizer's four-knob ADSR is a useful simplification of something much richer.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [frequency, pitch, waveform, amplitude, sound-wave, harmonics, spectrum, fourier, timbre, inharmonicity, resonance, decibel, attack-transient, spectral-centroid, timbre-space, spectral-flux, inter-onset-interval, beat, tempo, vibrato, exciter-resonator, helmholtz-motion, mode-locking, bell-partials, soundboard, register, drum-kit, octave, chord, interval]
+introduces: [envelope, spectrogram, two-stage-decay, noise-component, perceptual-attack-time, bow-strokes]
+lintIgnore: [synthesizer, filter, oscillator, fm-synthesis] # forward pointers to the Synthesis chapter (4.5), which teaches them; here they are only named
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the others. One new lab, **A note under the microscope**, which you'll meet four times with different settings. It plays a model instrument note and shows it as a **spectrogram** (time across, frequency up) with a brightness line and a loudness strip, or as the separate **partials** over time. It can also reverse the note, cut off its attack, give all its partials one shared envelope, or graft one instrument's attack onto another. There's also one figure (ADSR beside real envelopes) and three tables. Headphones help: the noise components are quiet. Then write your version in `src/content/chapters/v4-03-envelopes.mdx`.
+
+*From Ear to Percept* introduced the idea that timbre lives partly in time: the attack transient, the spectral centroid, the three axes of timbre space. *Acoustic Instruments as Physical Systems* showed where those come from physically. This chapter puts the time axis under the microscope. It's also where envelopes and ADSR are now taught, so the *Synthesis* chapter can assume them.
+</Callout>
+
+## The question
+
+Hold a single piano key down and listen to the whole note, all the way to silence. It isn't one sound. It starts with a knock and a bright clang, settles within a fraction of a second into something rounder, and then, for several seconds, gets darker and quieter at the same time, until all that's left is a soft hum near the fundamental. A violin note on the same pitch does something completely different: it scrapes into being, swells, holds steady while the player wants it to, and stops almost as soon as the bow does.
+
+The chapter on harmonics described a sound by its <Term id="spectrum">spectrum</Term>: which <Term id="harmonics">partials</Term> and how strong. That's a snapshot. A real note is a film: every partial's strength changes from moment to moment, on its own schedule. *From Ear to Percept* showed that two of the three main dimensions of <Term id="timbre-space">timbre space</Term> are about time: how fast the note starts, and how much the spectrum changes as it goes. This chapter is about that film. How do notes begin, change and end, how can we see it, and how much of an instrument's identity lives there?
+
+## The amplitude envelope
+
+### Rise, hold, fall
+
+The simplest description of a note in time is how its overall loudness changes: its **amplitude envelope**, or just **envelope**. Picture the waveform of a piano note drawn on a long time axis. You can't see the individual cycles (there are hundreds a second), only the outline they make: a sudden jump, then a long decay. That outline is the envelope. The word is literal. The envelope is the shape that wraps around the waveform.
+
+*Acoustic Instruments as Physical Systems* split instruments into two families, and the split shows up immediately in their envelopes:
+
+- **Struck and plucked** instruments (piano, guitar, harp, drums, bells, marimba) get all their energy at once. The envelope jumps up in a few thousandths of a second and then can only decay. How long it rings depends on how slowly the resonator loses energy: a snare drum in a tenth of a second, a bell for half a minute.
+- **Bowed and blown** instruments (violin, flute, clarinet, trumpet, the voice) keep receiving energy for as long as the player supplies it. Their envelopes rise more slowly, often overshoot a little, hold as long as the player likes, and then fall away quickly once the bow or breath stops.
+
+The moment a note begins, its **onset**, is the moment rhythm cares about: the <Term id="inter-onset-interval">inter-onset intervals</Term> of *Musical Time*. But the envelope that follows the onset is what makes a note sound plucked, blown or struck.
+
+<EnvelopeLab instruments={['piano', 'guitar', 'bowed', 'organ']} experiments={['normal']} title="Four envelopes" />
+
+<Callout kind="try">
+1. Play **Piano**, then **Bowed string**, and look only at the **level** strip under the picture: the amplitude envelope, on a decibel scale. The piano's is a cliff and a long slope; the bowed note's is a ramp, a plateau and a short drop.
+2. Read the **Attack** readout for each. The piano reaches full level in a couple of milliseconds; the bowed string takes tens of milliseconds, and real players can take far longer.
+3. Look closely at the piano's level strip. It doesn't fall in one straight line on the decibel scale: it drops fast first, then bends into a slower slope. That bend matters; it comes up again below.
+4. Play **Organ**. A flat-topped box: on, hold, off. Keep it in mind as the control case.
+</Callout>
+
+<DataTable title="How notes start and stop" caption="Rough orders of magnitude for a mid-range note played normally. Real values vary hugely with player, register, loudness, instrument and room; treat these as illustrations of scale, not measurements.">
+
+| Instrument | Time to full level | How the note ends | Rings or holds for |
+|---|---|---|---|
+| Snare drum, woodblock | 1–5 ms | Free decay | 0.05–0.3 s |
+| Guitar, harp | 1–5 ms | Free decay | 1–10 s, high notes shorter |
+| Piano | 1–5 ms | Free decay (two speeds); damper on key release | 2–30 s, bass longest |
+| Church bell | 1–5 ms | Free decay; the low hum last | 10–60 s |
+| Trumpet, trombone | 20–60 ms | Stops with the breath | As long as the player blows |
+| Flute | 50–150 ms | Stops with the breath | As long as the player blows |
+| Violin, cello (bowed) | 50–300 ms | Stops with the bow, then the body rings briefly | As long as the bow lasts |
+| Pipe organ (flue pipe) | 50–200 ms; the low pipes slower | Stops with the key | As long as the key is held |
+
+</DataTable>
+
+<Callout kind="verify" title="attack and decay times">
+The table's numbers are my estimates from general sources, not from one study. Check against Fletcher & Rossing (1998) and Meyer's *Acoustics and the Performance of Music* (2009), which tabulates attack ("onset") times for orchestral instruments. In particular check the flute and organ ranges and the decay times for piano notes by register.
+</Callout>
+
+### When does a note start?
+
+Here's a puzzle for anyone who plays in an ensemble. Two notes start at exactly the same physical instant, one plucked and one bowed slowly. Which do you hear first? The plucked one. A note with a slow attack is heard as starting not when sound begins but somewhere up its rising slope, sometimes tens of milliseconds later. Researchers call this the **perceptual attack time**, or the note's **P-center** (perceptual center; the term was first coined for spoken syllables).
+
+The practical consequence: to sound together with crisp attacks, slow-speaking instruments have to start early. Double bassists, tuba players and organists learn to play slightly ahead of the beat. Drum programmers nudge soft, slow sounds earlier on the grid for the same reason. The ear lines up perceptual onsets, not physical ones.
+
+<Callout kind="verify" title="perceptual attack time">
+Check: Vos & Rasch (1981) on the perceptual onset of tones with different rise times (perceived onset at roughly a fixed level below the peak, about 6–15 dB); Gordon (1987) on perceptual attack time for orchestral tones; Morton, Marcus & Frankish (1976) for the P-center in speech. The claim about players of slow instruments playing ahead is widely repeated by teachers; find a citable source or present it as performers' lore.
+</Callout>
+
+## Seeing a note: the spectrogram
+
+An envelope throws away almost everything: it's one number per moment. A spectrum throws away time: it's one picture for the whole sound. To see a note properly you need both at once.
+
+The tool is the **spectrogram**. Chop the sound into short, overlapping slices (a few hundredths of a second each), take the spectrum of each slice with <Term id="fourier">Fourier</Term>'s method, and stand the spectra side by side. Time runs left to right, frequency runs up, and the strength of each frequency at each moment is shown as darkness or color. A steady harmonic tone becomes a set of horizontal lines, one per partial, evenly spaced. A noise burst becomes a vertical smear. A decaying partial becomes a line that fades out.
+
+The first practical machine for this was Bell Telephone Laboratories' *sound spectrograph*, built during the Second World War and published in 1946. Its makers hoped people could learn to read speech from the pictures ("visible speech"). That mostly didn't work, but the spectrogram became the standard tool of phonetics, birdsong research and acoustics, and today it sits inside every audio editor.
+
+There's an unavoidable trade-off in the slicing. A long slice measures frequency finely but can't say exactly *when* anything happened inside it; a short slice pins down timing but blurs frequencies together. You can't have both. (It's the same mathematics as the uncertainty principle in physics.) The lab below uses 32-millisecond slices for the whole note and 16-millisecond ones when you zoom in on the attack; watch the partials thicken when you zoom.
+
+<Callout kind="verify" title="spectrograph history">
+Check: Koenig, Dunn & Lacy (1946), "The sound spectrograph", *JASA* 18, 19–49; Potter, Kopp & Green, *Visible Speech* (1947). Confirm the wartime development story and how well trained readers could read speech from spectrograms (Zue's 1980s spectrogram-reading work is the usual counterexample to "it didn't work").
+</Callout>
+
+## Every partial has its own envelope
+
+### Piano and guitar: the high partials die first
+
+Now the main idea of the chapter. A note doesn't have *an* envelope. Each partial has its own.
+
+<EnvelopeLab instruments={['piano', 'guitar', 'bell', 'organ']} experiments={['normal']} title="Partials with minds of their own" />
+
+<Callout kind="try">
+1. Play **Piano** and look at the spectrogram. All the partials begin together, at the left edge. Then the top ones fade within a few tenths of a second while the bottom ones last for seconds. The picture is a triangle, not a rectangle.
+2. Watch the red **brightness** line, the <Term id="spectral-centroid">spectral centroid</Term> frame by frame. It starts high and slides down. Compare the **Brightness** readouts at 0.05 s and at 1 s.
+3. Switch the view to **Partials**. Each line is one partial's level in decibels. On a decibel scale an exponential decay is a straight line, so the slope is the decay rate. The orange (high) lines are steeper than the blue (low) ones.
+4. Now play **Organ** in both views. Parallel lines; a flat brightness line. No spectral change at all.
+</Callout>
+
+Why do the high partials of a struck or plucked string die first? Every way a string loses energy is worse at high frequencies. Air resistance and internal friction in the string grow with frequency; the bridge and soundboard soak up and radiate some frequencies more efficiently than others; and a stiff string bends more sharply in its high modes, which wastes more energy each cycle. The upshot is that each partial decays at its own rate, roughly faster the higher it is, and the sound grows steadily darker as it fades. This is the "Darkens over the note" dial from *From Ear to Percept*, with a physical explanation behind it.
+
+The change in a note's spectrum over time is called **spectral flux**, the third axis of timbre space. The organ has almost none. The piano has a lot.
+
+### The piano's two speeds
+
+The bend in the piano's level strip has a beautiful explanation, worked out by the physicist Gabriel Weinreich in 1977. Most piano notes have two or three strings, tuned to the same pitch and struck together by one hammer. At first they vibrate in step, and together they push hard on the bridge, so energy drains into the soundboard fast: a loud, rapidly decaying **prompt sound**. But no two strings are ever tuned perfectly alike. Within a fraction of a second they drift out of step, start partly cancelling each other's push on the bridge, and lose energy much more slowly: the quiet, long-lasting **aftersound**. Each string can also vibrate both vertically and horizontally, and the two directions decay at different rates, adding to the effect.
+
+This **two-stage decay** turns out to be musically important. It's what lets a piano note both speak clearly and sing on, and piano tuners deliberately leave the strings of a unison very slightly apart to shape it.
+
+<Callout kind="verify" title="piano decay">
+Check: Weinreich, G. (1977), "Coupled piano strings", *JASA* 62, 1474–1484 (the mechanism; the role of tiny mistunings; the polarization effect); the claim that tuners use slight unison mistuning to control the aftersound. Check the general statement that higher partials decay faster in pianos and guitars, and the causes listed (Fletcher & Rossing 1998, chapters 2 and 12; Hall's *Musical Acoustics*).
+</Callout>
+
+### Bells: the hum stays
+
+A bell's partials are <Term id="inharmonicity">inharmonic</Term> (*Acoustic Instruments as Physical Systems* named them: hum, prime, tierce, quint, nominal). They decay at very different rates too. Strike a bell and the upper partials flash and vanish within a second or two, while the <Term id="bell-partials">hum note</Term>, an octave below the strike pitch, can hang in the air for a minute. Bell founders and listeners know this sound intimately: the clang turns into a hum. Try **Bell** in the lab above, in both views.
+
+### Brass: brighter as it gets louder
+
+Brass behaves in the opposite direction: the spectrum depends on how loud the note is at each moment. In the 1960s the composer and physicist Jean-Claude Risset analyzed trumpet notes with an early computer and found a simple rule. The higher the harmonic, the more steeply its strength rises with the overall level. A quiet trumpet note is almost all fundamental and a few low harmonics; a loud one is rich in high harmonics. So during a single note, as the level rises through the attack, the high harmonics enter *later* than the low ones; and the note's brightness follows its loudness up and down.
+
+Risset used this to synthesize the first convincing artificial trumpet. Instead of giving each harmonic its own independent envelope, he tied them all to one loudness curve through that rule. At very high levels there's a further effect: in a trombone or trumpet played fortissimo, the pressure wave inside the long tube steepens as it travels, almost into a shock wave, pumping still more energy into the highest harmonics. That's the "brassy" blare of a loud horn section, which no amount of soft playing can imitate by simply turning up the volume.
+
+<EnvelopeLab instruments={['trumpet', 'piano', 'flute']} initial="trumpet" experiments={['normal']} view="partials" title="Louder means brighter" />
+
+<Callout kind="try">
+1. Play **Trumpet** in the **Partials** view, **Soft**, then **Loud**. The fundamental changes level a little; the high harmonics change enormously.
+2. Switch the time axis to **First 0.3 s**. The high harmonics' lines start later and climb more steeply. That's Risset's observation, in a model built on his rule.
+3. Do the same with **Piano**. A harder hammer blow brightens the piano too, because the felt hammer stiffens the harder it's squeezed and so strikes a sharper, shorter blow. That's why the loud and soft notes of a sampled piano are separate recordings, not one recording at two volumes.
+</Callout>
+
+<Callout kind="verify" title="brass and piano brightness">
+Check: Risset (1965), "Computer study of trumpet tones" (Bell Labs memo) and Risset & Mathews (1969), "Analysis of musical-instrument tones", *Physics Today* 22(2), 23–30: the rule relating harmonic amplitude to overall level, and the later entry of high harmonics. Check Hirschberg, Gilbert, Msallam & Wijnands (1996), "Shock waves in trombones", *JASA* 99, 1754–1758. For the piano hammer: the felt's stiffening under compression (Hall's and Askenfelt's work; Fletcher & Rossing chapter 12). The lab's trumpet uses the rule in its simplest form; Risset's actual data were more detailed.
+</Callout>
+
+<Callout kind="check">
+A recording engineer records one trumpet note played softly, then turns the recording up by 20 decibels. A listener compares it with a note actually played loud. Will they sound the same? Why or why not?
+
+<Answer>
+No. Turning a recording up raises every partial by the same amount, so the spectrum's shape, and its brightness, stays the soft note's. A note actually played loud has a different spectrum: its high harmonics are relatively much stronger (Risset's rule, plus the shock-wave steepening at very high levels). Listeners hear the loud note as brighter and brassier, and they can usually tell which was which even when the two are matched in level. The same goes for a piano, a voice or a drum: loudness changes the spectrum, not just the level.
+</Answer>
+</Callout>
+
+## The attack
+
+### What happens in the first fifty milliseconds
+
+Zoom in on the start of almost any acoustic note and you find something messier than a smooth ramp. *From Ear to Percept* called it the <Term id="attack-transient">attack transient</Term>. Three things are usually going on.
+
+1. **Noise.** Something has to hit, scrape or blow, and that leaves a burst of noise: energy spread over a broad band of frequencies, not neatly lined up as partials. More on this below.
+2. **Partials arriving at different times.** In bowed and blown instruments the feedback loop that locks the partials into a harmonic series (*Acoustic Instruments as Physical Systems* called it <Term id="mode-locking">mode locking</Term>) takes time to establish itself. Until then the partials can come in out of order, unsteady, or slightly off pitch.
+3. **Extra partials that die fast.** A struck object briefly sounds modes that the steady tone doesn't keep: the clang of a piano hammer, the brief ring of a guitar body.
+
+In the lab, choose **Bowed string** or **Flute** and zoom in to the first 0.3 s: you'll see a vertical smear of noise before the partials settle.
+
+### The classic experiments, and how solid they are
+
+The famous demonstration of the attack's importance goes like this. Record notes on a range of instruments. Edit off the first part of each note, so only the steady middle remains, and play the results to listeners. Identification gets worse, sometimes much worse. In the most-cited versions, from the early 1960s, a flute, a trumpet and a violin with their attacks removed could be confused with each other; reversing the notes also hurt. A related classic: a piano note played backward sounds nothing like a piano. It swells and then stops, and it sounds more like a harmonium or a reed organ, even though, over the note as a whole, the same partials are present at the same strengths.
+
+These results are real, but they've often been oversold as "the attack *is* the instrument." The fuller picture, from later work:
+
+<DataTable title="What the attack experiments show" caption="A summary of the main lines of evidence, with my judgment of how firm each one is. The specific numbers need checking against the papers; see the verify note below.">
+
+| Finding | Key studies | How solid |
+|---|---|---|
+| Removing the attack makes isolated notes harder to identify | Clark et al. (1963); Berger (1964); Saldanha & Corso (1964) | Solid in direction. The size varies a lot between instruments and studies, and identification was far from perfect even with the attacks intact. |
+| Reversing a note changes its identity, especially for decaying instruments | Berger (1964); widely demonstrated | Solid. A reversed piano or guitar is unrecognizable; a reversed steady wind note changes much less. |
+| How fast the note starts (attack time, on a log scale) is a main axis of timbre space | Grey (1977); McAdams et al. (1995) and many since | Solid. It recurs in nearly every timbre-space study. |
+| Partial envelopes can be greatly simplified without listeners noticing | Grey & Moorer (1977) | Solid. Each partial's envelope drawn as a few straight-line segments was often indistinguishable from the original. Detail matters less than the overall shape. |
+| In real musical phrases, the attack matters less than in isolated notes | Kendall (1986) | Moderate. With whole phrases, the steady portions carried as much identity as the attacks. One well-known study, often cited, rarely replicated. |
+| The attack is not uniquely privileged | Iverson & Krumhansl (1993) | Moderate. Similarity judgments for attacks alone, for the rest of the note alone, and for whole notes came out much alike: timbre cues are spread across the note. |
+
+</DataTable>
+
+So a fair statement is: the beginning of a note is a dense source of identity cues, and removing or reversing it can be devastating for single, isolated notes, but the ear uses cues from the whole note, and in real music, where you hear many notes, legato connections and vibrato, the steady state and the way it changes carry a great deal too.
+
+<EnvelopeLab instruments={['piano', 'guitar', 'bowed', 'trumpet', 'flute', 'bell']} experiments={['reverse', 'cut', 'swap']} initial="piano" title="Attack experiments" />
+
+<Callout kind="try">
+1. With **Piano** and **Reversed**, press **Original, then reversed**. Watch the spectrogram: the triangle has flipped, and the brightness line now *climbs* toward a cliff. Does it still sound like a piano to you?
+2. Choose **Attack removed** and try **Bowed string** and **Flute**. Their steady parts are each a set of harmonics with a smooth onset; without the scrape and the chiff, they lose much of their character. Then try **Piano**: without its first 150 ms, it's a mellow, decaying tone that could be many things.
+3. Choose **Attack swapped**. Put the **Piano**'s attack on the **Bowed string**, then the **Bowed string**'s on the **Piano**. Which identity wins: the first 80 milliseconds, or the rest? Results differ from person to person, and from instrument to instrument; listen several times.
+4. Remember these are simple models. Real instruments carry identity in many more places than these models can, which, if anything, should make the attack matter *less* for real sounds than it does here.
+</Callout>
+
+<Callout kind="verify" title="attack experiments">
+Check each row of the table against the papers: Clark, Robertson & Luce (1963) and Clark et al. (1964) on wind instruments; Berger (1964), "Some factors in the recognition of timbre", *JASA* 36, 1888–1891 (ten band instruments; the conditions were normal, reversed, attack-and-decay removed, and low-pass filtered; get the identification percentages); Saldanha & Corso (1964), *JASA* 36, 2021–2026 (with and without initial transients and vibrato; overall identification was low; vibrato helped); Grey & Moorer (1977), *JASA* 62, 454–462; Kendall (1986), *Music Perception* 4(2), 185–213; Iverson & Krumhansl (1993), *JASA* 94, 2595–2603. For the reversed piano, the Acoustical Society of America's *Auditory Demonstrations* CD (Houtsma, Rossing & Wagenaars 1987) includes a time-reversal demonstration; confirm which one and what it uses.
+</Callout>
+
+<Callout kind="check">
+Why does a reversed piano note sound more like a harmonium than a piano, even though the same partials are there?
+
+<Answer>
+Because the ear reads the envelope and the spectral change as cues to *how* the sound was made. Reversed, the note no longer has a sudden onset followed by a decay (the signature of a struck object), but a slow swell that keeps growing and then stops abruptly, which is what a sustained, blown or bowed source does when its energy supply is cut. The brightness also runs the wrong way: it climbs instead of darkening. A harmonium (a reed instrument, sustained by bellows) is the familiar sound that best fits "swells, holds a rich spectrum, stops when the air stops." The partials are the same; the story they tell is not.
+</Answer>
+</Callout>
+
+## Noise: the part that isn't partials
+
+Everything so far has treated a note as a set of partials. Real instruments also produce **noise**: sound spread over a wide band of frequencies with no pitch of its own. The noise component is small in energy but large in identity.
+
+- **Piano:** the thump of the hammer and the knock of the key hitting the keybed. Pianists' "touch" (striking the key from above versus pressing it from the surface) changes this noise, even when the hammer speed, and so the tone, is the same.
+- **Guitar:** the click of the pick or the slap of a fingertip, plus the squeak of fingers sliding on wound strings.
+- **Bowed strings:** a burst of **bow noise** as the hair grips and the string is pushed through its first irregular cycles before Helmholtz motion settles in, then a faint hiss as long as the bow moves.
+- **Flute:** a breathy "chiff" as the air jet finds its rhythm, and breath noise under the whole note. The breathier a flute sound, the more of it there is.
+- **Drums and cymbals:** mostly noise, shaped by the instrument's resonances. A snare drum's crack is the snares rattling against the lower head.
+
+Listen to an unaccompanied flute and the breath is everywhere: in the attacks, under the low notes, in the gaps.
+
+<ListeningCue track="pahud-syrinx" start="0:00" end="0:50">
+Unaccompanied flute. Listen for the breath noise at the start of phrases and under the low notes, and for how differently the notes begin: some start with a soft, breathy swell, others with a clean, tongued "t".
+</ListeningCue>
+
+The noise is also why the lab's **One envelope** experiment, described below, sounds so synthetic: it removes the noise along with the spectral change. Synthesizer patches that imitate acoustic instruments often add a little filtered noise at the start of each note for exactly this reason.
+
+<Callout kind="verify" title="noise components">
+Check: Goebl, Bresin & Galembo (2005), "Touch and temporal behavior of grand piano actions", *JASA* 118, 1154–1165, on finger-key noise differing between struck and pressed touch while hammer velocity determines the tone; and the source of the snare-drum description. For bow noise during the attack, check Guettler & Askenfelt (1997) on the attack of bowed notes (*JASA* 101, 2903–2917).
+</Callout>
+
+## Envelopes as expression
+
+### What the player controls
+
+For a performer, the envelope is one of the most important things they control, and instruments differ hugely in how much control they give.
+
+- **Bowed strings** give the most. Every stroke is a separately shaped envelope, and string players have names for the main **bow strokes**: *détaché* (a smooth, separate stroke for each note), *martelé* ("hammered": a bitten, accented start, then a release), *spiccato* (the bow bounces off the string, giving short, light notes), and *pizzicato*, plucking with a finger, which swaps the bowed envelope for a plucked one. Bowing nearer the bridge (*sul ponticello*) brightens the tone and nearer the fingerboard (*sul tasto*) darkens it, so the player shapes brightness as well as loudness, note by note. Players can also swell into a held note and let it die away again.
+- **Winds and brass** shape the start with the tongue (a hard "t", a soft "d", or no tongue at all) and the rest with breath. A brass player can start a note loud and immediately drop back, then swell again: because of Risset's rule, the brightness follows.
+- **The piano** gives the least. Once the hammer leaves the string, the pianist can't change the note at all, only stop it (by releasing the key) or let it ring (with the sustain pedal). Per note, a pianist controls essentially one thing: how fast the hammer travels. Everything we call a pianist's tone comes from that, plus timing, plus balancing many notes against each other. Whether "touch" can do more than this has been argued over for a century; the measurements say very little more, beyond the touch noise mentioned above.
+- **The guitar** sits in between: the pluck's position and the picking hand shape the attack, palm muting shortens the decay, and electric players can remove the attack entirely by fading the note in with the volume knob or a pedal.
+
+<ListeningCue track="britten-playful-pizzicato" start="0:00" end="0:45">
+A whole movement for string orchestra, plucked throughout. Every note has the plucked envelope: instant attack, fast decay. Imagine the same notes bowed and you can hear how much of the strings' usual sound is the bowed envelope.
+</ListeningCue>
+
+<ListeningCue track="van-halen-cathedral" start="0:00" end="1:23">
+Each note is picked with the guitar's volume turned down, then faded in, so the pick’s attack is never heard; repeating echoes blur the swells together. Without its attack, the electric guitar sounds like a church organ: the title is the joke.
+</ListeningCue>
+
+### Reversal as a sound
+
+When studios started using tape, reversing a sound became trivial, and in the mid-1960s backward instruments became a psychedelic signature. A reversed guitar note swells in and cuts off dead, exactly the envelope a guitar can't make, which is why it sounds so strange.
+
+<ListeningCue track="beatles-im-only-sleeping" start="1:25" end="1:50">
+George Harrison's backward guitar solo (cue estimated). Every note swells from nothing and stops abruptly: the plucked envelope, run in reverse.
+</ListeningCue>
+
+And for the opposite extreme, one of the most famous decays on record: the final chord of "A Day in the Life," struck on several pianos at once and left to ring until it vanishes. As it fades, listen to it darken, the high partials going first, exactly as in the lab.
+
+<ListeningCue track="beatles-day-in-the-life" start="4:15" end="5:05">
+The final piano chord (start time estimated). Follow it all the way down. It gets darker as well as quieter, and the engineers famously turned the recording level up as it faded to catch the last of the aftersound.
+</ListeningCue>
+
+<Callout kind="verify" title="performance and recordings">
+Check: the bow-stroke definitions against a standard orchestration text (Adler, *The Study of Orchestration*); the claim that hammer velocity alone determines a piano note's tone (Hart, Fuller & Lusby 1934 is the classic; Goebl et al. 2005 is more recent). Check how "Cathedral" was made (volume knob versus volume pedal; the echo unit). Check the "I'm Only Sleeping" story (a solo played and recorded to be reversed; Lewisohn's *The Beatles Recording Sessions*) and the cue time. Check the "A Day in the Life" final chord: how many pianos and players, how long it rings (often quoted as about 40 seconds), and the story of the fader being raised as it decayed.
+</Callout>
+
+## ADSR: the engineer's simplification
+
+Early electronic instruments had to describe envelopes with a handful of controls, and the scheme that stuck has four stages, known by their initials: **ADSR**.
+
+<EnvelopeShapes />
+
+- **Attack**: the time to rise from silence to the peak once a key is pressed.
+- **Decay**: the time to fall from the peak to the sustain level.
+- **Sustain**: the level held for as long as the key stays down. (This one is a *level*; the other three are *times*.)
+- **Release**: the time to fade to silence after the key is let go.
+
+With four numbers you can get surprisingly far. Fast attack, no sustain, medium decay: a pluck. Slow attack, full sustain, slow release: a string pad. Fast attack, short decay to a medium sustain: an organ with a little bite. The scheme is usually credited to the composer Vladimir Ussachevsky, who asked Robert Moog for an envelope with these four stages in the mid-1960s, and it's been standard on synthesizers ever since.
+
+Compare ADSR with the real envelopes beside it and you can see what it leaves out. Its segments are straight, while real decays are curves (roughly exponential). It has one decay, where a piano has two. It has no noise and no irregularity. Most important, it's *one* envelope for the whole sound, where every real partial has its own. The lab can show you what that costs.
+
+<EnvelopeLab instruments={['piano', 'bell', 'trumpet', 'bowed']} experiments={['normal', 'freeze']} initialExperiment="freeze" title="One envelope for everything" />
+
+<Callout kind="try">
+1. With **Piano** and **One envelope**, press **Original, then one envelope**. The overall loudness curve is identical (check the level strip). What's gone is the differential decay, the brightness slide, and the hammer noise. Look at the **Partials** view: all the lines are now parallel.
+2. Do the same with **Bell**. The original clangs and then hums; the one-envelope version is a dull, steady chord that simply fades.
+3. With **Trumpet**, the difference is subtler for a held note but obvious in the first tenth of a second: in **First 0.3 s**, see how all the harmonics now rise together.
+</Callout>
+
+That gap is why synthesizers don't stop at one envelope. The *Synthesis* chapter adds a second envelope that sweeps a filter over the course of each note, so the sound is bright at the start and darkens as it goes, a cheap imitation of differential decay. FM synthesis goes further, with an envelope on the parameter that controls how many partials there are. Each method is a different answer to the problem this chapter has laid out: a real note's partials each change on their own schedule.
+
+<Callout kind="verify" title="ADSR history">
+Check the attribution of ADSR to Ussachevsky's request to Moog (dates: around 1965), and whether the term "ADSR" was used then or came later (ARP's documentation in the early 1970s?). Pinch & Trocco's *Analog Days* is the likely source.
+</Callout>
+
+<Callout kind="check">
+A synthesizer player wants a patch that sounds like a plucked string. She sets a fast attack, a medium decay to zero sustain, and a short release, on an oscillator with a bright, rich spectrum. It sounds like a pluck, but an electronic one. Using this chapter, name two things it's missing.
+
+<Answer>
+First, the differential decay: in a real plucked string the high partials die much faster than the low ones, so the note darkens as it fades. Her one envelope fades every partial together, so the note stays equally bright all the way down (a filter envelope that closes as the note decays is the usual fix). Second, the noise component and attack detail: the click of the pick and the brief burst of extra brightness at the very start. Smaller things too: a real string's slight inharmonicity, and the small irregularities that make no two plucks identical.
+</Answer>
+</Callout>
+
+## Notes as events
+
+<DataTable title="Three families of envelope" caption="A summary of the chapter: how the energy gets in decides the overall envelope, and the physics of the resonator decides how each partial's envelope differs from the others.">
+
+| Family | Energy in | Overall envelope | Spectral evolution | Noise | Player's control after the onset |
+|---|---|---|---|---|---|
+| **Struck, plucked** (piano, guitar, harp, bells, mallets) | Once | Instant attack; free decay (two-stage in the piano) | Darkens: high partials die first; bells end on the hum | Hammer thump, pick click, key noise | Almost none: damping, pedal |
+| **Bowed** (violin family) | Continuous | Gradual attack, held, quick release; shaped stroke by stroke | Settles in the attack; brightness under the player's control (bow position, pressure) | Bow scrape at onset; hiss | A great deal: every stroke |
+| **Blown** (winds, brass, voice) | Continuous | Gradual attack, held, quick release; shaped by tongue and breath | Brass brightens with loudness; high harmonics enter late | Breath, chiff, tongue | A great deal: breath throughout |
+| **Electronic (basic ADSR)** | As programmed | Four straight segments | None, unless a filter or other envelope adds it | None, unless added | Whatever is wired to the controls |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. What an amplitude envelope is, and why struck/plucked and bowed/blown instruments have different ones (the exciter acts once or continuously).
+2. Onset versus perceptual attack time, and why slow-speaking instruments play early.
+3. What a spectrogram is, how it's made, and the time–frequency trade-off.
+4. Why each partial has its own envelope: the high partials of a string die first, and why; the piano's two-stage decay (Weinreich's coupled strings); bells ending on the hum.
+5. Risset's brass rule, and why turning up a soft note isn't the same as playing loud (for brass and for piano).
+6. What happens in the attack: noise, partials arriving at different times, fast-dying extra modes.
+7. The attack experiments, honestly: what's solid (isolated notes, reversal, log attack time) and what's overstated (the attack as *the* instrument; Kendall; Iverson & Krumhansl).
+8. The noise component, instrument by instrument.
+9. Envelopes as a performer's expressive tool: bow strokes, tonguing, the piano's single control, volume swells.
+10. ADSR: its four stages, what it captures, what it leaves out, and how synthesizers patch the gap (forward pointer to *Synthesis*).
+
+**Decisions for your rewrite:**
+
+- **The hook.** I opened with a single piano note heard to the end. Alternatives: open with the reversed piano (a striking puzzle), or with "Cathedral" (a guitar turned into an organ by removing one thing).
+- **Where the spectrogram goes.** I introduced it early, as a tool. You could hold it back and introduce it at the moment it's needed (the piano's triangle), or give it a short section of its own with examples of birdsong and speech.
+- **How much on the attack experiments.** The table is detailed. If you trust the summary after reading a couple of the papers, a paragraph might be enough; if you find the debate interesting, it could be the chapter's centerpiece.
+- **Examples.** Swap in recordings you know: a sustain-pedal-heavy piano piece for decay, a string quartet with a lot of varied bowing, a reversed cymbal swell in an electronic track.
+- **ADSR here or in *Synthesis*.** I put the full explanation here and left *Synthesis* a recap. You could invert that.
+
+**Misconceptions to watch for:**
+
+- "The envelope is the timbre." It's one part: the overall loudness curve. Each partial's envelope, and the noise, matter as much.
+- "The attack is the instrument." The attack is a dense cue for isolated notes, but identity is spread across the whole note, and in real phrases the steady state matters a lot.
+- "A louder note is the same note, louder." For most acoustic instruments, louder also means brighter.
+- "A note starts when its sound starts." Perceptually, it starts later, by how much depending on the attack.
+- "ADSR describes real instruments." It's a four-number simplification with one envelope for every partial; real notes have curved, multi-stage, per-partial envelopes and noise.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Berger, K. W. (1964). Some factors in the recognition of timbre. *Journal of the Acoustical Society of America*, 36(10), 1888–1891.
+- Clark, M., Luce, D., Abrams, R., Schlossberg, H., & Rome, J. (1963). Preliminary experiments on the aural significance of parts of tones of orchestral instruments and on choral tones. *Journal of the Audio Engineering Society*, 11(1), 45–54.
+- Fletcher, N. H., & Rossing, T. D. (1998). *The Physics of Musical Instruments* (2nd ed.). Springer.
+- Goebl, W., Bresin, R., & Galembo, A. (2005). Touch and temporal behavior of grand piano actions. *Journal of the Acoustical Society of America*, 118(2), 1154–1165.
+- Gordon, J. W. (1987). The perceptual attack time of musical tones. *Journal of the Acoustical Society of America*, 82(1), 88–105.
+- Grey, J. M. (1977). Multidimensional perceptual scaling of musical timbres. *Journal of the Acoustical Society of America*, 61(5), 1270–1277.
+- Grey, J. M., & Moorer, J. A. (1977). Perceptual evaluations of synthesized musical instrument tones. *Journal of the Acoustical Society of America*, 62(2), 454–462.
+- Guettler, K., & Askenfelt, A. (1997). Acceptance limits for the duration of pre-Helmholtz transients in bowed string attacks. *Journal of the Acoustical Society of America*, 101(5), 2903–2917.
+- Hirschberg, A., Gilbert, J., Msallam, R., & Wijnands, A. P. J. (1996). Shock waves in trombones. *Journal of the Acoustical Society of America*, 99(3), 1754–1758.
+- Iverson, P., & Krumhansl, C. L. (1993). Isolating the dynamic attributes of musical timbre. *Journal of the Acoustical Society of America*, 94(5), 2595–2603.
+- Kendall, R. A. (1986). The role of acoustic signal partitions in listener categorization of musical phrases. *Music Perception*, 4(2), 185–213.
+- Koenig, W., Dunn, H. K., & Lacy, L. Y. (1946). The sound spectrograph. *Journal of the Acoustical Society of America*, 18(1), 19–49.
+- McAdams, S., Winsberg, S., Donnadieu, S., De Soete, G., & Krimphoff, J. (1995). Perceptual scaling of synthesized musical timbres: Common dimensions, specificities, and latent subject classes. *Psychological Research*, 58(3), 177–192.
+- Meyer, J. (2009). *Acoustics and the Performance of Music* (5th ed.). Springer.
+- Pinch, T., & Trocco, F. (2002). *Analog Days: The Invention and Impact of the Moog Synthesizer*. Harvard University Press.
+- Risset, J.-C., & Mathews, M. V. (1969). Analysis of musical-instrument tones. *Physics Today*, 22(2), 23–30.
+- Saldanha, E. L., & Corso, J. F. (1964). Timbre cues and the identification of musical instruments. *Journal of the Acoustical Society of America*, 36(11), 2021–2026.
+- Vos, J., & Rasch, R. (1981). The perceptual onset of musical tones. *Perception & Psychophysics*, 29(4), 323–335.
+- Weinreich, G. (1977). Coupled piano strings. *Journal of the Acoustical Society of America*, 62(6), 1474–1484.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (volume, issue, pages, year), especially Clark et al. 1963 (authors and journal), Guettler & Askenfelt 1997 (title), Gordon 1987, Vos & Rasch 1981, and the edition of Meyer's book.
+</Callout>

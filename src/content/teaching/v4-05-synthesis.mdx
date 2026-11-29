@@ -5,15 +5,15 @@ chapter: 5
 summary: How synthesizers make sounds that never existed. Every method is a strategy for controlling a spectrum and how it changes over time; additive, subtractive, FM, physical modeling, wavetable, and granular synthesis each choose a different strategy.
 status: teaching-draft
 updated: 2026-11-15
-assumes: [frequency, pitch, sine-wave, waveform, harmonics, spectrum, fourier, timbre, formant, resonance, standing-wave, inharmonicity, fusion, octave, semitone, interval, chord, frequency-ratio, cents, beats, tempo, sequencer, vibrato]
-introduces: [synthesizer, oscillator, filter, envelope, additive-synthesis, subtractive-synthesis, lfo, fm-synthesis, physical-modeling, granular-wavetable]
+assumes: [frequency, pitch, sine-wave, waveform, harmonics, spectrum, fourier, timbre, formant, resonance, standing-wave, inharmonicity, fusion, octave, semitone, interval, chord, frequency-ratio, cents, beats, tempo, sequencer, vibrato, envelope]
+introduces: [synthesizer, oscillator, filter, additive-synthesis, subtractive-synthesis, lfo, fm-synthesis, physical-modeling, granular-wavetable]
 lintIgnore: [overblowing, time-stretch] # passing mentions; overblowing is taught in v4-01, time-stretching in v4-06
 ---
 
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the others. This chapter's main lab is a playable **synthesizer** with a live waveform and spectrum display. Play it from the on-screen keys or your computer keyboard. Spend time with the presets first, then break them. Headphones help: some presets have a lot of low end. Then write your version in `src/content/chapters/v4-05-synthesis.mdx`.
 
-This chapter leans heavily on chapter 1.2 (harmonics and spectra). It skips ahead of chapters 4.1–4.4 (acoustic instruments, the voice, envelopes, orchestration), so it introduces envelopes itself.
+This chapter leans heavily on chapter 1.2 (harmonics and spectra). Envelopes and ADSR are now taught in *Envelopes and Spectral Evolution* (4.3), so the envelope section below can shrink to a recap that applies them to synth controls (the filter envelope is still new here).
 </Callout>
 
 ## The question

@@ -1252,3 +1252,7 @@ main { padding: 0 1rem 6rem; }
 .pp-ring { fill: none; stroke: var(--rule); stroke-width: 0.8; }
 .pp-axis { stroke: var(--rule); stroke-width: 0.8; }
 .pp-arrow { fill: var(--ink); }
+
+/* v4-03 */
+.env-stage { position: relative; }
+.env-head { position: absolute; width: 2px; margin-left: -1px; background: var(--ink); opacity: 0.55; pointer-events: none; }
