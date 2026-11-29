@@ -1,0 +1,459 @@
+---
+title: "Musical Cultures: How Traditions Form, Meet, and Mix"
+volume: 6
+chapter: 5
+summary: Every musical tradition is built on a few things human hearing and bodies supply everywhere (the octave, simple ratios, a pulse), and a great many things a culture chooses. How listeners absorb those choices, what happens when traditions meet (from the Atlantic world to K-pop), how "world music" became a shop label, and where influence ends and appropriation begins.
+status: teaching-draft
+updated: 2026-11-29
+lintIgnore: [rondo, fusion] # "Rondo" only in the title "Blue Rondo à la Turk"; "fusion" here means fusing styles, not perceptual fusion of tones
+assumes: [pitch, absolute-pitch, harmonics, spectrum, inharmonicity, beats, register, major-minor, tonic, tonal-hierarchy, neutral-interval, solmization, ornament, voice-leading, harmonic-loop, song-sections, crooning, emotion-cues, octave, octave-equivalence, interval, frequency-ratio, semitone, scale, pentatonic, equal-temperament, microtone, slendro-pelog, consonance, roughness, chord, harmonic-function, timbre, beat, tempo, meter, subdivision, additive-meter, syncopation, clave, timeline-pattern, polyrhythm, swing, groove, backbeat, call-and-response, twelve-bar-blues, raga, maqam, tala, drone, heterophony, statistical-learning, categorical-perception, serial-reproduction, oral-transmission, tune-family, cover-version, music-copyright, authenticity, musical-borrowing, sampling, breakbeat, turntablism, acoustic-recording, multitrack-recording, phonograph-effect, affordance, ostinato]
+introduces: [enculturation, rhythm-prior, cantometrics, syncretism, creolization, hybridity, westernization, world-music-category, schizophonia, cultural-appropriation, folklorization, intangible-heritage]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+This chapter does the work of three planned ones: how cultures shape musical systems, what happens when traditions meet, and the ethics of borrowing. It sits after the chapters on transmission and technology, and leans on them: <ChapterRef to="transmission" /> told how music travels (memory, notation, records) and already told two borrowing stories in full, "Mbube" and "Hound Dog". This chapter asks a larger question: **where do a tradition's rules come from, and what happens to them when traditions collide?**
+
+It is the most contested chapter in the volume. The science of the first part (what is universal, what is learned) is young but real, and there is one lab built on it: a version of the rhythm experiment that has now been run in fifteen countries. The history in the second part is well documented in outline and full of folklore in the details; I've flagged a lot. The third part, on appropriation, is an argument, not a finding. I've tried to lay out the strongest versions of the competing positions and leave the verdict to you.
+
+One lab, one figure, three tables, and recordings. The rhythmic and pitch systems themselves are in <ChapterRef to="traditions" /> and <ChapterRef to="pitch-grammars" />; this chapter doesn't re-describe them. Then write your version in `src/content/chapters/v6-05-cultures.mdx`.
+</Callout>
+
+## The question
+
+Bossa nova sounds Brazilian, Afrobeat sounds Nigerian, and a Bulgarian wedding band sounds like nothing else on earth. Each is a recognizable system: a set of rhythms, scales, timbres, and habits that its musicians share and its listeners expect. Yet each was also made, quite recently and quite visibly, out of other systems. Bossa nova is samba crossed with cool jazz. Afrobeat is Ghanaian highlife crossed with American jazz and James Brown. Bulgarian wedding music took in the clarinet, the saxophone, and the drum kit, and kept its uneven metres.
+
+That gives this chapter three questions:
+
+1. **How does a culture shape its musical system?** Which parts of music are fixed by human hearing and bodies, which are chosen, and how do listeners come to hear their culture's choices as natural?
+2. **What happens when traditions meet?** Are there regular patterns in how musics mix, resist, or replace one another?
+3. **When is borrowing a problem?** All music borrows. When does borrowing become taking, and who gets to say?
+
+## What biology constrains, and what culture chooses
+
+### Fixed points and free choices
+
+Earlier chapters kept running into the same pattern: a physical or perceptual fact that applies to everyone, with a cultural choice built on top of it. Collected in one place:
+
+<DataTable title="What's constrained, what's chosen" caption="The left column is supported by evidence from many cultures, but every row has exceptions or open questions. The right column is where traditions differ. The best evidence for the split is the cross-cultural experiments in the last column.">
+
+| Feature | What biology and physics supply | What cultures choose | Key evidence | Where in the book |
+|---|---|---|---|---|
+| Octave | Near-coincident harmonics; similar-sounding tones | How strongly octaves count as "the same note" | Tsimane' singers matched relative pitch but not octave equivalence (Jacoby et al. 2019) | <ChapterRef to="percept" /> |
+| Simple ratios | 3:2 and 4:3 reduce roughness and fuse | Which intervals count as stable; whether to tune them pure | Fifths and fourths are common across scales (Savage et al. 2015) | <ChapterRef to="scales" /> |
+| Roughness and consonance | Dislike of roughness looks shared | Whether consonant chords are preferred, and whether roughness is a flaw or a colour | Tsimane' disliked roughness but not dissonant chords (McDermott et al. 2016) | <ChapterRef to="consonance" /> |
+| Discrete pitches | Memory and coordination favour a small set | Which set: 12-TET, slendro, maqām's neutral steps | Most music uses seven or fewer scale degrees | <ChapterRef to="scales" />, <ChapterRef to="pitch-grammars" /> |
+| Pulse | People everywhere find and move to a beat | Metre, grouping, how a cycle is counted, where the beat sits | Infants hear many metres; adults hear their own (Hannon & Trehub 2005) | <ChapterRef to="beat" /> |
+| Rhythm categories | Peaks at simple integer ratios | Which ratios: 3:3:2, 2:2:3, 7:2:3 | Iterated tapping in 39 groups (Jacoby et al. 2024) | This chapter |
+| Emotion cues | Tempo, loudness, pitch height (shared with the voice) | Mode, harmony, and other learned signs | Arousal travels between cultures better than valence | <ChapterRef to="meaning" /> |
+| Timbre ideals | The voice and the ear's sensitivity | Bright or dark, pure or buzzing, blended or distinct | Little cross-cultural experiment; strong ethnographic contrast | This chapter |
+
+</DataTable>
+
+Two cautions about reading this table. First, "biology supplies it" means a *bias*, not a law: a tendency that makes some choices easier to learn, remember, and share. Cultures can and do go against it (Bulgarian choirs that value ringing seconds; the Balinese preference for beating between paired instruments). Second, the evidence base is narrow. Until about 2015, almost every experiment in music cognition tested university students in Europe and North America. That is changing quickly, and one of the clearest results of the new work, as you'll see, is that students everywhere are now unusually alike.
+
+### Becoming a specialist
+
+Infants arrive able to hear musical distinctions that adults from their culture have lost. The best-known evidence is for metre, and <ChapterRef to="beat" /> described it: Erin Hannon and Sandra Trehub found that six-month-old North American infants noticed disruptions in a Balkan rhythm (grouped 2 + 2 + 3) as well as in a Western one, while North American adults noticed only the Western disruptions and Bulgarian and Macedonian adults noticed both. By twelve months the North American infants were already losing the Balkan distinction, though a couple of weeks of listening at home brought it back. Adults given the same exposure didn't recover it.
+
+The same thing happens with pitch. Young infants detect a mistuned note about equally well in Western and Javanese scales; by about a year, they detect it better in their own culture's scale (Lynch and colleagues, 1990, for the first finding; later studies trace the narrowing through childhood). Children learn the tonal hierarchy of their culture gradually, and the major/minor association with happy and sad comes later still, as <ChapterRef to="meaning" /> showed.
+
+Psychologists call this **musical enculturation**: learning a musical system by exposure, without instruction, as a child learns a first language. The parallel with language is close and deliberate. Infants start out able to tell apart speech sounds from every language and narrow, within the first year, to the contrasts their own language uses. The mechanism is probably the one <ChapterRef to="expectation" /> described as <Term id="statistical-learning">statistical learning</Term>: the brain tallies what follows what, and perception tunes itself to the tallies.
+
+Enculturation explains why a musical system feels natural from the inside. The rules of your own music don't feel like rules; they feel like how music goes. A listener raised on maqām hears the neutral third of Rast as a perfectly good note and the equal-tempered major third as slightly off. Each culture's choices become, for its members, part of perception.
+
+<Callout kind="verify" title="enculturation">
+Check: Hannon & Trehub 2005a (*Psychological Science* 16(1)) for the 6-month and adult results, and 2005b (*PNAS* 102(35)) for the 12-month loss and the two-week home exposure; Lynch, Eilers, Oller & Urbano 1990 (*Psychological Science* 1(4)) on infants and Javanese pelog versus Western scales, and Lynch & Eilers 1992 for the narrowing by one year; the language parallel (Werker & Tees 1984). Trainor & Hannon 2013 (in Deutsch, ed., *The Psychology of Music*) is a good review of musical development across cultures.
+</Callout>
+
+### Rhythm priors around the world
+
+<ChapterRef to="transmission" cap /> introduced the transmission-chain experiments, including Nori Jacoby and Josh McDermott's 2017 study of rhythm. Here is that study, and its much larger sequel, in detail, because it is one of the cleanest windows anyone has found onto what is shared and what is cultural.
+
+The design is simple. You hear a loop of three clicks repeating every two seconds, with random gaps between them. You tap along. The average gaps you tapped become the next loop, and you tap along to that. After five passes, the rhythm has drifted away from where it started. Run this from hundreds of random starting rhythms and you find that the endpoints aren't scattered at random: they gather at a few particular rhythms. On a Bayesian account of perception, each round, you hear the rhythm through noise and your brain's best guess leans toward the rhythms it expects; repeat that enough and the guesses settle wherever the expectations peak. These gathering points are a map of the listener's **rhythm prior**: the rhythms their perception is biased toward.
+
+In 2024 Jacoby and some thirty colleagues ran this in 39 groups of people in 15 countries on five continents: students in Boston, Seoul, and Mumbai; non-musicians in Bolivian cities and Tsimane' villages; traditional musicians in Bulgaria, Turkey, Botswana, Mali, and Uruguay; online participants in several countries. Four findings stand out.
+
+- **Every group had categories at small-integer ratios.** No group's prior was a uniform smear. Every one had peaks, and the peaks sat at or near simple ratios.
+- **Two categories were everywhere.** All 39 groups showed peaks at isochrony (1:1:1, three equal gaps) and at 1:1:2.
+- **The rest varied with the local music.** A peak at 2:2:3, the uneven grouping of Balkan and Turkish dance metres, was strong in traditional musicians from Bulgaria, Turkey, and Botswana. A peak at 3:3:2, the tresillo of African and Afro-diasporic music, was strongest in dancers from a village in Mali and strong in musicians from Botswana, Mali, Uruguay, and Brazil, and in jazz musicians from the US and UK. Drummers in Bamako showed a peak at 7:2:3, a fairly complex ratio, and recognized it during the session as the rhythm of a local dance piece called Maraka.
+- **Students and online participants were alike everywhere.** Their priors were more similar to each other, and to those of US participants, than were the priors of non-students from the same countries. Their listening habits were also more similar. The authors' point is pointed: the participants that music psychology usually studies "underrepresent global variability."
+
+Being a musician mattered surprisingly little. Musicians tapped more precisely, but their priors were much like those of non-musicians who heard the same music. The prior seems to come from what you hear, not from training.
+
+<RhythmPriorLab />
+
+<Callout kind="try">
+1. With **Listener** on **You**, press **Start** and tap along with every click. Don't try to "correct" the rhythm; just follow it. After five passes, look at your path. Did it end near a cross? Which one? Try three or four new rhythms. Most people raised on Western popular music end near 1:1:2 (or its rotations), 1:1:1, or 1:2:2.
+2. Turn on the simulated listener and compare its dashed path with yours from the same start. The model knows nothing about you; it's a Bayesian listener with the chosen prior. If your paths end at different crosses, the model's prior isn't yours.
+3. Switch to **Simulated group**, set **Passes** to 0 (random seeds), then step up to 5. Watch the cloud collapse onto the crosses. Most of the collapse happens in the first two or three passes.
+4. Compare **Shared core** with **+ 3:3:2** and **+ 2:2:3**. Same procedure, same noise, different prior: the points gather somewhere else. This is the whole cross-cultural result in miniature.
+5. Try **+ 3:3:2 and 7:2:3** and play a few of the rhythms that end near 7:2:3. To many Western ears it sounds lopsided, not like a category at all. To drummers in Bamako it's a familiar rhythm with a name.
+</Callout>
+
+<Callout kind="check" title="What the chains reveal">
+Why does iterating the reproduction reveal the prior, when a single reproduction mostly reveals the stimulus?
+
+<Answer>
+A single reproduction is mostly the stimulus plus a small pull toward what the listener expects, plus noise. Feed that back in, and the next reproduction adds another pull in the same direction. The biases accumulate while the starting rhythm's influence fades, so after enough passes the result depends almost entirely on the listener's expectations. This is the same logic as the oral-transmission chains in <ChapterRef to="transmission" />: a chain of copies amplifies the copier's biases. Mathematically, for an ideal Bayesian listener, the chain's endpoints become samples from the prior.
+</Answer>
+</Callout>
+
+Notice what this does and doesn't show. It shows that rhythm perception everywhere is categorical, with categories at simple ratios, and that culture decides which categories you have. It doesn't show that integer ratios are what musicians *play*. Performers in many traditions play rhythms that sit between the categories on purpose (the swing ratio is one; Malian jembe music, which Rainer Polak, one of the study's authors, has measured, is another). The categories are how listeners hear and remember; what's played can lean against them for expressive effect. And the experiment measures one tiny piece of rhythm, a three-interval loop at one tempo, not metre or groove.
+
+<Callout kind="verify" title="rhythm priors">
+Check against Jacoby & McDermott 2017 (*Current Biology* 27(3)) and Jacoby et al. 2024 (*Nature Human Behaviour* 8, 846–877): the design (three intervals summing to 2,000 ms, tapping in synchrony, five iterations per trial); 39 groups, 15 countries; modes at 1:1:1 and 1:1:2 in all groups; 2:2:3 in traditional musicians in Bulgaria, Turkey, and Botswana; 3:3:2 strongest in Mali (Sagele) dancers, and strong in Afro-diasporic musician groups including US and UK jazz musicians; 7:2:3 and Maraka in Bamako drummers; student and online groups closer to each other and to US participants; musicianship affecting precision but not the prior. The quoted phrase "underrepresent global variability" is from the paper's discussion of students and online participants; check the wording. Polak's measurements of non-isochronous jembe timing (e.g. Polak 2010, *Music Theory Online* 16(4); Polak & London 2014). The lab's preset weights are mine, chosen to match the qualitative pattern; the peak positions are the papers'.
+</Callout>
+
+### Language, instruments, and social life
+
+If enculturation explains how a listener absorbs a system, what shapes the system itself? Three candidates come up again and again: the language people speak, the instruments they have, and how their society is organized. Each has some evidence, and each has been oversold.
+
+**Language.** Aniruddh Patel and Joseph Daniele (2003) measured how much successive durations vary in spoken English and French (English alternates long stressed and short unstressed syllables; French syllables are more even) and then measured the same thing in the themes of English and French composers of around 1900. English themes were more variable, French themes more even, in the same direction as the speech. Later work found the effect for some national styles and periods and not others, and argued about whether it reflects language directly or a shared musical tradition. <ChapterRef to="syncopation" cap /> described a related result: whether you hear an alternating sound as short-long or long-short depends partly on your native language's word order. Language leaves fingerprints on music, but they're faint.
+
+**Instruments.** <ChapterRef to="technology" cap /> argued that tools shape what's easy without dictating what's made, and that holds across cultures too. William Sethares's suggestion (in <ChapterRef to="consonance" />) that gamelan tunings suit the inharmonic spectra of bronze bars is a case of instrument physics nudging a scale. Fixed-pitch instruments push toward fixed scales; a drone instrument makes a tonic audible; the fretted lute and the keyboard carried their tunings wherever they went.
+
+**Social organization.** The most ambitious attempt to link music to society was the folklorist Alan Lomax's **cantometrics** ("song measures"), developed with colleagues from the early 1960s. Coders rated thousands of recorded songs from hundreds of societies on 37 features: how tense the voice sounds, how tightly a group coordinates, how many words per phrase, whether there's a soloist or everyone sings together. Lomax then correlated the codes with features of the societies from ethnographic databases. His 1968 book *Folk Song Style and Culture* claimed, for example, that more complex societies had wordier, more elaborate songs, and that more cohesive, cooperative groups sang in more cohesive, blended choruses.
+
+Cantometrics was attacked almost immediately, and fairly. A few recordings were made to stand for a whole society. Coders rated music from traditions they didn't know, by ear, and checks on how much coders agreed were weak. Lomax treated societies as independent data points when many shared history (a statistical trap known as Galton's problem), and some of his interpretations, especially about sexual mores and vocal tension, went far beyond the data. Ethnomusicology largely turned away from comparative science for a generation as a result.
+
+But the project didn't die. In 2022 Anna Wood and colleagues published the cantometrics data in full (more than 5,000 songs from about 1,000 societies) as the Global Jukebox, with the coding re-checked, and some of Lomax's broad correlations, such as the link between song style and social complexity, held up in reanalysis. Meanwhile Samuel Mehr and colleagues' "Natural History of Song" project (2019) used a more careful sample to show that songs for dancing, soothing a baby, healing, and love have recognizable acoustic profiles across societies; <ChapterRef to="functions" /> takes that up. The current consensus, roughly: comparison across cultures is worth doing, it has to be done with insiders and with proper sampling, and simple causal stories ("this kind of society produces this kind of song") are almost never right.
+
+<Callout kind="verify" title="language, instruments, society">
+Check: Patel & Daniele 2003 (*Cognition* 87(1)) and the nPVI measure; follow-ups (Huron & Ollen 2003; Patel, Iversen & Rosenberg 2006; Daniele & Patel 2013 on change over time) and their caveats; Iversen, Patel & Ohgushi 2008 (already cited in <ChapterRef to="syncopation" />). Lomax 1968 (*Folk Song Style and Culture*, AAAS): the number of features (37) and of cultures in the original sample (233?), and the specific correlations claimed; critiques (Feld 1984 "Sound structure as social structure", *Ethnomusicology* 28(3); Nettl's discussions; Henry 1976); Wood et al. 2022 (*PLOS ONE* 17(11), e0275469): 5,776 songs, 1,026 societies, and which correlations replicated; Mehr et al. 2019 (*Science* 366, eaax0868).
+</Callout>
+
+## When traditions meet
+
+Musical traditions have always met: through trade, migration, conquest, religion, slavery, radio, and records. The meetings don't all go the same way. Some produce something new; some end with one music displacing another; some leave two musics side by side, each kept for its own occasions. Scholars have proposed several models for this.
+
+### Models of contact
+
+**Syncretism.** In 1952 the anthropologist Richard Waterman asked why African and European music had blended so thoroughly in the Americas while, he claimed, African and Native American music had not. His answer was compatibility: West African and European music already shared a lot (diatonic-like scales, harmony in some form, a strong beat), so elements could slot into each other. He called the blend **syncretism**, borrowing the term from the study of religion, where it describes the fusion of Catholic saints with Yoruba orishas in Cuban Santería or Brazilian Candomblé. The compatibility idea is still useful, though Waterman's picture of "African music" as a single thing is now seen as far too simple.
+
+**Creolization.** Linguists call a creole a new language formed when speakers of several languages are thrown together (often by force, on plantations) and their children make a full language from the mixture. **Creolization**, applied to culture by writers from the Caribbean such as Édouard Glissant and Kamau Brathwaite, stresses that the result is a new system with its own rules, not a mixture of two old ones. A son montuno or a New Orleans brass band is not "African plus European"; it's a thing in itself, and its musicians hear it that way.
+
+**Hybridity.** In the 1990s "hybrid" became the fashionable word for mixed musics. Its critics make two points. The biological metaphor implies that the parents were pure, when every tradition is already the product of earlier mixing (European harmony took in Arab instruments; West African music had centuries of trade across the Sahara). And talk of happy **hybridity** can hide who had the power in the meeting and who got paid.
+
+**Nettl's responses to the West.** The ethnomusicologist Bruno Nettl studied what happened to musical traditions under the overwhelming influence of Western music in the twentieth century. He found a range of responses, from abandonment (a tradition simply dropped) to preservation (a tradition frozen and protected, sometimes in a museum-like way) to many kinds of mixing. His most useful distinction is between two kinds of change:
+
+- **Westernization**: adopting the *central* traits of Western music, such as functional harmony, equal temperament, and the major and minor scales, so that the tradition becomes a regional variety of Western music.
+- **Modernization**: adopting *peripheral* Western things (concert halls, recording, notation, new instruments, conservatories) in order to keep a tradition's core alive in modern conditions.
+
+North Indian classical music, on this reading, modernized without Westernizing. It took up the harmonium (<ChapterRef to="technology" />), concert stages, recording, sargam notation, and music colleges, and kept rāg and tāl intact. Much African and Latin American popular music, by contrast, adopted Western chords and instruments as its foundation.
+
+<DataTable title="What can happen when musics meet" caption="Ideal types, not stages. Real cases mix them, and the same tradition can respond differently in different places. The labels are partly Nettl's and partly the wider literature's.">
+
+| Outcome | What happens | Example |
+|---|---|---|
+| Displacement | One music replaces another for most occasions | Hymn singing replacing local song in many mission communities |
+| Compartmentalization | Both kept, each for its own occasions | Gamelan for ceremony and pop for the radio, in the same Javanese town |
+| Modernization | New institutions and tools, same core grammar | Hindustani music with harmonium, recording, and conservatories |
+| Westernization | The core grammar changes to Western harmony and tuning | Much 20th-century popular music worldwide |
+| Syncretism | Compatible elements fused into one style | Cuban son; samba |
+| Creolization | A new system formed by people of many origins | Early jazz in New Orleans |
+| Deliberate fusion | Musicians knowingly combine styles they know well | Afro-Cuban jazz; Afrobeat; bossa nova |
+| Revival and folklorization | A tradition reconstructed or staged as heritage | Bulgarian state folk ensembles; the Irish revival |
+
+</DataTable>
+
+<Callout kind="verify" title="models of contact">
+Check: Waterman 1952 ("African influence on the music of the Americas", in Tax, ed., *Acculturation in the Americas*): his compatibility argument and his claims about Native American music; the Santería and Candomblé examples of religious syncretism; Glissant (*Poetics of Relation*, 1990) and Brathwaite on creolization; critiques of "hybridity" in music (e.g. Born & Hesmondhalgh, eds., 2000, *Western Music and Its Others*, introduction). Nettl: *The Western Impact on World Music* (1985) and Nettl 1978 ("Some aspects of the history of world music in the twentieth century", *Ethnomusicology* 22(1)). Check exactly which responses he lists and in which source, and confirm the Westernization/modernization distinction (central versus peripheral traits) in his wording. The examples in the table are mine.
+</Callout>
+
+### The Atlantic world
+
+The largest musical meeting in history was forced. Between the sixteenth and nineteenth centuries, about 12.5 million Africans were shipped across the Atlantic as slaves, most from West and West-Central Africa, to Brazil, the Caribbean, Spanish America, and North America. In each place they met European music (Spanish, Portuguese, French, British) and, to a lesser extent, Indigenous music, under very different conditions. Much of the popular music of the twentieth century grew out of what happened next.
+
+It's easy to tell this story too simply ("African rhythm plus European harmony equals the blues"), and Kofi Agawu's warning from <ChapterRef to="polyrhythm" /> applies: there was no single "African rhythm" and no single "European harmony". What can be said with confidence:
+
+- **The conditions differed, and so did the music.** In Cuba and Brazil, Catholic authorities tolerated (and partly organized) mutual-aid societies of enslaved and free Africans grouped by origin, such as the Cuban *cabildos*; drumming and religious song from particular West African peoples survived there, recognizably, into the twentieth century. Batá drumming for the orishas in Cuba is a Yoruba tradition. In the British colonies of North America, drums were often restricted (South Carolina banned them after the Stono Rebellion of 1739), and much less specifically African repertoire survived, while singing styles, call and response, and ways of moving to music did.
+- **Some instruments have traceable paths.** The banjo descends from West African plucked lutes with a gourd body and a short drone string; the Senegambian *akonting* is the closest living relative anyone has found. It was a Black instrument in the eighteenth century, was taken up by white minstrel performers in the 1830s and 1840s, and became a staple of white Appalachian string bands.
+- **Some rhythms have traceable paths.** The 3 + 3 + 2 figure appears in many West and Central African timelines. In nineteenth-century Cuba it became the bass rhythm of the *contradanza* and *habanera*; the habanera became an international craze, reached New Orleans, and became what Jelly Roll Morton called the "Spanish tinge" of early jazz. Cuban son, built on clave, grew up in eastern Cuba around 1900 to 1920. Its records then travelled to West and Central Africa, where Congolese musicians built rumba on them: a rhythm that crossed the Atlantic one way returned the other way, transformed.
+- **New genres formed in many places at once.** Between roughly 1890 and 1920, blues and jazz in the US, son in Cuba, samba in Brazil, and calypso in Trinidad all took shape. Each mixed European instruments, forms, and harmony with African-derived rhythm, call and response, and vocal styles, and each was made mostly by Black musicians in cities.
+
+The figure below follows the 3 + 3 + 2 figure through a few of its documented stops. It's the 3:3:2 category of the lab above: the rhythm that the 2024 study found most strongly in African and Afro-diasporic groups.
+
+<TresilloRoutes />
+
+<ListeningCue track="gillespie-manteca" start="0:00" end="1:00">
+Dizzy Gillespie's "Manteca" (1947), co-written with the Cuban conga player Chano Pozo. It opens with Pozo's congas and an ostinato bass in a Cuban pattern; the horns enter over it; the bridge switches to swing. Two Atlantic traditions, Cuban and African American, meeting a second time, by choice.
+</ListeningCue>
+
+<Callout kind="verify" title="the Atlantic world">
+Check: the Trans-Atlantic Slave Trade Database (slavevoyages.org) for about 12.5 million embarked; regional origins. The cabildos and their role (Sublette 2004, *Cuba and Its Music*); batá as a Yoruba tradition; the South Carolina Negro Act of 1740 and drum restrictions (and how far such bans were enforced); the banjo and the akonting (Jamison? Ulf Jägfors; Laurent Dubois, *The Banjo: America's African Instrument*, 2016); minstrelsy's adoption of the banjo (Joel Walker Sweeney). The tresillo's route (Sublette 2004, 2008; Peñalosa 2009; Toussaint 2013; Morton's "Spanish tinge", from the Library of Congress interviews with Lomax, 1938); son's origins (eastern Cuba, the Sexteto Habanero's records of the 1920s); Cuban records in the Congo (the GV series, HMV, from 1933; White 2002, "Congolese rumba and other cosmopolitanisms", *Cahiers d'études africaines* 168). Calypso and samba dates; "Pelo Telefone" (1917) as the first recorded samba. "Manteca" (December 1947, RCA Victor; credited to Gillespie, Pozo, and Gil Fuller).
+</Callout>
+
+### Older crossroads
+
+The Atlantic is the best-documented meeting, not the first. Two older ones left marks on instruments and theory.
+
+**The Silk Road.** The trade routes across Central Asia carried instruments in both directions for two thousand years. The family of short-necked lutes with a rounded back is the clearest case: the Persian *barbat* is usually named as the ancestor of the Arab ʿūd, of the Chinese *pipa* (which reached China from Central Asia in the first millennium) and the Japanese *biwa*, and, through the ʿūd, of the European lute (*al-ʿūd*, "the wood"). Bowed instruments seem to have spread outward from Central Asia, too, around the tenth century.
+
+**Al-Andalus.** Muslim Iberia (from 711 until 1492) was a meeting place of Arab, Berber, Jewish, and Christian music. The ʿūd came to Europe largely through it, and the Andalusian *nūba* (suite) tradition survives today in Morocco, Algeria, and Tunisia, carried there by refugees after the Christian conquest. Beyond those facts, the stories get shaky. The singer Ziryāb, who came to Córdoba in 822, is credited with adding a fifth string to the ʿūd and founding a music school, but most of what's told about him comes from sources written centuries later. Claims that Arab music shaped the troubadours, or that flamenco is "Moorish", are popular and much argued over; flamenco as we know it took shape in nineteenth-century Andalusia, with Roma musicians central to it.
+
+<Callout kind="verify" title="Silk Road and al-Andalus">
+Check: the barbat–ʿūd–pipa–lute genealogy (Grove Music Online, "Lute" and "ʿŪd"; Picken on the pipa); the etymology of lute from *al-ʿūd*; the spread of the bow (the 10th century, from Central Asia?); the Andalusian nūba and its survival in the Maghreb (Davila 2013); Ziryāb (the 822 date and the reliability of al-Maqqarī, writing in the 17th century; Reynolds 2008); the troubadour debate (Menocal 1987, *The Arabic Role in Medieval Literary History*); flamenco's 19th-century formation and the role of the Gitanos (Washabaugh; Manuel 2006).
+</Callout>
+
+### Fusions of the twentieth century
+
+Records and radio made meetings faster, and made it possible to meet a music without meeting its musicians. A few cases, each instructive in a different way:
+
+- **Bossa nova** (Brazil, late 1950s). João Gilberto reduced the samba's whole percussion section to a nylon-string guitar pattern and sang quietly over it; Antônio Carlos Jobim wrote songs with the extended chords and smooth voice leading of American cool jazz (<ChapterRef to="extended-harmony" />). Then it went back north: *Getz/Gilberto* (1964) made it an American hit. A fusion of a local rhythm with a foreign harmony, by musicians who knew both.
+- **Afrobeat** (Nigeria, around 1970). Fela Kuti trained in London, played highlife (the West African dance-band style that already mixed local rhythm with brass and Western chords) and jazz, and toured the US in 1969, where he met Black Power politics and heard James Brown. Afrobeat, with the drummer Tony Allen, combined highlife, jazz horns, funk's interlocking guitars and bass (<ChapterRef to="traditions" />), Yoruba call and response, and long songs of political attack in pidgin English.
+- **From Kingston to the Bronx.** Jamaican sound systems of the 1950s and 60s were mobile discos with huge speakers, and their DJs talked over the records ("toasting"). By the late 1960s producers were issuing B-sides with the vocal removed, "versions", so DJs could toast over the rhythm alone; U-Roy's hits of 1970 were made that way. Clive Campbell, who moved from Kingston to the Bronx as a boy in 1967, became DJ Kool Herc, and his loudspeakers and his habit of talking over breaks came from that culture. <ChapterRef to="cyclic-forms" cap /> told what he did with the breaks; here the point is where the idea of a DJ performing over records came from.
+- **Indian film music.** Bollywood's music directors, from the 1950s on, absorbed whatever was in the air (Latin dance bands, rock and roll, disco, synthesizers) into songs still sung in Hindi or Urdu, often with Indian ornament and instruments. R. D. Burman's scores of the 1970s are the famous case. It's a good example of compartmentalization inside a single song: an orchestral or electronic surface, a melodic style that remains recognizably Indian.
+- **K-pop** (South Korea, 1990s on). Probably the most deliberate hybrid in this list. Agencies such as SM Entertainment trained performers for years, hired songwriters from Scandinavia and the US to write in current American styles, and combined them with Korean-language lyrics, synchronized group choreography, and a fan culture built around the idols. SM's founder Lee Soo-man called the method "cultural technology". The music is Westernized almost entirely; what's Korean is the industrial system and the performance.
+
+<ListeningCue track="joao-gilberto-chega" start="0:00" end="1:00">
+João Gilberto's "Chega de Saudade" (1958), by Jobim and Vinícius de Moraes. The guitar plays samba's rhythm alone, as a pattern of plucked bass notes and offbeat chords; the chords are the extended harmonies of cool jazz; the voice is almost spoken.
+</ListeningCue>
+
+<ListeningCue track="fela-zombie" start="0:00" end="2:30">
+Fela Kuti and Africa 70, "Zombie" (1976), a mocking attack on soldiers who follow orders. The drums (Tony Allen) and the interlocking guitars come first, then the horn riffs. The vocal, when it arrives, is call and response with the chorus. Count how many separate repeating parts you can hear: that layering is funk's, and also older than funk.
+</ListeningCue>
+
+<ListeningCue track="u-roy-wake-the-town" start="0:00" end="1:00">
+U-Roy's "Wake the Town" (1970): a DJ talking and chanting over an existing record's rhythm track. Talking over a record as a performance in its own right is what Kool Herc brought to the Bronx.
+</ListeningCue>
+
+<ListeningCue track="brubeck-blue-rondo" start="0:00" end="1:00">
+The Dave Brubeck Quartet's "Blue Rondo à la Turk" (1959). Brubeck said he heard the rhythm from street musicians in Istanbul on a State Department tour: nine beats grouped 2 + 2 + 2 + 3, the 2:2:3 family of the lab. Count it, then notice how the band escapes into ordinary 4/4 swing for the solos.
+</ListeningCue>
+
+<Callout kind="verify" title="twentieth-century fusions">
+Check: João Gilberto's guitar *batida* and its relation to samba; Jobim and cool jazz (Castro 2000, *Bossa Nova*); *Getz/Gilberto* (recorded 1963, released 1964). Fela: Trinity College of Music in London (1958–62?), the 1969 US tour and Sandra Smith (Isidore), Tony Allen's role (Veal 2000, *Fela: The Life and Times of an African Musical Icon*); "Zombie" (1976 or 1977) and the 1977 raid on the Kalakuta Republic. Jamaica: sound systems, versions, and U-Roy's 1970 Treasure Isle hits (Stolzoff 2000; Veal 2007, *Dub*); Kool Herc's birth in Kingston (1955) and move to the Bronx (1967) (Chang 2005). R. D. Burman and the sources of Bollywood styles (Booth 2008, *Behind the Curtain*; Beaster-Jones 2014, *Bollywood Sounds*). K-pop: SM Entertainment, Lee Soo-man and "cultural technology", Scandinavian songwriting camps (Fuhr 2016, *Globalization and Popular Music in South Korea*). Brubeck's Istanbul story (1958 tour) and the 9/8 grouping of the theme (2+2+2+3, alternating with 3+3+3).
+</Callout>
+
+## Globalization and "world music"
+
+### A shelf in a record shop
+
+In June 1987 representatives of about a dozen small British record labels, promoters, and broadcasters met in a pub in north London. They had a practical problem. They were releasing records by Zairean guitar bands, Bulgarian choirs, Pakistani qawwali singers, and Malian griots, and record shops didn't know where to put them; filed under "folk" or "international", they disappeared. The meeting chose a label for a shared shelf, with posters and a compilation cassette to promote it. After discussing "tropical", "ethnic", and other names, they picked **world music**.
+
+It worked as marketing. *Le Mystère des Voix Bulgares*, a 1975 album of Bulgarian state-radio choir arrangements, was reissued by the British label 4AD in 1986 and sold in quantities nobody expected; WOMAD festivals and world-music charts followed. And it drew criticism from the start. The **world music category** defined music by what it wasn't (Anglo-American pop, rock, classical, jazz) and lumped the rest of the world together; it tended to reward music that sounded "traditional" to outsiders over what audiences in the places themselves actually listened to; and its stars were often promoted to Western listeners as authentic voices of their cultures while their own careers, fees, and copyrights were controlled from London, Paris, or New York. By the 2010s many of the artists and some of the original labels were asking for the term to be retired.
+
+<ListeningCue track="bulgarian-polegnala" start="0:00" end="1:30">
+"Polegnala e Todora", from *Le Mystère des Voix Bulgares*. Marketed in the West as ancient village singing, it is a twentieth-century arrangement by Philip Koutev for a professional state choir: a village song, folklorized. Both descriptions are true, which is the interesting part.
+</ListeningCue>
+
+### Graceland
+
+Paul Simon's *Graceland* (1986) is the case everyone argues about. Simon heard a cassette of South African township music, went to Johannesburg in 1985 to record with South African musicians, and built songs on their tracks, adding his own words and melodies in New York. The album sold millions and won the Grammy for Album of the Year. Ladysmith Black Mambazo, the isicathamiya group on "Homeless" and "Diamonds on the Soles of Her Shoes", became internationally famous.
+
+It was controversial for at least three separate reasons, and keeping them apart helps:
+
+1. **The boycott.** The United Nations and the African National Congress had asked artists to observe a cultural boycott of apartheid South Africa. Simon went anyway. He argued that he worked with Black musicians, under their union's terms, and played no shows for segregated audiences; critics argued that any engagement helped the regime. Several anti-apartheid groups protested his concerts. (He was taken off the UN's list of boycott violators in 1987.)
+2. **Credit.** Simon is credited as the writer or co-writer of every song. Some musicians and critics argued that tracks built on South African groups' playing (and, in one case, on a track by the Los Angeles band Los Lobos, who said they were never credited) should have been credited to them. Simon paid the South African musicians well above standard session rates and co-credited Joseph Shabalala of Ladysmith on some songs.
+3. **Representation.** The album presented South African music to the world through an American star, and its sound became, for many Western listeners, what "African music" meant.
+
+Defenders note that the record transformed the careers of several of the musicians, that many of them defended it, and that it brought South African music to an audience the boycott could never have reached. Critics answer that good intentions and good wages don't settle questions of credit and control. Both are true, which is why it's still argued about.
+
+<ListeningCue track="simon-homeless" start="0:00" end="1:30">
+"Homeless", credited to Paul Simon and Joseph Shabalala. The opening is Ladysmith Black Mambazo's isicathamiya, unaccompanied close harmony sung in Zulu; Simon's voice enters later. Ask yourself what you would credit, and to whom.
+</ListeningCue>
+
+<Callout kind="verify" title="world music and Graceland">
+Check: the meeting on 29 June 1987 at the Empress of Russia pub, Islington (the minutes are reproduced at frootsmag.com; the number of labels and attendees varies between accounts), the names rejected, and the £3,500 campaign; the 4AD reissue of *Le Mystère des Voix Bulgares* (1986) and its sales; Koutev's ensemble (founded 1951) and the state-radio choir; critiques (Feld 2000, "A sweet lullaby for world music", *Public Culture* 12(1); Byrne 1999, "I hate world music", *New York Times*; the Guardian's 2019 debate). *Graceland*: Simon's 1985 Johannesburg sessions; the UN cultural boycott (General Assembly resolutions from 1968; the register of entertainers from 1983?); Simon's removal from the UN list (early 1987?); the session pay rates; the Los Lobos claim over "All Around the World or the Myth of Fingerprints"; the co-credits with Shabalala and others; and Ladysmith's view (Meintjes 1990, "Paul Simon's Graceland, South Africa, and the mediation of musical meaning", *Ethnomusicology* 34(1), is the standard scholarly account; also the 2012 documentary *Under African Skies*).
+</Callout>
+
+### Sounds without their sources
+
+The composer R. Murray Schafer coined the word **schizophonia** (1969) for the split between a sound and its source that recording makes possible: a voice in a room where no one is speaking. The anthropologist Steven Feld turned it into a tool for thinking about globalization. Once music is recorded, he argued, it can be copied, sampled, sold, and reworked anywhere, by anyone, without its makers knowing; "schizophonic mimesis" is his term for that process, and he traced one chain of it in detail.
+
+In 1970 the ethnomusicologist Hugo Zemp recorded a woman named Afunakwa singing a Baegu lullaby, "Rorogwela", in the Solomon Islands; it was issued on a UNESCO record. In 1992 the French duo Deep Forest sampled it, set it over a dance beat, and had an international hit, "Sweet Lullaby". The sample was used without permission from Afunakwa, Zemp, or UNESCO, and the album's notes associated the music with African "pygmies", a whole ocean away from Malaita. The saxophonist Jan Garbarek then recorded the melody as "Pygmy Lullaby". A lullaby sung for a child in one village had become, through three removes, a piece of generic "tribal" atmosphere, and the people who made it received nothing and had no say.
+
+<ListeningCue track="afunakwa-rorogwela" start="0:00">
+Afunakwa's "Rorogwela", from Zemp's field recording. A lullaby, sung for a child; the words, in Baegu, tell an older sibling to comfort a younger one whose parents have died.
+</ListeningCue>
+
+<ListeningCue track="deep-forest-sweet-lullaby" start="0:00" end="1:30">
+Deep Forest's "Sweet Lullaby" (1992). Afunakwa's voice, looped and set over a slow dance beat and synthesizer pads. Compare it with the field recording: what has been kept, and what has been changed or lost?
+</ListeningCue>
+
+<Callout kind="verify" title="schizophonia">
+Check: Schafer's coinage (*The New Soundscape*, 1969) and definition; Feld 1996 ("Pygmy POP: A genealogy of schizophonic mimesis", *Yearbook for Traditional Music* 28) and Feld 2000 (*Public Culture* 12(1)); Zemp's recording (1969 or 1970?) and the UNESCO LP (1973); Zemp's own account of the dispute (Zemp 1996, "The/An ethnomusicologist and the record business", *Yearbook for Traditional Music* 28); the lullaby's text (check the translation before quoting it); the album's attribution of the samples; Garbarek's *Pygmy Lullaby* (on *Twelve Moons*, 1993?).
+</Callout>
+
+### Is the world turning grey?
+
+Lomax feared that the spread of Western pop through radio and records would produce a "cultural grey-out", with the world's thousands of musical styles reduced to a few. There's evidence on both sides.
+
+For grey-out: whole repertoires have stopped being sung in many places as their social occasions disappeared; studies of global charts find English-language and US-made music dominant in many countries; and the rhythm study found students and online participants around the world converging on US-like rhythm priors, along with their listening habits.
+
+Against it: national and regional pop industries have grown, not shrunk, in the streaming era (in many countries the share of local-language music in the charts rose in the 2010s); new genres keep forming from local materials (amapiano in South Africa, reggaeton's spread from Puerto Rico and Panama, Nigerian Afrobeats); and cheap recording has let small traditions record themselves. Globalization seems to homogenize some layers of music (the beat grid, the chord loop, production style, the student's rhythm prior) while multiplying the variety of what's built on them. <ChapterRef to="genres" cap /> follows how genres form and split.
+
+<Callout kind="verify" title="grey-out">
+Check: Lomax's "cultural grey-out" (1968 and his 1972 essay "Appeal for cultural equity", *Journal of Communication*); evidence on local-language shares in national charts (e.g. studies of Spotify charts by country, IFPI reports; be careful with industry-sourced figures); amapiano and Afrobeats as recent genres. Don't overstate either side.
+</Callout>
+
+## Appropriation, influence, borrowing
+
+### The problem
+
+<ChapterRef to="development" cap /> showed that music is made of borrowing: quotation, variation on others' themes, covers, sampling. <ChapterRef to="transmission" cap /> told two stories where borrowing across a line of race and money went badly for the people borrowed from: Solomon Linda's "Mbube" became "The Lion Sleeps Tonight", and Big Mama Thornton's "Hound Dog" became Elvis Presley's. **Cultural appropriation** is the name for borrowing of this kind: taking music from a group you're not part of, usually where you have more power, money, or access to audiences than they do.
+
+Where the lines are is a genuine argument. Here are the two strongest framings, and then a set of cases.
+
+**The power-and-payment framing.** On this view, borrowing itself isn't the problem; the problem is the terms. When white performers in the 1950s recorded rival "cover" versions of Black artists' records for white radio stations, which often wouldn't play the originals, the music moved and the money didn't. When blues singers who had sold records to Black audiences in the 1920s and 30s were "rediscovered" by white revivalists in the 1960s, some found their old songs copyrighted by others. When a field recording is sampled into a hit, the singer is rarely paid. The questions to ask are about **credit** (is the source named?), **payment** (does money flow back?), **consent** (did the source agree?), and **context** (is sacred or private music being used in a way its owners would object to?). The scholar of African American music Portia Maultsby and many others have documented how often the answers, historically, were no.
+
+**The "all music is hybrid" framing.** On this view, influence can't be fenced off and shouldn't be. Every tradition in this chapter was made by borrowing, often across lines of race and power, and the borrowing usually ran in more than one direction: Black musicians took the guitar, the piano, European hymns, and Tin Pan Alley songs, too. Musicians learn by imitating whatever they hear, and great music often comes from people outside the tradition they adopt. The philosopher James O. Young argued that most artistic borrowing across cultures is morally acceptable, and that the objectionable cases are narrower: those that cause real harm, such as taking sacred material or depriving the source of a living. Defining music as the "property" of an ethnic group, the argument goes, also flattens the many insiders who themselves mixed and borrowed.
+
+The two framings disagree less than they seem to. Most writers in the second camp accept that credit and payment matter; most in the first accept that influence is how music works. The real disputes are about particular cases, and about whether the history of unequal exchange means that some kinds of borrowing should carry extra obligations.
+
+<DataTable title="Questions to ask about a borrowing" caption="None of these settles a case alone; together they separate influence from taking. Compare the technology chapter's questions for weighing a technology claim: the same habit of asking what exactly happened, and who gained.">
+
+| Question | What to look for | Cases |
+|---|---|---|
+| Credit | Is the source named, on the record and in the copyright? | Led Zeppelin's later co-credits to Willie Dixon; Graceland's co-credits |
+| Payment | Does money reach the people or estate borrowed from? | Solomon Linda's heirs (settled 2006); session fees on Graceland |
+| Consent | Did the source know and agree? | Afunakwa and "Sweet Lullaby": no |
+| Power | Who could reach audiences, radio, and courts? | 1950s white covers of R&B records |
+| Transformation | Is something new made, or a copy relabelled? | Afrobeat's synthesis versus a rival cover |
+| Context | Is the music sacred, private, or tied to a role? | Sacred songs recorded for outsiders under restrictions |
+| Reciprocity | Does the exchange run both ways? | Cuban son and Congolese rumba |
+
+</DataTable>
+
+### Cases
+
+**Elvis and rhythm and blues.** Elvis Presley's early records drew heavily on Black rhythm and blues and gospel; his first single was a cover of Arthur "Big Boy" Crudup's "That's All Right". He openly credited Black musicians as his influences, and Crudup was credited as the writer but spent years trying to collect royalties. The usual critique is less about Elvis personally than about the system: a white singer could reach audiences, television, and film that the music's originators could not. The usual defence is that Elvis made something new from many sources (country, pop crooning, gospel, and R&B), as rock and roll's Black pioneers, from Chuck Berry to Little Richard, also did.
+
+**The blues revival.** In the early 1960s young white fans and collectors, in the US and especially in Britain, fell in love with old blues records. They tracked down singers such as Son House, Skip James, and Mississippi John Hurt, recorded them again, and booked them at folk festivals; British bands such as the Rolling Stones (named after a Muddy Waters song) toured with their heroes and insisted that US television book Howlin' Wolf. The revival revived careers and saved repertoire. It also defined "authentic" blues as old, rural, and acoustic, at a time when Black audiences had moved on to electric Chicago blues and soul, and white revival bands earned far more from the music than the originators.
+
+**Led Zeppelin's credits.** Led Zeppelin's early albums included songs built closely on blues and folk records, at first credited to the band. Over the years several credits were changed after claims or lawsuits: Willie Dixon on "Whole Lotta Love" (settled in the 1980s), Howlin' Wolf on "The Lemon Song", Anne Bredon on "Babe I'm Gonna Leave You", Jake Holmes on "Dazed and Confused" (2012). The "Stairway to Heaven" case, in which the band won, turned on a different point of copyright law that <ChapterRef to="transmission" /> described.
+
+<ListeningCue track="muddy-waters-you-need-love" start="0:00" end="1:00">
+Muddy Waters, "You Need Love" (1962), written by Willie Dixon. Listen to the words of the first verse and the shape of the vocal line.
+</ListeningCue>
+
+<ListeningCue track="zeppelin-whole-lotta-love" start="0:00" end="1:00">
+Led Zeppelin, "Whole Lotta Love" (1969). The riff and the arrangement are new; listen for what in the words and the vocal line comes from "You Need Love". Dixon's name was added to the credits after a lawsuit.
+</ListeningCue>
+
+**"Blurred Lines."** In 2015 a jury found that Robin Thicke and Pharrell Williams's "Blurred Lines" (2013) infringed Marvin Gaye's "Got to Give It Up" (1977), though the songs share no melody or lyric; what they share is a groove, a feel, and a texture. Many musicians and musicologists argued that the verdict treated a style as property. It's a borrowing dispute within one culture (both songs come out of African American music), and it shows how poorly copyright, built for melodies and words on paper, fits the things that travel most easily between musics: rhythm, timbre, and feel. <ChapterRef to="economics" cap /> takes up the law.
+
+<Callout kind="check" title="Influence or appropriation?">
+A British producer travels to Mali, records a local ensemble's rehearsals, and builds an album on loops of their playing, with her own beats and a guest singer from London. The album sells well in Europe. Using the questions in the table, what would you need to know before calling this appropriation, influence, or collaboration?
+
+<Answer>
+Credit: are the Malian musicians named as performers, and as co-writers where their parts are the basis of the songs? Payment: were they paid as session musicians only, or do they share royalties? Consent: did they know what the recordings were for, and agree to the terms? Power: who owns the masters and the publishing, who controls how the music is described, and do the musicians have access to the European market themselves? Transformation: is the album a genuine new work, or their music relabelled? Context: is any of the material ceremonial or restricted? Reciprocity: does it lead to anything for them, such as tours, recognition, or future work? The same album could be any of the three depending on those answers, which is the point: the sound alone can't tell you.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="appropriation cases">
+This section needs especially careful checking, because it makes claims about real people. Check: Maultsby's work on the music industry and Black music (e.g. Maultsby 1983 or the relevant chapters in Burnim & Maultsby, eds., 2015, *African American Music*); Young 2008 (*Cultural Appropriation and the Arts*, Wiley-Blackwell) and his harm-based criteria; the 1950s cover economy (Coleman 2005? Brackett); Crudup's "That's All Right" (1946 recording, Elvis's 1954 single) and his royalty disputes; the 1960s rediscoveries (Son House 1964, Skip James 1964, Mississippi John Hurt 1963) and the copyright issues (Hamilton 2008, *In Search of the Blues*; Wald 2004, *Escaping the Delta*); the Stones and Howlin' Wolf on *Shindig!* (1965). Led Zeppelin: each credit change, its date, and whether it came from a lawsuit or a settlement (the Dixon suit was filed in 1985 and settled out of court); Holmes (filed 2010, settled 2012). "Blurred Lines": *Williams v. Gaye* (verdict March 2015; the award reduced and then largely affirmed by the Ninth Circuit in 2018) and the amicus brief from musicians. Keep the legal detail minimal here; it belongs in the economics chapter.
+</Callout>
+
+## Preservation and revival
+
+If traditions are always changing and mixing, what does it mean to preserve one? The question has practical stakes, because some traditions really are disappearing, and because the people who've tried to save them have sometimes changed them in the process.
+
+**Revivals.** Folk revivals (in England around 1900 with Cecil Sharp, in the US in the 1950s and 60s, in Ireland, Brittany, and Scandinavia) took music that was falling out of use and taught it to new performers, often urban, middle-class, and from outside the communities it came from. <ChapterRef to="transmission" cap /> described Sharp's collecting and the arguments about authenticity that revivals provoke. A revival keeps a repertoire alive but changes its meaning: music once sung at work or in church becomes music for concerts and pubs, chosen because it is old. *Buena Vista Social Club* (1997), Ry Cooder's recording of veteran Cuban son musicians in Havana, is a late example: a huge international success that revived older styles and careers, and was criticized in Cuba for presenting a frozen, nostalgic Cuba to foreign buyers.
+
+<ListeningCue track="bvsc-chan-chan" start="0:00" end="1:30">
+"Chan Chan", from *Buena Vista Social Club*: Compay Segundo's son, recorded by musicians most of whom had been famous decades earlier. A revival recording that became one of the best-selling "world music" albums ever.
+</ListeningCue>
+
+**Folklorization.** Many twentieth-century states turned local music into national heritage: they collected village songs, arranged them for professional ensembles, taught them in schools, and staged them as the sound of the nation. Soviet folk ensembles, Koutev's Bulgarian choir, the national dance companies of many newly independent African and Asian states, and Ireland's competitions are all examples. This **folklorization** preserved repertoire and created new virtuoso styles, but it also standardized music that had varied from village to village, dropped what didn't fit the national image, and replaced local occasions with the stage.
+
+**Endangered traditions and heritage lists.** In 2003 UNESCO adopted a Convention for the Safeguarding of the **Intangible Cultural Heritage**: living practices, including music, that communities recognize as their own. It keeps lists of traditions and funds programmes to teach them. Rāg, maqām, and gamelan traditions, Georgian polyphony, Aka (BaAka) polyphony, Vedic chant, and many others are listed. Critics point out that listing can freeze a tradition at the moment it was described, can hand control of it to national governments rather than the communities who practise it, and can turn it into a tourist product. Supporters answer that without such programmes, many traditions would simply stop being taught.
+
+**Archives and their ethics.** Most of the world's traditional music that survives in recorded form was recorded by outsiders: missionaries, colonial officials, folklorists, and ethnomusicologists, from the wax cylinders of the 1890s to the tape recorders of Lomax and Zemp. The recordings are now in archives in Washington, London, Paris, Berlin, and elsewhere, often far from the communities they came from. Three ethical questions are now central to that work:
+
+- **Access.** Can the descendants of the singers hear their ancestors' voices? Many archives now run repatriation projects; the Association for Cultural Equity, which holds Lomax's collection, has returned copies of recordings to communities in the Caribbean, the US South, and elsewhere.
+- **Control.** Some recordings are of sacred or restricted music that the community would not have wanted made public. Indigenous groups in Australia and North America have pressed archives to respect their own rules about who may hear what, and tools such as the Local Contexts "Traditional Knowledge labels" now let communities attach their own terms to archived material.
+- **Benefit.** Who profits when an archived recording is licensed, sampled, or reissued? The "Sweet Lullaby" story shows what happens when the answer is no one connected to the singer.
+
+<Callout kind="verify" title="preservation and revival">
+Check: *Buena Vista Social Club* (recorded 1996, released 1997; Wenders's 1999 film) and its reception in Cuba (e.g. Moore 2006? or Hernández-Reguant); the dates and nature of folklorization in the examples (Buchanan 2006, *Performing Democracy*, on Bulgaria; Rice 1994, *May It Fill Your Soul*); the 2003 UNESCO Convention and the listings named (Georgian polyphony, 2001/2008; Aka polyphony, 2003/2008; Vedic chanting, 2003/2008); critiques of heritage listing (e.g. Kirshenblatt-Gimblett 2004, "Intangible heritage as metacultural production", *Museum International* 56); the Association for Cultural Equity's repatriation work; Local Contexts and TK labels (Anderson & Christen 2013); Australian archives and restricted materials (e.g. the AIATSIS access protocols).
+</Callout>
+
+## The architecture of a musical culture
+
+<DataTable title="Culture through the layers of the book">
+
+| Layer | What's broadly shared | What cultures choose | Earlier chapter |
+|---|---|---|---|
+| Sound | The ear's sensitivity; the harmonic series of voices | Timbre ideals: bright or dark, pure or buzzing | Timbre; the human voice |
+| Consonance | Dislike of roughness | Whether to prefer consonant chords; roughness as colour | Consonance |
+| Pitch | Octave (mostly); discrete pitches; small steps | Which scale, which tuning, which intervals count | Scales; other pitch grammars |
+| Rhythm | A beat; categories at simple ratios | Metre, grouping, which rhythm categories (3:3:2, 2:2:3) | The beat; rhythmic traditions; this chapter |
+| Form | Repetition; call and response | Cycles, sections, how long a piece lasts | Repetition; form |
+| Meaning | Arousal cues shared with the voice | Mode, topics, genre associations | Meaning and emotion |
+| Contact | Every tradition already mixed | Fusion, resistance, revival; who gets credit | This chapter |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Which features of music look broadly human (the octave, simple ratios, dislike of roughness, a pulse, rhythm categories at simple ratios) and which are cultural choices, with one experiment for each side.
+2. What enculturation is, the infant evidence for metre and scales, and the parallel with language.
+3. The iterated-reproduction rhythm experiment: how it works, why the chain reveals a prior, and the 2024 results (shared 1:1:1 and 1:1:2; 2:2:3, 3:3:2, 7:2:3 tied to local music; students alike everywhere).
+4. What language, instruments, and social life plausibly contribute, and why cantometrics matters and why it was criticized.
+5. Syncretism, creolization, hybridity and its critics, and Nettl's Westernization versus modernization.
+6. The Atlantic world with care: different conditions, traceable instruments and rhythms (the banjo, the tresillo), genres formed in many places at once, and the return of Cuban music to Africa.
+7. At least three twentieth-century fusions and what each shows.
+8. "World music" as a 1987 marketing category, and its critics.
+9. *Graceland*: the three separate controversies.
+10. Schizophonia and the "Sweet Lullaby" chain.
+11. The two framings of appropriation, the questions that separate influence from taking, and at least two cases.
+12. Revivals, folklorization, heritage listing, and the ethics of archives.
+
+**Decisions for your rewrite:**
+
+- **Scope.** This draft covers three chapters' worth of material. You could cut the older crossroads to a paragraph, cut the twentieth-century fusions to two cases, and keep the rhythm experiment and the appropriation section at full length.
+- **Your position.** I've laid out the appropriation arguments without a verdict. Decide whether your version takes a position, and if so, say what evidence would change your mind.
+- **Whose voices.** Almost every scholar cited here is an outsider to the traditions discussed. Consider quoting musicians from the traditions themselves (Fela, Joseph Shabalala, the Malian drummers' own account of Maraka, Ladysmith's statements on *Graceland*).
+- **Examples.** Swap in cases you care about: a sample dispute in hip-hop, a K-pop song you know, a revival in a tradition you love, a fusion from your own listening.
+- **The lab.** Decide whether to keep both modes. The tapping mode is the experiment; the simulated mode shows the cross-cultural result but rests on illustrative weights.
+
+**Misconceptions to watch for:**
+
+- "Music is a universal language." Some features are shared; most of a musical system is learned, and listeners from different cultures hear the same music differently.
+- "It's all cultural." Hearing and bodies bias the choices everywhere: every tested group has rhythm categories at simple ratios.
+- "Traditional music is pure and old." Most traditions are mixed, and many "traditional" sounds are twentieth-century arrangements.
+- "African rhythm plus European harmony equals American music." There were many African and many European traditions, and the new genres were new systems, not sums.
+- "World music is a genre." It's a shop shelf.
+- "Appropriation means any borrowing." Most arguments are about credit, payment, consent, and context, not about influence itself.
+- "Preserving a tradition means keeping it unchanged." Living traditions change; preservation always chooses what to keep.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Born, G., & Hesmondhalgh, D. (Eds.). (2000). *Western Music and Its Others: Difference, Representation, and Appropriation in Music*. University of California Press.
+- Chang, J. (2005). *Can't Stop Won't Stop: A History of the Hip-Hop Generation*. St. Martin's Press.
+- Dubois, L. (2016). *The Banjo: America's African Instrument*. Harvard University Press.
+- Feld, S. (1996). Pygmy POP: A genealogy of schizophonic mimesis. *Yearbook for Traditional Music*, 28, 1–35.
+- Feld, S. (2000). A sweet lullaby for world music. *Public Culture*, 12(1), 145–171.
+- Fuhr, M. (2016). *Globalization and Popular Music in South Korea: Sounding Out K-Pop*. Routledge.
+- Hannon, E. E., & Trehub, S. E. (2005). Metrical categories in infancy and adulthood. *Psychological Science*, 16(1), 48–55.
+- Hannon, E. E., & Trehub, S. E. (2005). Tuning in to musical rhythms: Infants learn more readily than adults. *Proceedings of the National Academy of Sciences*, 102(35), 12639–12643.
+- Jacoby, N., & McDermott, J. H. (2017). Integer ratio priors on musical rhythm revealed cross-culturally by iterated reproduction. *Current Biology*, 27(3), 359–370.
+- Jacoby, N., Polak, R., Grahn, J. A., Cameron, D. J., Lee, K. M., Godoy, R., ... McDermott, J. H. (2024). Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries. *Nature Human Behaviour*, 8, 846–877.
+- Lomax, A. (1968). *Folk Song Style and Culture*. American Association for the Advancement of Science.
+- Lynch, M. P., Eilers, R. E., Oller, D. K., & Urbano, R. C. (1990). Innateness, experience, and music perception. *Psychological Science*, 1(4), 272–276.
+- McDermott, J. H., Schultz, A. F., Undurraga, E. A., & Godoy, R. A. (2016). Indifference to dissonance in native Amazonians reveals cultural variation in music perception. *Nature*, 535, 547–550.
+- Mehr, S. A., Singh, M., Knox, D., et al. (2019). Universality and diversity in human song. *Science*, 366(6468), eaax0868.
+- Meintjes, L. (1990). Paul Simon's *Graceland*, South Africa, and the mediation of musical meaning. *Ethnomusicology*, 34(1), 37–73.
+- Nettl, B. (1985). *The Western Impact on World Music: Change, Adaptation, and Survival*. Schirmer Books.
+- Patel, A. D., & Daniele, J. R. (2003). An empirical comparison of rhythm in language and music. *Cognition*, 87(1), B35–B45.
+- Peñalosa, D. (2009). *The Clave Matrix: Afro-Cuban Rhythm: Its Principles and African Origins*. Bembe Books.
+- Savage, P. E., Brown, S., Sakai, E., & Currie, T. E. (2015). Statistical universals reveal the structures and functions of human music. *Proceedings of the National Academy of Sciences*, 112(29), 8987–8992.
+- Schafer, R. M. (1969). *The New Soundscape*. BMI Canada.
+- Sublette, N. (2004). *Cuba and Its Music: From the First Drums to the Mambo*. Chicago Review Press.
+- Taylor, T. D. (1997). *Global Pop: World Music, World Markets*. Routledge.
+- Veal, M. E. (2000). *Fela: The Life and Times of an African Musical Icon*. Temple University Press.
+- Waterman, R. A. (1952). African influence on the music of the Americas. In S. Tax (Ed.), *Acculturation in the Americas* (pp. 207–218). University of Chicago Press.
+- Wood, A. L. C., Kirby, K. R., Ember, C. R., et al. (2022). The Global Jukebox: A public database of performing arts and culture. *PLOS ONE*, 17(11), e0275469.
+- Young, J. O. (2008). *Cultural Appropriation and the Arts*. Wiley-Blackwell.
+- Zemp, H. (1996). The/An ethnomusicologist and the record business. *Yearbook for Traditional Music*, 28, 36–56.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially page ranges (Feld 1996 and 2000; Waterman 1952; Meintjes 1990; Zemp 1996; Patel & Daniele 2003), the full author list of Jacoby et al. 2024 (abbreviated here) and Mehr et al. 2019 and Wood et al. 2022, and the publisher of Schafer 1969. Add sources for claims flagged in the section callouts if your version keeps them (Sublette 2008 on New Orleans; White 2002 on Congolese rumba; Polak on jembe timing; Rahaim 2011 is already in the technology chapter).
+</Callout>

@@ -1424,3 +1424,21 @@ main { padding: 0 1rem 6rem; }
 .ec-key { font-weight: 600; }
 .ec-key.is-v { color: var(--tone-a); }
 .ec-key.is-a { color: var(--tone-b); }
+
+/* v6-05: RhythmPriorLab, TresilloRoutes */
+.rp-blurb { margin: 0.2rem 0 0.6rem; color: var(--muted); font-size: 0.88rem; line-height: 1.45; }
+.rp-tri { max-width: 34rem; margin: 0 auto; }
+.rp-frame { fill: var(--surface); stroke: var(--rule); stroke-width: 1.2; }
+.rp-cat path { stroke: color-mix(in srgb, var(--muted) 55%, transparent); stroke-width: 1.2; }
+.rp-cat.is-on path { stroke: var(--rough); stroke-width: 2; }
+.rp-cat-label { font: 600 11px var(--sans); fill: var(--rough); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+.rp-dot { fill: color-mix(in srgb, var(--tone-a) 55%, transparent); }
+.rp-you { fill: none; stroke: var(--accent); stroke-width: 2.2; }
+.rp-you-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 1.5; }
+.rp-you-dot.is-seed { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.rp-step { font: 600 11px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+.rp-model { fill: none; stroke: var(--tone-a); stroke-width: 1.6; stroke-dasharray: 5 4; }
+.rp-model-dot { fill: var(--tone-a); }
+.rp-mark { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.tr-t { font-size: 11.5px; }
+.tr-s { font-size: 10px; }

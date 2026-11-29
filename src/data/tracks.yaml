@@ -3097,3 +3097,136 @@
     Original album version. The famous passage where "I know" is repeated
     many times in place of a verse comes in the middle; check the count and
     the time by ear.
+
+# ---------- v6-05: musical cultures ----------
+- id: fela-zombie
+  title: Zombie
+  artist: Fela Kuti & Africa 70
+  year: 1976
+  youtube: qk3U9Pqy9R0        # Fela Kuti - Topic, 12:26
+  spotify: 3RZoPvPHZsPTTc94DfWSCL  # Zombie, 12:26
+  search: Fela Kuti Zombie
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original album recording of the title track (Kalakuta Sunrise/Knitting
+    Factory reissue). Tony Allen's drums, the interlocking guitars, the horn
+    riffs, and Fela's call and response with the chorus all come in over the
+    first few minutes.
+
+- id: simon-homeless
+  title: Homeless
+  artist: Paul Simon with Ladysmith Black Mambazo
+  year: 1986
+  youtube: 0v5YlpJ1BOY        # Paul Simon - Topic, 3:48
+  spotify: 0G3qNp6XkvGh8LqsXD0HS4  # Graceland, 3:48
+  search: Paul Simon Homeless Ladysmith Black Mambazo Graceland
+  rights: embed-official
+  listened: false
+  notes: >-
+    Graceland album version. Credited to Paul Simon and Joseph Shabalala; the
+    opening is Ladysmith Black Mambazo's isicathamiya singing, in Zulu.
+
+- id: deep-forest-sweet-lullaby
+  title: Sweet Lullaby
+  artist: Deep Forest
+  year: 1992
+  youtube: YkvA_gEofxU        # Deep Forest - Topic, 4:06
+  spotify: 7AhucdqRwvRcst46WeOx92  # Deep Forest (Version 1992), 4:06
+  search: Deep Forest Sweet Lullaby 1992
+  rights: embed-official
+  listened: false
+  notes: >-
+    "Version 1992", released by the band; 4:06, longer than the usual ~3:53
+    album track, so it may not be the original master. Compare by ear with the
+    band's official video (lIF5EEneWEU, 4:45). The vocal is a sample of
+    Afunakwa's "Rorogwela" (next entry).
+
+- id: afunakwa-rorogwela
+  title: Rorogwela (Lullaby)
+  artist: Afunakwa
+  year: 1970
+  youtube: OxCp3Aen9-I        # Afunakwa - Topic, 1:44
+  spotify: 2hVslRLvWtuYlwhw4M90XI  # Solomon Islands: Fataleka and Baegu Music from Malaita, 1:44
+  search: Afunakwa Rorogwela Hugo Zemp
+  rights: embed-official
+  listened: false
+  notes: >-
+    Hugo Zemp's field recording, originally in the UNESCO Collection (1973),
+    now on Smithsonian Folkways. The source of the Deep Forest sample.
+
+- id: u-roy-wake-the-town
+  title: Wake the Town
+  artist: U-Roy
+  year: 1970
+  youtube: xZw41k-HB1c        # U-Roy - Topic, 2:43
+  spotify: 5BSCiprrdQcftu5cIJh7IJ  # Version Galore (Expanded Version), 2:43
+  search: U-Roy Wake the Town Duke Reid Treasure Isle
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original Duke Reid / Treasure Isle toast (Trojan/BMG). A DJ talking
+    over an existing record's rhythm track. Avoid the 2020 re-recording (4:02).
+
+- id: brubeck-blue-rondo
+  title: Blue Rondo à la Turk
+  artist: The Dave Brubeck Quartet
+  year: 1959
+  youtube: FqPC-BkylxA        # Dave Brubeck Quartet - Topic, 6:44
+  spotify: 7CrNF9zL7tIQ2269DVxzST  # Time Out, 6:49
+  search: Dave Brubeck Quartet Blue Rondo a la Turk Time Out
+  rights: embed-official
+  listened: false
+  notes: >-
+    Columbia/Legacy Time Out. The opening theme is in 9/8 grouped 2+2+2+3,
+    alternating with bars of 3+3+3; later the band swings in 4/4.
+
+- id: zeppelin-whole-lotta-love
+  title: Whole Lotta Love
+  artist: Led Zeppelin
+  year: 1969
+  youtube: 0bcIjILqORM        # Led Zeppelin - Topic, 5:35
+  spotify: 3OuMIIFP5TxM8tLXMWYPGV  # Led Zeppelin II (Remaster), 5:35
+  search: Led Zeppelin Whole Lotta Love Led Zeppelin II
+  rights: embed-official
+  listened: false
+  notes: Album version (Jimmy Page remaster). Compare the words of the first verse with Muddy Waters's "You Need Love".
+
+- id: muddy-waters-you-need-love
+  title: You Need Love
+  artist: Muddy Waters
+  year: 1962
+  youtube: OUP39dg_KVQ        # Muddy Waters - Topic, 2:45
+  spotify: 0o1dlSD6PAG1JueWwZqagT  # The Chess Box, 2:43
+  search: Muddy Waters You Need Love Chess 1962
+  rights: embed-official
+  listened: false
+  notes: The 1962 Chess single, written by Willie Dixon.
+
+- id: gillespie-manteca
+  title: Manteca
+  artist: Dizzy Gillespie & His Orchestra (with Chano Pozo)
+  year: 1947
+  youtube: rXv6ky1QHA8        # Dizzy Gillespie - Topic, 3:06
+  spotify: 4cUgsvo0xRu0JQXIhxcXkZ  # The Complete RCA Victor Recordings, 3:06
+  search: Dizzy Gillespie Manteca 1947 RCA Victor Chano Pozo
+  rights: embed-official
+  listened: false
+  notes: >-
+    The December 1947 RCA Victor master. Pozo's congas and the bass ostinato
+    open; the bridge switches to swing. Avoid budget public-domain reissues.
+
+- id: joao-gilberto-chega
+  title: Chega de Saudade
+  artist: João Gilberto
+  year: 1958
+  youtube: Y0a0QuLEC8A        # João Gilberto - Topic, 2:03
+  spotify: 6LCwCVq2PeDxNDf4yWaCv8  # Chega de Saudade (Deluxe Edition), 2:03
+  search: João Gilberto Chega de Saudade 1958 Odeon
+  rights: unknown
+  listened: false
+  notes: >-
+    The original 1958 Odeon recording, but neither link comes from Odeon/EMI
+    (Spotify credits a 2024 Universal Digital Enterprises release of a
+    "Bluebell Record" master; YouTube is distributed by Zebralution). The
+    Odeon LP has no clear official reissue. Check provenance before going public.

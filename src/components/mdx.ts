@@ -142,6 +142,10 @@ import ProsodyLab from './embeds/ProsodyLab.astro';
 // v5-09
 import EmotionCueLab from './embeds/EmotionCueLab.astro';
 
+// v6-05
+import RhythmPriorLab from './embeds/RhythmPriorLab.astro';
+import TresilloRoutes from './figures/TresilloRoutes.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -280,4 +284,8 @@ export const mdxComponents = {
 
   // v5-09
   EmotionCueLab,
+
+  // v6-05
+  RhythmPriorLab,
+  TresilloRoutes,
 };
