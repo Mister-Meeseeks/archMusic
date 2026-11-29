@@ -1385,3 +1385,40 @@ main { padding: 0 1rem 6rem; }
 @media (max-width: 640px) {
   .nt-row { grid-template-columns: 1fr; gap: 0.3rem; }
 }
+
+/* v5-09: ProsodyLab and EmotionCueLab */
+.pr-barline { stroke: var(--muted); stroke-width: 1.2; }
+.pr-sub { stroke: var(--grid); stroke-width: 0.6; stroke-dasharray: 2 3; }
+.pr-note { fill: color-mix(in srgb, var(--ink) 55%, transparent); }
+.pr-note.is-clash { fill: var(--rough); }
+.pr-note.is-weak { fill: var(--tone-b); }
+.pr-note.is-pushed { fill: var(--tone-a); }
+.pr-note.is-now { stroke: var(--accent); stroke-width: 2; }
+.pr-syl-g { cursor: pointer; }
+.pr-hit { fill: transparent; }
+.pr-hit.is-sel { fill: color-mix(in srgb, var(--accent) 14%, transparent); stroke: var(--accent); stroke-width: 1; }
+.pr-syl { font-family: var(--sans); font-weight: 700; fill: var(--ink); }
+.pr-syl.is-unstressed { font-weight: 400; fill: var(--muted); }
+.pr-syl.is-clash { fill: var(--rough); }
+.pr-syl.is-weak { fill: var(--tone-b); }
+.pr-syl.is-pushed { fill: var(--tone-a); }
+.pr-syl.is-now { text-decoration: underline; }
+.pr-dot { fill: var(--grid); stroke: var(--muted); stroke-width: 0.5; }
+.pr-dot.is-used { fill: var(--muted); }
+.pr-key { font-weight: 600; }
+.pr-key.is-clash { color: var(--rough); }
+.pr-key.is-weak { color: var(--tone-b); }
+.pr-key.is-pushed { color: var(--tone-a); }
+.pr-source { color: var(--muted); font-size: 0.78rem; }
+.ec-cues { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.4rem 1rem; }
+.ec-plane { fill: var(--surface); stroke: var(--rule); stroke-width: 1; }
+.ec-quad { font: italic 11px var(--sans); fill: var(--muted); }
+.w-plot .ec-vec { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.ec-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 2; transition: cx 0.25s, cy 0.25s; }
+.ec-dot.is-playing { stroke: var(--accent); stroke-opacity: 0.4; stroke-width: 6; }
+.ec-hidden { font: 700 28px var(--sans); fill: var(--muted); }
+.ec-bar.is-v { fill: var(--tone-a); }
+.ec-bar.is-a { fill: var(--tone-b); }
+.ec-key { font-weight: 600; }
+.ec-key.is-v { color: var(--tone-a); }
+.ec-key.is-a { color: var(--tone-b); }

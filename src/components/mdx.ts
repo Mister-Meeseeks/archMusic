@@ -135,6 +135,10 @@ import OrchestraMap from './figures/OrchestraMap.astro';
 import TransmissionLab from './embeds/TransmissionLab.astro';
 import NotationStack from './figures/NotationStack.astro';
 
+// v5-09
+import ProsodyLab from './embeds/ProsodyLab.astro';
+import EmotionCueLab from './embeds/EmotionCueLab.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -266,4 +270,8 @@ export const mdxComponents = {
   // v6-03
   TransmissionLab,
   NotationStack,
+
+  // v5-09
+  ProsodyLab,
+  EmotionCueLab,
 };

@@ -4298,3 +4298,163 @@
     speaks each line, and the congregation sings it back, slowly and
     heterophonically. From seventeenth-century British churches; still
     heard in Gaelic psalm singing and African American lined hymns.
+
+
+# ---------- v5-09: narrative, lyrics, emotion, and meaning ----------
+- id: prosody
+  term: Prosody (text setting)
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [prosody, prosodic, text setting, text-setting, stress-meter alignment, misaccentuation, misaccented]
+  def: >-
+    How words are fitted to music: in linguistics, the rhythm, stress, and
+    intonation of speech; in songwriting, how well a setting matches them.
+    Good prosody puts stressed syllables on strong beats and longer notes, and
+    (in Pat Pattison's broader sense) makes every element of a song support
+    what the words say.
+
+- id: syllabic-setting
+  term: Syllabic and melismatic setting
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [syllabic setting, syllabic settings, syllabic text setting, neumatic, neumatic setting, one note per syllable]
+  def: >-
+    A syllabic setting gives each syllable one note, which keeps words clear
+    and fast. A melismatic setting stretches one syllable over many notes
+    (a melisma), which slows the words and puts the voice on display. Neumatic
+    setting, a term from chant, is in between: two to a handful of notes per
+    syllable.
+
+- id: word-painting
+  term: Word painting
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [word painting, word-painting, word paintings, madrigalism, madrigalisms, text painting, tone painting]
+  def: >-
+    Music that imitates or depicts the meaning of the word it sets: a rising
+    line on "ascend," a run of fast notes on "flying," a single voice on
+    "alone." A favorite device of the Elizabethan madrigal (hence
+    "madrigalism") and the Baroque, and still common in song and film.
+
+- id: rhyme-types
+  term: Rhyme types
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [perfect rhyme, perfect rhymes, slant rhyme, slant rhymes, family rhyme, family rhymes, internal rhyme, internal rhymes, multisyllabic rhyme, multisyllabic rhymes, assonance]
+  def: >-
+    Perfect rhyme matches the stressed vowel and everything after it
+    (love/glove). Slant (imperfect) rhymes match less: family rhyme swaps a
+    consonant from the same family (rub/mud), assonance matches only the vowel
+    (love/run). Internal rhymes fall inside the line, not at its end;
+    multisyllabic rhymes match two or more syllables at once.
+
+- id: rap-flow
+  term: Flow (rap)
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [rap flow, rap flows, rhyme density]
+  def: >-
+    The rhythm of a rapper's delivery against the beat: where syllables fall
+    in the bar, where accents and rhymes land, how phrases line up with or cut
+    across bar lines, and how dense the rhymes are. Analyzed as rhythm by
+    Kyle Adams and Mitchell Ohriner.
+
+- id: vocal-persona
+  term: Persona (the singer as character)
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [vocal persona, song persona, sung persona, the persona]
+  def: >-
+    The "I" of a song: a character the singer voices, distinct from the
+    singer as a person and from the songwriter. Listeners hear a persona
+    through the voice as much as through the words (Frith; Moore).
+
+- id: mondegreen
+  term: Mondegreen
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [mondegreen, mondegreens]
+  def: >-
+    A misheard lyric that makes a different sense. Named by Sylvia Wright
+    (1954) after her childhood hearing of the ballad line "and laid him on the
+    green" as "and Lady Mondegreen."
+
+- id: program-music
+  term: Program music and absolute music
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [program music, programme music, absolute music, symphonic poem, symphonic poems, tone poem, tone poems, idée fixe]
+  def: >-
+    Program music is instrumental music tied to a story, scene, or text the
+    composer supplies (Berlioz's Symphonie fantastique, Liszt's symphonic
+    poems). Absolute music is instrumental music heard as music alone, with
+    no outside subject. The terms come from a nineteenth-century argument
+    over which was the higher art.
+
+- id: musical-topic
+  term: Topics (topic theory)
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [topic theory, musical topic, musical topics, topoi, pastoral topic, hunt topic, military topic, Sturm und Drang]
+  def: >-
+    Conventional styles that eighteenth- and nineteenth-century listeners
+    recognized as signs of something outside the piece: the hunt (horn calls
+    in 6/8), the military (march rhythms, fanfares), the pastoral (drones,
+    lilting compound meter), the learned style (counterpoint), dances.
+    Named and catalogued by Leonard Ratner (1980); developed by Agawu, Allanbrook,
+    Monelle, and Hatten.
+
+- id: lament-bass
+  term: Lament bass
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [lament bass, lament basses, descending tetrachord, chromatic tetrachord, passus duriusculus]
+  def: >-
+    A bass line that falls step by step through a fourth, from tonic down to
+    dominant, often filling in every semitone. Since the seventeenth century a
+    conventional sign of grief, usually repeated as a ground bass (Purcell's
+    "Dido's Lament"); it still turns up in pop.
+
+- id: leitmotif
+  term: Leitmotif
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [leitmotif, leitmotifs, leitmotiv, leitmotive, leading motive, leading motives]
+  def: >-
+    A short musical idea tied to a character, object, place, or idea, which
+    returns (often transformed) whenever its subject appears or is meant.
+    Associated with Wagner's operas and inherited by film scoring.
+
+- id: musical-narrative
+  term: Musical narrative
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [musical narrative, musical narratives, musical narrativity, narrativity, expressive genre, expressive genres]
+  def: >-
+    The idea that instrumental music can tell a story, or at least follow
+    story-like shapes (struggle to victory, tragedy, a hero's return). Some
+    theorists develop it in detail (Newcomb, Hatten, Almén); others argue that
+    music without words can imitate the shape of a story but can't narrate
+    (Nattiez, Abbate).
+
+- id: valence-arousal
+  term: Valence and arousal
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [valence and arousal, valence–arousal, valence-arousal, circumplex, circumplex model]
+  def: >-
+    The two dimensions most used to map emotions: valence (unpleasant to
+    pleasant) and arousal (calm to energetic). Happy is pleasant and
+    energetic, sad unpleasant and calm, tender pleasant and calm, angry or
+    fearful unpleasant and energetic (after Russell's circumplex model).
+
+- id: emotion-cues
+  term: Emotion cues
+  category: Words & meaning
+  introducedIn: v5-09
+  aliases: [emotion cues, emotional cues, cue utilization, lens model, emotion recognition]
+  def: >-
+    The features listeners use to recognize the emotion music expresses:
+    tempo, mode, loudness, pitch height, articulation, timbre, and more. Each
+    is only a probabilistic hint; listeners combine several, and different
+    combinations can express the same emotion (Juslin's lens model).
