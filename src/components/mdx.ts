@@ -95,6 +95,9 @@ import ExciterResonator from './figures/ExciterResonator.astro';
 // v4-02
 import VoiceLab from './embeds/VoiceLab.astro';
 import SourceFilter from './figures/SourceFilter.astro';
+// v5-01
+import PhraseLab from './embeds/PhraseLab.astro';
+import PhraseTypes from './figures/PhraseTypes.astro';
 
 export const mdxComponents = {
   Answer,
@@ -188,4 +191,7 @@ export const mdxComponents = {
   // v6-06
   QuantizeLab,
   InventionToUse,
+  // v5-01
+  PhraseLab,
+  PhraseTypes,
 };

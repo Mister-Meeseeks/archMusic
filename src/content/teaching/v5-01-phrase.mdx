@@ -1,0 +1,411 @@
+---
+title: "The Phrase and Recognizable Units"
+volume: 5
+chapter: 1
+summary: Music arrives in units you can hold in mind. Why listeners chunk it, the cues that tell them a group has ended, how units nest from motif to phrase to period, the classical period and sentence, phrase rhythm and hypermeter, the hooks, lines, and riffs of popular music, phrase endings in Hindustani and Arabic music, and the performer's part in shaping a phrase.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [short-term-memory, chunking, predictive-processing, melodic-expectation, motif, phrase, contour, step-leap, melodic-sequence, key, tonic, dominant, dominant-seventh, cadence, chord, root, chord-inversion, major-minor, harmonic-loop, interval, pitch, register, beat, tempo, meter, subdivision, syncopation, metrical-hierarchy, rhythmic-grouping, anacrusis, note-values, drum-kit, auditory-scene-analysis, grouping, expressive-timing, fugue, maqam, taqsim, balungan]
+lintIgnore: [tension, dynamics] # "Tension and release" is only the next chapters' title here; "dynamics" appears only in the title of Todd (1992) in the references
+introduces: [boundary-cues, musical-period, musical-sentence, authentic-cadence-types, hypermeter, phrase-expansion, elision, hookline, tihai, song-sections]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. One new lab in two modes: **Boundaries** (play a tune, mark where you hear a group end, then compare your marks with a simple model of the cues listeners use) and **Build** (put together an eight-bar theme from two-bar units and hear how the choice of cadence turns it into a period, a sentence, or something that won't end). Plus one figure, three tables, and listening for a Mozart period, a Beethoven sentence, pop phrases, a tabla solo, and an oud improvisation. Then write your version in `src/content/chapters/v5-01-phrase.mdx`.
+
+This chapter opens Volume V, and it's the brick the rest of the volume builds with. The *Melody* chapter introduced phrases, antecedent and consequent, and the odd seven-bar phrase of "Yesterday"; *Functional harmony* introduced cadences. This chapter turns those into a working toolkit. The chapters after it take that toolkit for granted: *Repetition, variation, transformation, development* repeats and works over these units, *Tension and release* shapes them, and *Form* assembles them into whole pieces. Everything above the level of the period (binary, ternary, sonata, verse–chorus as a whole) belongs to *Form*; this chapter stops at about eight bars.
+</Callout>
+
+## The question
+
+Sing "Happy Birthday" to yourself and notice where you take a breath. Almost everyone breaks it in the same four places: after "to you," after the second "to you," after the name, and at the end. Nobody taught you where. The tune told you.
+
+Music doesn't reach the ear as an even stream of notes. It arrives in **units**: a short figure, a line, a phrase, a pair of phrases that sound like a question and its answer. Listeners hear the units, remember them as units, and recognize them when they come back. Composers and songwriters build with them the way a writer builds with clauses and sentences.
+
+This chapter asks four things. Why does music come in units at all? How does a listener know where one ends? What standard shapes have composers made from them, in classical music and in pop? And how much of a phrase is in the notes, and how much is put there by the performer?
+
+## Why music comes in units
+
+### The present is a few seconds long
+
+The *Attention, memory, expectation* chapter introduced <Term id="short-term-memory">short-term memory</Term>: the small window of the very recent past you can hold in mind at once, without rehearsing it. For sound it lasts a few seconds. Bob Snyder, writing about music and memory, put the span at roughly three to five seconds, stretching to about eight; Ernst Pöppel argued for a "subjective present" of around three seconds. Within that window you hear a stretch of music *as a whole*, the way you see a whole word rather than its letters. Beyond it, you remember.
+
+That number is close to the length of a typical musical phrase. A four-bar phrase at a moderate tempo lasts about six to ten seconds, a two-bar idea three to five. Many researchers think that isn't a coincidence: a phrase is about as much music as can be held in mind at once, which is part of why it feels like a unit.
+
+The other half of the trick is <Term id="chunking">chunking</Term>. A string of fourteen notes is too much to hold; a familiar motif repeated twice, then a cadence, is three chunks. Music is built to be chunked. It repeats short figures, ends groups with conventional formulas, and lines its units up with the beat, all of which make the chunks easier to find.
+
+<Callout kind="verify" title="memory spans">
+Check Snyder's figures in *Music and Memory* (2000) for the duration of short-term memory and his link between it and "melodic and rhythmic grouping" (I recall 3–5 s, up to 8, and a "phrase" level of grouping that matches it). Check Pöppel's "subjective present" (about 3 s; Pöppel 1997, *Trends in Cognitive Sciences*). The claim that phrases are sized to fit short-term memory is an interpretation, not an established finding; keep it hedged.
+</Callout>
+
+### Units inside units
+
+The units nest. The smallest unit a listener recognizes as an idea is the <Term id="motif">motif</Term> (the *Melody* chapter): a few notes with a characteristic rhythm. Motifs combine into short **ideas** of one or two bars. Two ideas make a **phrase**, a few seconds long and ending with some sense of arrival. Two phrases often pair into a larger unit, the **period**, where the second answers the first. Beyond that lie sections and whole pieces, which are the *Form* chapter's subject.
+
+<DataTable title="Units of musical grouping" caption="The levels this chapter works with, from smallest to largest, with their typical size in classical and pop music. Every level is a group in the sense of the Auditory scene analysis chapter: notes heard as belonging together. Lengths are norms, not rules.">
+
+| Unit | Typical length | What makes it a unit | Classical example | Pop example |
+|---|---|---|---|---|
+| Motif | 2–6 notes, under a bar | A recognizable rhythm and contour | Beethoven 5's short-short-short-long | A riff's first few notes |
+| Idea (basic idea) | 1–2 bars, 2–5 seconds | A motif or two, ending on a pause | The first two bars of Op. 2 No. 1 | One lyric line |
+| Phrase | 4 bars, 5–10 seconds | Ends with a cadence | The antecedent of K. 331 | A couplet: two lines that rhyme |
+| Period or sentence | 8 bars, 10–25 seconds | Two phrases, open then closed; or idea, repeat, continuation | The theme of K. 331 | A four-line verse |
+| Section | 8–32 bars | A complete theme or block (the *Form* chapter) | A minuet's first half | A verse or chorus |
+
+</DataTable>
+
+The words don't line up perfectly between traditions, and theorists argue about them. What a pop musician calls a "line" is usually a phrase or half a phrase; what a classical theorist calls a "phrase" can mean any group ending with a cadence, of almost any length. The sizes in the table are the norm in music with a steady beat and regular bars. In music without them (a free improvisation, much speech-like singing), the units are still there, defined by breath and by melodic formulas rather than by bar counts.
+
+## Hearing a boundary
+
+### The cues
+
+How does a listener know a group has ended? The *Auditory scene analysis* chapter introduced the <Term id="grouping">grouping cues</Term> the ear uses to decide which sounds belong together at the same moment. The same principles work across time. Notes close together in time and pitch group; a gap or a jump separates them.
+
+The most influential description of how this works for melodies comes from the music theorist Fred Lerdahl and the linguist Ray Jackendoff, in *A Generative Theory of Tonal Music* (1983). They wrote down **grouping preference rules** (GPRs): conditions under which a listener *prefers* to hear a boundary between two notes. They're "preference" rules because they can conflict, and the strongest boundaries are where several agree. The main ones are:
+
+- **Proximity in time.** A rest between two notes, or a note held longer than its neighbors, suggests a boundary after it. (GPR 2.)
+- **Change.** A jump in register, a change of loudness, articulation, or note lengths (from quick notes to long ones) suggests a boundary at the change. (GPR 3.)
+- **Parallelism.** When a passage starts again the way an earlier one did, the listener hears the restart as the beginning of a new group of the same size. (GPR 6.)
+- **Symmetry.** Groups prefer to come in equal halves, two of two, two of four. (GPR 5.)
+
+Then there's harmony and melody, which Lerdahl and Jackendoff handled separately: a <Term id="cadence">cadence</Term>, landing on the <Term id="tonic">tonic</Term>, is the strongest single sign that something has ended. Call this whole set **boundary cues**.
+
+Notice that two cues are *local* (a gap, a jump) and two are *global* (parallelism and symmetry need you to remember what came before). The local cues can be computed from a few notes. The global ones need memory, and they're where a listener's knowledge of the piece and the style comes in.
+
+The *Subdivision, syncopation, accent, and grouping* chapter made the same distinction from the other side: <Term id="rhythmic-grouping">grouping</Term> is not <Term id="meter">meter</Term>. Meter says which beats are strong; grouping says which notes go together. Groups often start before the bar (a <Term id="anacrusis">pickup</Term>, like the "Happy" of "Happy Birthday") and end after the downbeat.
+
+<PhraseLab initialMode="boundaries" modes={['boundaries']} tune="birthday" />
+
+<Callout kind="try">
+1. Play **Happy Birthday**. While it plays, press **Mark a boundary** each time you hear a group end (or tap the roll between two notes afterwards). Don't think about it; mark where you'd breathe.
+2. Now **Show the model**. The bars between the notes add up the local cues: a long note, a leap, a change of note length, a held tonic, the opening coming back. The outlined ones are the model's boundaries. How many of yours match?
+3. Try **Ode to Joy**. The model finds a boundary inside bar 4 that you probably didn't mark: the dotted rhythm (long, short, long) makes one note longer than its neighbors, and the rule doesn't know that's just the rhythm of a cadence. That's the weakness of purely local rules.
+4. Try **Frère Jacques**. Here the model finds a lot of boundaries, and they're mostly right: the tune is made of two-bar units, each sung twice. Where do *you* hear the bigger boundaries? The model can't tell levels apart; you can.
+</Callout>
+
+### What the research shows
+
+Lerdahl and Jackendoff's rules were a theory, built on their own intuitions. Psychologists have since tested them.
+
+- **Listeners largely agree with the rules, and with each other, at strong boundaries.** Irène Deliège (1987) played musicians and non-musicians short excerpts and asked them to mark boundaries; most responses matched a GPR, musicians more consistently. Bradley Frankland and Annabel Cohen (2004) turned four of the rules into numbers and found that the one about long notes (GPR 2b) predicted listeners' marks best.
+- **Agreement falls off at weaker boundaries.** Listeners agree about where a phrase ends far more than about how to divide it inside. Different listeners, and the same listener on different hearings, can group the small units differently.
+- **Expectation is part of it.** Marcus Pearce, Daniel Müllensiefen, and Geraint Wiggins (2010) showed that a statistical model of melodic <Term id="melodic-expectation">expectation</Term>, which knows nothing of rules, predicts boundaries about as well as the rule-based models do: listeners tend to hear a boundary just before a note that's hard to predict. That ties boundaries to the *Attention, memory, expectation* chapter. A group ends where the music stops being predictable from what came just before.
+- **The brain marks boundaries.** EEG studies (Knösche and colleagues, 2005) found a brain response at musical phrase boundaries that resembles the one found at the boundaries of spoken phrases, which suggests some machinery is shared between language and music. How much is shared is still argued.
+- **Culture matters for some cues and not others.** When Mondher Ayari and Stephen McAdams (2003) had Arab and European listeners segment an Arabic improvisation, both groups used gaps and long notes, but only the Arab listeners consistently heard the tradition's own ending formulas as endings.
+
+The honest summary is that the strong boundaries in most music are found by everyone, from simple cues, and they're probably based on general auditory grouping plus prediction. The weaker internal divisions depend on knowledge, attention, and taste. A theory of phrase structure is partly a theory of how listeners hear and partly a theory of how a well-trained listener *could* hear.
+
+<Callout kind="verify" title="boundary research">
+Check: Lerdahl & Jackendoff's GPR numbering (2a slur/rest, 2b attack-point, 3a register, 3b loudness, 3c articulation, 3d length; 5 symmetry; 6 parallelism). Deliège 1987 (*Music Perception* 4(4)): her method and how strongly responses matched the rules. Frankland & Cohen 2004 (*Music Perception* 21(4)): which rules they quantified and the result that GPR 2b fit best. Pearce, Müllensiefen & Wiggins 2010 (*Perception* 39): IDyOM vs rule-based models (LBDM, Grouper) and the claim that boundaries precede high-information notes. Knösche et al. 2005 (*Human Brain Mapping* 24): the "closure positive shift" in music and its relation to the language CPS. Ayari & McAdams 2003 (*Music Perception* 21(2)): what the two listener groups did differently.
+</Callout>
+
+<Callout kind="check">
+A melody's notes are all the same length, and it never leaps more than a step. It has no rests. By Lerdahl and Jackendoff's local rules, where would its boundaries be? What could still tell a listener where its groups are?
+
+<Answer>
+The local rules (rests, long notes, leaps, changes of note length) find nothing, so they predict no boundaries at all, or boundaries everywhere equally. A listener can still group it using global cues: parallelism (a figure that starts again the way an earlier one did), symmetry and the meter (groups of two or four bars), harmony (a cadence, the melody landing on the tonic on a strong beat), and expectation (a turn that's hard to predict suggests something new). A performer can add cues too, by slowing slightly or breathing. Bach's running sixteenth-note preludes work this way: they're grouped by harmony and pattern, not by rests.
+</Answer>
+</Callout>
+
+## Cadence as punctuation
+
+*Functional harmony* described <Term id="cadence">cadences</Term> as punctuation: dominant to tonic is a full stop, stopping on the <Term id="dominant">dominant</Term> (a half cadence) is a comma, and dominant to the minor chord on the sixth degree (a deceptive cadence) is a sidestep. For phrases, two refinements matter.
+
+First, there are two strengths of full stop. In a **perfect authentic cadence** (PAC), V goes to I with both chords in root position and the melody lands on the tonic note. It's the strongest ending tonal music has. In an **imperfect authentic cadence** (IAC), the chords are the same but the melody ends on the third or fifth degree (or one of the chords is inverted). It's home, but it doesn't sound quite settled. Composers use the difference deliberately: the weaker one invites a phrase that will end more firmly.
+
+Second, it helps to separate two things a cadence does. It marks a **boundary**: something has ended. And it gives more or less **closure**: how finished the music sounds. A half cadence is a strong boundary with little closure. You know exactly where the phrase ended, and you know it isn't over. The deceptive cadence is the reverse trick: everything leads you to expect closure and it's withheld at the last moment. Leonard Meyer, whose work on expectation the *Attention, memory, expectation* chapter drew on, made closure central to his account of musical meaning: a piece is a pattern of closures of different strengths at different levels.
+
+## The period
+
+### Question and answer
+
+The *Melody* chapter introduced the most common pairing of phrases. The first phrase, the **antecedent**, ends open: usually on a half cadence, sometimes on an imperfect authentic one. The second, the **consequent**, begins the same way and ends closed, on a perfect authentic cadence. Together they make a **period**, the musical equivalent of a question and its answer. Ode to Joy is one: the same opening twice, a first ending on degree 2, a second on degree 1.
+
+The term matters because the consequent *only works as an answer if the antecedent left something open*. Two phrases that both end with a full stop don't make a period; the second just sounds like a restatement. And two that both end on half cadences make a theme that never finishes.
+
+Classical theorists distinguish two kinds. In a **parallel period**, the consequent starts with the same material as the antecedent (the usual case, and the one the lab builds). In a **contrasting period**, the consequent starts with something different but still answers the antecedent's cadence with a stronger one.
+
+The theme of the first movement of Mozart's Piano Sonata in A major, K. 331, is a classic example, and a lovely one. It's a gentle, lilting tune in 6/8 that Mozart then varies six times (the *Repetition* chapter's subject). Its first eight bars are a parallel period: a four-bar antecedent ending on a half cadence, a four-bar consequent that starts the same way and closes.
+
+<ListeningCue track="mozart-k331-uchida" start="0:00" end="0:25">
+The first eight bars (times estimated). Listen for the end of the fourth bar, where the tune stops on a chord that wants to go on: the half cadence. Then the opening comes back, and this time the phrase closes.
+</ListeningCue>
+
+<Callout kind="verify" title="K. 331 theme">
+Check that bars 1–8 of K. 331/i are a parallel period with a half cadence in bar 4 and a perfect authentic cadence in bar 8 (Caplin and many theory textbooks use it; check what the cadence at bar 4 is, and whether some analysts call bar 8 an IAC). Check that the movement is a theme with six variations, in 6/8, and the cue times in Uchida's recording. The theme continues past bar 8 (a contrasting middle and a return): leave that to the *Form* chapter.
+</Callout>
+
+## The sentence
+
+### Repeat, then break it up
+
+The other standard eight-bar shape in classical music works differently. Instead of question and answer, it's statement, restatement, and a drive to the end. Arnold Schoenberg named it the **sentence** (German *Satz*), and William Caplin's theory of classical form made it a textbook category alongside the period.
+
+A sentence has three parts:
+
+1. **Presentation** (bars 1–4): a two-bar **basic idea**, then the basic idea again. Often the repeat is moved onto the dominant chord: the first time starts on I, the second on V, so the pair moves away from home and back.
+2. **Continuation** (bars 5–6 or so): the idea broken into smaller pieces (fragmentation), usually with the chords changing faster and often with a <Term id="melodic-sequence">sequence</Term>. The music speeds up, not in tempo but in the rate at which things happen.
+3. **Cadence** (bars 7–8): a cadential idea that ends the sentence, with either a half or an authentic cadence.
+
+The proportions are what make it feel the way it does. One unit is stated and repeated, so the listener learns it. Then the units get shorter and the ending arrives with momentum. The *Repetition* chapter calls this "repeat, repeat, then break up," and it's one of the most widespread patterns in music: think of a joke with three parts, or a pop verse where two short lines are followed by a long one.
+
+The textbook example, used by Schoenberg and by Caplin, is the opening of Beethoven's first piano sonata, in F minor, Op. 2 No. 1. A rising arpeggio with a little turn at the top (two bars) is repeated a step higher on the dominant (two more). Then the turn alone is repeated, faster and faster, rising, until the music stops on a half cadence in bar 8. The whole sentence takes about ten seconds.
+
+<ListeningCue track="beethoven-op2no1-levit" start="0:00" end="0:12">
+The first eight bars (times estimated). Count the basic idea and its repeat (four bars), then hear the fragments speed up to the held chord: a half cadence, so the sentence ends open.
+</ListeningCue>
+
+<Callout kind="verify" title="sentence and Op. 2 No. 1">
+Check Schoenberg's account of the sentence in *Fundamentals of Musical Composition* (1967) and whether he uses Op. 2 No. 1 as his example (I believe he does). Check Caplin's terms (presentation, continuation, cadential; basic idea; "tonic version" and "dominant version" of the repeated idea) and his analysis of Op. 2 No. 1, bars 1–8: basic idea on i, repeated on V7, fragmentation in bars 5–6, half cadence in bar 8 (with a fermata?). Check the cue times in Levit's recording.
+</Callout>
+
+### Building them
+
+The lab lets you assemble both shapes from the same small kit of two-bar units, and break them. It's in C major so it's easy to compare with the other labs.
+
+<PhraseLab initialMode="build" preset="period" />
+
+<Callout kind="try">
+1. Play **Period**. Bars 1–4 end on the half cadence; bars 5–8 start the same way and close. Watch the meters under each unit: the half cadence has a high *boundary* and low *closure*.
+2. Choose **Ends twice**. Both halves now end with a full stop. Does the second half still sound like an answer? (Most people hear it as a repeat.)
+3. Choose **Never closes**. Listen to how much you want a ninth bar.
+4. Choose **Sentence**. The idea, the idea on the dominant, then the continuation: its first bar is the opening bar of the basic idea, and its second is the same bar a step higher, with the chords changing every half bar. Then the cadence.
+5. In the sentence, select bars 7–8 and choose **→ Half cadence**. Now the sentence ends open, like Beethoven's.
+6. Choose **Deceptive + extension**. The consequent heads for its cadence and gets A minor instead of C, so it goes round the cadence again and closes two bars later. The phrase is ten bars long. That's the next section's subject.
+7. Build your own. Put **Continuation** in bars 3–4, or a cadence in bars 1–2. Where does it stop making sense?
+</Callout>
+
+<PhraseTypes />
+
+### How real are the types?
+
+The period and the sentence are idealizations, and it's worth being clear about what kind. Caplin built his categories from the instrumental music of Haydn, Mozart, and Beethoven, and even there many themes are **hybrids**: an antecedent followed by a continuation, or a sentence-like presentation that ends on a half cadence and then gets an answering phrase. Caplin names several hybrid types. Later classical and Romantic composers stretch the types further, and in much music (Baroque fugues, medieval chant, most non-Western traditions) they don't apply at all.
+
+So the types aren't laws. They're the most common solutions to a problem every composer of tonal music faces: how to make eight bars that a listener can learn on one hearing, and that feel like they end. Their value for listeners is the same as any genre convention: because they're common, they set up expectations that a composer can meet, delay, or break.
+
+<Callout kind="check">
+A theme's bars 1–2 are an idea, bars 3–4 a different idea ending on a half cadence, bars 5–8 a fragmented, sequential passage that ends with an authentic cadence. Is it a period, a sentence, or neither?
+
+<Answer>
+Neither, exactly: it's a hybrid. Bars 1–4 are an antecedent (an idea, then a contrasting idea, then a half cadence), but bars 5–8 don't restate the opening, so it isn't a period. They behave like a sentence's continuation. Caplin calls this pattern "antecedent + continuation." In the lab, try bars 1–2 **Basic idea**, 3–4 **→ Half cadence**, 5–6 **Continuation**, 7–8 **→ Authentic, on 1**: the lab says "neither," and it's right by its definitions. The point is that themes are built from functions (beginning, middle, end) that can be combined in more ways than two.
+</Answer>
+</Callout>
+
+## Phrase rhythm
+
+### Hypermeter
+
+Within a bar, beats alternate strong and weak (the *Why we hear beats nobody plays* chapter's <Term id="metrical-hierarchy">metrical hierarchy</Term>). The same thing happens one level up. In a theme made of four-bar phrases, the bars themselves fall into a pattern of strong and weak: bar 1 feels like a downbeat at the level of the phrase, bar 3 is a secondary strong bar, bars 2 and 4 are weak. This is **hypermeter**, meter made of bars instead of beats. The four-bar unit is a hypermeasure; each of its bars is a hyperbeat.
+
+Hypermeter is why the four-bar phrase is so pervasive in Classical-period music, dance music, and pop. Dances needed regular units for their steps; songs inherit the regular lines of poetry; and once listeners expect four-bar groups, regular phrases become the easy default. It's also why a phrase of a different length is noticeable. The *Melody* chapter's example is "Yesterday," whose opening phrase is seven bars where you'd expect eight: the song feels a little unsettled before you know why.
+
+<ListeningCue track="beatles-yesterday" start="0:00" end="0:20">
+Count bars from the first sung word, four beats to a bar. The first phrase ends after seven. Feel how the next phrase arrives a bar "early."
+</ListeningCue>
+
+How real is hypermeter to a listener? At the level of two- and four-bar groups in regular music, listeners clearly feel it: they can tap it, and musicians and dancers rely on it. At longer spans (eight or sixteen bars) it's less clear whether listeners feel strong and weak *bars*, or simply track the grouping and know a change is due. Theorists such as William Rothstein, whose *Phrase Rhythm in Tonal Music* (1989) is the standard account, treat long hypermeters as part of the structure; psychologists are more cautious. The dance music in the *Cyclic and process forms* chapter, where DJs and dancers clearly track 8- and 16-bar blocks, is the strongest evidence that long hypermeters can be heard.
+
+### Stretching the phrase
+
+The four- or eight-bar norm is the background against which composers stretch, shrink, and overlap phrases. Three techniques recur:
+
+- **Extension**: bars added *after* the cadence. The cadence is repeated, or a short tag echoes it. The phrase has ended; the extension confirms it.
+- **Expansion**: bars added *inside* the phrase, before the cadence arrives. A common way is to head for the cadence and then sidestep it, with a deceptive cadence or by breaking the melody off. The music has to go round again, and the real cadence arrives two or four bars late. Janet Schmalfeldt named the repeated attempt the "one-more-time" technique: each try builds more expectation for the ending that finally comes. (The lab's **Deceptive + extension** example works this way: strictly, it's an expansion of the consequent, made by evading its cadence.)
+- **Elision**: one phrase's last bar is also the next phrase's first. The cadence lands on the same downbeat where something new begins, so there's no breath between them, and the regular count loses a bar. Classical composers use elision to keep momentum going, often where a theme flows straight into a busier passage.
+
+<Callout kind="verify" title="phrase rhythm">
+Check Rothstein 1989 for the definitions of hypermeter, phrase expansion, extension, and elision (Rothstein distinguishes "expansion" inside the phrase from "extension" after it; confirm). Check Schmalfeldt 1992 (*Journal of Musicological Research* 12) for the evaded cadence and the "one-more-time" technique. Check the claim about listeners and long hypermeter: is there experimental work (e.g., on hypermetric tapping or on sensitivity to phrase length) to cite, and what does it show? Check the "Yesterday" count again (shared with the *Melody* chapter).
+</Callout>
+
+<Callout kind="check">
+In the lab, both **Deceptive + extension** and a period with **+ Two more bars** added after a perfect authentic cadence end up ten bars long. Why are they different kinds of lengthening?
+
+<Answer>
+In the first, the deceptive cadence denies the ending, so the phrase isn't finished: the two extra bars are part of the phrase, needed to reach its real cadence. That's an expansion (here by an evaded cadence). In the second, the authentic cadence has already closed the phrase in bar 8; the two extra bars repeat a cadence that's already happened, confirming it. That's an extension. Same length, different effect: the first raises expectation before the ending, the second relaxes after it. Listen for it: the bars after the deceptive cadence feel urgent, the bars after the authentic one feel like an afterthought.
+</Answer>
+</Callout>
+
+## Phrases in popular music
+
+### Lines, couplets, and verses
+
+A pop song is built from **sections**: the **verse**, which has the same music each time with new words; the **chorus**, which repeats both music and words and carries the song's main hook; and often a **bridge**, a contrasting section heard once, usually late in the song. (The *Tension and release* chapter adds the pre-chorus; the *Form* chapter shows how sections combine into whole songs.) Inside the sections, phrases are mostly regular: two-, four-, and eight-bar units at the tempo of the beat, with the four-bar phrase as the norm.
+
+In songs with words, the lyric does much of the grouping. A sung **line** is a unit of text and a unit of music at once: it usually lasts two or four bars, ends with a held note or a breath, and often ends with a rhyme. Rhyme is a boundary cue that classical instrumental music doesn't have. It marks the end of a line, and it links lines into pairs, so a rhyming couplet is heard as a unit the way an antecedent and consequent are. The rhyme scheme of a four-line verse (AABB, ABAB, ABCB) is a phrase structure written in words.
+
+The verse of "Let It Be" is an almost textbook case: regular four-bar phrases, each sung line ending on a long note, the words and the chords (C–G–Am–F) lining up with the phrase.
+
+<ListeningCue track="beatles-let-it-be" start="0:10" end="0:45">
+The first verse (times estimated). Count four bars per phrase; notice that each phrase ends with a long sung note and that the piano's chord pattern repeats once per phrase. Where does the first phrase that ends on the home chord come?
+</ListeningCue>
+
+Pop phrases have their own habits, and they differ from the classical ones. A <Term id="harmonic-loop">chord loop</Term> doesn't cadence at all, so the phrase endings are made by the melody, the words, and the drums (a fill at the end of every fourth bar is a boundary cue played on a snare drum). Melodies often start just after the downbeat, or anticipate it, so the grouping and the meter are slightly out of line. And the "repeat, then something longer" shape of the sentence is everywhere: two short lines that match, then a longer line that completes them. Bob Dylan's "Blowin' in the Wind" builds each verse from three questions, each in a pair of lines, and then answers them with the same two lines at the end of every verse.
+
+<ListeningCue track="dylan-blowin" start="0:00" end="0:46">
+The first verse and its closing lines. Each question takes two sung lines; listen for the rhymes that tie each pair together, and for how the last two lines ("The answer, my friend...") work as a consequent to all three questions.
+</ListeningCue>
+
+Hip-hop counts in bars too. A rap verse is conventionally sixteen bars, and rappers hear and write in bar-length lines, but the rhymes often fall in the middle of the bar or run across bar lines. Some of the music's interest comes from the play between the regular four-bar hypermeter of the beat and the irregular grouping of the words.
+
+### The hook
+
+The **hook** is pop's most deliberate unit: the short, catchy idea a song is built to be remembered by. Usually it's a melodic hook, the phrase sung to the title words in the chorus, but it can be an instrumental riff, a rhythm, or a sound. Gary Burns's typology of hooks (1987) lists many kinds, from melody and lyrics to production effects. What they have in common is that each is designed as one chunk: short enough to hold whole, distinctive enough to recognize instantly, and repeated enough to be learned on the first listen.
+
+Research on "earworms," tunes that get stuck in the head, gives an incomplete picture of what makes a melodic hook stick. One large study (Jakubowski and colleagues, 2017) found that commonly reported earworm songs tend to be faster, and to have melodies with a fairly common overall contour but some unusual interval patterns: familiar enough to follow, distinctive enough to stand out. It's suggestive, not a recipe.
+
+### The riff as a unit
+
+A riff (the *Melody* chapter) is an instrumental motif repeated through a song. As a unit, it sits between the motif and the phrase: one or two bars long, complete in itself, and designed to repeat back to back. That last point changes how its boundary works. A riff doesn't end with a cadence; it ends where it starts again. The listener hears the boundary through parallelism alone. When the riff loops without a break (the *Cyclic and process forms* chapter's subject), the "phrase" becomes a cycle, and the boundaries that matter are the ones marked by changes on top of it.
+
+<ListeningCue track="white-stripes-seven-nation" start="0:00" end="0:30">
+The seven-note riff, alone, then under the voice. Where does the riff "end"? (Only where it starts again.) Notice how the sung lines fit two repetitions of the riff each.
+</ListeningCue>
+
+<Callout kind="verify" title="pop phrases">
+Check: phrase lengths in pop (Temperley's *The Musical Language of Rock*, 2018, discusses phrase structure and the four-bar norm; de Clercq's work on section and phrase lengths may help). The "Let It Be" verse: four-bar phrases, chords C–G–Am–F–C–G–F–C (check), cue times. "Blowin' in the Wind": three questions per verse, each two lines; check the line structure and rhyme scheme. Hip-hop's 16-bar verse convention and rhyme placement (Adams, "On the metrical techniques of flow in rap music," *Music Theory Online* 15(5), 2009; or Ohriner, *Flow*, 2019). Burns 1987 (*Popular Music* 6(1)) and Jakubowski et al. 2017 (*Psychology of Aesthetics, Creativity, and the Arts* 11(2)) on earworm features. "Seven Nation Army": how many riffs each sung line spans is my estimate; check by ear.
+</Callout>
+
+## Phrase endings in other traditions
+
+The period and the sentence are European. Phrase endings aren't. Every tradition with phrases has conventional ways of saying "this is the end," and two from the *Other pitch grammars* chapter show how different they can be.
+
+In Hindustani classical music, the rhythmic framework is the **tāla**, a cycle of a fixed number of beats whose first beat, **sam**, is the strongest point. One of the most recognizable endings in the music is the **tihai**: a phrase played three times in a row, with gaps calculated so that the last note of the third statement lands exactly on sam. It works as a cadence made of rhythm. Because listeners can hear the phrase repeating, they can feel the arrival coming, and the moment of landing is often greeted by the audience. Tihais end composed pieces, improvised passages, and whole performances, and drummers build them at every length, from a few seconds to tihais whose phrases are themselves tihais.
+
+<ListeningCue track="zakir-hussain-jhaptal" start="0:00">
+A tabla solo in jhaptāl, a ten-beat cycle. Listen for a phrase played three times in a row and the strong arrival that follows: that's a tihai landing on sam. (Find one by ear and note its time; there will be many.)
+</ListeningCue>
+
+In Arabic music, an unmetered <Term id="taqsim">taqsīm</Term> has no bars at all. Its phrases are defined by breath-like pauses and by melodic formulas called **qafla** (plural *qaflāt*, from a word meaning "closing"), which bring a phrase down to rest on an important note of the <Term id="maqam">maqām</Term>, often its tonic. Ayari and McAdams's segmentation study, mentioned above, used exactly this music: listeners from both cultures heard the pauses as boundaries, but the qaflāt worked as endings mainly for listeners who knew the tradition.
+
+<ListeningCue track="bashir-taqsim-rast" start="0:00" end="1:30">
+Munir Bashir's taqsīm in maqām Rast (from the *Other pitch grammars* chapter). With no beat to count, mark where each phrase ends. Listen for the moments where the oud settles on a low note and pauses: those are the phrase endings.
+</ListeningCue>
+
+<Callout kind="verify" title="tihai and qafla">
+Check: the definition of tihai (three repetitions ending on sam; the "gap" arithmetic; whether audiences habitually respond to the landing) in Clayton, *Time in Indian Music* (2000). The definition and spelling of qafla (and whether Ayari & McAdams use the term); a source such as Racy, *Making Music in the Arab World* (2003), or Marcus, *Music in Egypt* (2007). Find a timestamped tihai in the Zakir Hussain track. Note that "tāla" and "sam" are explained only here and in the *Cyclic and process forms* chapter; decide whether they need registry entries.
+</Callout>
+
+## Breath and performance
+
+### The performer's phrase
+
+Everything so far has treated the phrase as something in the notes. But the notes on the page are only half of it. A performer can make a boundary clearer, blur it, or put one where the score has none.
+
+Singers and wind players have the most basic reason to phrase: they have to breathe, and they breathe between phrases. A singer who breathes in the middle of a phrase breaks it, and listeners hear the break. The *Human voice* chapter showed how breath shapes a sung line; instrumental phrasing borrows the idea. String players and pianists are taught to "breathe" between phrases too, with a slight lift or delay, even though they don't need to.
+
+The main tools are timing and loudness. The *Musical time* chapter showed that performers systematically slow toward the ends of phrases (<Term id="expressive-timing">phrase-final lengthening</Term>), and that the shape of a phrase in performance is often an arch: a little faster and louder through the middle, slower and softer at the end. Neil Todd modeled the arch as a ball rolling over a hill; Bruno Repp measured it across dozens of famous recordings and found that most pianists follow the phrase structure in roughly the same way, with individual styles as variations on a common shape. Listeners use those cues to find boundaries, which is why a mechanical performance sounds unphrased: the cues in the notes are still there, but the performer's cues are missing.
+
+<TempoLab initialMode="rubato" modes={['rubato']} tunes={['ode']} />
+
+<Callout kind="try">
+Play **Deadpan**, then **Phrase arch**. The notes and the boundary cues in them are identical. Which one tells you more clearly where the phrases are?
+</Callout>
+
+### Two performances of the same theme
+
+Here's the Mozart period again, played by two pianists with very different styles. The notes are the same. Listen to how each one shapes the two phrases: how much each slows into the half cadence at bar 4, whether there's a breath before the consequent, and how the final cadence is placed.
+
+<ListeningCue track="mozart-k331-uchida" start="0:00" end="0:25">
+Mitsuko Uchida: the first eight bars.
+</ListeningCue>
+
+<ListeningCue track="mozart-k331-say" start="0:00" end="0:25">
+Fazıl Say: the same eight bars. Compare the antecedent's ending and the start of the consequent.
+</ListeningCue>
+
+Phrasing is interpretation in the full sense: it's a performer's reading of the structure. Where the structure is ambiguous (a theme that could be grouped two ways), different performers make different choices, and each choice is an analysis made audible.
+
+<Callout kind="verify" title="performance">
+Check: Todd's phrase-arch model (1985 and 1992 papers; the "ball rolling over a hill" image is from the *Musical time* chapter's draft, so check it there too). Repp's large timing study (Repp 1992, 28 performances of Schumann's "Träumerei," *JASA* 92(5)) and the claim that most pianists share a common phrase shape. Listen to both K. 331 recordings and describe the differences honestly; if they're too subtle to hear, replace one with a more contrasting performance (Glenn Gould's 1958 recording is unusually fast).
+</Callout>
+
+<Callout kind="check">
+A pianist plays a period and, at the half cadence in bar 4, slows down a lot and pauses, as if at the end of a piece. What has gone wrong, in this chapter's terms?
+
+<Answer>
+The pianist has turned a boundary with little closure into a boundary with a lot of it. The half cadence should sound like a comma: clearly a break, clearly not the end. By slowing and pausing as much as at a final cadence, the performer makes the antecedent sound finished, so the consequent sounds like a new start rather than an answer, and the question-and-answer shape is lost. Phrasing has to match the *level* of the boundary: a small breath for a small boundary, more for the end of a period, the most at the end of a section.
+</Answer>
+</Callout>
+
+## The architecture of the phrase
+
+<DataTable title="Phrase-level structures at a glance" caption="The structures in this chapter, what defines each, and what it does for the listener. Most real themes combine several.">
+
+| Structure | Defined by | Typical length | What it does | Examples |
+|---|---|---|---|---|
+| Period | Two phrases beginning alike; weak cadence, then strong | 8 bars | Question and answer; closure earned | Mozart K. 331; Ode to Joy |
+| Sentence | Idea, repeat, continuation, cadence | 8 bars | Learn it, then accelerate to the end | Beethoven Op. 2 No. 1 |
+| Hybrid | Mixes of the two | 8 bars | Most classical themes, in practice | Antecedent + continuation |
+| Expansion and extension | Bars added inside or after a phrase | +1 to +4 bars | Delay the ending, or confirm it | Deceptive cadence, then try again |
+| Elision | Last bar of one phrase = first of the next | –1 bar | Keep momentum; no breath | Classical transitions |
+| Pop line and couplet | Lyric line, rhyme, held note | 2–4 bars | Text and tune grouped together | "Let It Be," "Blowin' in the Wind" |
+| Hook | A short unit designed to be remembered | 1–4 bars | The song's identity | Chorus title lines; riffs |
+| Riff | A repeating instrumental figure | 1–2 bars | A boundary made by restarting | "Seven Nation Army" |
+| Tihai | A phrase three times, landing on sam | Any | An ending made of rhythm | Hindustani tabla and sitar |
+| Qafla | A closing melodic formula | One phrase | Rest on an important note of the maqām | Arabic taqsīm |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Why music comes in units: short-term memory, chunking, and the rough match between a phrase's length and the span of the musical present (hedged).
+2. The hierarchy of units: motif, idea, phrase, period or sentence, section.
+3. How listeners find boundaries: Lerdahl and Jackendoff's local cues (rests, long notes, leaps, changes) and global ones (parallelism, symmetry, cadences); what experiments found (agreement at strong boundaries, less inside; boundaries before unpredictable notes; culture-specific cues).
+4. Cadences as boundary and as closure; perfect versus imperfect authentic cadence; why a half cadence is a strong boundary with little closure.
+5. The period (antecedent, consequent; parallel and contrasting) and why both halves can't close.
+6. The sentence (presentation, continuation, cadence) and its "repeat, then break up" logic; hybrids; the types as norms, not laws.
+7. Hypermeter, the four-bar norm, and phrase expansion, extension, and elision.
+8. Pop phrases: sections, lines, rhyme as a boundary cue, hooks, riffs as units whose boundary is their restart.
+9. Phrase endings in other traditions (the tihai, the qafla).
+10. The performer's phrasing: breath, timing, the phrase arch; phrasing as interpretation.
+
+**Decisions for your rewrite:**
+
+- **Where to start.** I started with "Happy Birthday" and where you breathe. Alternatives: start with the lab's **Never closes** (eight bars that refuse to end), or with two performers' versions of the Mozart theme.
+- **How much Caplin.** The draft uses his terms (basic idea, presentation, continuation, hybrid) because they're the standard ones now. You could keep only the period and sentence and leave the rest out, or go further into his "formal functions" (beginning, middle, end), which is the idea underneath both.
+- **Pop and classical together or apart.** I gave pop its own section. You could instead interleave them (period beside a rhyming couplet; sentence beside "two short lines and a long one"), which makes the shared logic clearer but the classical terms harder to define cleanly.
+- **Non-Western examples.** The tihai and qafla are brief. Decide whether to expand one, or to add a third (the Javanese gatra, four-beat units of the balungan, would fit).
+- **Examples.** Swap in music you know: a Haydn theme with an odd phrase length, a jazz standard's eight-bar phrases, a rap verse where the rhymes cross the bar lines.
+
+**Misconceptions to watch for:**
+
+- "Phrases are always four or eight bars." That's the norm in some styles, and the norm is there to be bent. Many phrases are three, five, six, or seven bars, or have no bar count at all.
+- "A phrase is whatever is under a slur." Slurs in a score often mark articulation, not phrase structure.
+- "A half cadence is a weak boundary." It's a strong boundary with weak closure. The two are different.
+- "Every classical theme is a period or a sentence." Most are hybrids or loosened versions.
+- "The phrase is in the notes." The notes supply cues; performers and listeners complete them.
+- "Boundary perception is fully understood." The strong boundaries are well explained; the weaker, internal ones vary between listeners, and models disagree.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Lerdahl, F., & Jackendoff, R. (1983). *A Generative Theory of Tonal Music*. MIT Press.
+- Caplin, W. E. (1998). *Classical Form: A Theory of Formal Functions for the Instrumental Music of Haydn, Mozart, and Beethoven*. Oxford University Press.
+- Caplin, W. E. (2013). *Analyzing Classical Form: An Approach for the Classroom*. Oxford University Press.
+- Schoenberg, A. (1967). *Fundamentals of Musical Composition* (G. Strang & L. Stein, Eds.). Faber and Faber.
+- Rothstein, W. (1989). *Phrase Rhythm in Tonal Music*. Schirmer.
+- Schmalfeldt, J. (1992). Cadential processes: The evaded cadence and the "one more time" technique. *Journal of Musicological Research*, 12(1–2), 1–52.
+- Meyer, L. B. (1956). *Emotion and Meaning in Music*. University of Chicago Press.
+- Snyder, B. (2000). *Music and Memory: An Introduction*. MIT Press.
+- Pöppel, E. (1997). A hierarchical model of temporal perception. *Trends in Cognitive Sciences*, 1(2), 56–61.
+- Deliège, I. (1987). Grouping conditions in listening to music: An approach to Lerdahl & Jackendoff's grouping preference rules. *Music Perception*, 4(4), 325–359.
+- Frankland, B. W., & Cohen, A. J. (2004). Parsing of melody: Quantification and testing of the local grouping rules of Lerdahl and Jackendoff's *A Generative Theory of Tonal Music*. *Music Perception*, 21(4), 499–543.
+- Pearce, M. T., Müllensiefen, D., & Wiggins, G. A. (2010). The role of expectation and probabilistic learning in auditory boundary perception: A model comparison. *Perception*, 39(10), 1367–1391.
+- Knösche, T. R., Neuhaus, C., Haueisen, J., Alter, K., Maess, B., Witte, O. W., & Friederici, A. D. (2005). Perception of phrase structure in music. *Human Brain Mapping*, 24(4), 259–273.
+- Ayari, M., & McAdams, S. (2003). Aural analysis of Arabic improvised instrumental music (taqsīm). *Music Perception*, 21(2), 159–216.
+- Temperley, D. (2018). *The Musical Language of Rock*. Oxford University Press.
+- Burns, G. (1987). A typology of "hooks" in popular records. *Popular Music*, 6(1), 1–20.
+- Jakubowski, K., Finkel, S., Stewart, L., & Müllensiefen, D. (2017). Dissecting an earworm: Melodic features and song popularity predict involuntary musical imagery. *Psychology of Aesthetics, Creativity, and the Arts*, 11(2), 122–135.
+- Clayton, M. (2000). *Time in Indian Music: Rhythm, Metre, and Form in North Indian Rāg Performance*. Oxford University Press.
+- Todd, N. P. M. (1992). The dynamics of dynamics: A model of musical expression. *Journal of the Acoustical Society of America*, 91(6), 3540–3550.
+- Repp, B. H. (1992). Diversity and commonality in music performance: An analysis of timing microstructure in Schumann's "Träumerei." *Journal of the Acoustical Society of America*, 92(5), 2546–2568.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (publisher, year, volume, pages), especially Schmalfeldt's issue and pages, Frankland & Cohen's pages, the full author list for Knösche et al., and whether Pöppel 1997 is the best citation for the three-second present. Add a pop-phrase source if Temperley's chapter on phrase structure turns out not to cover what the draft says.
+</Callout>
