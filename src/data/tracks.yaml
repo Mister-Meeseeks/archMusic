@@ -2532,3 +2532,181 @@
     improvise within the cycle. The YouTube and Spotify releases are on
     different albums and may be different recordings; confirm, or replace one
     so both match. Check the recording date.
+
+# ---------- v6-03: oral tradition, notation, recording ----------
+- id: barbara-allen-ritchie
+  title: Barbara Allen
+  artist: Jean Ritchie
+  year: 1960
+  youtube: Ihit0mpmz7o        # Jean Ritchie - Topic (Smithsonian Folkways), 5:04
+  spotify: 27fKBaXie3zA5gJ2H5SySO  # British Traditional Ballads (Child Ballads) in the Southern Mountains, Vol. 1 (1960), 5:04
+  search: Jean Ritchie Barbara Allen Child Ballads Southern Mountains
+  rights: embed-official
+  listened: false
+  notes: >-
+    Child 84 from a Kentucky family singer, unaccompanied (check). Same
+    recording on both services. For comparing tune and text with the Collins
+    and Gladden versions: is it one tune family or several?
+
+- id: barbara-allen-collins
+  title: Barbara Allen
+  artist: Shirley Collins
+  year: null
+  youtube: tfPeBjiOMIE        # Shirley Collins - Topic, English Folk Classics (Goldenlane), 3:17
+  spotify: 3nBYuuSePXc6X8jy9Cq0Mp  # English Folk Classics (2013 compilation), 3:17
+  search: Shirley Collins Barbara Allen
+  rights: embed-official
+  listened: false
+  notes: >-
+    An English revival singer's version, probably a late-1950s recording on a
+    later budget compilation; find the original release and date. Avoid the
+    newer Domino recording (a different performance). Compare the tune with
+    Ritchie's.
+
+- id: barbara-allen-gladden
+  title: Barbara Allen
+  artist: Texas Gladden
+  year: 1941
+  youtube: 8F9nTKfwSDQ        # Texas Gladden - Topic (Rounder / Association for Cultural Equity), 4:53
+  spotify: 4D6OcUYBA336p0gyW0jzXY  # Portraits: Texas Gladden, "Ballad Legacy" - The Alan Lomax Collection (2001), 4:53
+  search: Texas Gladden Barbara Allen Lomax
+  rights: embed-official
+  listened: false
+  notes: >-
+    A field recording made for Alan Lomax by a Virginia ballad singer (date
+    given as 1941; check). The third version for the tune-family comparison.
+
+- id: solesmes-chant
+  title: "Introit: Puer natus est nobis"
+  artist: Choir of the Monks of the Abbey of Saint-Pierre de Solesmes (Dom Joseph Gajard)
+  year: null
+  youtube: IyXpiN2Toz8        # Solesmes Topic channel, "Gregorian Chant Christmas" (Saland, ℗ 2009), 2:59
+  spotify: 1sOgqOPmHRYJDQPLTP9epq  # Gregorian Chant: Christmas (2024), "Introit: Puer Natus Est (Mode VII)", 2:46
+  search: Solesmes Puer natus est introit Gajard
+  rights: embed-official
+  listened: false
+  notes: >-
+    The Christmas introit sung by the monks of Solesmes, whose scholars
+    restored chant from neume manuscripts. The YouTube and Spotify durations
+    differ by 13 s, so they are probably different recordings (Gajard's
+    recordings date from the 1930s–50s; check which). Pick one and find its
+    match. Alternative pair: Spotify 7GJclU7fMGek3fBWhcLNM2 (Noëls Grégoriens,
+    3:14), YouTube Kz1IUxAxYRw (Dom Jean Claire, 2:34).
+
+- id: moody-mood-for-love
+  title: I'm in the Mood for Love
+  artist: James Moody
+  year: 1949
+  youtube: KLxK_46YADE        # James Moody - Topic, album Body and Soul (Believe), 2:49
+  spotify: 5a5yWbL8O1T9jD24CPvWi6  # Body and Soul (2008 budget reissue), 2:49
+  search: James Moody I'm in the Mood for Love 1949 Stockholm
+  rights: embed-official
+  listened: false
+  notes: >-
+    The 1949 Stockholm improvisation that became "Moody's Mood for Love".
+    Same release on both services; the length matches a 1949 78 transfer, but
+    it is a budget reissue, so confirm by ear that it is the 1949 take and
+    not the later live version. Alternative: YouTube 9PQB2IRdRJI (Prestige, 2:47).
+
+- id: king-pleasure-moodys-mood
+  title: Moody's Mood for Love
+  artist: King Pleasure
+  year: 1952
+  youtube: PGH2cGZ0nLY        # King Pleasure - Topic, "I'm In The Mood For Love", ℗ 1952 Prestige
+  spotify: 4YvbPxyffAmUjw8gizYXgM  # King Pleasure Sings / Annie Ross Sings, 3:03
+  search: King Pleasure Moody's Mood for Love 1952
+  rights: embed-official
+  listened: false
+  notes: >-
+    Vocalese: Moody's solo sung with words by Eddie Jefferson. The original
+    1952 Prestige recording (avoid the 1960 and 1962 re-recordings).
+
+- id: solomon-linda-mbube
+  title: Mbube
+  artist: Solomon Linda's Original Evening Birds
+  year: 1939
+  youtube: KOoyDZSQbXw        # Solomon Linda's Original Evening Birds - Topic (Gallo, From Marabi to Disco)
+  spotify: 4ZomDsq38auH22urWziRze  # From Marabi to Disco (Gallo, 1994), 2:44
+  search: Solomon Linda Original Evening Birds Mbube 1939
+  rights: embed-official
+  listened: false
+  notes: >-
+    The 1939 Gallo recording. Linda's improvised falsetto line near the end
+    became the melody of "The Lion Sleeps Tonight"; find its time.
+
+- id: weavers-wimoweh
+  title: Wimoweh
+  artist: The Weavers with Gordon Jenkins and His Orchestra
+  year: 1952
+  youtube: EwqTA-G2Dxs        # The78Prof (a 78 transfer, not an official upload), 2:59
+  spotify: 6tAU7vnAsDyCuY3FgoQaTF  # The Best of the Decca Years (1996), 3:01
+  search: Weavers Gordon Jenkins Wimoweh Decca
+  rights: embed-unofficial
+  listened: false
+  notes: >-
+    The Decca single (recorded 1951, released 1952). No official YouTube
+    upload of this version was found; the Weavers - Topic channel only has
+    later live versions. Replace the YouTube ID before going public, or use
+    Spotify only.
+
+- id: tokens-lion-sleeps
+  title: The Lion Sleeps Tonight (Wimoweh)
+  artist: The Tokens
+  year: 1961
+  youtube: OQlByoPdG6c        # thetknsVEVO, "(Audio)", 2:42
+  spotify: 2QbSGkb3TgghEHpjKCsznm  # The Lion Sleeps Tonight (1994), 2:41
+  search: The Tokens The Lion Sleeps Tonight 1961
+  rights: embed-official
+  listened: false
+  notes: >-
+    Matched by duration only; confirm both are the 1961 RCA recording.
+
+- id: thornton-hound-dog
+  title: Hound Dog
+  artist: Big Mama Thornton
+  year: 1953
+  youtube: aKicGqIMpqk        # Big Mama Thornton - Topic, album I Smell a Rat (℗ 1954 Peacock), 2:52
+  spotify: 4GgmAsaolWaBPn4DofdCck  # Hound Dog / The Peacock Recordings (1992), 2:52
+  search: Big Mama Thornton Hound Dog Peacock 1953
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original Peacock recording (recorded 1952, released 1953), on two
+    different reissues. Avoid the later Arhoolie remake.
+
+- id: elvis-hound-dog
+  title: Hound Dog
+  artist: Elvis Presley
+  year: 1956
+  youtube: -eHJ12Vhpyc        # ElvisPresleyVEVO, "(Official Audio)", 2:14
+  spotify: 5IU6HbI182qTxo0giLUFfm  # Elvis: Hound Dog & Other Hits (2022), 2:13
+  search: Elvis Presley Hound Dog 1956
+  rights: embed-official
+  listened: false
+  notes: The July 1956 RCA recording.
+
+- id: georgia-turner-rising-sun
+  title: The House of the Rising Sun (Rising Sun Blues)
+  artist: Georgia Turner
+  year: 1937
+  youtube: MPSrzsOTPM0        # Georgia Turner - Topic (Rounder/UMG), 1:33
+  spotify: 1ZFXCUVh9NvVObNUJTscEs  # Alan Lomax: Popular Songbook (2003), 1:33
+  search: Georgia Turner Rising Sun Blues Lomax 1937
+  rights: embed-official
+  listened: false
+  notes: >-
+    Alan Lomax's 1937 field recording in Middlesboro, Kentucky (check). The
+    earliest documented source of the song the Animals made famous.
+
+- id: carthy-scarborough-fair
+  title: Scarborough Fair
+  artist: Martin Carthy
+  year: 1965
+  youtube: swmvU3CKqoI        # MARTIN CARTHY - Topic, album Martin Carthy (1965), 3:29
+  spotify: 5DNg1CjlRxNxBjHXd57q6u  # Martin Carthy (1965), credited "Martin Carthy with Dave Swarbrick", 3:29
+  search: Martin Carthy Scarborough Fair 1965
+  rights: embed-official
+  listened: false
+  notes: >-
+    Carthy's arrangement, from his first album; Paul Simon learned it from
+    him in person. Compare the guitar figure with Simon & Garfunkel's.

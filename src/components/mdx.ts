@@ -114,6 +114,10 @@ import SamplingGrid from './figures/SamplingGrid.astro';
 import TraditionLab from './embeds/TraditionLab.astro';
 import KeyPatterns from './figures/KeyPatterns.astro';
 
+// v6-03
+import TransmissionLab from './embeds/TransmissionLab.astro';
+import NotationStack from './figures/NotationStack.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -224,4 +228,8 @@ export const mdxComponents = {
   // v2-06
   TraditionLab,
   KeyPatterns,
+
+  // v6-03
+  TransmissionLab,
+  NotationStack,
 };

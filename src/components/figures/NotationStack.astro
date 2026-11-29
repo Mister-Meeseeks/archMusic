@@ -1,0 +1,171 @@
+---
+// One phrase, seven ways (v6-03). The opening of "Twinkle, Twinkle" (C C G G
+// A A G, the last note twice as long) written in seven media, from spoken
+// syllables to a recorded waveform, each with what it keeps and what it
+// leaves to the reader. Every glyph is drawn from the note list below, so the
+// rows agree with each other. Rows are HTML so the text reflows at phone
+// width; each graphic is a small SVG.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+// [midi, length in quarter notes]
+const PHRASE: [number, number][] = [[60, 1], [60, 1], [67, 1], [67, 1], [69, 1], [69, 1], [67, 2]];
+const W = 320;
+const H = 72;
+const X0 = 48;
+const X1 = W - 10;
+const total = PHRASE.reduce((s, [, d]) => s + d, 0); // 8 quarters = 2 bars
+const xq = (u: number) => r(X0 + (u / total) * (X1 - X0));
+const onsets = PHRASE.map((_, i) => PHRASE.slice(0, i).reduce((s, [, d]) => s + d, 0));
+const centers = PHRASE.map(([, d], i) => r(xq(onsets[i] + d / 2)));
+
+// diatonic staff step of each note (C4 = 0, D4 = 1, ... G4 = 4, A4 = 5)
+const STEP: Record<number, number> = { 60: 0, 62: 1, 64: 2, 65: 3, 67: 4, 69: 5 };
+
+// ---- modern staff: treble clef, bottom line E4 (step 2), line gap 9
+const SG = 9;
+const sBottom = 54;
+const sY = (step: number) => r(sBottom - ((step - 2) / 2) * SG);
+const staffLines = [0, 1, 2, 3, 4].map((k) => r(sBottom - k * SG));
+
+// ---- square notation: four lines, do-clef on the second line (C = line 2, so G = line 4, A just above it)
+const QG = 10;
+const qBottom = 58;
+const qStep = (m: number) => ({ 60: 2, 67: 6, 69: 7 } as Record<number, number>)[m]; // staff positions above line 1
+const qY = (m: number) => r(qBottom - (qStep(m) * QG) / 2);
+const qLines = [0, 1, 2, 3].map((k) => r(qBottom - k * QG));
+
+// ---- tablature: written pitch -> (string, fret); strings from the top: e B G D A E
+const TAB: Record<number, [number, number]> = { 60: [4, 3], 67: [2, 0], 69: [2, 2] };
+const tLines = [0, 1, 2, 3, 4, 5].map((k) => 12 + k * 9.6);
+
+// ---- piano roll
+const lo = 58;
+const hi = 71;
+const pY = (m: number) => r(64 - ((m - lo) / (hi - lo)) * 56);
+
+// ---- waveform (schematic): each note a decaying tone whose wiggle rate follows its pitch
+const wave: string[] = [];
+PHRASE.forEach(([m, d], i) => {
+  const xa = xq(onsets[i]);
+  const xb = xq(onsets[i] + d);
+  const n = Math.round((xb - xa) * 2);
+  const cyc = (Math.pow(2, (m - 60) / 12) * 6 * d); // cycles drawn per note, proportional to frequency
+  for (let k = 0; k <= n; k++) {
+    const t = k / n;
+    const env = Math.min(1, t * 25) * Math.exp(-2.2 * t * d) * 26;
+    const y = 36 - env * Math.sin(2 * Math.PI * cyc * t);
+    wave.push(`${wave.length ? 'L' : 'M'}${r(xa + t * (xb - xa))},${r(y)}`);
+  }
+});
+
+const rows = [
+  { id: 'sol', name: 'Sung syllables', when: 'solmization, 11th c. on; sargam', keeps: 'Each note’s place in the scale; the singer’s voice carries the rest.', loses: 'Absolute pitch, and rhythm unless it is sung.' },
+  { id: 'sq', name: 'Square notation', when: 'chant books, 12th c. on', keeps: 'Exact pitch steps on a staff (the clef marks do).', loses: 'Rhythm, tempo, and the voice; the first neumes, without a staff, did not even fix the intervals.' },
+  { id: 'staff', name: 'Staff notation', when: 'modern form, 17th c. on', keeps: 'Pitch and rhythm in proportion, metre, bar lines.', loses: 'Timbre, microtiming, swing, how loud exactly, most ornament.' },
+  { id: 'tab', name: 'Guitar tablature', when: 'lute tabs, 16th c.; online tabs, 1990s', keeps: 'Where to put your fingers: string and fret.', loses: 'Rhythm (in most online tabs), and which note it is unless you know the instrument.' },
+  { id: 'chart', name: 'Chord chart and Nashville numbers', when: 'lead sheets, 20th c.; numbers, late 1950s', keeps: 'Harmony and bar structure; numbers are relative to the key.', loses: 'The melody itself, voicing, and every part’s exact rhythm.' },
+  { id: 'roll', name: 'Piano roll', when: 'player pianos c. 1900; MIDI editors', keeps: 'Exact onset, length, and pitch of every note, as data.', loses: 'Timbre (left to the instrument) and any sense of which notes matter.' },
+  { id: 'wave', name: 'Recording', when: 'from 1877', keeps: 'Everything that reached the microphone.', loses: 'Nothing audible, but it names nothing: no notes, chords, or beats, only sound.' },
+];
+---
+
+<Figure
+  title="One phrase, seven ways"
+  caption="The opening of “Twinkle, Twinkle” (C C G G A A G) in seven media, oldest kinds roughly first. Every graphic is drawn from the same note list. Read down the right-hand column: each medium keeps a different subset of the music and leaves the rest to the reader’s knowledge. Prescriptive media (tab, the chord chart) say what to do; descriptive ones (the recording) say what it sounded like. The waveform is schematic: a real one would show thousands of cycles."
+>
+  <div class="nt-rows">
+    {rows.map((row) => (
+      <div class="nt-row">
+        <div class="nt-name">
+          <span class="fig-tt">{row.name}</span>
+          <span class="nt-when">{row.when}</span>
+        </div>
+        <div class="nt-glyph">
+          {row.id === 'sol' ? (
+            <div class="nt-sol">
+              <div>do do sol sol la la sol</div>
+              <div>Sa Sa Pa Pa Dha Dha Pa</div>
+            </div>
+          ) : row.id === 'chart' ? (
+            <div class="nt-sol nt-chart">
+              <div>| C &nbsp;&nbsp; | F &nbsp; C &nbsp; |</div>
+              <div>| 1 &nbsp;&nbsp; | 4 &nbsp; 1 &nbsp; |</div>
+            </div>
+          ) : (
+            <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`The phrase in ${row.name.toLowerCase()}`}>
+              {row.id === 'sq' && (
+                <g>
+                  {qLines.map((y) => <line x1="8" x2={X1} y1={y} y2={y} class="nt-line" />)}
+                  {/* do-clef on line 2 */}
+                  <path d={`M14,${qLines[1] - 7} h7 v4 h-4 v6 h4 v4 h-7 z`} class="nt-ink" />
+                  {PHRASE.map(([m], i) => (
+                    <rect x={r(centers[i] - 4)} y={r(qY(m) - 4)} width="8" height="8" class="nt-ink" />
+                  ))}
+                </g>
+              )}
+              {row.id === 'staff' && (
+                <g>
+                  {staffLines.map((y) => <line x1="8" x2={X1} y1={y} y2={y} class="nt-line" />)}
+                  <text x="10" y={sBottom + 6} class="nt-clef">𝄞</text>
+                  <text x="34" y={sBottom - SG * 2 - 1} text-anchor="middle" class="nt-time">4</text>
+                  <text x="34" y={sBottom + 1} text-anchor="middle" class="nt-time">4</text>
+                  <line x1={xq(4) - 6} x2={xq(4) - 6} y1={staffLines[4]} y2={sBottom} class="nt-line" />
+                  <line x1={X1} x2={X1} y1={staffLines[4]} y2={sBottom} class="nt-line" />
+                  {PHRASE.map(([m, d], i) => {
+                    const cx = r(xq(onsets[i]) + 10);
+                    const cy = sY(STEP[m]);
+                    return (
+                      <g>
+                        {STEP[m] === 0 && <line x1={cx - 8} x2={cx + 8} y1={cy} y2={cy} class="nt-line" />}
+                        <ellipse cx={cx} cy={cy} rx="5" ry="3.6" transform={`rotate(-20 ${cx} ${cy})`} class={d >= 2 ? 'nt-open' : 'nt-ink'} />
+                        <line x1={cx + 4.6} x2={cx + 4.6} y1={cy - 1} y2={cy - 26} class="nt-stem" />
+                      </g>
+                    );
+                  })}
+                </g>
+              )}
+              {row.id === 'tab' && (
+                <g>
+                  {tLines.map((y) => <line x1="8" x2={X1} y1={y} y2={y} class="nt-line" />)}
+                  <text x="12" y={tLines[1] + 4} class="nt-tabl">T</text>
+                  <text x="12" y={tLines[2] + 7} class="nt-tabl">A</text>
+                  <text x="12" y={tLines[3] + 10} class="nt-tabl">B</text>
+                  {PHRASE.map(([m], i) => {
+                    const [s, f] = TAB[m];
+                    return (
+                      <g>
+                        <rect x={centers[i] - 5} y={tLines[s] - 6} width="10" height="12" class="nt-bg" />
+                        <text x={centers[i]} y={tLines[s] + 4} text-anchor="middle" class="nt-fret">{f}</text>
+                      </g>
+                    );
+                  })}
+                </g>
+              )}
+              {row.id === 'roll' && (
+                <g>
+                  {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((u) => <line x1={xq(u)} x2={xq(u)} y1="4" y2="68" class={u % 4 === 0 ? 'nt-line' : 'nt-grid'} />)}
+                  <text x="40" y={pY(60) + 4} text-anchor="end" class="fig-s">C4</text>
+                  <text x="40" y={pY(69) + 4} text-anchor="end" class="fig-s">A4</text>
+                  {PHRASE.map(([m, d], i) => (
+                    <rect x={xq(onsets[i]) + 1} y={pY(m) - 3} width={r(xq(d) - X0 - 3)} height="6" rx="1.5" class="nt-bar" />
+                  ))}
+                </g>
+              )}
+              {row.id === 'wave' && (
+                <g>
+                  <line x1={X0} x2={X1} y1="36" y2="36" class="nt-grid" />
+                  <path d={wave.join(' ')} class="nt-wave" />
+                </g>
+              )}
+            </svg>
+          )}
+        </div>
+        <div class="nt-what">
+          <span><strong>Keeps</strong> {row.keeps}</span>
+          <span><strong>Leaves out</strong> {row.loses}</span>
+        </div>
+      </div>
+    ))}
+  </div>
+</Figure>

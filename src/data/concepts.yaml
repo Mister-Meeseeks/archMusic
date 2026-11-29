@@ -2872,7 +2872,7 @@
 - id: daw
   term: Digital audio workstation (DAW)
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-03 # v6-03: was v6-06 (MIDI and the DAW piano roll as notation)
   aliases: [digital audio workstation, digital audio workstations, DAW, DAWs]
   def: >-
     Software that records, edits, sequences, and mixes music on a computer,
@@ -2883,7 +2883,7 @@
 - id: midi
   term: MIDI
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-03 # v6-03: was v6-06 (MIDI and the DAW piano roll as notation)
   aliases: [MIDI]
   def: >-
     Musical Instrument Digital Interface, a 1983 standard that lets keyboards,
@@ -3803,3 +3803,227 @@
     In Carnatic music, how each beat of the tāla is subdivided: in four
     (chatusra), three (tisra), five, seven, or nine. The cycle of beats stays
     the same; only the pulse inside each beat changes.
+
+# ---------- v6-03: oral tradition, notation, recording ----------
+- id: oral-transmission
+  term: Oral transmission
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [oral transmission, oral tradition, oral traditions, orally transmitted, aural transmission, folk process]
+  def: >-
+    Passing music from person to person by singing, playing, and listening,
+    with no written copy. Every performance is learned from earlier
+    performances, so the music changes a little each time (the "folk
+    process"), and a community's shared memory, not a document, decides what
+    the piece is.
+
+- id: oral-formulaic
+  term: Oral-formulaic composition
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [oral-formulaic, oral formulaic, composition in performance, Parry and Lord, Parry–Lord]
+  def: >-
+    Milman Parry and Albert Lord's account of how South Slavic epic singers
+    performed songs thousands of lines long without memorizing a fixed text:
+    they recomposed each performance from stock phrases (formulas) and stock
+    scenes (themes). Musicologists have applied the idea to plainchant,
+    blues verses, and jazz improvisers' licks.
+
+- id: tune-family
+  term: Tune family
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [tune family, tune families, Child ballad, Child ballads]
+  def: >-
+    Samuel Bayard's term for a group of folk melodies that are clearly
+    related, presumably because they descend from one ancestral tune that
+    oral transmission has varied into many forms. The members share an
+    outline (contour, cadence notes, phrase plan) more than their exact notes.
+
+- id: serial-reproduction
+  term: Serial reproduction (transmission chains)
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [serial reproduction, iterated reproduction, iterated learning, transmission chain, transmission chains]
+  def: >-
+    An experiment that imitates oral transmission: the first participant
+    copies a melody, rhythm, or story, the next copies that copy, and so on.
+    Over a few generations the material drifts toward what people find easy
+    to remember and produce, which reveals their built-in expectations.
+
+- id: guru-shishya-parampara
+  term: Guru–shishya paramparā
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [guru-shishya, guru–shishya, paramparā, parampara, gurukul, riyāz, riyaz]
+  def: >-
+    The Indian lineage of teacher (guru) and disciple (shishya): music
+    passed on face to face, phrase by phrase, often over many years and
+    within a family or stylistic school, with the student's daily practice
+    (riyāz) and loyalty to the lineage as part of the training.
+
+- id: solmization
+  term: Solmization (sol-fa)
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [solmization, solmisation, solfège, solfege, solfeggio, sol-fa, tonic sol-fa, sargam]
+  def: >-
+    Singing notes to syllables that name their place in a scale: do re mi fa
+    sol la ti (from Guido of Arezzo's ut re mi fa sol la, eleventh century),
+    or Sa Re Ga Ma Pa Dha Ni in India. With a movable do, the syllables
+    name scale degrees in any key, so a singer can learn intervals by name.
+
+- id: spoken-syllables
+  term: Spoken rhythm syllables
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [konnakol, canntaireachd, vocables, drum syllables, rhythm syllables]
+  def: >-
+    Syllables that stand for strokes or rhythms and can be recited: the tabla's
+    bols, Carnatic solkaṭṭu (performed as an art in itself as konnakol), the
+    Scottish pipers' canntaireachd. An oral notation: a whole repertoire can be
+    stored, taught, and composed in speech.
+
+- id: neumes
+  term: Neumes
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [neume, neumes, neumatic, square notation, ekphonetic]
+  def: >-
+    The signs of early medieval chant notation, written above the words from
+    the ninth century on. The first neumes showed the direction and grouping
+    of a melody but not its exact intervals, so they reminded singers of a
+    chant they already knew; placing them on lines (heightened neumes, then
+    the staff) made the pitches readable.
+
+- id: staff-notation
+  term: Staff notation
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [five-line staff, four-line staff, musical staff, staff lines, treble clef, bass clef, noteheads]
+  def: >-
+    Writing pitch as height on a set of horizontal lines (the staff), with a
+    clef fixing which line is which note, and duration by the shape of each
+    note. Guido of Arezzo's lines (eleventh century) plus mensural rhythm
+    signs grew into the five-line staff used in Western music today.
+
+- id: mensural-notation
+  term: Mensural notation
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [mensural, Franco of Cologne, rhythmic modes]
+  def: >-
+    The medieval and Renaissance system (thirteenth to sixteenth centuries)
+    in which a note's shape, not just its context, says how long it lasts:
+    longs, breves, semibreves, and smaller values. It let independent voices
+    be written separately and still fit together.
+
+- id: tablature
+  term: Tablature
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [tablature, tablatures, guitar tab, guitar tabs, lute tablature]
+  def: >-
+    Notation that shows where to put the fingers rather than which pitch to
+    sound: for the guitar, one line per string and a fret number on it. It is
+    tied to one instrument, and online guitar tabs usually omit rhythm.
+
+- id: prescriptive-descriptive
+  term: Prescriptive and descriptive notation
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [prescriptive notation, descriptive notation, prescriptive and descriptive]
+  def: >-
+    Charles Seeger's distinction (1958): a prescriptive notation tells a
+    performer what to do (a score, a tab, a chord chart) and relies on them
+    knowing the style; a descriptive notation records what a particular
+    performance actually sounded like, as precisely as possible.
+
+- id: nashville-numbers
+  term: Nashville number system
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [Nashville number system, Nashville numbers, number chart, number charts]
+  def: >-
+    A chord chart that writes each chord as a number counting from the key's
+    tonic (1, 4, 5, 6m), so the same chart works in any key. Developed by
+    Nashville session musicians from the late 1950s.
+
+- id: graphic-score
+  term: Graphic score
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [graphic score, graphic scores, graphic notation]
+  def: >-
+    A score made of drawings, shapes, or instructions rather than standard
+    symbols, which performers interpret: for example Earle Brown's December
+    1952 and Cornelius Cardew's Treatise (1963–67).
+
+- id: piano-roll
+  term: Piano roll
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [piano roll, piano rolls, player piano, player pianos]
+  def: >-
+    Originally a perforated paper roll that played a mechanical player piano
+    (roughly 1900 to 1930): time runs along the roll, pitch across it. The
+    same layout is now the main note editor in DAWs: a grid of bars, one row
+    per pitch, with every note's exact start and length.
+
+- id: work-concept
+  term: The work concept
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [work concept, work-concept, Werktreue]
+  def: >-
+    The idea that a piece of music is a fixed, finished work, authored by a
+    composer and fully specified by a score, which performances serve.
+    Lydia Goehr argued it took hold only around 1800; others find it much
+    earlier. Either way, it is one way of thinking about music, not the only
+    one.
+
+- id: cover-version
+  term: Cover version
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [cover version, cover versions, cover song, cover songs, cover record, cover records]
+  def: >-
+    A new recording of a song already known from someone else's record. The
+    idea only makes sense once a particular recording counts as the original:
+    in the sheet-music era every performance was simply a version of the
+    song.
+
+- id: music-copyright
+  term: Composition and sound-recording copyright
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [sound recording copyright, composition copyright, mechanical license, mechanical licence, mechanical right, mechanical royalties, deposit copy, compulsory license]
+  def: >-
+    Copyright law treats a song as two works: the composition (melody,
+    harmony, words; historically, whatever a score could show) and the sound
+    recording (one fixed performance). They have different owners,
+    histories, and rules; in the US, sound recordings were not protected by
+    federal copyright until 1972.
+
+- id: authenticity
+  term: Authenticity
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [authenticity, inauthentic, historically informed performance, historically informed]
+  def: >-
+    A claim that a performance is true to something: to the composer's
+    intentions or the period's practice (historically informed performance),
+    to a tradition and its people (folk revivals), or to the performer's own
+    experience. Allan Moore's point is that authenticity is ascribed by
+    listeners, not a property of the sound.
+
+- id: lining-out
+  term: Lining out
+  category: Transmission & notation
+  introducedIn: v6-03
+  aliases: [lined out, lining-out, lined hymn, lined hymns, Dr. Watts hymns]
+  def: >-
+    A way of singing hymns without books: a leader (precentor) chants or
+    speaks each line, and the congregation sings it back, slowly and
+    heterophonically. From seventeenth-century British churches; still
+    heard in Gaelic psalm singing and African American lined hymns.

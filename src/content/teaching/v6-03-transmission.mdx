@@ -1,0 +1,473 @@
+---
+title: "Oral Tradition, Notation, Recording"
+volume: 6
+chapter: 3
+summary: Music has to be stored somewhere between performances. In memory, a tune lives as a family of versions that drift toward what people find easy to sing. On paper, it becomes a fixed text that keeps pitch and rhythm and drops nearly everything else. On record, it keeps every sound and names none of them. Each medium shapes what music can be, who owns it, and what counts as "the piece".
+status: teaching-draft
+updated: 2026-11-29
+lintIgnore: [frequency-ratio] # "ratio" only in a reference title (Jacoby & McDermott 2017)
+assumes: [pitch, register, voicing, waveform, cadence, dynamics, song-sections, strophic, step-leap, head-voice, note-values, fugue, vibrato, reharmonization, comping, note-names, octave, interval, semitone, scale, key, tonic, chord, chord-symbol, roman-numerals, beat, tempo, meter, subdivision, swing, microtiming, groove, timbre, contour, melodic-expectation, motif, phrase, ornament, statistical-learning, short-term-memory, chunking, variation, call-and-response, musical-borrowing, heterophony, polyphony, counterpoint, raga, gamaka, tala, theka, balungan, sampling, acoustic-recording, multitrack-recording]
+introduces: [oral-transmission, oral-formulaic, tune-family, serial-reproduction, guru-shishya-parampara, solmization, spoken-syllables, neumes, staff-notation, mensural-notation, tablature, prescriptive-descriptive, nashville-numbers, graphic-score, piano-roll, daw, midi, work-concept, cover-version, music-copyright, authenticity, lining-out]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+This is the second chapter of Volume VI. The technology chapter (how instruments and machines shape composition) asked what tools make easy. This one asks a narrower, older question: **how does music get from one person, place, or generation to another, and what does each way of passing it on keep and lose?** The three answers are memory, writing, and recording. They are not a sequence in which each replaced the last; all three are alive today, often in the same musician.
+
+The evidence here is mostly historical and ethnographic, with one strand of real experiments (transmission chains). The draft tries to keep the same standard as the rest of the book: say what is known, say what is argued, and flag the stories that are repeated more often than they are checked. There is one lab (a tune passed down simulated generations of singers), one figure (one phrase in seven notations), four tables, and recordings that trace songs through several hands.
+
+The recording history (horns, microphones, tape) is in the recording chapter, and what recording did to *composition* (the three-minute side, the studio as instrument) is in the technology chapter. This chapter cross-references both and doesn't repeat them. Then write your version in `src/content/chapters/v6-03-transmission.mdx`.
+</Callout>
+
+## The question
+
+A song you learned as a child, a symphony, and a hit record are stored in three very different places. The song lives in people: you learned it from someone who learned it from someone else, and nobody has the original. The symphony lives on paper: a score that tells eighty players what to do, written by one person whose name is on it. The record lives in a groove or a file: one performance, frozen, identical every time it plays.
+
+Each of these is a way of getting music across time and distance, which this chapter calls **transmission**. And each one is a filter. Memory keeps what is easy to remember and lets the rest drift. Notation keeps what its symbols can say (mostly pitch and rhythm) and leaves the rest to the performer. A recording keeps every audible detail but names none of them: it says nothing about which notes matter or how to play them.
+
+The question for this chapter is how each medium shapes the music that passes through it: what it lets a tradition do, what it makes hard, and what it does to the idea of "the piece" and who owns it.
+
+## Music held in memory
+
+For almost all of human history, and for much of the world's music today, there was no other medium. **Oral transmission** means music passed on by singing, playing, and listening, with no written copy. That doesn't mean careless. Some oral traditions are astonishingly exact; others are deliberately free. What they share is that the music exists only in performances and in the memories of people who heard them.
+
+### The folk process
+
+In 1907 the English collector Cecil Sharp described folk song as the product of three forces: **continuity** (each singer learns from earlier singers), **variation** (each one changes it a little, by accident or on purpose), and **selection** (the community keeps the versions it likes and lets others die out). In 1954 the International Folk Music Council adopted nearly the same three words in its definition of folk music. The process looks a lot like biological evolution, and the analogy has been made many times. Pete Seeger's informal name for it, the "folk process", stuck.
+
+The richest evidence comes from ballads, long narrative songs in short strophic verses. Between 1882 and 1898 the Harvard scholar Francis James Child published *The English and Scottish Popular Ballads*: 305 ballads, each in as many versions as he could find, sometimes dozens. These are the **Child ballads**, still numbered by his list ("Barbara Allen" is Child 84). Child collected words. The tunes came later. Sharp and Maud Karpeles went to the southern Appalachians in 1916–18 and found singers whose families had carried these ballads from Britain and Ireland generations earlier, with tunes that had changed and multiplied. In the 1950s–70s Bertrand Bronson gathered every tune he could find in *The Traditional Tunes of the Child Ballads*.
+
+What all this collecting showed was that a ballad is not one tune but a group of related ones. The folklorist Samuel Bayard called such a group a **tune family**: melodies that share an outline (the contour, the notes at the ends of phrases, the phrase plan) clearly enough to be recognized as kin, presumably because they descend from one ancestor that oral transmission has varied into many forms. A tune family is a hypothesis about history inferred from resemblance, a bit like a family tree drawn from faces, and scholars still argue about where one family ends and the next begins.
+
+<ListeningCue track="barbara-allen-ritchie" start="0:00" end="1:30">
+"Barbara Allen" as sung by Jean Ritchie, from a Kentucky family that kept the old ballads. Listen to the shape of the tune: where it rises, where each line comes to rest.
+</ListeningCue>
+
+<ListeningCue track="barbara-allen-collins" start="0:00" end="1:30">
+The same ballad from the English singer Shirley Collins. The story is the same and many words are the same; the tune may not be. Is this the same tune with different notes, a relative, or a different tune altogether? That judgment is exactly what "tune family" tries to formalize.
+</ListeningCue>
+
+<ListeningCue track="barbara-allen-gladden" start="0:00" end="1:30">
+A third "Barbara Allen", recorded in the field for Alan Lomax from the Virginia singer Texas Gladden. Three singers, three lineages. Try humming the first line of each: how much do they share?
+</ListeningCue>
+
+<Callout kind="verify" title="the folk process">
+Check: Sharp's three principles in *English Folk Song: Some Conclusions* (1907) and the 1954 IFMC definition (its exact wording); the "folk process" attributed to Pete Seeger; Child's dates and the number 305; Sharp and Karpeles's Appalachian trips (1916–18) and *English Folk Songs from the Southern Appalachians* (1917; expanded 1932); Bronson's four volumes (1959–72); Bayard 1950 for the tune-family definition (paraphrased here; quote it exactly if you quote it). Also note the critique of Sharp's collecting as selective (he largely ignored Black singers, hymns, and newer songs; Whisnant 1983 and Harker 1985 are the standard critiques).
+</Callout>
+
+### Singers who compose as they perform
+
+In the 1930s the classicist Milman Parry and his student Albert Lord recorded epic singers in Yugoslavia, men who sang tales of thousands of lines to the one-stringed gusle. Parry wanted to know how Homer's epics could have been made without writing. The singers said they sang each song "the same, word for word, every time." The recordings showed otherwise: the same singer's two performances of a song differed line by line, in length, and in detail, while the story stayed the same.
+
+Lord's *The Singer of Tales* (1960) explained how. The singers weren't recalling a fixed text. They recomposed the song each time from a stock of **formulas** (ready-made phrases that fit the line's metre: "he mounted his white horse") and **themes** (stock scenes: the arming of a hero, a council, a journey). This **oral-formulaic** account says that in such a tradition, composition and performance are the same act. Lord also found that singers who learned to read began to think of a song as a fixed text and lost the skill.
+
+The idea has been applied to music, with varying success:
+
+- **Plainchant.** Leo Treitler argued in 1974 that the chants of the medieval church were sung for centuries before they were written, and that the earliest notations record a practice of melodic formulas much like Lord's. Others, notably Kenneth Levy, argued that a written version existed earlier than Treitler allowed. The debate continues.
+- **The blues.** Early blues singers drew on a shared pool of lines and verses ("I woke up this morning...") and recombined them; the same verse turns up in many songs by many singers.
+- **Jazz improvisation.** Thomas Owens's study of Charlie Parker's recorded solos found that Parker built them partly from a repertoire of about a hundred short figures, recombined and varied. Musicians call such figures licks.
+
+The analogy is suggestive, not proof. Formulas in a jazz solo are chosen in real time against a chord progression; formulas in an epic fit a poetic metre. What carries over is the main point: in an oral tradition, "the piece" may be a way of making something rather than a fixed thing to be reproduced.
+
+<Callout kind="verify" title="Parry and Lord">
+Check: the dates of Parry's fieldwork (1933–35) and Lord's continuation; the "word for word" claim and Lord's comparison of recorded performances (*The Singer of Tales*, ch. 2–5); Avdo Međedović as the outstanding singer; Lord's argument about literacy; Treitler 1974 ("Homer and Gregory", *Musical Quarterly* 60) versus Levy 1998; Owens's 1974 dissertation on Parker's formulas (the "about a hundred" figure); the floating-verse description of early blues (Titon 1977; Oliver).
+</Callout>
+
+### What memory does to a tune
+
+Variation in oral transmission isn't random. People misremember in the direction of their expectations, so a tune passed through many memories drifts toward what those memories find natural.
+
+The psychologist Frederic Bartlett showed this for stories in 1932: in a chain of retellings, a strange Native American tale became shorter, more conventional, and more English. Modern experiments do the same with music, using **serial reproduction** (also called **transmission chains** or iterated learning): the first person hears a rhythm or melody and reproduces it, the next person reproduces *that*, and so on.
+
+- Nori Jacoby and Josh McDermott (2017) gave people random rhythms of three taps to tap back, and fed each reproduction to the next round. Within a few iterations the rhythms converged on a small set of simple ratios (like 1:1:2 and 1:2:1), the categories the listeners' memory imposed. Listeners in the US and in Bolivia (the Tsimane') converged on partly different sets.
+- Manuel Anglada-Tort, Peter Harrison, Harin Lee, and Jacoby (2023) ran singing chains with thousands of participants online. Random starting melodies became easier to sing and remember: intervals got smaller, the notes settled onto more stable scale-like structures, and the results depended on who was singing (for instance, on their vocal range and musical background).
+- In real folk song corpora, Berit Janssen, John Ashley Burgoyne, and Henkjan Honing (2017) compared variants of Dutch folk songs and found that some phrases are more stable than others: roughly, phrases that are more expected (in the expectation chapter's sense) and more repeated survive better.
+
+The lab below is a toy version of this process. Its memory errors follow these findings: unexpected notes slip more often than expected ones, a slipped note lands near the old one and on what the style predicts (using the expectation chapter's predictor), dotted rhythms even out, and the first and last notes are remembered best.
+
+<TransmissionLab />
+
+<Callout kind="try">
+1. Play the original **awkward tune**: chromatic notes, wide leaps, dotted rhythms. Then move **Generation** to 10 and 20 and play village A each time. Watch the readouts: the out-of-scale notes vanish, the average interval shrinks, the dotted figures even out. The tune is becoming more singable, and less itself.
+2. Look at the lower plot. All four villages lose the original at about the same rate, but click between **villages** at generation 20: each has ended up somewhere different. The **Like the other villages** readout says how similar they are to each other. Now compare **Same contour** with **Same notes**: the outline survives better than the notes. This is a tune family in miniature.
+3. Switch the tune to **Twinkle, Twinkle** or **Yankee Doodle**. They drift too, but more slowly, and they stay in the scale. Tunes that already fit the style are close to where memory would push them anyway.
+4. Switch **Learn from** to **a written copy**. Each singer still makes errors, but learns from the fixed text, not from the last singer, so errors no longer pile up. The curves stay high and flat. This is the single biggest thing writing changes.
+5. Set **Memory errors** to 1%. Even very good memory drifts over enough generations, unless something keeps correcting it.
+</Callout>
+
+<Callout kind="check" title="Why does the written copy stop the drift?">
+In the lab's written mode, every singer still makes exactly the same kind of errors as in oral mode. Why does the similarity to the original stay high?
+
+<Answer>
+Because errors don't accumulate. In oral mode, each singer copies the previous singer, so generation 20 inherits all the errors of generations 1 to 19 and adds its own: a random walk away from the original, steered by the singers' biases. In written mode, each singer copies the same fixed text, so each version is just the original plus one singer's errors. Writing doesn't make performers more accurate; it gives them a common reference that every generation returns to.
+</Answer>
+</Callout>
+
+The lab exaggerates in one direction. Real oral traditions are far more stable than one chain of single singers, for several reasons:
+
+- **Many sources.** A child learns a song from many singers, many times. Errors one person makes are outvoted by everyone else's version. The lab's villages have one singer per generation.
+- **Constraints.** David Rubin's work on ballads and other oral genres shows that rhyme, metre, a repeated tune, and a vivid story constrain each other, so a word that breaks the rhyme or the rhythm gets noticed and corrected. Music is itself one of the strongest constraints on words.
+- **Specialists and rules.** Where exactness matters, traditions build machinery for it. The Vedic chants of India have been preserved orally for roughly three thousand years using recitation drills in which a text is chanted in several fixed permutations (word by word, in overlapping pairs, forwards and backwards), so that any slip shows. West African jeli (griots) hold histories and praise songs as a hereditary profession.
+
+And real singers vary on purpose. The lab models forgetting. It doesn't model a singer deciding a verse would be better another way.
+
+<Callout kind="verify" title="transmission chains">
+Check: Bartlett 1932 ("The War of the Ghosts"); Jacoby & McDermott 2017 (*Current Biology* 27(3)): three-interval rhythms, the US and Tsimane' comparison, and how their priors differed; Anglada-Tort, Harrison, Lee & Jacoby 2023 (*Current Biology* 33(8)): sample size, what became more stable, and the role of the singers' constraints (vocal range, musical training); Janssen, Burgoyne & Honing 2017 (*Frontiers in Psychology* 8) for exactly which features predicted stable phrases; Rubin 1995 (*Memory in Oral Traditions*); the Vedic recitation patterns (padapāṭha, kramapāṭha, jaṭā, ghana) and UNESCO's 2003/2008 listing; jeli/griot as hereditary.
+
+The lab is a toy. Its specific numbers (error rates, the strength of each bias) are invented to make the effects visible, not fitted to any experiment.
+</Callout>
+
+### Teaching without writing
+
+Oral traditions need teaching methods as much as written ones do, and some of them are elaborate.
+
+In Hindustani and Carnatic music the classic relationship is the **guru–shishya paramparā**: a lineage (paramparā) of teacher (guru) and disciple (shishya). Traditionally the student lived with or near the teacher for years, learning phrase by phrase by imitation, with hours of daily practice (riyāz). A rāg isn't learned from a description of its scale, which, as the pitch-grammar chapter showed, leaves out most of what matters, but from hearing its characteristic phrases and gamakas sung, over and over, and singing them back. Lineages were often families, and repertoire was sometimes guarded: some compositions were taught only to a family member or a favored disciple. Hindustani music's stylistic schools (gharānās) are lineages of this kind.
+
+A great deal of this teaching uses **spoken syllables as notation**. The tabla's bols, which the chapter on rhythmic traditions introduced, are a language for strokes: a student can recite a composition before playing it, and a teacher can teach it by reciting. Carnatic drummers learn their repertoire as recited solkaṭṭu, and the recitation itself became a performance art, **konnakol**. Scottish Highland pipers learned the long, ornamented pieces of the pipe repertoire (*ceòl mór*, "great music") through canntaireachd, a sung system of vocables in which each syllable stands for a note and its ornament. These are real notations; they just happen to be stored in breath.
+
+The plainest oral teaching method is **call and response** (from the chapter on repetition and development) used as a classroom: the teacher sings a phrase, the class sings it back. One historical form of it was **lining out**, used in British and American churches from the seventeenth century when hymn books were scarce and many couldn't read: a leader chanted each line, and the congregation sang it back, slowly and heterophonically. It survives in the Gaelic psalm singing of the Scottish islands and in the African American lined-hymn tradition, where it is sometimes called "Dr. Watts" singing after the hymn writer Isaac Watts.
+
+<DataTable title="Notations made of speech" caption="Each system turns a performance into syllables that can be recited, taught, and remembered. Some are tied to one instrument; solmization is tied to a scale.">
+
+| System | Tradition | What a syllable stands for | Example |
+|---|---|---|---|
+| Bols | Hindustani tabla | A stroke on one or both drums | Dha Dhin Dhin Dha |
+| Solkaṭṭu / konnakol | Carnatic drumming | A stroke, grouped by beat subdivision | ta ka di mi, ta ki ṭa |
+| Canntaireachd | Scottish Highland bagpipe | A note with its ornament | hiharin, hiotro |
+| Sargam | Indian classical | A degree of the scale (Sa is the tonic) | Sa Re Ga Ma Pa Dha Ni |
+| Solmization | European church and school singing | A degree of the scale (in movable do) | do re mi fa sol la ti |
+
+</DataTable>
+
+<Callout kind="verify" title="oral teaching">
+Check: descriptions of traditional guru–shishya training (Neuman 1980, *The Life of Music in North India*, is the standard source; also the ganda bandhan thread-tying ceremony); the guarding of repertoire within families; konnakol as a performance art; canntaireachd (the Campbell Canntaireachd manuscript, c. 1797–1814, is the famous written record of it; check the example syllables); the history of lining out in 17th-century England and Scotland (the Westminster Assembly's 1644 directive is usually cited), Gaelic psalm singing in Lewis, and the "Dr. Watts" tradition.
+</Callout>
+
+## Music written down
+
+### Before the staff
+
+People have written music down many times and lost the knack nearly as often. The oldest substantial piece of notated music is a hymn on a clay tablet from Ugarit in Syria, about 1400 BCE, in cuneiform; how to read it is still argued over. The ancient Greeks had a working pitch notation (the Seikilos epitaph, a short song carved on a gravestone, is the oldest complete composition), but it fell out of use and wasn't continuous with what came later.
+
+European notation grew from a different source. From around the ninth century, scribes in the Frankish empire began writing small signs above the words of chant: **neumes**, from a Greek word for gesture. They showed whether the melody went up or down, and how notes were grouped on a syllable, but not by how much. A singer who already knew the chant could use them as reminders; a singer who didn't could not learn it from them. Similar systems for chanting sacred texts, called ekphonetic notations, exist in Byzantine, Syriac, and Hebrew traditions. The likely motive in the West was political as well as musical: Charlemagne and his successors wanted the Frankish churches to sing the same chant as Rome, and an oral tradition spread across an empire wouldn't stay the same without help.
+
+### Guido's lines and syllables
+
+The step that made notation self-sufficient is credited to Guido of Arezzo, a Benedictine monk and teacher of the early eleventh century. Scribes had already begun placing neumes at heights, sometimes around a scratched line. Guido proposed a set of lines a third apart, with letters at the start (the ancestors of clefs) and colored lines for F and C, so that every note had an exact place. This is the ancestor of **staff notation**: pitch as height on a set of lines.
+
+He also taught singers to fix intervals in memory with a hymn whose phrases each started one step higher, *Ut queant laxis*. The first syllables of its lines, *ut re mi fa sol la*, became names for the six notes of a scale segment. That is the origin of **solmization**: singing notes to syllables that name their place in a scale. *Ut* later became *do*, and *si* (later *ti*) was added for the seventh note. With a "movable do", *do* is always the tonic, so the syllables name scale degrees in any key, exactly as Indian *sargam* (Sa Re Ga...) does. Guido claimed that with his methods a boy could learn in a year or two what had taken ten.
+
+Notice the combination: a written system (lines) and an oral one (syllables), introduced together, by a teacher. Notation in Europe didn't replace oral teaching; for centuries it was a tool inside it.
+
+### Writing time
+
+Neumes and Guido's staff showed pitch. For a single line of chant sung by people who knew how it went, that was enough. It stopped being enough when voices were combined. Two or three independent lines sung together have to agree on when each note starts, and once the lines get long and different from each other, nobody can carry that coordination in memory.
+
+The first solution, at Notre Dame in Paris around 1200, was a set of repeating rhythmic patterns (the rhythmic modes) signalled by how notes were grouped. Around 1280 Franco of Cologne described a system in which a note's **shape** said how long it lasted: long, breve, semibreve. This is **mensural notation**, and in the fourteenth century the French *Ars nova* added finer values and duple as well as triple divisions. Durations could now be written directly, which made it possible to write long, independent, interlocking lines that the counterpoint chapter described.
+
+Notation changed what composers could make in several ways at once:
+
+- **Long-range planning.** A composer can see a whole piece, compare its parts, and revise. Large forms whose logic plays out over many minutes (a fugue's entries in many keys, a symphony's long-range return) are much easier to build and coordinate on paper.
+- **Many performers.** Eighty players can't improvise a symphony together; they need parts. The orchestra and the score grew up together.
+- **Distribution.** From 1501, when Ottaviano Petrucci printed a book of polyphonic songs in Venice from movable type, identical copies of a piece could be sold across Europe. The composer's name travelled with them.
+
+None of this means writing is *required* for complex music. The polyphonic singing of the BaAka people of Central Africa, and the three-part songs of Georgia, are dense, multi-voiced, and entirely oral. What writing made possible was a particular kind of complexity: long, exactly coordinated, planned in advance by one person, and repeatable without that person present.
+
+<Callout kind="verify" title="early notation">
+Check: the Hurrian hymn (Ugarit, h.6, c. 1400 BCE) and the competing reconstructions; the Seikilos epitaph's date (1st–2nd century CE?); the earliest surviving neumes (mid-9th century; examples from St. Gall and Laon) and their name's etymology; ekphonetic notation in Byzantine, Syriac, and Hebrew (te'amim) traditions; the Carolingian motive (Levy 1998; Rankin 2018 on Carolingian notation); Guido's dates (c. 991–after 1033), the *Micrologus* (c. 1026), the colored lines, the *Epistola* to Michael and *Ut queant laxis*, and his "ten years" claim (quote it from Pesce's translation); *ut* → *do* (Bononcini, 1673?) and the addition of *si*; the Notre Dame rhythmic modes; Franco's *Ars cantus mensurabilis* (c. 1280); *Ars nova* (Philippe de Vitry, c. 1320); Petrucci's *Odhecaton* (1501). BaAka polyphony (Arom 1985/1991); Georgian polyphony (UNESCO 2001).
+</Callout>
+
+<ListeningCue track="solesmes-chant" start="0:00" end="1:30">
+Plainchant sung by the monks of Solesmes in France, whose nineteenth- and twentieth-century scholars reconstructed the chant from medieval neume manuscripts. Notice how much the notation leaves to the singers: the free, speech-like rhythm and the way groups of notes flow over a single syllable come from the monks' reading of the neumes, and other choirs read the same signs differently.
+</ListeningCue>
+
+### What notation leaves out
+
+Western staff notation is very good at two things: pitch, as one of twelve note names in a given octave, and rhythm, as simple proportions of a beat. It is weak at almost everything else.
+
+- **Timbre.** For centuries a score didn't say which instruments should play. Instrumentation, then dynamics, then articulation and expression marks were added gradually, and none of them is exact.
+- **Microtiming and feel.** A swung jazz line is usually written in even eighth notes, with "swing" at the top; the long-short proportion, the placement behind the beat, and everything the groove chapter measured are left to the player. The same is true of the lilt of a Viennese waltz.
+- **Pitch between the notes.** The slides and oscillations that define a rāg (its gamakas) don't fit on a staff; a rāg written as a staff of notes would be unrecognizable to its own musicians.
+- **Ornament and improvisation.** Baroque composers often wrote a bare melody and expected the performer to ornament it, and a bass line with figures (figured bass) from which the keyboard player improvised the harmony. The page was a plan for a performance, not a description of one.
+
+The ethnomusicologist Charles Seeger put the distinction sharply in 1958. A **prescriptive** notation tells a performer what to do and relies on them knowing the style to fill in the rest: a classical score, a guitar tab, a chord chart. A **descriptive** notation tries to record what a particular performance actually sounded like. Western notation is overwhelmingly prescriptive, and when ethnomusicologists used it to transcribe other musics, it tended to make them look like Western music with mistakes. Béla Bartók's transcriptions of Hungarian and Romanian peasant songs from phonograph recordings, crowded with ornaments and pitch inflections, show how much work it takes to push it toward description.
+
+The figure below shows the same phrase in seven notations, from spoken syllables to a waveform, with what each keeps.
+
+<NotationStack />
+
+<Callout kind="check" title="A jazz musician reads a lead sheet">
+A jazz pianist is handed a lead sheet (a melody with chord symbols) for a standard. List three things she will play that are not on the page, and say where she learned to do them.
+
+<Answer>
+Among others: the voicings of every chord (which notes, in which register), the rhythm of her accompaniment (comping), the swing feel and where she sits against the beat, the introduction and ending, the solo choruses, and any reharmonization. She learned these from other musicians and, above all, from records, by listening and imitating. The lead sheet is prescriptive and minimal; the style that completes it is transmitted orally (or aurally, through recordings).
+</Answer>
+</Callout>
+
+### The work concept
+
+Once a piece could be written down completely enough, a new idea of music could take hold: the musical **work**, a fixed, finished object, created by a named composer and fully specified by a score, which performances should faithfully serve. Faithfulness to the work even got a name, *Werktreue*.
+
+The philosopher Lydia Goehr argued in 1992 that this **work concept** is not timeless. On her account it became the governing idea of Western art music only around 1800, with Beethoven's generation, the rise of public concerts, and a repertoire of dead composers' music that was performed again and again. Before that, she argued, most music was made for an occasion and set aside.
+
+Goehr's thesis is contested. Historians of earlier music (Reinhard Strohm among them) point to composers and listeners treating pieces as lasting, authored works long before 1800: Josquin's motets were collected, printed, and imitated decades after his death. A fair summary is that the work concept grew gradually, and became dominant in the nineteenth century, and that it fits some musics much better than others. It fits a Beethoven symphony well. It fits an epic singer, a rāg performance, or a jazz standard poorly: in each, the thing that persists is a framework, and every performance is a new instance.
+
+<Callout kind="verify" title="work concept">
+Check: Goehr 1992 (*The Imaginary Museum of Musical Works*) for the c. 1800 claim and her reasons; *Werktreue*; the critiques (Strohm in Talbot, ed., 2000, *The Musical Work: Reality or Invention?*; also Taruskin's review); Josquin's posthumous printing and reputation.
+</Callout>
+
+### Many notations
+
+Western staff notation is one system among many. Most of the world's notations are prescriptive and incomplete in their own ways, and each tells you what its tradition thinks needs writing down.
+
+<DataTable title="Some notations and what they write down" caption="Each system records what its users can't take for granted and leaves out what every competent player already knows. &quot;Relative&quot; means the symbols name scale degrees or chords relative to a key, not fixed pitches.">
+
+| Notation | Where and when | What it records | What it leaves to the player |
+|---|---|---|---|
+| Neumes | European chant, 9th c. on | Direction and grouping of a melody; later exact pitch | Rhythm, exact intervals (early forms) |
+| Staff notation | Europe, 11th c. on; modern form c. 1600–1700 | Pitch, rhythm, metre; later dynamics and instruments | Timbre, microtiming, intonation, much ornament |
+| Lute and guitar tablature | Europe, 15th–16th c.; online tabs, 1990s on | Which string and fret | Often rhythm; which note it "is" |
+| Gongche | China, Song dynasty on; Kunqu opera | Relative pitches as characters; beat marks | Ornament, timbre, much of the rhythm |
+| Qin tablature (jianzipu) | China, Tang dynasty on | String, position, finger and technique | Rhythm (reconstructed from a teacher, or from scratch) |
+| Cipher notation (jianpu, kepatihan) | 19th c. on; China, Indonesia | Scale degrees as numbers | Elaboration (in gamelan, everything but the balungan) |
+| Sargam notation | India, early 20th c. (Bhatkhande, Paluskar) | A composition's notes and beat | Gamakas, improvisation, the rāg's grammar |
+| Lead sheet, chord chart | US popular music and jazz, 20th c. | Melody and chord symbols | Voicing, rhythm section parts, form details |
+| Nashville numbers | Nashville session players, late 1950s on | Chords as numbers in the key (1, 4, 5) | Melody, voicing, rhythm |
+| Graphic score | Avant-garde, 1950s on | Shapes and instructions to interpret | Almost everything, deliberately |
+| Piano roll and MIDI | Player pianos c. 1900; MIDI 1983 | Exact pitch, onset, length, and force of every note | Timbre (left to the instrument) |
+
+</DataTable>
+
+Three of these are worth a closer look.
+
+**Tablature** says what to do with your hands, not what pitch to produce. That makes it easy to learn from (no theory needed) and tied to one instrument. Lute music of the sixteenth century was mostly written this way, and guitar tabs typed as plain text and shared online in the 1990s became one of the main ways people taught themselves rock guitar.
+
+The **Nashville number system** writes chords as numbers counted from the key's tonic, like the Roman numerals of the harmony chapters but with ordinary digits. A chart reading 1 – 4 – 5 – 1 works in any key, so a session band can follow a singer who wants the song a step lower without rewriting anything. It grew among Nashville session musicians from the late 1950s, partly because many of them didn't read staff notation and didn't need to: the chart writes down only what a skilled player can't infer.
+
+The **piano roll** began as literal paper: a perforated roll that drove a mechanical player piano, with time running along the roll and pitch across it. Around 1900–1930 these were sold by the million, and some recorded the playing of famous pianists. The same layout returned as the note editor of the **digital audio workstation (DAW)**, the software in which most music is now produced, where it displays **MIDI**: a 1983 standard for sending note events (which key, how hard, when) between instruments and computers. MIDI is a notation in Seeger's sense, and an unusually literal one: it records every note's exact timing and force, which a staff can't. It is also, like every notation, silent about timbre: the same MIDI file sounds like a piano or a choir depending on what plays it. The technology chapter covers what the DAW's grid did to composition.
+
+<Callout kind="verify" title="other notations">
+Check: gongche's origin and use (Song dynasty? standard in Kunqu); jianzipu (Tang dynasty, the "Youlan" manuscript as the oldest qin score) and *dapu*, the practice of reconstructing rhythm; jianpu's origin in the French Galin–Paris–Chevé system; kepatihan (Kepatihan palace, Surakarta, c. 1900?); Bhatkhande's and Paluskar's notations; lute tablature's main types; the On-Line Guitar Archive (OLGA, from 1992) and tab sites; the Nashville number system's origin (Neal Matthews Jr. of the Jordanaires is usually credited; Charlie McCoy popularized it; Chas Williams's book); player-piano sales figures and reproducing pianos (Welte-Mignon 1904, Ampico, Duo-Art); MIDI 1983.
+</Callout>
+
+## Music recorded
+
+The recording chapter told how sound came to be captured, from the acoustic horn to the microphone and tape, and the technology chapter told what records did to composition: the three-minute side, the album, the studio as an instrument. This section asks what recording did to *transmission*.
+
+The first answer is obvious and profound. A recording is a perfect copy of one performance. It keeps everything notation leaves out: the timbre, the swing, the slide between notes, the breath before a phrase. It keeps it exactly, across any distance and any number of generations. And it says nothing about what any of it means: no note names, no beats, no indication of which details matter and which were accidents.
+
+### The record as teacher
+
+Recording turned out to be a new kind of oral tradition. Musicians learned from records the way earlier musicians had learned from elders, by listening and imitating, but now the elder could be anywhere, could be dead, and would play the passage exactly the same way a thousand times.
+
+Jazz was the first music spread largely this way. The cornetist Bix Beiderbecke is said to have taught himself by playing along with the Original Dixieland Jazz Band's records; a generation later, a teenage Charlie Parker reportedly took Count Basie records on a summer job and learned Lester Young's solos note for note. Learning solos from records, by ear, slowing them down when necessary, became and remains the core of jazz education. Paul Berliner's interviews with jazz musicians (*Thinking in Jazz*, 1994) document it as a system: records, live listening, and mentors working together.
+
+One genre made the process audible. In **vocalese**, a singer sets words to a famous recorded improvisation and sings it note for note. In 1949 the saxophonist James Moody improvised on "I'm in the Mood for Love" in a Stockholm studio. A few years later King Pleasure recorded "Moody's Mood for Love", with words by Eddie Jefferson, singing Moody's solo as a song. An improvisation, made once, became a fixed composition, transmitted not by notation but by the record.
+
+<ListeningCue track="moody-mood-for-love" start="0:00" end="1:30">
+James Moody's improvisation on "I'm in the Mood for Love", 1949. Made up on the spot, recorded once.
+</ListeningCue>
+
+<ListeningCue track="king-pleasure-moodys-mood" start="0:00" end="1:30">
+King Pleasure, a few years later, singing the same solo with words. Compare the two: the notes and the phrasing of the improvisation are now a melody that other singers have learned and recorded since.
+</ListeningCue>
+
+<Callout kind="verify" title="learning from records">
+Check: Bix Beiderbecke and the ODJB records (Sudhalter & Evans 1974); the Parker story (summer 1937 in the Ozarks with Basie records; Woideck 1996; Giddins 1987); Berliner 1994 on learning from records; vocalese history (Eddie Jefferson as pioneer); the date and place of Moody's recording (October 1949, Stockholm?) and King Pleasure's (1952) and the lyric credit.
+</Callout>
+
+### The record as the work
+
+In jazz the record became a teaching text. In rock and pop it became the work itself. When a rock fan talks about a song, the philosopher Theodore Gracyk argued, they usually mean a particular recording: its sound, its mix, the singer's grain of voice, all of which no score could hold. The songwriter's melody and words are only part of what is valued. Albin Zak called recorded rock songs "tracks" to mark the difference. In the technology chapter's terms, multitrack recording made records no live performance had preceded; here the point is that, once a record is the original, every later performance is measured against it.
+
+That is what gave the **cover version** its meaning. In the sheet-music era, a song was published as a score and many singers recorded it, as they still do with jazz standards; no one version was the original. In the 1950s "cover" meant a rival version of a new record, often a white artist's copy of a Black artist's R&B hit, made for the larger pop market. Later it came to mean any new recording of a song already known from someone else's record. Either way, a cover only makes sense when a recording counts as the original.
+
+Records also became the channel of a new oral tradition, with the same drift. Follow two songs:
+
+- **"Hound Dog."** Jerry Leiber and Mike Stoller wrote it for Big Mama Thornton, whose 1953 record was an R&B hit. A lounge band, Freddie Bell and the Bellboys, reworked it with new lyrics. Elvis Presley heard *their* version live in Las Vegas and in 1956 recorded his own, based on theirs. The most famous version is a copy of a copy, with words its writers didn't write.
+- **"Mbube."** In 1939 the South African singer Solomon Linda and his group recorded "Mbube" in Johannesburg; it was a hit across southern Africa. A copy of the record reached Pete Seeger in New York, who transcribed it by ear, heard the chorus "uyimbube" as "wimoweh", and recorded it with the Weavers in 1951. In 1961 the Tokens recorded a version with new English words, "The Lion Sleeps Tonight", built on a falsetto melody from Linda's improvisation. Each step was learning by ear from a record, with mishearings, rearrangements, and new words, exactly as in oral tradition. Linda received almost nothing until his heirs settled with the song's US rights holders in 2006.
+
+<ListeningCue track="solomon-linda-mbube" start="0:00" end="2:00">
+Solomon Linda's Original Evening Birds, "Mbube", 1939. Near the end, listen for Linda's high improvised line over the repeated chorus: it became the melody of a worldwide hit.
+</ListeningCue>
+
+<ListeningCue track="weavers-wimoweh" start="0:00" end="1:30">
+The Weavers' "Wimoweh", 1951–52: Seeger's transcription from the record, with an orchestra. Listen for "wimoweh" where Linda sang "uyimbube".
+</ListeningCue>
+
+<ListeningCue track="tokens-lion-sleeps" start="0:00" end="1:00">
+The Tokens, 1961. New words, a new arrangement, and Linda's improvised line as the main melody. Three generations of transmission through records.
+</ListeningCue>
+
+<ListeningCue track="thornton-hound-dog" start="0:00" end="1:00">
+Big Mama Thornton's "Hound Dog" (1953): a slow, growling blues with a howling guitar. Compare Elvis's version: same title, much of the same tune, different words, tempo, and meaning.
+</ListeningCue>
+
+<ListeningCue track="elvis-hound-dog" start="0:00" end="1:00">
+Elvis Presley's "Hound Dog" (1956), descended from Thornton's record by way of a Las Vegas lounge band.
+</ListeningCue>
+
+<Callout kind="verify" title="records as the work">
+Check: Gracyk 1996 (*Rhythm and Noise*) for the claim that in rock the recording is the primary work; Zak 2001 (*The Poetics of Rock*) and his use of "track"; the history of the term "cover" (Weinstein; Plasketes) and the 1950s racial economics of covers. "Hound Dog": Thornton's recording (August 1952, released 1953 on Peacock), Freddie Bell's version (1955), Elvis's July 1956 recording, and the lyric changes. "Mbube": Linda's 1939 recording for Gallo; how the record reached Seeger (Alan Lomax and Decca are usually named); the Weavers' release date; the Tokens' 1961 credits (Weiss, Peretti, Creatore); Rian Malan's 2000 *Rolling Stone* article; the 2006 settlement with Abilene Music.
+</Callout>
+
+### Who owns a song?
+
+Copyright law is a record of what each era thought "the work" was, and it has always followed the medium.
+
+Music first got copyright protection as a kind of writing. In 1777 an English court held, in a case brought by Johann Christian Bach, that printed music counted as a "writing" protected by the copyright statute for books. In the US, musical compositions were added to federal copyright in 1831. What was protected was what the score showed: melody, harmony, and words.
+
+New media forced new questions. In 1908 the US Supreme Court ruled that a player-piano roll didn't infringe a song's copyright, because a roll wasn't a "copy" a person could read. Congress responded in 1909 with a new right to control "mechanical" reproductions, with a compulsory license: once a song had been recorded, anyone could record it by paying a set fee. That license is why cover versions are legal without permission in the US. Recordings themselves had no federal copyright protection in the US until 1972.
+
+So the law now sees two works in every song: the **composition** (owned by songwriters and publishers) and the **sound recording** (usually owned by the label). And in some cases it still defines the composition by what a score holds. Under the US law in force before 1978, the scope of a composition's copyright was the sheet music deposited with the Copyright Office. In the "Stairway to Heaven" case (decided by a federal appeals court in 2020), the jury was allowed to compare only that deposited score, not the recording of the earlier song. Groove, timbre, and production, the things a recording keeps and notation doesn't, mostly fall outside composition copyright.
+
+Traditional songs complicate this further. A folk tune with no known author is in the public domain, but a particular arrangement of it can be copyrighted. When Martin Carthy taught Paul Simon his arrangement of the ballad "Scarborough Fair" in London in 1965, and Simon & Garfunkel's recording credited the arrangement to themselves, the oral teaching moment became a decades-long grievance; the two men reconciled publicly in 2000. In 1937 the folklorist Alan Lomax recorded a teenager named Georgia Turner singing "The Rising Sun Blues" in Kentucky; the song passed through printed collections, folk singers, and Bob Dylan to the Animals' 1964 hit, whose arrangement credit (and royalties) went to the band's keyboard player.
+
+<ListeningCue track="carthy-scarborough-fair" start="0:00" end="1:00">
+Martin Carthy's "Scarborough Fair" (1965). Listen to the guitar figure and the shape of the melody.
+</ListeningCue>
+
+<ListeningCue track="sg-scarborough-canticle" start="0:00" end="1:00">
+Simon & Garfunkel's "Scarborough Fair / Canticle" (1966). The fingerpicked guitar part and the shape of the arrangement descend from Martin Carthy's, learned in person; the ballad itself is centuries older.
+</ListeningCue>
+
+<ListeningCue track="georgia-turner-rising-sun" start="0:00">
+Georgia Turner, recorded by Alan Lomax in 1937. Unaccompanied, a different melody from the one most people know, and the same story.
+</ListeningCue>
+
+<ListeningCue track="animals-rising-sun" start="0:00" end="1:00">
+The Animals' "House of the Rising Sun" (1964): the end of a chain that started, as far as anyone can document, with a field recording of a Kentucky teenager.
+</ListeningCue>
+
+<Callout kind="verify" title="copyright">
+This section needs a careful check, ideally against a music-copyright text (e.g. Passman's *All You Need to Know About the Music Business*; Demers 2006, *Steal This Music*). Check: *Bach v. Longman* (1777) and its holding; the US Copyright Act amendment of 1831; *White-Smith Music Publishing Co. v. Apollo Co.* (1908); the 1909 Act's compulsory mechanical license ($0.02 a copy at first); federal protection of sound recordings from 15 February 1972 (and the Music Modernization Act of 2018 for older recordings); *Skidmore v. Led Zeppelin* (9th Cir. en banc 2020) and the deposit-copy rule; also *Williams v. Gaye* (2018), where the jury likewise heard the deposit copy, not the record, and still found infringement (so the rule doesn't always favor the defendant). Martin Carthy and Paul Simon (the 1965 teaching, the credit, the 2000 reconciliation at Hammersmith); Georgia Turner's 1937 recording by Lomax in Middlesboro, Kentucky, the song's path through *Our Singing Country* (1941), Dave Van Ronk, and Dylan, and Alan Price's arrangement credit. The law differs by country; this paragraph is US-centred and should say so.
+</Callout>
+
+### Authenticity
+
+Every medium gives people something to be faithful to, and arguments about **authenticity** are arguments about which thing that should be.
+
+- **Faithful to the score, or to the period?** The early-music movement of the twentieth century argued that playing Bach on modern instruments, with modern vibrato and tempos, distorted the music, and that performers should reconstruct the instruments and practices of the composer's time: **historically informed performance**. The musicologist Richard Taruskin argued that this movement was itself a modern style, projecting twentieth-century tastes onto the past, and that "authentic" was the wrong word for it. The debate turns on the gap this chapter keeps finding: the score leaves out most of the performance, so something other than the score has to fill it.
+- **Faithful to a tradition and its people?** Folk revivals prized "authentic" source singers, and their audiences could be furious when a revival star changed the music (the famous case is Bob Dylan's electric set at the Newport Folk Festival in 1965). But oral traditions change by nature; freezing one at the moment a collector happened to record it is itself a choice.
+- **Faithful to the self?** In rock and hip-hop, authenticity often means that the performer means it, writes their own songs, and comes from where they say they come from.
+
+Allan Moore's useful point is that authenticity is something listeners *ascribe* to a performance, not a property of the sound. The same record can be authentic to one listener and fake to another, depending on what they think it should be true to.
+
+<Callout kind="verify" title="authenticity">
+Check: Taruskin 1995 (*Text and Act*) and the HIP debate (also Kivy 1995, *Authenticities*); the Newport 1965 story (what actually happened is disputed; Wald 2015, *Dylan Goes Electric!*); Moore 2002 ("Authenticity as authentication", *Popular Music* 21(2)) and his three kinds (first-, second-, and third-person authenticity).
+</Callout>
+
+## The digital present
+
+Today a teenager learning guitar is likely to use all three media at once: a recording to know how the song sounds, a tab site to know where the fingers go, and a video of a person playing it, slowed down and looped. A pianist might learn from a "falling notes" video, a piano roll animated over a keyboard. A fiddler might learn Irish session tunes from other players' phone videos.
+
+Some writers see this as oral tradition returning. The theorist Walter Ong called the culture of radio and television a "secondary orality": speech and sound again central, but built on writing and technology. Video lessons do restore some of what oral teaching had and notation lost: you see the hands, hear the sound, and imitate a person. Studies of online music communities (Janice Waldron's work on Irish traditional music and bluegrass, for example) find learners combining videos, forums, and in-person sessions much as earlier learners combined teachers, records, and books.
+
+But it's worth being measured. A video is a fixed recording, not a teacher who corrects you. It reaches millions at once, so variants may now spread faster, or a single popular version may crowd others out; there is little good evidence yet on which. And the old media haven't gone away: orchestras still read scores, Hindustani students still sit with gurus, and a tune can still change every time it's sung.
+
+<Callout kind="check" title="Three ways to learn a song">
+You want to learn an old ballad. You could (a) learn it from a singer who learned it from her grandmother, (b) learn it from a printed collection that gives one version in staff notation, or (c) learn it from a field recording made in 1937. For each, name one thing you'd get that the others wouldn't give you, and one risk.
+
+<Answer>
+(a) The singer gives you a living version with its ornaments, timing, and style, and can correct you, but it's one version among many, already changed by her and her grandmother's memories, and you'll change it again. (b) The printed version gives exact pitches and a fixed reference you can return to, but nothing about how it was sung (ornament, rhythmic freedom, tone), and the editor may have regularized it. (c) The recording keeps one real performance in full, but it's one moment of one singer, it doesn't say which details are essential and which were accidents of that day, and if everyone learns from it, its quirks may become the "standard" version.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="digital present">
+Check: Ong 1982 (*Orality and Literacy*) for "secondary orality"; Waldron 2013 (*International Journal of Music Education* 31(1)) and related work; claims about tab sites (OLGA's closure in the late 1990s after publishers' complaints; licensing deals for the large tab sites in the late 2000s); falling-notes piano videos (Synthesia, 2006). Avoid any claim about how many people learn from videos unless it's sourced.
+</Callout>
+
+## Three media compared
+
+<DataTable title="Memory, writing, recording" caption="Ideal types: real traditions mix all three. A jazz musician uses a lead sheet, learns from records, and learns from other players in person.">
+
+| | Memory (oral) | Notation | Recording |
+|---|---|---|---|
+| What is stored | Whatever people remember, constrained by the style | What the symbols can say: chiefly pitch and rhythm | One performance, completely |
+| How it changes over time | Drifts with each generation; selection by the community | Fixed text; performances vary around it | Fixed exactly; new versions are separate records |
+| What "the piece" is | A family of versions, or a way of making | A work, authored and fixed (the work concept) | The recording (in pop), or one realization |
+| Who holds authority | Tradition bearers, teachers, the community | The composer, the editor, the score | The original artist and the record |
+| What it makes possible | Participation, adaptation, local variants | Long planned forms, large ensembles, wide distribution | Learning style and sound from anyone, anywhere |
+| What it makes hard | Long exact coordination; preservation once singers stop | Everything not in the symbols: feel, timbre, intonation | Telling the essential from the accidental |
+
+</DataTable>
+
+## The architecture of transmission
+
+<DataTable title="Transmission through the layers of the book">
+
+| Layer | How the medium shapes it | Earlier chapter |
+|---|---|---|
+| Sound | Notation drops timbre; recording keeps it; oral teaching passes it by imitation | Timbre; the recording chapter |
+| Pitch | Staffs fix twelve named pitches; oral traditions keep gamakas and intonation; memory pulls tunes into the scale | Scales and tuning; other pitch grammars |
+| Rhythm | Notation writes proportions; swing and microtiming pass by ear or by record; memory regularizes rhythms | Groove and microtiming; rhythmic traditions |
+| Melody | Memory keeps the contour and the cadences, varies the notes, and favours steps | Melody; expectation |
+| Texture | Long, exactly coordinated polyphony grew with written rhythm, though oral polyphony exists | Counterpoint |
+| Form | Writing enables long planned forms; oral forms favour repetition, refrains, and formulas | Repetition and development; form |
+| Meaning | Each medium defines "the work", its author, and its owner | This chapter; the technology chapter |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. What transmission is, and why memory, notation, and recording are filters, not neutral containers.
+2. The folk process (continuity, variation, selection), Child ballads, and what a tune family is.
+3. Parry and Lord's oral-formulaic composition, and how far the analogy carries to chant, blues, and jazz.
+4. What serial-reproduction experiments show about the direction of drift, and why real oral traditions are more stable than a single chain (many sources, constraints, specialists).
+5. Oral teaching systems: guru–shishya paramparā, spoken syllables (bols, konnakol, canntaireachd, solmization), call and response, lining out.
+6. How European notation developed (neumes, Guido's lines and syllables, mensural rhythm, printing), and what it made possible.
+7. What notation leaves out, and Seeger's prescriptive/descriptive distinction.
+8. The work concept, and why it is contested.
+9. How recording became both a teacher (jazz) and the work itself (rock and pop), and why covers only make sense in that world.
+10. Why copyright follows the medium: composition versus sound recording.
+11. What authenticity claims are claims about.
+
+**Decisions for your rewrite:**
+
+- **Scope.** This is a big chapter. You could cut the copyright and authenticity sections to a paragraph each, or move authenticity to the chapter on musical cultures, and give oral transmission more room.
+- **Notation as a teaching moment.** The book has avoided staff notation. This chapter introduces it as a historical object, not a skill. Decide whether to teach any reading here (a staff, a clef, note shapes) or keep it at arm's length.
+- **Case studies.** "Mbube" and "Hound Dog" are vivid, and both involve race and money. Decide how much of that to tell; it's important, but it can take over a chapter about transmission. Swap in your own chain if you know one (a jazz standard, a hymn tune, a sample that became a song).
+- **The lab.** Decide whether the lab's "written copy" mode is the right foil, or whether you want a third mode (many teachers per generation) to show why real traditions are stable.
+
+**Misconceptions to watch for:**
+
+- "Oral means inexact." Some oral traditions (Vedic chant) are far more exact than most written ones; others vary by design.
+- "Notation replaced oral tradition." It was introduced inside oral teaching and has lived alongside it ever since; every score depends on an oral tradition of how to read it.
+- "Complex music needs writing." Oral polyphony is common. Writing enabled a particular kind of complexity.
+- "A recording is the music." It's one performance, and it doesn't tell you which of its details matter.
+- "Folk songs have an original version." Usually there is no recoverable original, only a family of versions.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Anglada-Tort, M., Harrison, P. M. C., Lee, H., & Jacoby, N. (2023). Large-scale iterated singing experiments reveal oral transmission mechanisms underlying music evolution. *Current Biology*, 33(8), 1472–1486.
+- Bartlett, F. C. (1932). *Remembering: A Study in Experimental and Social Psychology*. Cambridge University Press.
+- Bayard, S. P. (1950). Prolegomena to a study of the principal melodic families of British-American folk song. *Journal of American Folklore*, 63(247), 1–44.
+- Berliner, P. F. (1994). *Thinking in Jazz: The Infinite Art of Improvisation*. University of Chicago Press.
+- Bronson, B. H. (1959–72). *The Traditional Tunes of the Child Ballads* (4 vols.). Princeton University Press.
+- Child, F. J. (1882–98). *The English and Scottish Popular Ballads* (5 vols.). Houghton Mifflin.
+- Goehr, L. (1992). *The Imaginary Museum of Musical Works: An Essay in the Philosophy of Music*. Oxford University Press.
+- Gracyk, T. (1996). *Rhythm and Noise: An Aesthetics of Rock*. Duke University Press.
+- Jacoby, N., & McDermott, J. H. (2017). Integer ratio priors on musical rhythm revealed cross-culturally by iterated reproduction. *Current Biology*, 27(3), 359–370.
+- Janssen, B., Burgoyne, J. A., & Honing, H. (2017). Predicting variation of folk songs: A corpus analysis study on the memorability of melodies. *Frontiers in Psychology*, 8, 621.
+- Levy, K. (1998). *Gregorian Chant and the Carolingians*. Princeton University Press.
+- Lord, A. B. (1960). *The Singer of Tales*. Harvard University Press.
+- Moore, A. (2002). Authenticity as authentication. *Popular Music*, 21(2), 209–223.
+- Neuman, D. M. (1980). *The Life of Music in North India: The Organization of an Artistic Tradition*. Wayne State University Press.
+- Ong, W. J. (1982). *Orality and Literacy: The Technologizing of the Word*. Methuen.
+- Rubin, D. C. (1995). *Memory in Oral Traditions: The Cognitive Psychology of Epic, Ballads, and Counting-out Rhymes*. Oxford University Press.
+- Seeger, C. (1958). Prescriptive and descriptive music-writing. *Musical Quarterly*, 44(2), 184–195.
+- Sharp, C. J. (1907). *English Folk Song: Some Conclusions*. Simpkin.
+- Talbot, M. (Ed.). (2000). *The Musical Work: Reality or Invention?* Liverpool University Press.
+- Taruskin, R. (1995). *Text and Act: Essays on Music and Performance*. Oxford University Press.
+- Treitler, L. (1974). Homer and Gregory: The transmission of epic poetry and plainchant. *Musical Quarterly*, 60(3), 333–372.
+- Waldron, J. (2013). YouTube, fanvids, forums, vlogs and blogs: Informal music learning in a convergent on- and offline music community. *International Journal of Music Education*, 31(1), 91–105.
+- Zak, A. J. (2001). *The Poetics of Rock: Cutting Tracks, Making Records*. University of California Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details, especially page ranges (Bayard 1950; Treitler 1974; Moore 2002; Waldron 2013; Anglada-Tort et al. 2023), the publisher of Sharp 1907, and the Janssen et al. article number. Add sources for the claims flagged in the section callouts (Owens 1974 on Parker; Malan 2000 on "Mbube"; Rankin 2018 on Carolingian notation; Arom 1991 on BaAka polyphony; Whisnant 1983 on Sharp's collecting) if your version keeps them.
+</Callout>
