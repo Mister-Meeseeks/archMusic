@@ -1144,3 +1144,42 @@ main { padding: 0 1rem 6rem; }
 .jz-role { font: 700 11px var(--sans); fill: var(--ink); }
 .jz-name { font: 600 11px var(--sans); fill: var(--ink); }
 .jz-warn { margin: 0; font-size: 0.82rem; color: var(--rough); }
+
+/* ---------- v3-09: RowLab ---------- */
+.rl-main { display: grid; grid-template-columns: minmax(12rem, 17rem) 1fr; gap: 0.6rem 1.2rem; align-items: start; margin: 0.6rem 0; }
+@media (max-width: 640px) { .rl-main { grid-template-columns: 1fr; } .rl-clock { max-width: 17rem; margin: 0 auto; } }
+.rl-wait { align-self: center; }
+.rl-ring { fill: none; stroke: var(--rule); stroke-width: 1.2; }
+.w-plot path.rl-path { stroke: var(--tone-a); stroke-width: 1.8; opacity: 0.8; }
+.w-plot path.rl-ghost { stroke: var(--muted); stroke-width: 1.4; stroke-dasharray: 4 4; opacity: 0.6; }
+.rl-hit { fill: transparent; }
+.rl-clock.is-clickable .rl-pt:not(.is-placed) { cursor: pointer; }
+.rl-clock.is-clickable .rl-pt:not(.is-placed):hover .rl-hit { fill: color-mix(in srgb, var(--accent) 16%, transparent); }
+.rl-name { font: 600 11px var(--sans); fill: var(--muted); }
+.rl-pt.is-placed .rl-name { fill: var(--ink); }
+.rl-dot { fill: var(--muted); }
+.rl-pt.is-placed .rl-dot { fill: var(--surface); stroke: var(--tone-a); stroke-width: 1.6; }
+.rl-pt.is-first .rl-dot { stroke: var(--accent); stroke-width: 2.4; }
+.rl-pt.is-now .rl-dot { fill: var(--tone-b); stroke: var(--tone-b); }
+.rl-ord { font: 600 9px var(--sans); fill: var(--ink); pointer-events: none; }
+.rl-pt.is-now .rl-ord { fill: #fff; }
+.rl-cap { font-weight: 600; fill: var(--ink); }
+.rl-lab { font: 600 9.5px var(--sans); fill: var(--muted); cursor: pointer; }
+.rl-lab:hover { fill: var(--ink); }
+.rl-lab.is-on { fill: var(--accent); }
+.rl-cell { fill: var(--surface-2); }
+.rl-cell.is-edge { fill: color-mix(in srgb, var(--muted) 14%, var(--surface-2)); }
+.rl-cell.is-lit { fill: color-mix(in srgb, var(--tone-a) 30%, var(--surface)); }
+.rl-cell.is-now { fill: var(--tone-b); }
+.rl-cell-t { font: 10px var(--sans); fill: var(--muted); pointer-events: none; }
+.rl-cell-t.is-lit { fill: var(--ink); font-weight: 600; }
+.rl-badge { margin-left: 0.5rem; font: 600 0.7rem var(--sans); color: var(--match); border: 1px solid var(--match); border-radius: 999px; padding: 0 0.45rem; }
+.rl-dyn { font-size: 9px; }
+.rl-compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.8rem 1.2rem; margin-top: 0.6rem; }
+.rl-version { display: flex; flex-direction: column; gap: 0.4rem; }
+.rl-bar { fill: color-mix(in srgb, var(--tone-a) 55%, transparent); }
+.rl-bar.is-tonic { fill: var(--accent); }
+.rl-bar.is-now { fill: var(--tone-b); }
+.w-plot path.rl-prof { stroke: var(--ink); stroke-width: 1.2; opacity: 0.5; }
+.rl-prof-dot { fill: var(--ink); }
+.rl-quizclock { max-width: 17rem; }

@@ -3209,3 +3209,111 @@
     Keeping a melody while changing the chords under it, so each melody note
     takes on a new role (root in one chord, ninth or thirteenth in another).
     A core skill of jazz arranging.
+
+# ---------- v3-09: post-tonal harmony ----------
+- id: whole-tone-scale
+  term: Whole-tone scale
+  category: Tuning
+  introducedIn: v3-09
+  aliases: [whole-tone scale, whole-tone scales, whole-tone]
+  def: >-
+    A six-note scale made only of whole steps (C D E F♯ G♯ B♭). Every note
+    has the same surroundings, so no note sounds like home. Debussy's
+    favorite way of floating free of a key.
+
+- id: atonality
+  term: Atonality (post-tonal music)
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [atonal, atonality, free atonality, atonal music]
+  def: >-
+    Music that avoids establishing any tonic: all twelve pitch classes are
+    used more or less equally, and no chord or note is treated as home.
+    "Free atonality" is the music Schoenberg, Berg and Webern wrote from
+    about 1908 to the early 1920s, without a system; "post-tonal" covers
+    everything after the breakdown of the common practice, serial or not.
+
+- id: emancipation-of-dissonance
+  term: Emancipation of the dissonance
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [emancipation of the dissonance, emancipation of dissonance, emancipated dissonance]
+  def: >-
+    Schoenberg's phrase for treating dissonant chords as stable sounds in
+    their own right, which no longer need to resolve to consonances.
+
+- id: second-viennese-school
+  term: Second Viennese School
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [Second Viennese School, Second Viennese]
+  def: >-
+    Arnold Schoenberg and his students Alban Berg and Anton Webern, who
+    wrote the first atonal and then twelve-tone music in Vienna from about
+    1908 to the 1930s. ("First" Viennese School is a retrospective name for
+    Haydn, Mozart and Beethoven.)
+
+- id: pitch-class-set
+  term: Pitch-class set and set class
+  category: Chords
+  introducedIn: v3-09
+  aliases: [pitch-class set, pitch-class sets, pc set, pc sets, set class, set classes, prime form, prime forms, set theory, set-theory, Forte number, Forte numbers, interval-class vector, interval-class vectors, interval vector]
+  def: >-
+    An unordered collection of pitch classes, written as integers (C = 0 …
+    B = 11). Sets related by transposition or inversion belong to the same
+    set class, named by its prime form, e.g. (037) for every major and minor
+    triad. The interval-class vector counts how many of each interval class a
+    set contains. The main analytic tool for post-tonal music.
+
+- id: twelve-tone-row
+  term: Twelve-tone row (serialism)
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [twelve-tone row, twelve-tone rows, tone row, tone rows, twelve-tone technique, twelve-tone method, twelve-tone composition, twelve-tone composer, twelve-tone composers, dodecaphony, dodecaphonic, serialism, serial music, serial technique, serial composer, serial composers, serialist, serialists]
+  def: >-
+    An ordering of all twelve pitch classes, each used once, that serves as
+    the source of a piece's melodies and chords. Schoenberg's method (from
+    about 1921) of "composing with twelve tones related only to one
+    another"; serialism generalizes the idea of a fixed order to other
+    musical dimensions.
+
+- id: row-forms
+  term: Row forms (P, I, R, RI)
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [row forms, row form, prime row, RI form, RI forms]
+  def: >-
+    The four shapes of a twelve-tone row: prime (P, as written), inversion
+    (I, every interval upside down), retrograde (R, backwards) and retrograde
+    inversion (RI), each transposable to twelve levels: 48 forms in all.
+
+- id: twelve-tone-matrix
+  term: Twelve-tone matrix
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [twelve-tone matrix, row matrix, magic square, 12×12 matrix]
+  def: >-
+    A 12-by-12 grid holding all 48 forms of a row: read rows left to right
+    for P, right to left for R, columns down for I, up for RI. Mostly an
+    analyst's and student's tool.
+
+- id: combinatoriality
+  term: Combinatoriality
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [combinatoriality, combinatorial, hexachordal combinatoriality]
+  def: >-
+    A property of some rows: the first six notes of one form and the first
+    six of another (often an inversion) together make all twelve pitch
+    classes, so the two forms can sound at once without doubling a note.
+    Schoenberg used it; Milton Babbitt named and systematized it.
+
+- id: integral-serialism
+  term: Integral (total) serialism
+  category: Harmony & style
+  introducedIn: v3-09
+  aliases: [integral serialism, total serialism, multiple serialism, integral serial, totally serialized]
+  def: >-
+    Extending the row idea from pitch to duration, loudness and attack, so
+    that every note's properties come from a predetermined series.
+    Associated with Babbitt, Boulez and Stockhausen around 1947–1955.

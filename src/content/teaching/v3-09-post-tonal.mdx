@@ -1,0 +1,416 @@
+---
+title: "Post-Tonal Harmony: Atonality and Serialism"
+volume: 3
+chapter: 9
+summary: What happens when music gives up the tonic. How late-Romantic chromaticism wore tonality thin, how Schoenberg and his students wrote music with no key, the tools theorists built to describe it (pitch-class sets), the twelve-tone method and its extension to every musical dimension, what listeners actually hear in it, and where its sounds live today.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [pitch, note-names, octave, octave-equivalence, semitone, interval, interval-class, register, timbre, harmonics, spectrum, consonance, resolution, chord, major-minor, chord-quality, seventh-chord, dominant-seventh, diatonic-chords, voicing, quartal, cluster, scale, pentatonic, key, tonic, dominant, leading-tone, common-practice, tonal-hierarchy, chromatic-mediant, chromatic-predominants, planing, contour, step-leap, motif, melodic-transformation, canon, fugue, statistical-learning, subdivision]
+lintIgnore: [phase] # "Piano Phase" is a title, not wave phase
+introduces: [whole-tone-scale, atonality, emancipation-of-dissonance, second-viennese-school, pitch-class-set, twelve-tone-row, row-forms, twelve-tone-matrix, combinatoriality, integral-serialism]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. One new lab, in three views: **Tonal vs. row** (a nursery tune, then the same rhythm with its pitches taken from a twelve-tone row, each measured against the key profiles of chapter 3.4), **Row and matrix** (famous rows, a random one, or one you build by tapping a pitch clock; all 48 forms in the matrix; every form playable, close or leaping, in even notes or "serialized"), and a **Recognition test** (hear a row, then guess what was done to it). Then write your version in `src/content/chapters/v3-09-post-tonal.mdx`.
+
+This chapter is where several earlier threads end. Chapter 3.4 built the tonal hierarchy; here it is deliberately flattened. Chapter 3.3 introduced inversion and retrograde and warned that listeners barely hear them; here a whole compositional method is built on them. Chapter 3.1 introduced interval classes and promised they'd become the main tool; they do. And the *Tristan* chord from chapter 3.7 turns up again in a new light.
+
+The science section ("What listeners hear") is the most uncertain part of the chapter. Read it skeptically and check the verify callouts there first.
+</Callout>
+
+## The question
+
+Every chapter in this volume so far has leaned on one idea: a home note. Melodies lean toward it, chords pull toward it, and the probe-tone experiments of chapter 3.4 measured how strongly each of the other notes relates to it. What happens if a composer removes it, not by accident or for a few bars, but on principle, for a whole piece and then for a whole career?
+
+That's what Arnold Schoenberg did around 1908. The music that followed (his, his students', and a century of music influenced by it) is called <Term id="atonality">atonal</Term>, or more neutrally **post-tonal**. It's the most argued-about music of the twentieth century. To some it was the logical next step after Wagner; to others, a wrong turn that cut composers off from their audience. Its sounds are everywhere in film scores for fear and strangeness, but few people put it on for pleasure.
+
+This chapter asks three things. What did composers do instead of tonality? What tools do theorists use to describe music without a key? And, the question underneath the arguments, what do listeners actually hear when the tonic is gone?
+
+<RowLab modes={['compare']} />
+
+<Callout kind="try">
+1. Play **Twinkle, Twinkle**. The bars show how much of the tune's time goes to each pitch class. The dots trace the probe-tone profile (chapter 3.4) of the best-fitting key, C major, and the fit is nearly perfect: *r* = 0.96. Only six pitch classes are used, and C, G and the other members of the C major chord get the most time.
+2. Play **Same rhythm, row pitches**. Same rhythm, same register, but the pitches now come from a twelve-tone row repeated. All twelve pitch classes appear, the bars are nearly flat, and the best "key" fits at about 0.45: about what the key finder scores on a distribution with no key in it, since it always gets 24 tries and reports the best.
+3. Listen to what's left. The rhythm, the phrase lengths and the contour still give the tune shape. What's gone is any sense of which note is home, and with it the sense that the last note is an ending.
+</Callout>
+
+## How tonality wore thin
+
+### Chromatic saturation
+
+Atonality didn't arrive out of nowhere. Chapter 3.7 followed nineteenth-century composers as they pushed the common-practice system outward: chromatic mediants, augmented sixths, and Wagner's *Tristan* chord, a dominant-like sound that resolves to another unresolved sound, so that the home key is implied for hours and rarely confirmed. By 1900, music by Wagner's successors (Richard Strauss, Gustav Mahler, the young Schoenberg) was so full of chromatic notes and chords borrowed from distant keys that the key could be unclear for long stretches.
+
+At the same time, Claude Debussy in Paris was loosening tonality in a different way, by making chords into colors (the planing of chapter 3.7) and by using scales that have no natural home. The most important is the <Term id="whole-tone-scale">whole-tone scale</Term>, six notes a whole step apart (C D E F♯ G♯ B♭). Chapter 3.2 noted that in a scale with all steps equal, every note has the same surroundings, so the ear can't find its place. In the whole-tone scale there is no leading tone, no perfect fifth, and no note more central than any other. Debussy's piano prelude *Voiles* (1909) is almost entirely whole-tone.
+
+### Schoenberg's step
+
+Schoenberg's String Quartet No. 2 (1908) ends with a soprano singing a poem by Stefan George that begins "I feel the air of another planet." The last two movements drift free of a key, though the piece ends in F♯ major. In 1909 came the Three Piano Pieces, Op. 11, and the monodrama *Erwartung* ("Expectation"), which don't establish a key at all.
+
+Schoenberg described what he'd done as the <Term id="emancipation-of-dissonance">emancipation of the dissonance</Term>. In tonal music, chapter 1.5's dissonances (rough, unstable intervals and chords) are allowed in, but they owe a debt: they must resolve to a consonance. Schoenberg's claim was that the distinction was one of degree, not kind; the more remote harmonics (chapter 1.2) are just less familiar, and the ear would grow used to them. Once dissonances no longer had to resolve, nothing obliged the music to return to a tonic.
+
+He disliked the word "atonal," which he thought meant "without tones." The word stuck anyway.
+
+<ListeningCue track="schoenberg-op11" start="0:00" end="1:00">
+The first of the Three Piano Pieces, Op. 11. A slow, three-note melody, then quiet chords. There is no key to land in, but the piece doesn't sound random: listen for the opening melody's shape (a fall, then a smaller fall) coming back, altered, again and again.
+</ListeningCue>
+
+<Callout kind="verify" title="the road to atonality">
+Check: the dates and details of Schoenberg's Second Quartet (1907–08; the soprano in movements 3 and 4; George's "Entrückung," "Ich fühle luft von anderem planeten"; ends in F♯ major), Op. 11 and *Erwartung* (both 1909); Debussy's *Voiles* (1909–10, Préludes Book I) being almost entirely whole-tone with a pentatonic middle section; the source and date of "emancipation of the dissonance" (Schoenberg's essay "Composition with Twelve Tones," 1941, and perhaps earlier writings from the 1920s); and Schoenberg's objection to "atonal" (he suggested "pantonal"; see Schoenberg 1975).
+</Callout>
+
+## Free atonality
+
+### What replaced the key
+
+Between about 1908 and the early 1920s, Schoenberg and his two most famous students, Alban Berg and Anton Webern (together the <Term id="second-viennese-school">Second Viennese School</Term>), wrote what is now called **free atonality**: no key, and no system to replace it. Without a tonic, something else had to hold a piece together. Their answers are still the main tools of post-tonal music:
+
+- **Motifs and intervals.** A piece is built from a few small cells, often just three or four notes, defined by their intervals rather than by their scale degrees. The cells are transposed, inverted, and recombined (chapter 3.3's transformations). The same cell can appear as a melody or stacked as a chord.
+- **Avoiding tonal reminders.** Octaves, major and minor triads, and dominant-seventh shapes are avoided or used sparingly, because one of them can make the ear grab for a key.
+- **Circulating all twelve notes.** Composers tended to keep all twelve pitch classes in rotation, holding back any note that had been heard recently until the others had come round, so that none would become a center by repetition.
+- **Register, timbre, texture and text.** With harmony no longer carrying the form, other dimensions do more of the work. Pieces were often either very short (Webern's *Six Bagatelles* for string quartet, 1913, last under four minutes in all) or held together by words: songs, a monodrama, a melodrama.
+
+<ListeningCue track="schoenberg-pierrot" start="0:00" end="1:37">
+"Mondestrunken" ("Moondrunk"), the first of the twenty-one poems in *Pierrot lunaire* (1912). The voice uses **Sprechstimme**, "speech-voice": rhythms and approximate pitches, half spoken, half sung. Listen for the little piano figure that repeats at the start and keeps returning. It's a pattern, but it doesn't belong to any key.
+</ListeningCue>
+
+### Atonal is not the same as random
+
+It's tempting to hear early atonal music as "any notes at all," and the lab's row version of Twinkle shows why: distribute pitch classes evenly and the key profile has nothing to grab. But a piece like Op. 11 is about as constrained as a Bach chorale; it's just constrained by different rules. The trouble, which the section on listening below returns to, is that those rules may be much harder to hear than the rules of a key.
+
+<Callout kind="verify" title="free atonality">
+Check: the Second Viennese School's membership and dates; the total length of Webern's Op. 9 Bagatelles (usually given as about four minutes); *Pierrot lunaire*'s 1912 date, twenty-one poems by Albert Giraud in Otto Erich Hartleben's German translation, and the definition of Sprechstimme (Schoenberg's preface to the score); and the claim about circulating the twelve notes in free atonal music (Haimo 1990 discusses Schoenberg's practice before the twelve-tone method).
+</Callout>
+
+## Describing music without a key
+
+### Pitch classes as numbers
+
+Tonal theory names notes by their role: tonic, dominant, leading tone, the third of the chord. With no key, those names stop meaning anything. Post-tonal theory names notes by their **pitch class** instead (chapter 1.3: all the Cs are one pitch class), and writes them as numbers: C = 0, C♯ = 1, D = 2, up to B = 11. Analysts often write 10 and 11 as **t** and **e** so every pitch class is a single character. The lab's **Numbers** button switches to this notation.
+
+Numbers make intervals arithmetic. The interval from E (4) up to C (0) is 0 − 4 = −4, which is 8 semitones up, counting round the clock. And chapter 3.1's **interval classes** become the basic unit of description: an interval and its inversion are the same class, measured the short way round, from 1 to 6. A major third, a minor sixth, and a major tenth are all interval class 4.
+
+### Sets and set classes
+
+The main analytic tool is the <Term id="pitch-class-set">pitch-class set</Term>: an unordered collection of pitch classes, such as the three notes of a motif or a chord. Two sets count as members of the same **set class** if one can be turned into the other by transposition or inversion. Each set class is named by its **prime form**, its most compact arrangement starting from 0, written in parentheses: (014), (037).
+
+This turns out to give some surprising groupings. C major (C E G = 0 4 7) and C minor (C E♭ G = 0 3 7) are inversions of each other, so they are the same set class, (037). The dominant seventh and the half-diminished seventh are also inversions of each other, both (0258). So the *Tristan* chord of chapter 3.7, a half-diminished sound that resolves to a dominant seventh, moves between two members of the same set class. Some theorists read that as one reason it sounds both like and unlike a resolution.
+
+The **interval-class vector** lists how many of each interval class (1 to 6) a set contains. It's a fingerprint of the set's sound: lots of 1s and 2s (half and whole steps) sound crunchy and clustered; lots of 3s, 4s and 5s sound more open and triadic.
+
+<DataTable title="Some set classes" caption="Prime forms and interval-class vectors (counts of interval classes 1 through 6), computed with the lab's code. Sets that are inversions of each other share a set class, which is why major and minor triads, and dominant and half-diminished sevenths, appear together.">
+
+| Set class | Example | Interval-class vector | Where it's heard |
+|---|---|---|---|
+| **(012)** | C C♯ D | 2 1 0 0 0 0 | A cluster; the crunchiest trichord |
+| **(014)** | B B♭ D | 1 0 1 1 0 0 | The cell of Webern's Op. 24 row; common in free atonality |
+| **(016)** | C C♯ F♯ | 1 0 0 0 1 1 | Often called the "Viennese trichord," a signature sound of the Second Viennese School |
+| **(027)** | C F B♭ | 0 1 0 0 2 0 | Stacked fourths: the quartal chords of chapter 3.5 |
+| **(036)** | C E♭ G♭ | 0 0 2 0 0 1 | The diminished triad |
+| **(037)** | C E G or C E♭ G | 0 0 1 1 1 0 | Every major and minor triad |
+| **(048)** | C E G♯ | 0 0 0 3 0 0 | The augmented triad: one interval class only |
+| **(0258)** | G B D F or F A♭ C♭ E♭ | 0 1 2 1 1 1 | The dominant seventh *and* the half-diminished seventh |
+| **(0146)** | C C♯ E F♯ | 1 1 1 1 1 1 | An "all-interval tetrachord": one of every interval class |
+| **(02468t)** | C D E F♯ G♯ B♭ | 0 6 0 6 0 3 | The whole-tone scale: no odd interval classes at all |
+| **(013568t)** | the major scale | 2 5 4 3 6 1 | Every interval class occurs a different number of times |
+
+</DataTable>
+
+### An analyst's tool, mostly
+
+Set theory in this form was developed by Allen Forte, building on Milton Babbitt's work, and set out in *The Structure of Atonal Music* (1973). Forte gave each set class a catalog number (the "Forte number," such as 3-3 for (014)) and showed that many free atonal pieces are saturated with a few set classes, which helps explain why they sound unified.
+
+It's worth being clear about what kind of tool this is. Schoenberg, Berg and Webern did not think in prime forms; set theory was invented half a century later to describe their music. That raises two standard objections:
+
+- **Segmentation.** Which notes form a set? A chord is easy, but in a melody over an accompaniment, the analyst chooses which notes belong together, and with enough freedom almost any set can be found somewhere.
+- **Perceptual relevance.** A set class deliberately ignores register, order, rhythm and loudness, which are exactly the things listeners notice first. Two members of the same set class can sound very different (spread out over four octaves or packed into one), and listeners asked to judge similarity respond more to the surface than to set-class membership.
+
+Some later composers (Babbitt, Elliott Carter, many in American universities after 1960) did use sets compositionally, choosing their harmonic vocabulary in set-class terms. For most of the repertoire, though, set theory is best seen as a microscope: good for showing why a piece hangs together, not a recipe the composer followed.
+
+<Callout kind="check">
+Without the lab: what is the prime form of C E G♯? Of C E♭ G♭ A? Why does every member of the second set class sound the same in all four of its inversions (chapter 3.7)?
+
+<Answer>
+C E G♯ is 0 4 8, already as compact as it can be: (048), the augmented triad. C E♭ G♭ A is 0 3 6 9: (0369), the diminished seventh. It's built from one interval stacked to fill the octave (3 + 3 + 3 + 3 = 12), so every rotation has the same intervals, and transposing it by 3, 6 or 9 semitones gives back the same four pitch classes. Its interval-class vector, 0 0 4 0 0 2, contains only minor thirds and tritones.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="set theory">
+Check: Forte 1973 as the standard source, the Forte numbers quoted (3-3 = (014)); the name "Viennese trichord" for (016) (sometimes reserved for its voicing as a fourth plus a tritone); the claim that the diatonic collection's interval-class vector has every entry different (the "deep scale" property; Gamer 1967, Browne 1981); the computed vectors (generated by `src/lib/serial.ts`, worth spot-checking against Straus 2016's appendix); Rahn vs. Forte prime forms differ for a few larger sets but not for any in this table. For the perceptual point, see Lerdahl 1988 and studies of set-class similarity judgments (e.g. Kuusi 2001; check).
+</Callout>
+
+## The twelve-tone method
+
+### A row instead of a key
+
+Free atonality had a practical problem: without a key, how do you write a long piece? Schoenberg's answer, worked out between about 1920 and 1923, was what he called a "method of composing with twelve tones which are related only with one another." Its core is the <Term id="twelve-tone-row">twelve-tone row</Term>: one particular ordering of all twelve pitch classes, chosen for the piece. The row is the piece's source material. Melodies are made by stating it, chords by stacking segments of it, and accompaniments by sharing its notes among the instruments.
+
+The basic rule is that the row's pitch classes come in order, and none comes back until the others have had their turn. That builds the free-atonal habit of circulating all twelve notes into the method. It doesn't say which octave each note appears in, how long it lasts, or what rhythm it has: the row fixes an order, not a melody.
+
+The Austrian composer Josef Matthias Hauer arrived at a different twelve-note system at about the same time, and the two men argued over priority. Schoenberg's version is the one that spread, through his students.
+
+### Forty-eight forms
+
+A row on its own would get monotonous, so the method allows four transformations, the same ones as chapter 3.3, applied to the whole row. These are the <Term id="row-forms">row forms</Term>:
+
+- **P (prime)**: the row as written.
+- **I (inversion)**: every interval turned upside down. If the row goes up a half step, the inversion goes down a half step. On the pitch clock, the inversion is the row's mirror image.
+- **R (retrograde)**: the row backwards.
+- **RI (retrograde inversion)**: the inversion backwards.
+
+Each of the four can start on any of the twelve pitch classes, so a row comes in 4 × 12 = 48 forms. (Some specially symmetric rows have fewer distinct ones.) All 48 are tabulated in a <Term id="twelve-tone-matrix">twelve-tone matrix</Term>: a 12-by-12 square with the prime along the top row and the inversion down the left column. Every row of the matrix, read left to right, is a transposed prime; read right to left, a retrograde. Every column, read downward, is an inversion; read upward, a retrograde inversion.
+
+A note on labels. This draft and the lab number each form by how far it is transposed from the row as written: P0 is the original, P5 is it moved up five semitones, I0 is the inversion that starts on the same note as P0. Many American textbooks instead label forms by their first pitch class, so that P0 always starts on C. The shapes are the same; only the numbers differ. Your rewrite should pick one and say so.
+
+<RowLab modes={['matrix']} />
+
+<Callout kind="try">
+1. The default row is Webern's, from his Concerto, Op. 24. Play **P0**, then select **I** and play **I0**. On the clock, the shape flips into its mirror image, with the axis running through the first note. In the matrix, the highlighted cells switch from the top row to the left column.
+2. Play **R0** and **RI0**. You'll probably find R hard to relate to P by ear, even though you've just heard P.
+3. Read the **Three-note cells** readout: (014) four times. Webern built the whole row from one three-note cell (a half step and a major third) in four orientations. That's why the row sounds so consistent, and why its forms overlap so much: some of its 48 forms are reorderings of each other's cells.
+4. Switch to **Berg, Violin Concerto**. The row's first nine notes stack up as alternating minor and major triads; play it in **Close** register and you can almost hear chords go by. It's a row that sounds half tonal on purpose. The last four notes are a whole-tone fragment.
+5. Choose **Berg, Lyric Suite** and look at the intervals: eleven intervals, all different. That's an *all-interval row*.
+6. Tap **Build your own** and make a row by tapping the clock: try to make one that sounds as tonal as you can, then one as untonal as you can. What did you do differently?
+</Callout>
+
+### What a row is for
+
+A row isn't a theme. Listeners almost never hear it stated plainly as a tune, the way a fugue subject is heard. It's closer to a key: a reservoir of intervals and their order that the composer draws on. Schoenberg's *Klavierstück*, Op. 33a, for example, opens with its row as chords (three four-note chords from the prime form, then three from an inversion) before any melody appears.
+
+Composers chose rows for their properties. Some rows have **segments** that are themselves useful (Webern's (014) cells, Berg's triads). Some have the property called <Term id="combinatoriality">combinatoriality</Term>: the first six notes of the prime and the first six of some inversion are complementary, so together they make all twelve pitch classes. Two such forms can sound simultaneously, one in the melody and one in the accompaniment, without any pitch class being doubled. Schoenberg used this often. Milton Babbitt later named it and made a theory of it. (In Op. 33a, under this draft's labeling, P0 and I5 are combinatorial.)
+
+<ListeningCue track="schoenberg-op25" start="0:00" end="1:08">
+The *Präludium* of Schoenberg's Suite for Piano, Op. 25 (1923), among his first fully twelve-tone movements. Its row is in the lab. Try to follow it: you'll probably lose it within a few notes, because the row is split between the hands and its notes are spread across registers.
+</ListeningCue>
+
+<ListeningCue track="webern-op24" start="0:00" end="0:45">
+The opening of Webern's Concerto, Op. 24. The row's four (014) cells are passed between instruments, a few notes each, with silences between. Webern's music is very sparse: single notes and small groups scattered across the registers, each with its own color. Later composers called it "pointillist."
+</ListeningCue>
+
+<ListeningCue track="berg-violin-concerto" start="0:00" end="1:30">
+Berg's Violin Concerto (1935), written in memory of Manon Gropius, who died at eighteen. The solo violin's opening arpeggios outline the open strings; then the row's chain of triads appears. Near the end of the work (not in this cue), Berg quotes a Bach chorale, "Es ist genug," whose first four notes rise by whole steps, matching the last four notes of the row.
+</ListeningCue>
+
+<Callout kind="check">
+Using the lab with the labels set to **Names**: what are the first three notes of I0 for Webern's row (B B♭ D E♭ G F♯ A♭ E F C C♯ A)? Work it out by hand first, then check.
+
+<Answer>
+The row goes B, down a half step to B♭, then up a major third to D. The inversion starts on the same note and flips each move: B, *up* a half step to C, then *down* a major third to A♭. So I0 begins B C A♭. (The full I0 is B C A♭ G E♭ E D F♯ F B♭ A C♯.)
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="twelve-tone method">
+Check: the dates of Schoenberg's first twelve-tone pieces (the Waltz of Op. 23, 1923; the Suite Op. 25, composed 1921–23) and the wording of "method of composing with twelve tones which are related only with one another" (Schoenberg's 1941 lecture "Composition with Twelve Tones"); the Hauer priority dispute; the four rows in the lab (Webern Op. 24 B B♭ D E♭ G F♯ A♭ E F C C♯ A; Berg Violin Concerto G B♭ D F♯ A C E G♯ B C♯ E♭ F; Schoenberg Op. 25 E F G D♭ G♭ E♭ A♭ D B C A B♭; Berg Lyric Suite F E C A G D A♭ D♭ E♭ G♭ B♭ B) against a published source such as Perle 1991 or Straus 2016; the Op. 33a row (B♭ F C B A F♯ C♯ D♯ G A♭ D E) and its opening chords; the combinatoriality claim (computed by the lab's code: under relative labeling, P0 and I5); the "Es ist genug" connection and Manon Gropius's age; and whether "pointillism" was first applied to Webern by the post-war Darmstadt composers. The number of distinct orderings is 12! = 479,001,600, and about 9.98 million distinct rows once the 48 forms are counted as one; check that figure.
+</Callout>
+
+## Serializing everything
+
+### After Webern
+
+Webern died in 1945, accidentally shot by an American soldier in occupied Austria, and in the years after the war a generation of young European composers took him, not Schoenberg, as their model. Webern had treated the row as a source of structure, not just of notes; his pieces are full of canons and mirror symmetries. The young composers wanted to go further and extend the idea of a fixed series from pitch to *every* dimension of a note: its duration, its loudness, its attack.
+
+This is <Term id="integral-serialism">integral serialism</Term> (also called total serialism). In the United States, Milton Babbitt had already ordered rhythm by a series in his Three Compositions for Piano (1947). In Europe, Olivier Messiaen's piano étude *Mode de valeurs et d'intensités* (1949) assigned every pitch a fixed duration, loudness and attack; it isn't strictly serial, but it was the spark. His student Pierre Boulez took Messiaen's material as the basis of *Structures Ia* for two pianos (1952), with durations, loudness levels and attacks each ordered by twelve-element series derived from the pitch row. Karlheinz Stockhausen was working along similar lines in Cologne. The summer courses at Darmstadt, in Germany, became the center of the movement.
+
+The lab's **Serialized** setting does a simplified version: each pitch class gets a fixed duration (from 1 to 12 short units) according to its position in the prime row, and a fixed loudness (twelve levels from pppp to ffff) according to its position in the inversion.
+
+<RowLab modes={['matrix']} row="webern24" />
+
+<Callout kind="try">
+1. Play **P0** with **Rhythm: Even**, then switch to **Serialized** and play it again. The pitches are identical. The roll shows the new durations as bar lengths and the loudness as shading.
+2. Set **Register** to **Leaping**, keep **Serialized**, and play a few forms. This is roughly the surface of early-1950s integral serialism: wide leaps, irregular durations, loudness changing on every note.
+3. Ask yourself whether you can hear that the durations and loudness are *ordered*. Most people hear the result as irregular, close to random. That was the most common criticism of the style at the time, and the composers themselves soon made a version of the same point.
+</Callout>
+
+<ListeningCue track="boulez-structures" start="0:00" end="1:00">
+The opening of *Structures Ia*. Two pianos, every note's length, loudness and attack determined by the series. Listen to the surface: is it ordered or chaotic? What do you actually latch onto?
+</ListeningCue>
+
+### The critics inside the movement
+
+The problems were noticed quickly, often by the serial composers themselves. In 1955 Iannis Xenakis argued that, because so many series were running at once, the result was heard only as a statistical mass of notes, so composers might as well compose with statistics directly. That became his own method. In 1958 György Ligeti published a detailed analysis of *Structures Ia* concluding that its highly determined surface was hard to tell apart from chance. Boulez himself turned to freer handling of series within a few years; *Le Marteau sans maître* (1955) is serial in its methods but sounds far less rigid.
+
+In the United States, Babbitt's 1958 article in *High Fidelity*, published under the editor's headline "Who Cares If You Listen?", argued that advanced music was like advanced mathematics: a specialist pursuit, rightly sheltered in universities and not answerable to a general audience. The headline became a symbol, fairly or not, of everything listeners disliked about serialism.
+
+<ListeningCue track="babbitt-all-set" start="0:00" end="1:30">
+Babbitt's *All Set* (1957), a twelve-tone piece written for a jazz ensemble at the Brandeis Jazz Festival, with Bill Evans on piano. The instruments, swing-era textures, and moments of drive are jazz; the pitch organization is strictly serial. A strange and revealing hybrid.
+</ListeningCue>
+
+<Callout kind="verify" title="integral serialism">
+Check: Webern's death (15 September 1945, Mittersill, shot by an American army cook); Babbitt's Three Compositions for Piano (1947) as the first integral-serial work; the details of Messiaen's *Mode de valeurs* (36 pitches, 24 durations, 12 attacks, 7 loudness levels, arranged in three divisions; Boulez used the first division for *Structures Ia*); Boulez's use of series for duration, loudness and attack in *Structures Ia*; Xenakis's essay "La crise de la musique sérielle" (*Gravesaner Blätter*, 1955); Ligeti's analysis ("Pierre Boulez: Entscheidung und Automatik in der Structure Ia," *Die Reihe* 4, 1958); *Le Marteau sans maître* (1953–55); Babbitt's "Who Cares If You Listen?" (*High Fidelity*, February 1958; his own title was "The Composer as Specialist"); and the *All Set* premiere at the 1957 Brandeis festival with Bill Evans. The lab's serialization is my simplification, not Boulez's actual scheme.
+</Callout>
+
+## What listeners hear
+
+This is the part of the chapter where the science is thinnest, and where it matters most. Serial composers sometimes claimed that the row would eventually be heard the way keys are heard, given enough exposure. Their critics claimed it never could be. The evidence is patchy, mostly from small studies with music students, and it supports neither side cleanly.
+
+### Recognizing rows
+
+The earliest well-known test was by the French psychologist Robert Francès, in the 1950s. He played listeners, including trained musicians, passages from twelve-tone pieces and versions in which some notes had been changed so that the row was broken. Even experienced musicians were poor at telling the correct versions from the altered ones.
+
+Jay Dowling (1972) tested the transformations themselves, with short melodies rather than full rows. Listeners could recognize inversions, retrogrades and retrograde inversions above chance, but only weakly, and performance got worse in roughly that order: retrograde inversion was hardest. That matches chapter 3.3's warning: the transformations are relationships you can see on the page more easily than hear.
+
+Carol Krumhansl, Gregory Sandell and Desmond Sergeant (1987) ran the most thorough study, with rows from two of Schoenberg's twelve-tone works. In classification tasks, listeners could tell genuine row forms from foils above chance, better for prime and inversion than for the retrogrades, and musical training helped. But the effects were modest, nothing like the near-instant recognition listeners show for keys.
+
+<RowLab modes={['quiz']} />
+
+<Callout kind="try">
+Do ten questions. Keep track of which forms you get right. If your results look like the studies', you'll do best at spotting a **different row** and a transposed **P**, worse at **I**, and close to chance at **R** and **RI**. This test is easier than the real thing in several ways: the notes are even, close together, and played on their own, with no accompaniment and nothing else going on.
+</Callout>
+
+### What happens to the tonal hierarchy
+
+What about the probe-tone method from chapter 3.4? In the same 1987 study, after hearing passages built from a row, listeners rated how well each pitch class fit. Some listeners' ratings still looked like a tonal key profile: they heard tonal implications in the passage, even where the composer had worked to avoid them. Others' ratings tracked the passage itself, and tended to rate *recently heard* pitch classes as fitting *less* well. That's the opposite of tonal music, where repetition makes a note more central.
+
+That second finding is suggestive. It hints that listeners can learn a post-tonal expectation, roughly "the next note will be one I haven't heard for a while." Later work by Adam Ockelford and Desmond Sergeant (2013) looked for exactly this kind of expectation in musicians listening to atonal music, with some support. It's a statistical expectation of the kind chapter 1.6 described: learned from exposure, about how often things happen, not about rules.
+
+### Can a system be learned at all?
+
+Chapter 1.6 described statistical learning: listeners absorb what tends to follow what, without trying. Tonal hierarchies are probably learned this way, from how often each note occurs in the music around us. Could the same happen for a twelve-tone system?
+
+There's some evidence that people can implicitly learn structural relations as abstract as inversion. Zoltán Dienes and colleagues trained listeners on tone sequences in which the second half inverted the first, and found some learning that the listeners couldn't put into words, though results were mixed and depended on training. That shows the ear isn't incapable in principle. But there's a catch. Each twelve-tone piece has its *own* row, so the statistics a listener could learn from one piece don't carry over to the next, whereas every tonal piece reinforces the same major and minor hierarchies. The composer and theorist Fred Lerdahl (1988) argued that this is the deep problem: serialism is a **compositional grammar** (rules for producing pieces) without a matching **listening grammar** (structure that listeners can extract from the sound). Lerdahl's argument is theoretical, but it fits the data so far.
+
+David Huron (2006) went further. He compared the rows of Schoenberg and Webern with random orderings and argued that the composers chose orderings that systematically avoid tonal implications and smooth melodic motion, more than chance would. On that reading, twelve-tone music isn't neutral toward expectation; it's deliberately contrary, engineered to keep predictions from settling. Whether that's a flaw or the point depends on what you want from music.
+
+### What listeners do hold onto
+
+None of this means atonal music is heard as noise. Most of what makes music followable has nothing to do with keys: contour, rhythm, repetition, phrase shape, texture, timbre, register, loudness. In the lab's first view, Twinkle's row version is still clearly a tune. Studies of atonal pieces find that listeners segment them, judge similarity, and feel tension rise and fall, mostly on the basis of these surface features. Atonal music can certainly be expressive: a century of film composers has relied on it to frighten people.
+
+<DataTable title="What the evidence suggests" caption="A summary of the studies in this section. Most are small, use trained musicians, and test isolated rows or short excerpts. Treat every row as a working hypothesis.">
+
+| Question | Best current answer | Confidence |
+|---|---|---|
+| Do listeners hear a row as a unit? | Rarely, and only weakly, even with training | Moderate |
+| Can they recognize P, I, R, RI? | Above chance in lab tests; P and I better than R and RI | Moderate |
+| Does a tonal hierarchy form? | Some listeners hear tonal implications anyway; others learn to expect pitch classes not heard lately | Low |
+| Can serial structure be learned implicitly? | Some abstract relations, yes, in the lab; not shown for real pieces | Low |
+| What do listeners use instead? | Contour, rhythm, repetition, register, timbre, texture | Moderate to high |
+| Does exposure help? | Probably: musicians and enthusiasts do better and like it more | Low |
+
+</DataTable>
+
+<Callout kind="verify" title="perception studies">
+This whole section needs checking against the papers. Francès 1958 (*La perception de la musique*; English translation 1988): the design and the finding that musicians missed row violations. Dowling 1972 (*Perception & Psychophysics* 12): the order of difficulty I > R > RI and whether the stimuli were five-note melodies. Krumhansl, Sandell & Sergeant 1987 (*Music Perception* 5(1)): which Schoenberg works (the Wind Quintet Op. 26 and String Quartet No. 4 Op. 37?), the classification results by form, and the probe-tone results (tonal vs. "recency-avoidance" listeners). Ockelford & Sergeant 2013 (*Psychology of Music*), "antistructure." Dienes & Longuet-Higgins 2004 and Kuhn & Dienes 2005 on implicit learning of musical transformations: what was learned and by whom. Lerdahl 1988's compositional vs. listening grammar. Huron 2006's analysis of Schoenberg and Webern rows (which chapter, and exactly what he measured). For the "surface features" claim, check Dibben 1994 and Mencke et al. 2019 for a recent review. The confidence column in the table is my judgment.
+</Callout>
+
+## Where post-tonal sounds live
+
+### On screen
+
+The largest audience for post-tonal music today is in cinemas. Leonard Rosenman's score for *The Cobweb* (1955) is often called the first twelve-tone film score, and Jerry Goldsmith's *Planet of the Apes* (1968) used post-tonal and serial techniques with an orchestra full of unusual percussion. Concert-hall atonal works were borrowed directly, too: Stanley Kubrick used Krzysztof Penderecki and György Ligeti in *2001* and *The Shining*. Film has turned the post-tonal sound into a code. Atonality on screen means danger, madness, the alien, the unknown. Film doesn't need the listener to follow a row; it uses the absence of a home key as an image of losing one's footing.
+
+<ListeningCue track="goldsmith-apes" start="0:00" end="1:30">
+"The Hunt" from *Planet of the Apes*. Hard-edged, dissonant brass and percussion with no tonic to rest on, used here for panic and pursuit. Compare how quickly you read its meaning with how hard it was to follow Schoenberg's row.
+</ListeningCue>
+
+### In jazz
+
+Jazz met post-tonal music in two ways. One was by system. The "Third Stream" of the late 1950s (Gunther Schuller's name for music between jazz and concert music) produced pieces like Babbitt's *All Set*. Bill Evans, who played on that recording, later wrote "T.T.T. (Twelve Tone Tune)" (1971), a twelve-tone row used as a jazz melody and harmonized with jazz chords. The other way was by ear. The free jazz of Ornette Coleman, Cecil Taylor and others around 1960 abandoned fixed chord changes and often any fixed key, without using rows at all.
+
+<ListeningCue track="evans-ttt" start="0:00" end="1:00">
+The theme of "T.T.T." is a twelve-tone row played as a melody, over chords that a jazz pianist would recognize. Try to hear whether the melody has a home note. Does the harmony give it one?
+</ListeningCue>
+
+### In metal and elsewhere
+
+Some extreme and technical metal, from death metal bands like Gorguts to "mathcore" bands like The Dillinger Escape Plan, uses densely chromatic, dissonant riffs that get close to atonality, though the bands rarely use rows. The pull is the same as in film: dissonance and the absence of a tonal center as intensity and menace. Progressive rock musicians admired the post-tonal composers too. Frank Zappa was a lifelong devotee of Edgard Varèse, whose music is atonal without being serial. And post-tonal chords, clusters and planed dissonances are standard color in contemporary jazz harmony and in video-game scores.
+
+<Callout kind="verify" title="post-tonal sounds today">
+Check: *The Cobweb* (1955) as the first twelve-tone film score (often claimed; see Brown 1994 or Lehman's work); how strictly serial Goldsmith's *Planet of the Apes* is (often described as including a twelve-tone row; check a film-music analysis); Kubrick's use of Ligeti (*2001*, 1968) and Penderecki (*The Shining*, 1980). Note that Penderecki and Ligeti's music of that period is texture-based, not serial. Check "Third Stream" (Schuller, 1957), the date of *The Bill Evans Album* (1971) and whether "T.T.T." uses a strict row; Gorguts and The Dillinger Escape Plan as fair examples of near-atonal metal (find an analysis, e.g. in a metal-music-theory article); Zappa's admiration for Varèse.
+</Callout>
+
+## The reaction
+
+By the 1960s, serial and post-serial music was the prestige style of new concert music in Europe and much of American academia. The reaction came from several directions at once:
+
+- **Minimalism.** In the 1960s, American composers including La Monte Young, Terry Riley, Steve Reich and Philip Glass built music from repeated patterns, a steady pulse, and harmony that barely moves: in almost every respect the opposite of integral serialism. Reich in particular criticized serial music for structures listeners couldn't hear, and proposed "music as a gradual process" whose structure you hear unfolding. The *Cyclic and process forms* chapter tells that story; here it's enough to see it as, in part, a reply to the problem described in "What listeners hear" above.
+- **A return to tonality.** Composers such as George Rochberg, a former serialist, went back to tonal writing in the 1970s, partly for personal reasons and partly as a statement.
+- **Spectralism.** In Paris in the 1970s, Gérard Grisey and Tristan Murail built harmony from the spectral analysis of sounds: chords modeled on the harmonics of chapter 1.2. That's post-tonal, but grounded in acoustics rather than in a row.
+- **Cognitive critique.** Lerdahl's 1988 paper, above, turned the complaint into a research question.
+
+It's worth not exaggerating the dominance of serialism. Joseph Straus (1999) counted the composers working in American universities in the 1950s and 1960s and found that serial composers were a minority, and that the "serial tyranny" story told by later composers was largely a myth. Serialism was prestigious and influential, but most composers never adopted it. Stravinsky, the most famous convert, took it up only in the 1950s, after Schoenberg's death.
+
+<ListeningCue track="reich-piano-phase" start="0:00" end="1:30">
+For contrast: Reich's *Piano Phase* (1967). One pattern twelve notes long, repeated, with one player gradually pulling ahead. Like a row, it's a fixed sequence of twelve notes; unlike a row, it repeats until you know it by heart, and everything that happens to it is audible.
+</ListeningCue>
+
+<Callout kind="verify" title="the reaction">
+Check: Reich's criticism of serialism (interviews and *Writings on Music*, 2002) and his phrase "music as a gradual process" (1968); Rochberg's turn back to tonality (String Quartet No. 3, 1972; often linked to the death of his son in 1964); the spectral composers and dates (Grisey's *Partiels*, 1975); Straus 1999 ("The myth of serial 'tyranny' in the 1950s and 1960s," *Musical Quarterly* 83(3)), especially the survey method and numbers; and Stravinsky's serial period (from about 1952, *Agon*, 1957). Also confirm that *Piano Phase*'s pattern really is twelve notes (I believe it's twelve sixteenth notes drawn from five pitch classes).
+</Callout>
+
+## The architecture of post-tonal pitch
+
+<DataTable title="Post-tonal pitch at a glance" caption="How each approach replaces the tonic, and how much of it a listener can hear. The 'audible?' column summarizes the uncertain evidence above.">
+
+| Approach | What organizes pitch | Who and when | Audible? |
+|---|---|---|---|
+| **Late-Romantic chromaticism** | A key, stretched and delayed | Wagner, Strauss, Mahler, 1860–1910 | Yes: you hear the home being withheld |
+| **Whole-tone and non-tonal scales** | A symmetric scale with no center | Debussy, from the 1890s | Yes: as color, and as floating |
+| **Free atonality** | Motivic cells, intervals, circulation of all twelve notes | Schoenberg, Berg, Webern, 1908–1923 | Partly: motifs and gestures, not sets |
+| **Twelve-tone method** | A row and its 48 forms | Schoenberg and students, from 1923; Stravinsky from the 1950s | Rarely the row itself; its intervals and character, yes |
+| **Integral serialism** | Series for pitch, duration, loudness, attack | Babbitt, Boulez, Stockhausen, 1947–1955 | Largely not: often heard as near-random |
+| **Set-theory analysis** | Set classes and their relations | Forte and others, from the 1960s | A description, not a method; perceptual relevance debated |
+| **Post-tonal sound in film, jazz, metal** | Dissonance and the absence of home, used for meaning | From the 1950s on | Yes: as an expressive code |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. How nineteenth-century chromaticism and Debussy's symmetric scales loosened tonality, and what Schoenberg's "emancipation of the dissonance" claimed.
+2. What free atonality used instead of a key: motivic cells, intervals, avoiding tonal reminders, circulating all twelve notes, and leaning on text, register and timbre.
+3. Pitch classes as integers, interval classes, pitch-class sets, set classes, prime forms and interval-class vectors, with the major/minor triad and dominant/half-diminished examples.
+4. Why set theory is mostly an analytic tool, and the two standard objections to it (segmentation and perceptual relevance).
+5. The twelve-tone method: what a row is and isn't, the four row forms, the 48 transpositions, how to read the matrix, and what combinatoriality buys a composer.
+6. Integral serialism: what it extended to, who did it, and why its critics (some of them serialists) said the result sounded random.
+7. What listeners hear: row recognition, probe tones after atonal passages, statistical learning, Lerdahl's compositional vs. listening grammar, and what listeners use instead.
+8. Where post-tonal sounds live today, and how film turned them into a code.
+9. The reaction: minimalism, the return to tonality, spectralism, and why "serial tyranny" may be a myth.
+
+**Decisions for your rewrite:**
+
+- **History or system first.** This draft goes historically (Wagner to Schoenberg to Boulez). You could instead start with the lab and the matrix, then explain where it came from.
+- **How much set theory.** The section is deliberately short. A theory-minded version would add normal order and the Forte catalog; a listening-minded one could cut it to a paragraph and the table.
+- **Form labels.** Choose relative labeling (P0 is the row as written, which this draft and the lab use) or fixed (P0 starts on C), and say which.
+- **How partisan to be.** The draft tries to be neutral. You may have a view on whether serialism was a dead end or a necessary experiment; if you do, say it in your own voice and keep the evidence separate from the opinion.
+- **Examples.** Swap in your own: Berg's *Wozzeck* for free atonality in opera, Webern's Symphony Op. 21 for canons, Stravinsky's *Agon*, Radiohead's Jonny Greenwood for post-tonal film scoring, or a metal band you know.
+
+**Misconceptions to watch for:**
+
+- "Atonal means random." Free atonal and twelve-tone music are highly constrained; the constraints are just hard to hear.
+- "The row is the melody." It's an ordering, closer to a key than to a theme. Its notes can go in any octave, any rhythm, any instrument, and can be stacked into chords.
+- "Twelve-tone music uses all twelve notes, so it's just chromatic." Plenty of tonal music uses all twelve notes. The difference is that none is treated as home.
+- "Set theory is how Schoenberg composed." It was invented decades later to describe his music.
+- "Listeners can't hear any of it." They hear plenty; what they mostly don't hear is the row as such.
+- "Serialism dominated twentieth-century music." It dominated prestige and debate more than practice.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Babbitt, M. (1958). Who cares if you listen? *High Fidelity*, 8(2), 38–40, 126–127.
+- Dienes, Z., & Longuet-Higgins, C. (2004). Can musical transformations be implicitly learned? *Cognitive Science*, 28(4), 531–558.
+- Dibben, N. (1994). The cognitive reality of hierarchic structure in tonal and atonal music. *Music Perception*, 12(1), 1–25.
+- Dowling, W. J. (1972). Recognition of melodic transformations: Inversion, retrograde, and retrograde inversion. *Perception & Psychophysics*, 12(5), 417–421.
+- Forte, A. (1973). *The Structure of Atonal Music*. Yale University Press.
+- Francès, R. (1988). *The Perception of Music* (W. J. Dowling, Trans.). Erlbaum. (Original work published 1958.)
+- Haimo, E. (1990). *Schoenberg's Serial Odyssey: The Evolution of His Twelve-Tone Method, 1914–1928*. Oxford University Press.
+- Huron, D. (2006). *Sweet Anticipation: Music and the Psychology of Expectation*. MIT Press.
+- Krumhansl, C. L., Sandell, G. J., & Sergeant, D. C. (1987). The perception of tone hierarchies and mirror forms in twelve-tone serial music. *Music Perception*, 5(1), 31–78.
+- Kuhn, G., & Dienes, Z. (2005). Implicit learning of nonlocal musical rules: Implicitly learning more than chunks. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 31(6), 1417–1432.
+- Lerdahl, F. (1988). Cognitive constraints on compositional systems. In J. Sloboda (Ed.), *Generative Processes in Music* (pp. 231–259). Oxford University Press.
+- Ligeti, G. (1960). Pierre Boulez: Decision and automatism in Structure Ia. *Die Reihe*, 4 (English ed.), 36–62. (German original 1958.)
+- Mencke, I., Omigie, D., Wald-Fuhrmann, M., & Brattico, E. (2019). Atonal music: Can uncertainty lead to pleasure? *Frontiers in Neuroscience*, 12, 979.
+- Ockelford, A., & Sergeant, D. (2013). Musical expectancy in atonal contexts: Musicians' perception of "antistructure." *Psychology of Music*, 41(2), 139–174.
+- Perle, G. (1991). *Serial Composition and Atonality* (6th ed.). University of California Press.
+- Rahn, J. (1980). *Basic Atonal Theory*. Longman.
+- Ross, A. (2007). *The Rest Is Noise: Listening to the Twentieth Century*. Farrar, Straus and Giroux.
+- Schoenberg, A. (1975). *Style and Idea: Selected Writings* (L. Stein, Ed.; L. Black, Trans.). Faber and Faber.
+- Straus, J. N. (1999). The myth of serial "tyranny" in the 1950s and 1960s. *The Musical Quarterly*, 83(3), 301–343.
+- Straus, J. N. (2016). *Introduction to Post-Tonal Theory* (4th ed.). W. W. Norton.
+- Xenakis, I. (1955). La crise de la musique sérielle. *Gravesaner Blätter*, 1, 2–4.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (volume, issue, pages, edition), especially Babbitt 1958's pages, Dienes & Longuet-Higgins 2004, Kuhn & Dienes 2005's pages, Ligeti's English *Die Reihe* volume and year, Ockelford & Sergeant 2013, Mencke et al.'s volume (it may be 2019 in volume 12 or 13), and Xenakis 1955's pages. Find a source for the 1950s Francès experiment that describes its method, since the English translation is the version most people cite. Kuusi 2001 and Brown 1994 are mentioned in verify callouts but not listed; add them if you keep those claims.
+</Callout>

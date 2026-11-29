@@ -2098,3 +2098,145 @@
     major third lower (often analyzed as Gm–E♭m), a chromatic-mediant pair;
     the march melody enters over it. Confirm the chords by ear and against a
     published analysis.
+
+# ---------- Vol III ch. 9: post-tonal harmony (v3-09) ----------
+
+- id: schoenberg-op11
+  title: "Three Piano Pieces, Op. 11: No. 1, Mäßige Viertel"
+  artist: Arnold Schoenberg; Maurizio Pollini
+  year: 1909
+  youtube: oChIB6y05-0        # Maurizio Pollini - Topic, single track (3:56)
+  spotify: 6v51I6R237Z0ygE1jYYwng  # Schoenberg: The Piano Music (DG, 1975), 3:55
+  search: Schoenberg Op. 11 No. 1 Pollini
+  rights: embed-official
+  listened: false
+  notes: >-
+    Pollini, Deutsche Grammophon, 1975. One of the first pieces written with
+    no key at all. The opening three-note melody and the chords under it
+    return, varied, throughout.
+
+- id: schoenberg-pierrot
+  title: "Pierrot lunaire, Op. 21, Part 1: No. 1, Mondestrunken"
+  artist: Arnold Schoenberg; Christine Schäfer, Ensemble InterContemporain, Pierre Boulez
+  year: 1912
+  youtube: xEEZzQxGMnY        # Christine Schäfer - Topic, single track (1:38)
+  spotify: 1fqlo6btmsTRwUx4fPYWdN  # Schoenberg: Pierrot Lunaire (DG; 2012 listing of a c. 1997 recording), 1:37
+  search: Pierrot lunaire Mondestrunken Schäfer Boulez
+  rights: embed-official
+  listened: false
+  notes: >-
+    Schäfer/Boulez/EIC (DG). The voice uses Sprechstimme, between speech and
+    song, over a piano ostinato and flute. Spotify's 2012 date is a reissue.
+
+- id: schoenberg-op25
+  title: "Suite for Piano, Op. 25: I. Präludium"
+  artist: Arnold Schoenberg; Maurizio Pollini
+  year: 1923
+  youtube: GBWzWLo5G8M        # Maurizio Pollini - Topic, single track (1:08)
+  spotify: 5ck341d9sZUQfGuVmQNmMl  # Schoenberg: The Piano Music (DG, 1975), 1:08
+  search: Schoenberg Suite Op. 25 Präludium Pollini
+  rights: embed-official
+  listened: false
+  notes: >-
+    Pollini, DG 1975. One of Schoenberg's first fully twelve-tone movements;
+    the RowLab has its row.
+
+- id: schoenberg-op33a
+  title: "Klavierstück, Op. 33a: Mässig"
+  artist: Arnold Schoenberg; Maurizio Pollini
+  year: 1929
+  youtube: GEYvXVHkdvg        # Maurizio Pollini - Topic, single track (2:10)
+  spotify: 2OrejraQSs8EnWUppwM1Hr  # Schoenberg: The Piano Music (DG, 1975), 2:10
+  search: Schoenberg Op. 33a Pollini
+  rights: embed-official
+  listened: false
+  notes: >-
+    Pollini, DG 1975. The piece opens with its row stated as chords (three
+    four-note chords, then the inversion), the usual textbook example of a
+    row used vertically.
+
+- id: webern-op24
+  title: "Concerto for Nine Instruments, Op. 24: I. Etwas lebhaft"
+  artist: Anton Webern; Ensemble InterContemporain, Pierre Boulez
+  year: 1934
+  youtube: LGSm_PT2-1Y        # Ensemble Intercontemporain - Topic, single track (2:38)
+  spotify: 5yjvjqXRPY3t5LnqeVzxBc  # Boulez conducts Webern (DG, 1995), 2:38
+  search: Webern Concerto Op. 24 Etwas lebhaft Boulez
+  rights: embed-official
+  listened: false
+  notes: >-
+    Boulez/EIC with Pierre-Laurent Aimard, recorded 1992, DG 1995. The
+    opening passes the row's four three-note cells between oboe, flute,
+    trumpet and clarinet. The RowLab's default row.
+
+- id: berg-violin-concerto
+  title: "Violin Concerto (\"To the Memory of an Angel\"): I. Andante – Allegretto"
+  artist: Alban Berg; Anne-Sophie Mutter, Chicago Symphony Orchestra, James Levine
+  year: 1935
+  youtube: cQeP7GH9ZEk        # Anne-Sophie Mutter - Topic, first movement (11:36)
+  spotify: 2vBua2SI7LUBCxyOdHh7Kt  # Berg: Violin Concerto / Rihm: Time Chant (DG, 1992), 11:35
+  search: Berg Violin Concerto Andante Mutter Levine
+  rights: embed-official
+  listened: false
+  notes: >-
+    Mutter/CSO/Levine, DG 1992 (the streaming titles say "Andante -
+    Allegro"; the score marking is Andante – Allegretto). The solo violin
+    rises through the row's chain of triads near the start.
+
+- id: boulez-structures
+  title: "Structures I for two pianos: Ia (Très modéré)"
+  artist: Pierre Boulez; Aloys and Alfons Kontarsky
+  year: 1952
+  youtube: -Tx7oSiM42E        # Soloists & Domaine Musical Ensemble - Topic, "Book I 1a. Très Modéré" (3:09)
+  spotify: 1QgX1ucZbZld1SgtoTbI5b  # Le Domaine Musical (2015 box), 3:07
+  search: Boulez Structures Ia Kontarsky Domaine Musical
+  rights: embed-official
+  listened: false
+  notes: >-
+    Both IDs come from the Domaine Musical anthology. Spotify credits the
+    Kontarsky brothers; the YouTube credit is generic, so the pairing is
+    inferred from matching length and source. Alternative: Boulez and
+    Yvonne Loriod, Spotify 7lNzcGOhSRMYW2OMOe8PGp.
+
+- id: babbitt-all-set
+  title: "All Set"
+  artist: Milton Babbitt; Brandeis Jazz Festival ensemble, Gunther Schuller (with Bill Evans, piano)
+  year: 1957
+  youtube: Rz6HVBKwFeU        # Gunther Schuller - Topic, single track (8:53)
+  spotify: 1f4TdZhkgQDLBTVLCQ9KQ2  # Brandeis Jazz Festival (2014 listing), 8:53
+  search: Babbitt All Set Brandeis Jazz Festival Schuller
+  rights: embed-official
+  listened: false
+  notes: >-
+    The 1957 Brandeis premiere recording. Spotify credits it to Schuller,
+    George Russell Orchestra and Bill Evans, not Babbitt (a metadata
+    slip); identity rests on the album and the matching 8:53 length.
+    Modern alternative: Boston Modern Orchestra Project, Spotify
+    0pmrXnI82YtE2lGUlNRWoF, YouTube mX6P6Y6Nnbw.
+
+- id: evans-ttt
+  title: "T.T.T. (Twelve Tone Tune)"
+  artist: Bill Evans Trio (Bill Evans, Eddie Gomez, Marty Morell)
+  year: 1971
+  youtube: 8dARRp9Foiw        # Bill Evans Trio - Topic, album track (6:39)
+  spotify: 2pajTGeAblfSWV3GJo5NTW  # The Bill Evans Album (Columbia, 1971), 6:38
+  search: Bill Evans T.T.T. Twelve Tone Tune The Bill Evans Album
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original 1971 Columbia studio track. The theme is a twelve-tone row
+    as a melody, harmonized with jazz chords and then used for improvising.
+
+- id: goldsmith-apes
+  title: "Planet of the Apes: The Hunt"
+  artist: Jerry Goldsmith
+  year: 1968
+  youtube: ss-FUfPC2f4        # Jerry Goldsmith (official artist channel), "Official Audio" (5:11)
+  spotify: 1OT1Ysq0BL8cywufDP61y9  # Planet Of The Apes (Original Motion Picture Soundtrack), 5:10
+  search: Goldsmith Planet of the Apes The Hunt soundtrack
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original 1968 film recording, conducted by Goldsmith. A score often
+    described as using twelve-tone and other post-tonal techniques, with
+    unusual percussion; confirm how strictly serial it is.
