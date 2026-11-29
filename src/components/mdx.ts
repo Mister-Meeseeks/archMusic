@@ -142,6 +142,10 @@ import ProsodyLab from './embeds/ProsodyLab.astro';
 // v5-09
 import EmotionCueLab from './embeds/EmotionCueLab.astro';
 
+// v5-07
+import ImprovLab from './embeds/ImprovLab.astro';
+import ImprovMap from './figures/ImprovMap.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -280,4 +284,8 @@ export const mdxComponents = {
 
   // v5-09
   EmotionCueLab,
+
+  // v5-07
+  ImprovLab,
+  ImprovMap,
 };

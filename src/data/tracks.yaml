@@ -3097,3 +3097,179 @@
     Original album version. The famous passage where "I know" is repeated
     many times in place of a verse comes in the middle; check the count and
     the time by ear.
+
+# ---------- v5-07: Improvisation and open forms ----------
+
+- id: parker-ko-ko
+  title: Ko-Ko
+  artist: Charlie Parker
+  year: 1945
+  youtube: 0ajJBNodEYs        # Charlie Parker - Topic (Craft Recordings), 2:58
+  spotify: 1Urir4jonMpCWC4T1FbemZ  # The Savoy 10-inch LP Collection (2020), 2:58
+  search: Charlie Parker Ko-Ko 1945 Savoy
+  rights: embed-official
+  listened: false
+  notes: >-
+    Savoy, 26 November 1945. A composed introduction and ending around two
+    improvised choruses on the chord changes of "Cherokee" at a very fast
+    tempo. Alternate Topic upload JmF7fv_mpDM (On Savoy, 2:58). Avoid Spotify
+    4Xj5HPrpo48IKzbKxuQPjH (4:13, not the master). Check by ear where the
+    first improvised chorus starts, and who plays trumpet in the introduction
+    (often said to be Dizzy Gillespie, though Miles Davis was on the session).
+
+- id: jarrett-koln-part-1
+  title: The Köln Concert, Part I
+  artist: Keith Jarrett
+  year: 1975
+  youtube: Pd_Kti6jvy8        # Keith Jarrett - Topic (ECM/UMG), 26:02
+  spotify: 0f18qaZPd4UdIsryK37vjx  # The Köln Concert (ECM), 26:02
+  search: Keith Jarrett Koln Concert Part I
+  rights: embed-official
+  listened: false
+  notes: >-
+    A solo piano concert improvised from start to finish (24 January 1975).
+    Long stretches sit on one or two chords, a vamp in the left hand, so the
+    referent is made up as it goes and then kept.
+
+- id: coleman-free-jazz
+  title: "Free Jazz: A Collective Improvisation"
+  artist: Ornette Coleman Double Quartet
+  year: 1961
+  youtube: QMmzWuk51iM        # Ornette Coleman - Topic (Rhino Atlantic), 37:04
+  spotify: 6V8P6r0oHuTorKcoDYN0mv  # Free Jazz (Atlantic), "Free Jazz - Pts. 1 & 2", 37:04
+  search: Ornette Coleman Free Jazz Double Quartet
+  rights: embed-official
+  listened: false
+  notes: >-
+    Recorded 21 December 1960, released 1961. Two quartets, one in each
+    stereo channel, with no chord changes; brief composed ensemble passages
+    lead into each player's feature while the others respond.
+
+- id: dead-dark-star
+  title: Dark Star (Live/Dead)
+  artist: Grateful Dead
+  year: 1969
+  youtube: zhL03mLfu2I        # Grateful Dead - Topic (Rhino/Warner), 23:19
+  spotify: 07CwWCJetytT1cSnQOgRMU  # Live/Dead (2001 remaster), 23:19
+  search: Grateful Dead Dark Star Live/Dead
+  rights: embed-official
+  listened: false
+  notes: >-
+    Fillmore West, February 1969. A short song with a two-chord vamp opens
+    out into more than twenty minutes of group improvisation; the verse
+    comes back partway through. Mark the verse by ear.
+
+- id: lutoslawski-jeux-venitiens
+  title: "Jeux vénitiens: I"
+  artist: Witold Lutosławski; Polish National Radio Symphony Orchestra, Antoni Wit
+  year: 1999
+  youtube: gfuF3Hcs_iM        # Polish National Radio Symphony Orchestra - Topic, 3:06
+  spotify: 4hm7EgH9wdM6doR3pxnbou  # Lutosławski: Symphony No. 1 etc. (Naxos), 3:06
+  search: Lutoslawski Jeux venitiens Wit Naxos
+  rights: embed-official
+  listened: false
+  notes: >-
+    Controlled aleatorism: the players' parts are written out, but in the
+    ad libitum sections each plays at their own pace, not together, so the
+    texture is a cloud of unsynchronized lines. Alternative: Rowicki,
+    Warsaw Philharmonic (Spotify 36ProgB0mrp0SYo1SzKo93, YouTube
+    XxsRMvlbEvQ).
+
+- id: stockhausen-klavierstuck-xi
+  title: Klavierstück XI
+  artist: Karlheinz Stockhausen; Miharu Ogura (piano)
+  year: 2023
+  youtube: Cs4PGLIfHP4        # Miharu Ogura - Topic, 11:55
+  spotify: 0vpw9ZHNfzoirSjl2NAd9W  # Ogura Plays Stockhausen, 11:55
+  search: Stockhausen Klavierstuck XI
+  rights: embed-official
+  listened: false
+  notes: >-
+    Nineteen fragments on one large sheet; the pianist plays whichever one
+    the eye falls on next. Any recording is one of many possible versions.
+    Historic first recording by David Tudor on Spotify only
+    (2VkLTSdJuDMdKMK1exSrAl, 7:00).
+
+- id: brown-december-1952
+  title: December 1952
+  artist: Earle Brown; David Tudor (piano)
+  year: 1974
+  youtube: u4FKdBhVqX8        # David Tudor - Topic (NWCRI), 6:16
+  spotify: 593IuFenJH4EFHNpHOShSX  # Music by Earle Brown, 6:16
+  search: Earle Brown December 1952 David Tudor
+  rights: embed-official
+  listened: false
+  notes: >-
+    A realization of Brown's score of black rectangles on white. Check that
+    this track is December 1952 as listed and how Tudor realized it.
+
+- id: zorn-cobra-tomobiki
+  title: "Cobra: Tomobiki"
+  artist: John Zorn's Cobra
+  year: 1994
+  youtube: cOMg7LFwE8I        # JOHN ZORN'S COBRA - Topic (disk union), 9:31
+  spotify: 59bW4x0f2j6u5sYeo3b8W5  # Cobra-Tokyo Operations '94, 9:31
+  search: John Zorn Cobra Tokyo Operations 94
+  rights: embed-official
+  listened: false
+  notes: >-
+    One performance of the game piece by a Tokyo group. The abrupt cuts and
+    sudden changes of texture are the prompter's cards being called.
+
+- id: cochereau-frere-jacques
+  title: Variations sur "Frère Jacques" (improvisation)
+  artist: Pierre Cochereau (organ)
+  year: 1973
+  youtube: Ffqk8U9ZKc0        # Pierre Cochereau - Topic, 21:48
+  spotify: 76RvEIeGeLIyo0TNm1ULVY  # The Art of Pierre Cochereau (Decca), 21:48
+  search: Pierre Cochereau Frere Jacques improvisation
+  rights: embed-official
+  listened: false
+  notes: >-
+    An improvised set of variations on a nursery tune by the organist of
+    Notre-Dame de Paris. Neither listing says where it was recorded; check.
+    Shorter option: the improvised sortie on "La Marseillaise" (Spotify
+    1ihabU7eeNFkJ8f8Vq1Z18, YouTube 16R26fs1ldA, 7:49).
+
+- id: corelli-op5-1-adagio
+  title: "Violin Sonata in D, Op. 5 No. 1: IV. Adagio"
+  artist: Arcangelo Corelli; Andrew Manze (violin), Richard Egarr (harpsichord)
+  year: 2002
+  youtube: ZnjeJ9DpDpA        # Andrew Manze - Topic (harmonia mundi), 3:05
+  spotify: 4500YzuAlyBcDWmOyJtuCz  # Corelli: Violin Sonatas, Op. 5, 3:05
+  search: Corelli Op 5 No 1 Adagio Manze Egarr
+  rights: embed-official
+  listened: false
+  notes: >-
+    The plain written line is a skeleton; Manze ornaments it freely, and
+    Egarr realizes the figured bass on the harpsichord. Check whether Manze
+    uses the ornamented version published by Roger in 1710 or his own.
+
+- id: bbking-every-day-regal
+  title: Every Day I Have the Blues (Live at the Regal)
+  artist: B.B. King
+  year: 1965
+  youtube: sl9tGmg4p88        # B.B. King - Topic (UMG), 3:09
+  spotify: 6E8jqiKej8Tv37A4s95R8b  # Live at the Regal, 3:09
+  search: B.B. King Every Day I Have the Blues Live at the Regal
+  rights: embed-official
+  listened: false
+  notes: >-
+    Recorded at the Regal Theater, Chicago, November 1964. Twelve-bar
+    choruses; King's guitar answers his voice and takes solo choruses. Avoid
+    Spotify 0UGcQbBQ2S6Pg7A9sj1aVa (a different listing, 2:41).
+
+- id: shankar-kaushi-kanhara
+  title: "Raga Kaushi Kanhara: Alap, Jor, Jhala (live)"
+  artist: Ravi Shankar, Anoushka Shankar (sitar)
+  year: 2000
+  youtube: VfvURA3U63w        # Ravi Shankar - Topic (Warner Classics), 19:02
+  spotify: 2JyC3GS1g0MG6pVZsGJaOT  # The Very Best of Ravi Shankar, 19:02
+  search: Ravi Shankar Kaushi Kanhara Alap Jor Jhala Full Circle Carnegie Hall
+  rights: embed-official
+  listened: false
+  notes: >-
+    From Full Circle: Carnegie Hall 2000. Unmetered ālāp, then a pulse
+    appears (jor) and speeds up into the fast strummed jhālā, all without
+    tabla. Mark the start of the jor and the jhālā by ear. Alternate
+    YouTube upload of the original album: oofLRxPfigw.

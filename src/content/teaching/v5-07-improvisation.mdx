@@ -1,0 +1,497 @@
+---
+title: "Improvisation and Open Forms: Composing in Real Time"
+volume: 5
+chapter: 7
+summary: Much of the world's music is made up as it is played. What improvisers actually work from (a referent such as a tune's changes, a rāg, or a groove, plus a stored vocabulary), how jazz, blues, Indian and Arabic music, and the Baroque each divide the fixed from the free, how twentieth-century composers built pieces that leave choices to the players, and what psychology and brain imaging can and can't say about composing under time pressure.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [pitch, note-names, octave, semitone, register, chord, root, cadence, voicing, dominant-seventh, counterpoint, beat, tempo, subdivision, groove, swing, microtiming, short-term-memory, chunking, pedal-point, dynamics, song-sections, twelve-bar-blues, contour, motif, melodic-transformation, ornament, stereo-panning, fugue, mode, drone, expressive-timing, theme-and-variations, motivic-development, call-and-response, dj-mixing, raga, pakad, gamaka, maqam, jins, sayr, taqsim, neutral-interval, ii-v-i, modal-jazz, chord-scale, comping, tala, sam, tihai]
+lintIgnore: [ternary-form] # "Da Capo" only as a publisher in the references
+introduces: [referent, idiomatic-improvisation, lick, head-solos, figured-bass, cadenza, galant-schema, aleatory, open-form, game-piece]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. One new lab, **Improvising over a referent**, in two views. In **The improviser**, a rule-based soloist plays a new chorus each time round a blues, a tune of ii–V–Is, a modal form, or an ālāp over a drone, and you steer it with three dials: how much it uses a stored vocabulary, how closely it follows the chords, and how much space it leaves. In **You improvise**, you play over the same loop on a keyboard whose keys change colour with the chords. There's also one figure (a map of fixed versus free), two tables, and a lot of listening. Then write your version in `src/content/chapters/v5-07-improvisation.mdx`.
+
+This chapter sits on top of several earlier ones: the jazz harmony of <ChapterRef to="extended-harmony" />, the rāg and maqām of <ChapterRef to="pitch-grammars" />, the rhythmic frameworks of <ChapterRef to="traditions" />, the cycles of <ChapterRef to="cyclic-forms" />, and the memory limits of <ChapterRef to="expectation" />. It doesn't cover how a band follows a soloist, or how players cue and listen to one another in real time; that's in <ChapterRef to="performance" />.
+</Callout>
+
+## The question
+
+A jazz pianist plays a solo she has never played before, at three hundred beats a minute, and it has phrases, a shape, a climax, and an ending that lands exactly at the end of the form. A sitarist spends forty minutes unfolding a rāg without a note of written music. A church organist is handed a hymn tune on a slip of paper and improvises a fugue on it. A rapper in a cypher rhymes for two minutes about the people standing around him.
+
+All of them are composing, and doing it at the speed of performance. The question for this chapter is how that's possible. A composer at a desk can try something, cross it out, and try again. An improviser can't. Every note is final the moment it's played, and the next one is due a fraction of a second later.
+
+The short answer, which the rest of the chapter fills in, is that nobody improvises from nothing. Improvisers work from a framework that fixes much of the music in advance, and from a store of material and habits built up over years. What's new in each performance is the way they're combined. And composers who wanted to share their authority with performers, from the 1950s on, ended up building frameworks of the same kind on purpose.
+
+## Composing under time pressure
+
+### A continuum, not a binary
+
+It's tempting to sort music into two kinds: composed (written down, fixed, played as written) and improvised (made up on the spot). Almost nothing fits either box cleanly.
+
+- A pianist playing a Chopin nocturne "as written" still chooses tempo, rubato, dynamics, and balance from moment to moment. In Chopin's own day, pianists also added ornaments of their own.
+- A jazz soloist "making it up" is playing over chord changes and a form that were fixed long before, often in phrases they have played many times.
+- A singer of a rāg improvises the ālāp, but within a grammar so specific that a wrong note is obvious to every listener in the room.
+
+The ethnomusicologist Bruno Nettl argued in 1974 that composition and improvisation are better seen as two ends of one continuum: both make new music from existing models, and they differ mainly in speed. A composer has time to revise; an improviser doesn't. Between the two ends lies almost all real practice, from ornamenting a fixed melody, through playing variations on a tune, to inventing a whole performance.
+
+### Idiomatic and free
+
+A second distinction cuts across the first. The guitarist Derek Bailey, in his book *Improvisation* (1980), separated **idiomatic** improvisation, which works inside a style and is judged by its rules (a flamenco guitarist, a Baroque organist, a bebop saxophonist), from **non-idiomatic** or "free" improvisation, which tries to belong to no style at all. Bailey came from the second world, the British free-improvisation scene of the 1960s, and his book is a sympathetic survey of both.
+
+Put the two distinctions together and you get a map.
+
+<ImprovMap />
+
+Most improvising traditions sit along the top: much is left open, but inside a shared idiom that performers and listeners both know. The composed open forms of the twentieth century, which this chapter reaches at the end, came in from below: composers deliberately cutting their pieces loose from a style, and handing some choices to the players. The two meet toward the bottom right, where free jazz and free improvisation make up almost everything.
+
+<Callout kind="verify" title="continuum and idiom">
+Check Nettl (1974), "Thoughts on improvisation: A comparative approach", *Musical Quarterly* 60(1), for the continuum argument and how he phrases the role of models. Check Bailey (1980; revised edition 1992) for the idiomatic/non-idiomatic distinction and his wording (I recall he preferred "free" to "non-idiomatic" for the music he played but used both). Check the claim that Chopin and his contemporaries added ornaments in performance (e.g. Eigeldinger, *Chopin: Pianist and Teacher*, on variants Chopin wrote into pupils' scores). The figure's placements are my judgment.
+</Callout>
+
+## What improvisers work from
+
+### The referent
+
+The most useful single idea here comes from Jeff Pressing, a composer and psychologist who wrote the standard early accounts of improvisation as a skill (1984, 1988, 1998). An improviser, Pressing said, works from a **referent**: a framework, set before the performance, that the improvisation is built on and measured against.
+
+- In jazz, the referent is usually a tune: its chord changes and its form (32 bars, say), and often its melody.
+- In the blues, it's the 12-bar chorus and its three chords.
+- In a rāg performance, it's the rāg: its notes, its characteristic phrases, its resting notes and its rules of ascent and descent, plus a tāl once the drum comes in.
+- In an Arabic taqsīm, it's the maqām and its conventional path (the *sayr* of <ChapterRef to="pitch-grammars" />).
+- In a funk band or at a drum circle, it's the groove.
+
+The referent does two jobs. For the improviser, it removes decisions: if the chords and the length of the chorus are fixed, they don't have to be invented, and all the improviser's attention can go to the line. For everyone else, it makes the improvisation followable. Bandmates know where they are, and so do listeners: a phrase that lands on the first bar of a new chorus, or on *sam* at the end of a tāl cycle, lands *because* everyone knew it was coming. That's the reference frame of <ChapterRef to="cyclic-forms" />, seen from the soloist's side.
+
+Referents come in different strengths. A bebop tune with a new chord every two beats is a tight referent; a modal tune with one chord for sixteen bars is a loose one; a free improvisation has almost none, and the players have to make one up as they go (a pedal note, a pulse, a texture that someone starts and the others join).
+
+### The knowledge base
+
+The other half of Pressing's account is the **knowledge base**: everything the improviser brings. It includes the idiom's rules (which notes fit which chords; which phrases belong to a rāg), a large store of material, and the motor skill to produce it without thinking.
+
+The material is the part musicians talk about most. Jazz players call their stored figures **licks**, and their collection of licks, patterns, and ways of approaching a chord their *vocabulary*. A lick might be an arpeggio up a dominant seventh, an *enclosure* (a note above and a note below a chord tone, then the chord tone itself), or a stock way through a ii–V–I. Learned in every key, a lick can be dropped onto any chord of the right type.
+
+This isn't a jazz secret. Analysts have found stored formulas everywhere they've looked:
+
+- In Charlie Parker's recorded solos, the musicologist Thomas Owens catalogued about a hundred short figures that Parker reused, transposed, and recombined. Later computer searches of large collections of jazz solos (Norgaard 2014; the Weimar Jazz Database project) confirm that repeated patterns of several notes make up a substantial part of what improvisers play, with large differences between players.
+- In the eighteenth century, composers and improvisers worked from a shared stock of two-voice patterns that Robert Gjerdingen (2007) named **galant schemata**: the Romanesca, the Prinner, the Monte, and a dozen more. Apprentices in Naples learned them by playing through bass lines called **partimenti** and improvising the upper parts, until the patterns were in their hands.
+- Rāg teaching passes on phrases along with rules: each rāg has its characteristic turns (its *pakad*, from <ChapterRef to="pitch-grammars" />), which the student learns by copying the teacher.
+- <ChapterRef to="transmission" cap /> meets the epic singers of the Balkans, who sang tales thousands of lines long by recombining stock phrases and stock scenes, and found that the same idea fits plainchant, the blues verse, and the jazz lick.
+
+The point isn't that improvisers just recite. It's that composing in real time is mostly *selection and combination*: choosing which stored unit to use next, varying it to fit, and joining units smoothly. Truly new material, never played before, is a smaller part of any improvisation than it sounds, and the skill lies in the choosing.
+
+<Callout kind="verify" title="Pressing and the formula studies">
+Check Pressing (1984) "Cognitive processes in improvisation" (in Crozier & Chapman, eds., *Cognitive Processes in the Perception of Art*), Pressing (1988) "Improvisation: methods and models" (in Sloboda, ed., *Generative Processes in Music*), and Pressing (1998) "Psychological constraints on improvisational expertise and communication" (in Nettl & Russell, eds., *In the Course of Performance*), for "referent" and "knowledge base" and how he defines them. Owens's dissertation (UCLA, 1974) for the "about a hundred" figures. Norgaard (2014), *Music Perception* 31(3), for what share of Parker's notes his pattern search found inside repeated patterns. The Weimar Jazz Database (Pfleiderer et al., eds., *Inside the Jazzomat*, 2017; Frieler et al. 2018 on patterns). Gjerdingen (2007) and Sanguinetti (2012) on schemata and partimenti, and the conservatories of Naples.
+</Callout>
+
+### A toy improviser
+
+The lab below is a rule-based improviser with exactly the two ingredients above and nothing else. Its referent is a 12-bar blues in F. Its knowledge base is a vocabulary of about a dozen licks, stored relative to a chord's root, and a habit for making a line note by note: move mostly by step, drift back toward the middle of the range, and on the beat prefer a note of the chord that's sounding. Each time round the blues, it improvises a new chorus.
+
+<ImprovLab referent="blues" modes={['listen']} />
+
+<Callout kind="try">
+1. Press **Play** and listen to two or three choruses with the default settings. The blue guide lines show the chord tones of each chord; watch them move when the chord changes to B♭7 in bar 2 and bar 5. Most of the blue notes on the roll sit on those lines.
+2. Turn **Vocabulary** to zero. The line is now made entirely note by note. It still follows the chords, but listen for what's missing: the little shapes that make a line sound like someone's *style*. Turn it to the top and the solo becomes a string of stock figures, with brackets marking each one.
+3. With **Vocabulary** back in the middle, turn **Follow changes** right down. The improviser now ignores the chords and plays as if every bar were F7. In the blues this hardly hurts, and the readout shows why: the blue notes of F fit over all three chords. That's one reason the blues is where so many players learn to improvise.
+4. Set **Phrasing** to **Ignoring it**. Phrases now start and stop anywhere. Then go back to **With the form**: each four-bar line of the blues gets its own phrase, starting just after the line begins and ending with a rest before the next. Which sounds more like a person?
+</Callout>
+
+The lab is not a model of how any real musician thinks. It's a demonstration that a surprisingly small set of rules over a strong referent produces something recognizably like a solo, and an honest picture of what the referent fixes (the chords, the form) and what's left to the player (everything else). The section *What the lab leaves out*, at the end of the chapter, lists what it can't do.
+
+### How improvisers learn
+
+Paul Berliner's *Thinking in Jazz* (1994) is the fullest account of how one tradition learns. Berliner, an ethnomusicologist, interviewed over fifty jazz musicians, and the picture that emerges is close to how a language is learned:
+
+- **Listening and imitation.** Young players learned solos from records by ear, singing them and then playing them note for note. Transcribing solos is still the core of jazz training.
+- **Building vocabulary.** From the solos they learned, they extracted phrases they liked, and practised them in all twelve keys and over different chords, until each became a unit they could produce without thinking.
+- **Learning tunes.** A working musician knows hundreds of standards: their melodies, their changes, and their forms. That repertoire is the stock of referents.
+- **Playing with others.** Jam sessions, where players of different levels sit in on the same tunes, were the classroom. A young player's mistakes were public, and so was their progress.
+
+Berliner's musicians describe moving from "playing licks" to "telling a story": from stitching stored phrases together to shaping a whole solo, varying the stored material so much that it sounds new. The same arc appears in other traditions' accounts of their own training, although each tradition learns in its own way: the rāg student by years of daily practice alongside a teacher, the eighteenth-century apprentice through partimenti, the rapper by writing rhymes and then freestyling them.
+
+<Callout kind="check">
+In the lab, set **Vocabulary** to the top and **Follow changes** to the top, then play a few choruses. Every note is "correct," and many come from good licks. Why might a jazz musician still say this solo isn't saying anything?
+<Answer>
+Because the licks are chosen at random, one after another, without any larger plan: no motif that comes back and develops, no rise toward a climax, no relation to what the improviser played a chorus ago or to what the band is doing. Berliner's musicians describe exactly this as the beginner's stage, stringing licks together. The skill they value is shaping a whole solo, which the lab doesn't attempt. Correctness against the referent is necessary but nowhere near sufficient.
+</Answer>
+</Callout>
+
+## Jazz: improvising over the changes
+
+### Head, solos, head
+
+<ChapterRef to="development" cap /> described a jazz performance as a theme and variations whose variations are improvised. The usual plan is **head, solos, head**. The band plays the tune (the head); then each soloist in turn improvises over its changes for one or more choruses, while the rhythm section keeps the form going; then the head returns to end. Near the end, soloists often **trade fours** with the drummer: four bars of saxophone, four of drums, four of trumpet, four of drums, around the form.
+
+The referent here is strong. A soloist who loses count of the bars is lost in front of everyone. Good soloists make the form audible in what they play: phrases that start at the top of a section, a strong chord tone at the arrival of the bridge, a climax that peaks near the last chorus.
+
+### Following the changes
+
+Over fast-moving changes, the improviser's main constraint is harmony. In <ChapterRef to="extended-harmony" />, chord–scale theory gave one answer to which notes fit; Berliner's players and historians of bebop describe another: thinking in chord tones, targeting the third or seventh of each new chord, and approaching it from a half step away. Bebop improvisers like Charlie Parker played lines that "make the changes" so clearly that you could reconstruct the chords from the melody alone.
+
+<ListeningCue track="parker-ko-ko" start="0:00">
+Charlie Parker, "Ko-Ko" (1945). After a composed introduction, Parker improvises two choruses on the chord changes of the standard "Cherokee," at a speed of well over a note per tenth of a second. The tune's melody never appears; the changes and the form are the whole referent. Listen for how often a phrase begins or ends at a section boundary.
+</ListeningCue>
+
+Switch the lab to the tune of ii–V–Is and watch the difference. The chords now change every two beats, and the keys shift (C, then B♭, then D♭, then C again).
+
+<ImprovLab referent="changes" referents={['changes', 'modal']} modes={['listen']} title="Tight and loose referents" />
+
+<Callout kind="try">
+1. Play the **ii–V–Is** with **Follow changes** at the top. Watch the guide lines jump with each chord, and the line follow them. Then turn it down to zero and play again: the improviser now plays everything in C. In bars 3 to 6 the roll fills with red notes, and you can hear them clash. Unlike the blues, these changes punish a player who ignores them.
+2. Look for the bracket labelled **ii–V line**: a stored figure that only fits where a ii chord moves to its V. A lick can be tied to a progression, not just to one chord.
+3. Switch to **Modal (D Dorian)**. Eight bars on one chord, four bars a half step up, four bars back. Turn **Follow changes** down and the bridge goes red, but the long A sections are almost untouched. With so few changes, the form (where the bridge falls) is most of what there is to follow.
+</Callout>
+
+### Modal jazz: fewer changes, more responsibility
+
+Modal jazz (<ChapterRef to="extended-harmony" />) loosened the referent. "So What" holds one chord for sixteen bars. That freed soloists from racing through changes, but it also took away the structure the changes had provided. With nothing forcing the line to move, the soloist has to make the shape: by building motifs and developing them, by moving in and out of the mode (playing "outside" deliberately and then resolving), and by working with the drummer to build intensity. John Coltrane's long solos over the vamps of "My Favorite Things" (<ChapterRef to="development" />) are the classic case: the referent is almost a drone, and the solo's architecture comes from the player.
+
+<ListeningCue track="miles-so-what" start="1:30" end="3:00">
+Miles Davis's solo on "So What" (1959). Listen for how sparing it is, how much space Miles leaves, and how he builds phrases from a few notes of D Dorian rather than running scales. Compare the density with Parker's "Ko-Ko."
+</ListeningCue>
+
+### The fully improvised concert
+
+At the far end, a performer can make up the referent itself. Keith Jarrett's solo concerts of the 1970s were improvised from the first note, with no tunes. Listen to how he does it: he finds a vamp or a two-chord pattern in the left hand, holds it for minutes, and improvises over it, then moves on to another. He builds his own referent and then improvises against it, as anyone does.
+
+<ListeningCue track="jarrett-koln-part-1" start="0:00" end="4:00">
+Keith Jarrett, *The Köln Concert*, Part I (1975). The opening phrase is famous, and nothing was planned. Listen for the left hand settling into a repeated pattern that becomes the ground for everything above it.
+</ListeningCue>
+
+<Callout kind="verify" title="jazz forms and examples">
+Check the description of head–solos–head and trading fours (Berliner 1994, ch. 12 or so; any standard jazz textbook). "Ko-Ko" (Savoy, 26 November 1945): based on the changes of Ray Noble's "Cherokee"; the introduction and ending are composed; who plays the trumpet in the introduction (often said to be Dizzy Gillespie). Its tempo (about 300 beats per minute, so eighth notes at 10 per second). Berliner on chord-tone thinking. The cue time for Miles's solo on "So What" (the same estimate as in earlier chapters). Jarrett's Köln Concert date (24 January 1975) and the story that he played a substandard piano; check whether that story belongs in your version.
+</Callout>
+
+## Blues, rock, and the jam
+
+### The blues solo
+
+The blues is the improvising tradition most listeners have heard most of. The referent is the 12-bar chorus. A singer improvises within it too, choosing which stock verses to sing and how to phrase them; and between the vocal lines, the guitar answers, in the call and response of <ChapterRef to="development" />. A blues guitar solo is a chorus or two of the guitar alone in the singer's place.
+
+As the lab showed, the blues scale's notes can be played over all three chords, so the harmonic constraint is loose. The constraints that matter are others: the phrase shape of the AAB lyric, the "cry" of a bent blue third, rhythmic placement against the shuffle, and above all a vocabulary of phrases that marks each player. B.B. King said he played as if he were singing; his solos are made of short, vocal phrases with long rests between them.
+
+<ListeningCue track="bbking-every-day-regal" start="0:00">
+B.B. King, live at the Regal Theater in Chicago (recorded 1964). Listen for the guitar answering each vocal line, and for the space in his phrases. Few notes, each one bent, shaken, and placed.
+</ListeningCue>
+
+### Composed solos and improvised ones
+
+Rock inherited the blues solo, but in a recording culture something odd happened. Many famous rock guitar solos were improvised in the studio, or pieced together from several takes, and then the record became the referent. Fans learn the solo note for note, and the guitarist often plays it more or less as recorded at every concert, because the audience expects to hear it. An improvisation became a composition by being recorded, in the same way James Moody's solo became a melody that singers learned (<ChapterRef to="transmission" />).
+
+### The jam band
+
+The other branch of rock went the other way. From the late 1960s, bands like the Grateful Dead (and later Phish and many others) made long collective improvisation the centre of their concerts. The referent is a song, often a simple one with a vamp, and the band leaves it for an exploration that might last twenty minutes before finding its way back, or into the next song. Every concert's version is different, which is why fans have traded tapes of the Dead's shows for decades.
+
+<ListeningCue track="dead-dark-star" start="0:00" end="5:00">
+The Grateful Dead, "Dark Star," from *Live/Dead* (recorded 1969). A slow two-chord groove, a short verse, and then the band improvises together, with no single soloist, for most of the next twenty minutes. Listen to who starts each new idea and how the others pick it up.
+</ListeningCue>
+
+<Callout kind="verify" title="blues, rock and jam">
+Check B.B. King's "I play as if I'm singing" (or similar) statement and its source; *Live at the Regal* recording date (21 November 1964) and release (1965). For "composed" rock solos, find a documented example before using one (for instance, an interview in which a guitarist describes building a famous solo from takes and then playing it as recorded live). Check the *Live/Dead* "Dark Star" date (27 February 1969, Fillmore West) and the claim about tape trading (the Dead allowed audience taping from the 1980s).
+</Callout>
+
+## Improvising inside a pitch grammar
+
+### Rāg: ālāp, jor, jhālā
+
+<ChapterRef to="pitch-grammars" cap /> described the stages of a Hindustani instrumental performance: an unmetered **ālāp**, then **jor** and **jhālā**, in which a pulse appears and speeds up, then a composition in tāl with the tabla. What that chapter didn't stress is how much of this is improvised. In a typical performance, the only pre-composed part is the short composition (the *gat* or *bandish*) of the last section; the ālāp, jor, and jhālā are all made in the moment, and so are the passages between returns of the composition.
+
+The referent in the ālāp is the rāg alone, with no beat and no harmony. The improviser's constraints are its notes, its characteristic phrases, its resting notes, and a convention of gradual unfolding: start low and slow, explore one region of the scale at a time, and reach the upper octave only after a long climb. A good ālāp is heard as a gradual revelation of the rāg.
+
+<ImprovLab referent="alap" modes={['listen']} title="An ālāp over a drone" />
+
+<Callout kind="try">
+1. Play it and watch the dashed line: the ceiling. Each phrase is allowed a little higher than the last, until the upper Ga, and the last phrases come home to Sa.
+2. Each phrase ends on a resting note (Sa, Ga, Pa, or Ni), held long against the drone. Watch the readout: almost every phrase ends on one.
+3. Turn **Follow the rāg** down. Natural Ma and other foreign notes creep in, and the ascents start to land on Sa and Pa, which Yaman's grammar usually skips on the way up. To anyone who knows the rāg, the result has stopped being Yaman.
+4. Turn **Vocabulary** up. More phrases come from the stock of Yaman's characteristic movements, like Ṇ R G, the approach to Ga from below that skips Sa. A rāg is partly a vocabulary.
+</Callout>
+
+The lab plays plain tones. A real ālāp lives in its slides and oscillations (the gamaka of <ChapterRef to="pitch-grammars" />), which the model leaves out.
+
+<ListeningCue track="sahasrabuddhe-yaman-alap" start="0:00">
+A sung ālāp in Yaman, the rāg in the lab. Listen for the slow unfolding, the long notes held against the drone, and the approach to Ga from Ni below Sa.
+</ListeningCue>
+
+<ListeningCue track="shankar-kaushi-kanhara" start="0:00">
+Ravi Shankar and Anoushka Shankar in rāg Kaushi Kanhara (2000). Skip ahead through the performance to hear the stages: the unmetered ālāp, the arrival of a steady pulse in the jor, and the fast, strummed jhālā, all improvised and all without the tabla.
+</ListeningCue>
+
+### In the tāl: landing on sam
+
+Once the tabla enters, the referent doubles: the rāg and the tāl. Between returns of the composition's opening phrase, the soloist improvises fast runs, rhythmic play against the cycle, and phrases that cross many beats. The rule of the game, as <ChapterRef to="traditions" /> described, is to land on *sam*, the first beat of the cycle, often with a tihai, a phrase played three times so that its last note hits *sam* exactly. The drummer improvises too, and the two often trade phrases, much as jazz players trade fours.
+
+Carnatic music, in South India, divides improvisation into named forms: *ālāpana* (the unmetered exploration, like the ālāp), *niraval* (improvised melodic variations on a single line of the composition's text), *kalpana svaras* (improvised passages sung to the note names), and the *tani āvartanam*, an extended solo for the percussionists. A concert listener knows which kind is happening, and judges each by its own rules.
+
+### Maqām: the taqsīm
+
+The Arabic taqsīm is the counterpart of the ālāp: a solo, unmetered improvisation that unfolds a maqām, often before a composed or metered piece. Its referent is the maqām's sayr, the conventional path from the lower jins up to the ghammāz and back (<ChapterRef to="pitch-grammars" />), and much of its art is modulation: leaving the main maqām for a related one by pivoting on a shared note, and finding a way home. The ethnomusicologist Ali Jihad Racy describes the ideal of *ṭarab*, an ecstatic state shared between performer and listeners, which a well-paced taqsīm is meant to bring about.
+
+<ListeningCue track="bashir-taqsim-rast" start="0:00">
+Munir Bashir's taqsīm in maqām Rast, which <ChapterRef to="scales" /> and <ChapterRef to="pitch-grammars" /> used for its neutral third. This time listen to it as an improvisation: how long each phrase is, where it comes to rest, and when the player first climbs into the upper jins.
+</ListeningCue>
+
+<Callout kind="verify" title="rāg and maqām improvisation">
+Check how much of a Hindustani instrumental performance is pre-composed (the gat; in vocal khayāl, the bandish), and the description of the improvised sections between returns of the composition's opening phrase (*mukhṛā*). The ālāp's register convention (start low, reach the upper octave late) and how far it holds across styles (dhrupad versus khayāl, sitar versus voice). Carnatic forms: ālāpana, niraval, kalpana svaras, tani āvartanam (Viswanathan & Allen 2004, *Music in South India*). Racy (2003) on ṭarab and the taqsīm. The Shankar Kaushi Kanhara track: whether it really contains all three stages, and where they begin. The lab's Yaman model: the resting notes chosen (S, G, P, N), and the rule that ascents skip Sa and Pa, are simplifications.
+</Callout>
+
+## Improvising in the European tradition
+
+### Figured bass and the ornamented melody
+
+The European classical tradition is now the great exception: a music played almost entirely from fixed scores. It wasn't always.
+
+In the Baroque, from about 1600 to 1750, most ensemble music had a **figured bass**. The composer wrote out the bass line, with small numbers above it (the figures) to show the chords. A keyboard or lute player read the bass and improvised everything else: the voicing, the rhythm of the chords, the figuration, sometimes a countermelody. This is the *basso continuo* of <ChapterRef to="harmony" />'s Pachelbel example. Two players realizing the same figured bass would play quite different notes.
+
+Melody players improvised too. A slow movement was often written as a plain line that the performer was expected to decorate with runs, turns, and trills, as much as their taste and skill allowed. In 1710 the Amsterdam publisher Estienne Roger printed the slow movements of Arcangelo Corelli's violin sonatas with heavy ornamentation, advertised as the way Corelli himself played them. They show how far the decoration could go: the written melody is a skeleton, and the performance fills it in.
+
+<ListeningCue track="corelli-op5-1-adagio" start="0:00">
+Corelli's Violin Sonata Op. 5 No. 1, slow movement, played by Andrew Manze, with Richard Egarr on harpsichord. Both are improvising: Manze ornaments a plain written line, and Egarr builds the harmony from the figured bass.
+</ListeningCue>
+
+### Cadenzas, preludes, fantasias
+
+In the Classical concerto, the orchestra stops near the end of the first movement on a chord that leaves the final cadence hanging, and the soloist plays alone: the **cadenza**. Originally it was improvised, a display of invention and technique on the movement's themes, ending with a trill that cues the orchestra back in. Writers of the time gave advice about it; the flautist Johann Joachim Quantz suggested in 1752 that a wind player's cadenza should fit into a single breath. Mozart wrote out cadenzas for some of his concertos, probably for pupils, and by the nineteenth century composers were writing them into the score; Beethoven's last piano concerto tells the soloist not to add one.
+
+Keyboard players also improvised whole pieces. Preludes (to set the key before a performance), fantasias, and fugues on a given subject were standard tests of a musician's skill; C. P. E. Bach's keyboard treatise of 1753–62 ends with a chapter on how to improvise a free fantasia. Bach, Mozart, Beethoven, Liszt, and Chopin were all famous improvisers. Over the nineteenth century, as performers came to play a fixed canon of other people's works, improvisation drained out of classical performance, a change <ChapterRef to="transmission" /> traces through the history of notation.
+
+### The organ loft
+
+One corner of the tradition never stopped. Church organists have always needed to fill time in the liturgy, and organists, especially in France and the Netherlands, kept improvisation at the centre of their training: an organist is handed a theme and expected to improvise a chorale prelude, a set of variations, a fugue, or a whole symphony on it. Improvisation competitions for organists (such as the one in Haarlem) still run.
+
+<ListeningCue track="cochereau-frere-jacques" start="0:00" end="4:00">
+Pierre Cochereau, organist of Notre-Dame de Paris, improvising variations on "Frère Jacques." The theme is a nursery tune; what he does with it uses every resource of the large French organ and of the variation forms in <ChapterRef to="development" />.
+</ListeningCue>
+
+Some classical performers today improvise their own cadenzas again, as the pianist and scholar Robert Levin does in Mozart, and partimento training has been revived in a few conservatories. They're reviving a practice, not inventing one.
+
+<Callout kind="verify" title="Baroque and Classical improvisation">
+Check: the description of figured-bass realization (Williams & Ledbetter, "Continuo", *Grove*); Roger's 1710 edition of Corelli's Op. 5 with ornamented adagios, and the debate over whether the ornaments are really Corelli's (Zaslaw 1996, *Early Music* 24(1)); Quantz, *Versuch* (1752), ch. 15, on the one-breath cadenza; which Mozart cadenzas survive and why they were written; Beethoven's instruction in the "Emperor" Concerto (Op. 73, 1809) not to add a cadenza; C. P. E. Bach, *Versuch über die wahre Art das Clavier zu spielen* (1753, 1762), final chapter on the free fantasia; the decline of improvisation in nineteenth-century classical performance (e.g. Gooley 2018, *Fantasies of Improvisation*); the French organ improvisation tradition (Paris Conservatoire organ class; Dupré, Tournemire, Cochereau); the Haarlem international improvisation competition (founded 1951?); Robert Levin's improvised cadenzas.
+</Callout>
+
+## More real-time traditions
+
+Improvisation runs through many more traditions than a chapter can visit. Three more show how wide the idea reaches.
+
+- **The lead drummer.** <ChapterRef to="traditions" cap /> met the Ewe lead drummer, who improvises from a repertoire of phrases over the fixed bell and support drums, calling changes for the dancers. The referent is the whole ensemble's pattern; the vocabulary is the repertoire of phrases, many of which correspond to spoken sentences.
+- **Freestyle rap.** In a cypher (a circle of rappers taking turns) or a battle, a rapper improvises rhymes over a beat, often about the people and things around them, which proves the verse wasn't written in advance. The beat and its bar structure are the referent; the rapper's vocabulary includes stock rhymes and flows, and the flow techniques of <ChapterRef to="words" />. Interestingly, the word's meaning has shifted: some older rappers say "freestyle" first meant a written verse not about any particular subject, and that improvised rhyming was "off the top of the head."
+- **The DJ set.** A DJ plays records, all of them fixed, but chooses which comes next and how to blend them in response to the dancers, for hours. <ChapterRef to="cyclic-forms" cap /> described the mixing itself. The set is an improvisation at the scale of the form, with whole records as the units.
+
+<Callout kind="verify" title="freestyle">
+Check the claim about the older meaning of "freestyle" (Kool Moe Dee's and Big Daddy Kane's accounts in Edwards 2009, *How to Rap*, or Bradley & DuBois 2010, *The Anthology of Rap*). For the cognitive side, Liu et al. (2012), *Scientific Reports* 2:834, scanned rappers freestyling versus performing a memorized verse; if you mention it, check its findings and that its caveats match those for Limb & Braun below.
+</Callout>
+
+## Open forms: composers hand over choices
+
+### Chance in composition and in performance
+
+In the 1950s, some composers in Europe and America began to build indeterminacy into their pieces, under the name **aleatory** music, from *alea*, Latin for dice. Two quite different things went under that name, and it's worth keeping them apart.
+
+- **Chance in composing.** John Cage composed *Music of Changes* (1951) by tossing coins to consult the *I Ching*, a Chinese book of divination, for each decision about pitch, duration, and dynamics. The result is a fully notated piano piece, played the same way every time. Chance replaced the composer's taste, but not the score. That's why the figure places it at the "fixed" end.
+- **Chance in performance.** Other pieces leave choices to the performer each time: which section comes next, how long to stay, which pitches to play, or how to read a score made of drawings. Cage's own *Concert for Piano and Orchestra* (1957–58) gives each player pages of material to use in any order and amount. Earle Brown's *December 1952* is a single page of black rectangles of different sizes, with no instructions about how they map onto sound. <ChapterRef to="transmission" cap /> returns to such scores as a kind of notation.
+
+Cage, interestingly, was wary of improvisation: he felt that players left free would fall back on their habits and their taste, which was exactly what he wanted to get away from. His answer was chance and precise instructions, not freedom.
+
+<ListeningCue track="brown-december-1952" start="0:00">
+David Tudor's realization of *December 1952*. Every performance of the score sounds different; this one is a sparse piano piece. Listen to it once without knowing the score, then think about how a page of rectangles could have produced it.
+</ListeningCue>
+
+### Open forms
+
+In an **open form**, the material is composed but the order or overall shape is decided in performance. Karlheinz Stockhausen's *Klavierstück XI* (1956) prints nineteen fragments on one large sheet. The pianist starts with whichever one their eye falls on, and at the end of each fragment reads a tempo and loudness marking that applies to whichever fragment they play next, again chosen at a glance. Pierre Boulez's Third Piano Sonata (1955–57) offers a more controlled set of routes through its sections, which he called a "mobile" form.
+
+<ListeningCue track="stockhausen-klavierstuck-xi" start="0:00">
+*Klavierstück XI*, played by Miharu Ogura. This is one of countless possible versions; another pianist, or the same one on another night, would play the fragments in a different order.
+</ListeningCue>
+
+Terry Riley's *In C* (1964), from <ChapterRef to="cyclic-forms" />, is an open form of another kind: the order of its 53 figures is fixed, but each player decides when to move on, so the combinations, and the texture, are different every time. It's a form built for players' choices, with a pulse as its referent.
+
+### Controlled aleatorism
+
+The Polish composer Witold Lutosławski heard a broadcast of Cage's *Concert for Piano and Orchestra* in 1960 and took from it a technique he used for the rest of his life. In the *ad libitum* sections of *Jeux vénitiens* (1961) and later works, every player's notes are written out, but each plays their part at their own speed, not in time with the others. The conductor cues the start and end of each section. The result is a shimmering, unsynchronized cloud whose harmony Lutosławski controlled exactly (he chose the pitches) and whose rhythmic detail he left to chance. He called it **controlled aleatorism**, and insisted the piece was still entirely his.
+
+<ListeningCue track="lutoslawski-jeux-venitiens" start="0:00">
+*Jeux vénitiens*, first movement. Listen for the passages where the instruments stop playing together and each line runs at its own pace, a texture no conductor could rehearse into place.
+</ListeningCue>
+
+### Game pieces and free improvisation
+
+John Zorn's *Cobra* (1984) is a **game piece**: it has no notes at all, only rules. A prompter stands in front of the band holding cards; players call for changes with hand signals (a cut to silence, a trade between two players, a sudden switch of material), and the prompter shows the card. What sounds is entirely improvised; how it's organized is entirely composed. Zorn has refused to publish the rules in full, and the piece is passed on by playing it.
+
+<ListeningCue track="zorn-cobra-tomobiki" start="0:00">
+A performance of *Cobra* by a Tokyo ensemble (1994). The sudden cuts and switches are the cards being called. You can't tell from the sound alone what the rules are, but you can hear that something is governing the changes.
+</ListeningCue>
+
+Meanwhile, jazz had reached the same territory from the other side. Ornette Coleman's *Free Jazz* (1960) put two quartets side by side, one in each stereo channel, improvising for 37 minutes with no chord changes and only brief composed passages to mark the sections. In Britain, groups like AMM and players like Derek Bailey went further, toward an improvisation that avoided every idiom, including jazz.
+
+<ListeningCue track="coleman-free-jazz" start="0:00" end="4:00">
+Ornette Coleman's double quartet, *Free Jazz*. With no changes to follow, what keeps eight players together? Listen for the pulse in the two drummers and bassists, and for how the other players respond to whoever is featured.
+</ListeningCue>
+
+The composer and trombonist George Lewis has pointed out that histories of "indeterminacy" in concert music often leave out its parallel history in jazz, and he named the two the "Eurological" and "Afrological" approaches to improvisation. The figure's two colours are one way of seeing his point: two traditions arriving at the same corner by different routes, each with its own reasons and its own sense of what freedom means.
+
+<DataTable title="What's fixed in an open form" caption="Some composed open forms and improvisational frameworks, what the composer fixes, and what is left to the players.">
+
+| Piece | Composer fixes | Players choose | Referent during performance |
+|---|---|---|---|
+| *Music of Changes* (Cage, 1951) | Every note (chosen by chance in composing) | Nothing beyond normal interpretation | The score |
+| *December 1952* (Brown) | A page of rectangles | Almost everything: how to read it | The drawing |
+| *Klavierstück XI* (Stockhausen, 1956) | Nineteen fragments | Their order, chosen at a glance | The fragments and the markings |
+| *In C* (Riley, 1964) | 53 figures in order | When to move to the next | The pulse |
+| *Jeux vénitiens* (Lutosławski, 1961) | Every part's notes; section starts and ends | The timing within each section | The conductor's cues |
+| *Cobra* (Zorn, 1984) | The rules and cues | All the music | The prompter's cards |
+| *Free Jazz* (Coleman, 1960) | A few ensemble passages; who's featured when | Everything else | Each other |
+
+</DataTable>
+
+<Callout kind="verify" title="open forms">
+Check: *Music of Changes* (1951) and Cage's coin-and-*I Ching* method; Cage's *Concert for Piano and Orchestra* (1957–58) and its performance freedom; Cage's distrust of improvisation (e.g. interviews in Kostelanetz, *Conversing with Cage*); *December 1952* (part of *Folio*, 1952–53) and whether its score has any instructions; *Klavierstück XI* (1956): 19 fragments, the rule that each fragment's ending markings apply to the next, and the ending (I believe the piece ends when one fragment has been reached a third time); Boulez's Third Sonata (1955–57), "Alea" (1957), and the term "mobile"; Lutosławski hearing Cage's *Concert* on Polish Radio in 1960 and *Jeux vénitiens* (1961); his phrase "controlled aleatorism" (or "limited aleatorism") and his insistence on authorship; *Cobra* (1984): the prompter, cards, hand cues, and Zorn's refusal to publish the rules; *Free Jazz* (recorded 21 December 1960, released 1961, about 37 minutes); AMM (formed 1965); Lewis (1996), "Improvised music after 1950: Afrological and Eurological perspectives", *Black Music Research Journal* 16(1).
+</Callout>
+
+## The mind under time pressure
+
+### The arithmetic of a fast solo
+
+At 300 beats per minute, a bebop soloist playing eighth notes plays ten notes a second. Simple reaction-time experiments show that consciously choosing between options takes a few hundred milliseconds. So a fast soloist can't be choosing each note one at a time. Pressing's answer, and the one most researchers accept, is that the units of choice are bigger than notes. The improviser chooses a lick, a pattern, or a target note a bar ahead, and a practised motor program fills in the notes.
+
+This is the chunking of <ChapterRef to="expectation" />, applied to production rather than listening. Short-term memory holds only a few items; an expert's items are whole phrases, so the same small memory controls far more music. It's also why improvisers practise licks in all keys: a unit has to be fast and automatic before it can be a unit of choice at speed.
+
+The psychologist Philip Johnson-Laird (2002) took the argument further with a computer model. He argued that the chord sequences of jazz are too complex to invent in real time and must be learned and stored in long-term memory, while the melody can be produced in real time by a simple process with almost no working memory: choose notes that fit the current chord and follow some constraints on contour and rhythm. The lab's note-by-note mode is close to his proposal. The model makes plausible lines, which suggests that the core of the skill doesn't need much working memory, though, as Johnson-Laird acknowledged, it doesn't make good solos.
+
+### Looking inside the brain
+
+The best-known experiment on improvisation is Charles Limb and Allen Braun's fMRI study (2008). Six professional jazz pianists lay in a scanner with a small plastic keyboard on their laps and played along with a recorded jazz quartet, either a memorized melody or an improvisation over the same changes. During improvisation, a large region at the side of the frontal lobe (the dorsolateral prefrontal cortex, associated with deliberate control and self-monitoring) became less active, and a region at the front of the midline (the medial prefrontal cortex, associated with self-expression and internally generated thought) became more active. The authors suggested that improvising involves switching off some self-censorship and switching on self-expression, and the study was widely reported as showing the brain "in the flow."
+
+It's a real result, but it's worth knowing what it can't show.
+
+- **The sample was small and the setting artificial.** Six players, lying down, on a one-and-a-half-octave keyboard, with their heads held still.
+- **The comparison carries a lot.** Improvising was compared with playing something memorized. Those differ in many ways at once (novelty, effort, enjoyment, the amount of choice), so a difference in brain activity can't be pinned on any one of them.
+- **Reading back from regions to mental states is weak.** The prefrontal regions involved are active in many tasks. Saying "less activity in this area means less self-monitoring" is an inference that brain imaging alone can't confirm, a problem known as reverse inference.
+- **Other studies disagree.** Bengtsson, Csíkszentmihályi, and Ullén (2007) scanned classical pianists improvising and found the dorsolateral prefrontal cortex *more* active, not less. The difference may lie in the tasks, the players, or the comparison. A 2015 review by Roger Beaty concluded that improvisation engages a changing balance between control networks and spontaneous networks, depending on the task and the player's expertise, rather than simply switching control off.
+
+A follow-up study by Donnay, Limb and colleagues (2014) had pairs of pianists trade fours in the scanner and reported activity in regions associated with language. It's an intriguing match to the musicians' metaphor of improvising as conversation, with the same caveats. The interaction between players is the subject of <ChapterRef to="performance" />.
+
+### Can listeners hear improvisation?
+
+One more measured question: does improvised music sound different? Annerose Engel and Peter Keller (2011) recorded jazz pianists improvising melodies, then had them learn and replay those same improvisations. Listeners, including non-musicians, could tell the improvised versions from the imitations slightly better than chance, apparently from small differences in timing and loudness. If the effect holds up, part of the excitement of improvised music is audible: listeners can sometimes hear that the player is deciding as they go.
+
+<Callout kind="check">
+A friend says: "Brain scans have proved that improvisation works by turning off the critical part of the brain." What would you say?
+<Answer>
+That one small, influential study (Limb & Braun 2008, six pianists) found less activity in the dorsolateral prefrontal cortex during improvisation than during a memorized melody, and interpreted it as reduced self-monitoring; that the interpretation relies on reverse inference from a brain region to a mental state; that the comparison (improvised versus memorized) differs in many ways at once; and that other studies (Bengtsson et al. 2007) found the opposite in that region. Reviews suggest the balance between control and spontaneity shifts with the task and expertise. "Proved" is far too strong.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="cognition and imaging">
+Check: the reaction-time figure for a choice (a few hundred milliseconds for choice reaction time; Pressing 1988 discusses this); Johnson-Laird (2002), *Music Perception* 19(3), for the exact claims about chord sequences, working memory, and his program; Limb & Braun (2008), *PLoS ONE* 3(2): e1679, for the number of pianists (six), the keyboard, the conditions (scale and jazz paradigms), and the regions reported (DLPFC and lateral orbital deactivation; medial prefrontal/frontal polar activation); Bengtsson, Csíkszentmihályi & Ullén (2007), *Journal of Cognitive Neuroscience* 19(5), for the DLPFC activation finding; Beaty (2015), *Neuroscience & Biobehavioral Reviews* 51, for the review's conclusion; Donnay et al. (2014), *PLoS ONE* 9(2): e88665, for the language-area findings during trading fours; Engel & Keller (2011), *Frontiers in Psychology* 2:83, for the listener task and how far above chance listeners were.
+</Callout>
+
+## Playing over a referent
+
+<ImprovLab initialMode="play" modes={['play', 'listen']} title="You improvise" />
+
+<Callout kind="try">
+1. Press **Play** with the blues and play along on the keys (tap them, or use the computer keyboard). Try to put a blue key, a chord tone, on each beat. Watch the colours change when the chord moves to B♭7.
+2. Switch to the **ii–V–Is**. The colours now change every two beats, and the readout of outside notes climbs. Try aiming only for the third of each chord (labelled 3 or ♭3): that one note per chord is enough to make the changes audible.
+3. Try the **Ālāp**. There are no chords and no beat; the blue keys are the resting notes. Play slowly, start low, and end each phrase on a blue key held long. Then compare your roll with the improviser's in the other view.
+</Callout>
+
+## What the lab leaves out
+
+The toy improviser is useful because it's so limited. Compare it with what the chapter has described, and the gaps are the interesting parts of the skill.
+
+- **No memory of its own solo.** Each phrase is chosen without regard to the last one. Real soloists develop motifs (<ChapterRef to="development" />), answer themselves, and build a shape across many choruses, rising toward a climax (<ChapterRef to="tension" />).
+- **No ears.** It doesn't listen to the rhythm section, and the rhythm section doesn't listen to it. In real jazz, the comping answers the soloist and the soloist answers back (<ChapterRef to="performance" />).
+- **No feel.** Every note is on the grid at one loudness. The microtiming and articulation of <ChapterRef to="groove" />, and the slides of the ālāp, are where much of an improviser's personality lives.
+- **A tiny vocabulary.** A dozen licks instead of thousands, chosen at random rather than for what they mean in the moment.
+
+Some generative systems have gone much further. George Lewis's *Voyager* (begun in 1987) is an improvising computer program that listens to human players and responds, and that Lewis designed to have musical "opinions" of its own; it has performed with many improvisers. Machine-learning models trained on large collections of solos can now produce convincing lines in a player's style. Whether any of them is improvising, rather than producing something improvisation-like, is a question about what we think improvisation is for.
+
+## The architecture of improvisation
+
+<DataTable title="Improvising traditions compared" caption="What's fixed in advance, what's made in performance, and how players learn the knowledge base, for the traditions in this chapter. Each row compresses a varied practice.">
+
+| Tradition | Referent | What's improvised | How it's learned |
+|---|---|---|---|
+| Bebop and jazz standards | The tune's changes and form | The solos; the bass line, comping, and drum part | Transcribing records, learning tunes and licks, jam sessions |
+| Modal jazz | A mode and the form's sections | Solos, with more freedom and less guidance | As above, plus motivic development |
+| Blues | The 12-bar chorus | Vocal phrasing, verses, guitar answers, solos | Imitation of records and other players |
+| Hindustani rāg | The rāg; then the tāl and a short composition | Ālāp, jor, jhālā; the passages between returns of the composition | Years of daily practice with a teacher |
+| Carnatic music | The rāga, the tāla, the composition | Ālāpana, niraval, kalpana svaras, the percussion solo | A teacher; a repertoire of compositions |
+| Arabic taqsīm | The maqām and its path | The whole taqsīm, including modulations | Listening, imitation, a teacher |
+| Baroque continuo and ornament | The bass and its figures; the written melody | The chords' realization; the ornaments | Rules of thoroughbass; partimenti; models |
+| Organ improvisation | A theme and a form (fugue, variations) | The whole piece | Conservatory training in forms and counterpoint |
+| Freestyle rap | The beat and its bars | The verse | Writing, memorizing, cyphers, battles |
+| Free improvisation | Little or none | Everything | Playing with others; unlearning habits |
+
+</DataTable>
+
+Read down the second column and the chapter's claim is visible: nobody improvises from nothing. Read down the third and fourth and you can see how differently traditions divide the work between the framework, the store of material, and the moment. Composition and improvisation share the same ingredients. What differs is the timing: how much is decided before the performance begins, and by whom.
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Why composition and improvisation are better seen as a continuum (Nettl), and Bailey's distinction between idiomatic and non-idiomatic improvisation.
+2. Pressing's referent and knowledge base, with examples of referents of different strengths (bebop changes, a modal vamp, a rāg, a groove, nothing).
+3. Licks, formulas, and schemata as the material improvisers recombine, with at least two examples from different traditions; and how improvisers learn (Berliner).
+4. Jazz: head–solos–head, trading fours, following the changes versus playing a mode; Parker, Miles, Jarrett as three referent strengths.
+5. The blues solo, the "composed" rock solo, and the jam band.
+6. Improvisation inside a pitch grammar: the ālāp's gradual unfolding, landing on sam in the tāl, the Carnatic forms, and the taqsīm.
+7. Improvisation in the European tradition: figured bass, ornamenting the adagio, the cadenza, the fantasia, the organ loft, and why it declined.
+8. Aleatory music, separating chance in composition from choice in performance; open forms (Stockhausen, Riley); controlled aleatorism (Lutosławski); game pieces (Zorn); free jazz and free improvisation; Lewis's two lineages.
+9. The cognitive constraints (speed, chunking, Johnson-Laird's low-memory melody), what the Limb & Braun study found, and why its interpretation is uncertain.
+
+**Decisions for your rewrite:**
+
+- **Spine.** The draft is a survey. You might pick one thread as the spine instead (the referent continuum, from Corelli to *Cobra*; or one jazz solo traced from the record to the transcription to the musician's vocabulary) and bring in the other traditions as contrasts.
+- **How much free music.** The open-form and free-improvisation sections could be shortened to a few paragraphs, or grown into the chapter's climax. Decide whether you find this music interesting; your enthusiasm, or lack of it, will show.
+- **The cognition section.** It could move to the start (lead with the arithmetic of a fast solo as the puzzle) or shrink to the main point plus the Limb & Braun caveats.
+- **Your own improvising.** If you play at all, try the lab's **You improvise** view (or your instrument) over a blues, and write about what you noticed you were relying on. A paragraph of first-hand experience would do more than any citation.
+- **Examples.** Swap in recordings you love: a jazz solo you can sing, a rāg performance you've heard live, a guitar solo you know note for note (and whether it was improvised).
+
+**Misconceptions to watch for:**
+
+- "Improvisation means making it up from nothing." Every tradition improvises from a referent and a learned vocabulary.
+- "Classical music doesn't improvise." It did, centrally, until the nineteenth century, and organists never stopped.
+- "Using licks is cheating." Every tradition's improvisers use stored material; the skill is in selection, variation, and shape.
+- "Aleatory music is improvised." Chance in composition (*Music of Changes*) produces a fixed score; many open forms leave only the order or timing free.
+- "Brain scans show improvisers switch off their inhibitions." One small study suggested something like it; others found the opposite; the interpretation is contested.
+- "Free improvisation has no rules." It avoids idioms, but players develop shared habits, and avoiding an idiom is itself a constraint.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Bailey, D. (1992). *Improvisation: Its Nature and Practice in Music* (rev. ed.). Da Capo. (First published 1980.)
+- Beaty, R. E. (2015). The neuroscience of musical improvisation. *Neuroscience & Biobehavioral Reviews*, 51, 108–117.
+- Bengtsson, S. L., Csíkszentmihályi, M., & Ullén, F. (2007). Cortical regions involved in the generation of musical structures during improvisation in pianists. *Journal of Cognitive Neuroscience*, 19(5), 830–842.
+- Berliner, P. F. (1994). *Thinking in Jazz: The Infinite Art of Improvisation*. University of Chicago Press.
+- Donnay, G. F., Rankin, S. K., Lopez-Gonzalez, M., Jiradejvong, P., & Limb, C. J. (2014). Neural substrates of interactive musical improvisation: An fMRI study of "trading fours" in jazz. *PLoS ONE*, 9(2), e88665.
+- Engel, A., & Keller, P. E. (2011). The perception of musical spontaneity in improvised and imitated jazz performances. *Frontiers in Psychology*, 2, 83.
+- Gjerdingen, R. O. (2007). *Music in the Galant Style*. Oxford University Press.
+- Gooley, D. (2018). *Fantasies of Improvisation: Free Playing in Nineteenth-Century Music*. Oxford University Press.
+- Johnson-Laird, P. N. (2002). How jazz musicians improvise. *Music Perception*, 19(3), 415–442.
+- Lewis, G. E. (1996). Improvised music after 1950: Afrological and Eurological perspectives. *Black Music Research Journal*, 16(1), 91–122.
+- Lewis, G. E. (2000). Too many notes: Computers, complexity and culture in *Voyager*. *Leonardo Music Journal*, 10, 33–39.
+- Limb, C. J., & Braun, A. R. (2008). Neural substrates of spontaneous musical performance: An fMRI study of jazz improvisation. *PLoS ONE*, 3(2), e1679.
+- Monson, I. (1996). *Saying Something: Jazz Improvisation and Interaction*. University of Chicago Press.
+- Nettl, B. (1974). Thoughts on improvisation: A comparative approach. *Musical Quarterly*, 60(1), 1–19.
+- Nettl, B., & Russell, M. (Eds.). (1998). *In the Course of Performance: Studies in the World of Musical Improvisation*. University of Chicago Press.
+- Norgaard, M. (2014). How jazz musicians improvise: The central role of auditory and motor patterns. *Music Perception*, 31(3), 271–287.
+- Owens, T. (1974). *Charlie Parker: Techniques of Improvisation* (PhD dissertation). University of California, Los Angeles.
+- Pfleiderer, M., Frieler, K., Abeßer, J., Zaddach, W.-G., & Burkhart, B. (Eds.). (2017). *Inside the Jazzomat: New Perspectives for Jazz Research*. Schott Campus.
+- Pressing, J. (1988). Improvisation: Methods and models. In J. A. Sloboda (Ed.), *Generative Processes in Music* (pp. 129–178). Oxford University Press.
+- Pressing, J. (1998). Psychological constraints on improvisational expertise and communication. In B. Nettl & M. Russell (Eds.), *In the Course of Performance* (pp. 47–67). University of Chicago Press.
+- Racy, A. J. (2003). *Making Music in the Arab World: The Culture and Artistry of Ṭarab*. Cambridge University Press.
+- Sanguinetti, G. (2012). *The Art of Partimento: History, Theory, and Practice*. Oxford University Press.
+- Viswanathan, T., & Allen, M. H. (2004). *Music in South India*. Oxford University Press.
+- Zaslaw, N. (1996). Ornaments for Corelli's violin sonatas, op. 5. *Early Music*, 24(1), 95–116.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (publisher, year, volume, pages), especially: the Bailey edition and publisher; Pressing 1988's page range; Norgaard 2014's pages; the *Inside the Jazzomat* editors and publisher; Zaslaw 1996's title and pages; Gooley 2018's subtitle. Add Pressing (1984) if you cite it, and Edwards (2009) if you keep the freestyle aside.
+</Callout>
