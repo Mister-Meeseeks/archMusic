@@ -1185,7 +1185,7 @@
 - id: song-sections
   term: Song sections
   category: Form & tension
-  introducedIn: v5-02 # v5-02: moved earlier (was v5-04); the repetition table needs verse and chorus
+  introducedIn: v5-01 # v5-01: moved earlier (was v5-02, before that v5-04); the phrase chapter needs verse and chorus for pop phrase lengths
   deepIn: v5-05
   aliases: [verse, verses, chorus, choruses, pre-chorus, bridge section]
   def: >-
@@ -3317,3 +3317,108 @@
     Extending the row idea from pitch to duration, loudness and attack, so
     that every note's properties come from a predetermined series.
     Associated with Babbitt, Boulez and Stockhausen around 1947–1955.
+
+# ---------- v5-01: the phrase and recognizable units ----------
+# "period" alone is not an alias of musical-period: the plain word is the
+# physics concept "period" (v1-01). "sentence" alone isn't one either: v5-02
+# uses the word for the structure in passing, but also in its everyday sense.
+- id: boundary-cues
+  term: Boundary cues (segmentation)
+  category: Form & tension
+  introducedIn: v5-01
+  aliases: [boundary cue, boundary cues, segmentation cue, segmentation cues, GPR, GPRs]
+  def: >-
+    The features of a melody that make listeners hear a group ending: a
+    rest, a long note, a leap, a change of note length or of register, a
+    return of the opening, a cadence. Lerdahl and Jackendoff wrote them down as
+    grouping preference rules (GPRs); listeners agree on strong boundaries
+    and disagree on weak ones.
+
+- id: musical-period
+  term: Period (antecedent and consequent)
+  category: Form & tension
+  introducedIn: v5-01
+  deepIn: v5-05
+  aliases: [parallel period, parallel periods, contrasting period, contrasting periods, antecedent phrase, consequent phrase, double period]
+  def: >-
+    An eight-bar theme (in the classical norm) made of two phrases that begin
+    alike: the antecedent ends with a weak cadence (often a half cadence),
+    the consequent answers with a strong one (a perfect authentic cadence).
+    Question and answer.
+
+- id: musical-sentence
+  term: Sentence (presentation and continuation)
+  category: Form & tension
+  introducedIn: v5-01
+  deepIn: v5-05
+  aliases: [basic idea, basic ideas, contrasting idea, contrasting ideas, cadential idea, presentation phrase, continuation phrase, Satz]
+  def: >-
+    An eight-bar theme (in the classical norm) that states a two-bar basic
+    idea, repeats it, then breaks it into shorter fragments that speed toward
+    a cadence. Named by Schoenberg; the textbook example is the opening of
+    Beethoven's first piano sonata.
+
+- id: authentic-cadence-types
+  term: Perfect and imperfect authentic cadence
+  category: Harmony & style
+  introducedIn: v5-01
+  aliases: [perfect authentic cadence, perfect authentic cadences, imperfect authentic cadence, imperfect authentic cadences, PAC, IAC]
+  def: >-
+    Two strengths of dominant-to-tonic ending. In a perfect authentic cadence
+    both chords are in root position and the melody lands on the tonic note:
+    the strongest full stop. In an imperfect one the melody ends on degree 3
+    or 5 (or a chord is inverted): home, but less final.
+
+- id: hypermeter
+  term: Hypermeter
+  category: Rhythm
+  introducedIn: v5-01
+  aliases: [hypermeter, hypermeters, hypermetric, hypermetrical, hypermeasure, hypermeasures, hyperbeat, hyperbeats]
+  def: >-
+    Meter at the level of whole bars: bars grouped into strong and weak, usually
+    in fours, so that bar 1 of a four-bar unit feels like a downbeat. It is why
+    phrases of four and eight bars feel regular and a three-bar or five-bar
+    phrase feels off-balance.
+
+- id: phrase-expansion
+  term: Phrase expansion and extension
+  category: Form & tension
+  introducedIn: v5-01
+  aliases: [phrase expansion, phrase expansions, phrase extension, phrase extensions, cadential extension, evaded cadence, evaded cadences, one-more-time technique]
+  def: >-
+    Making a phrase longer than its norm. An extension adds bars after the
+    cadence (a repeated cadence, a tag); an expansion adds them inside, for
+    instance by sidestepping the expected cadence (a deceptive or evaded
+    cadence) and trying again.
+
+- id: elision
+  term: Elision (phrase overlap)
+  category: Form & tension
+  introducedIn: v5-01
+  aliases: [elision, elisions, elided, elide, elides, phrase overlap, phrase overlaps]
+  def: >-
+    One phrase's last bar doubling as the next phrase's first: the cadence
+    arrives on the same downbeat that starts something new, so the music
+    never stops to breathe. It removes a bar from the regular count.
+
+- id: hookline
+  term: Hook
+  category: Form & tension
+  introducedIn: v5-01
+  aliases: [hookline, hooklines, vocal hook, vocal hooks, melodic hook, melodic hooks, lyric hook, lyric hooks]
+  def: >-
+    In pop, the short, catchy unit a song is built to be remembered by: usually
+    a melodic phrase sung to the title words, sometimes an instrumental riff or
+    a sound. It repeats, usually in the chorus, and it's designed as a single
+    chunk.
+
+- id: tihai
+  term: Tihai
+  category: Rhythm
+  introducedIn: v5-01
+  aliases: [tihai, tihais, tihāī]
+  def: >-
+    In Hindustani music, a phrase played three times in a row, timed so that
+    its last note lands exactly on sam, the first beat of the tāla cycle. A
+    cadence made of rhythm: it signals an ending (of a composition, an
+    improvised passage, or a whole performance).

@@ -1,0 +1,109 @@
+---
+// The two standard eight-bar themes of classical music, drawn as nested
+// brackets over the same eight bars: the period (antecedent + consequent) and
+// the sentence (presentation + continuation). Same color = same material.
+// Cadences are tagged at the bar where they arrive. The dots over the bar
+// numbers are a regular four-bar hypermeter (bar 1 strongest, bar 3 next).
+// Proportions follow Caplin's (1998) textbook models, not any one piece.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const X0 = 150;
+const X1 = 670;
+const BW = (X1 - X0) / 8;
+const bx = (bar: number) => r(X0 + bar * BW); // bar is 0-based position
+
+type Block = { from: number; len: number; label: string; k: string };
+type Bracket = { from: number; len: number; label: string };
+type Row = { name: string; ex: string; blocks: Block[]; halves: Bracket[]; whole: string; cads: { bar: number; label: string; open?: boolean }[] };
+
+const rows: Row[] = [
+  {
+    name: 'Period',
+    ex: 'e.g. Mozart, K. 331',
+    blocks: [
+      { from: 0, len: 2, label: 'basic idea', k: 'a' },
+      { from: 2, len: 2, label: 'contrasting idea', k: 'b' },
+      { from: 4, len: 2, label: 'basic idea', k: 'a' },
+      { from: 6, len: 2, label: 'contrasting idea', k: 'b' },
+    ],
+    halves: [
+      { from: 0, len: 4, label: 'antecedent' },
+      { from: 4, len: 4, label: 'consequent' },
+    ],
+    whole: 'period: question and answer',
+    cads: [
+      { bar: 4, label: 'weak (HC)', open: true },
+      { bar: 8, label: 'strong (PAC)' },
+    ],
+  },
+  {
+    name: 'Sentence',
+    ex: 'e.g. Beethoven, Op. 2 No. 1',
+    blocks: [
+      { from: 0, len: 2, label: 'basic idea', k: 'a' },
+      { from: 2, len: 2, label: 'basic idea again', k: 'a' },
+      { from: 4, len: 1, label: 'frag.', k: 'c' },
+      { from: 5, len: 1, label: 'frag.', k: 'c' },
+      { from: 6, len: 2, label: 'cadential idea', k: 'd' },
+    ],
+    halves: [
+      { from: 0, len: 4, label: 'presentation' },
+      { from: 4, len: 4, label: 'continuation → cadence' },
+    ],
+    whole: 'sentence: state, repeat, break up, close',
+    cads: [{ bar: 8, label: 'HC or PAC' }],
+  },
+];
+
+const TOP = 30;
+const ROW = 128;
+const H = TOP + rows.length * ROW;
+const hyper = [4.5, 2, 3, 2, 4.5, 2, 3, 2];
+const bracket = (x0: number, x1: number, y: number) => `M${x0},${y - 6} L${x0},${y} L${x1},${y} L${x1},${y - 6}`;
+---
+
+<Figure
+  title="Period and sentence"
+  caption="The two eight-bar themes of classical music over the same eight bars. Same color means the same material. Read down: two-bar units, then four-bar phrases, then the whole theme. In the period, the second phrase starts like the first and ends more firmly; the cadence at bar 4 leaves a question that bar 8 answers. In the sentence, an idea is stated and repeated, then broken into one-bar fragments that speed toward the cadence. The dots over the bar numbers are the hypermeter: a regular four-bar pattern of strong and weak bars. Proportions are the textbook norms (after Caplin), not a transcription of either piece; real themes stretch and bend them."
+>
+  <svg viewBox={`0 0 680 ${H}`} role="img" aria-label="Nested bracket diagrams of the period and the sentence over eight bars">
+    {Array.from({ length: 8 }, (_, b) => (
+      <g>
+        <text x={r(bx(b) + BW / 2 - 6)} y="16" text-anchor="middle" class="fig-s">{b + 1}</text>
+        <circle cx={r(bx(b) + BW / 2 + 6)} cy="12" r={hyper[b]} class="fig-bar" />
+        <line x1={bx(b)} x2={bx(b)} y1="22" y2={H - 4} class="fig-thin" stroke-dasharray={b % 4 === 0 ? undefined : '2 4'} />
+      </g>
+    ))}
+    <line x1={X1} x2={X1} y1="22" y2={H - 4} class="fig-thin" />
+    {rows.map((row, i) => {
+      const y = TOP + i * ROW + 10;
+      return (
+        <g>
+          <text x="10" y={y + 18} class="fig-t">{row.name}</text>
+          <text x="10" y={y + 34} class="fig-s">{row.ex}</text>
+          {row.blocks.map((b) => (
+            <g>
+              <rect x={r(bx(b.from) + 2)} y={y} width={r(b.len * BW - 4)} height="28" rx="4" class={`fig-sec is-${b.k}`} />
+              <text x={r(bx(b.from) + (b.len * BW) / 2)} y={y + 18} text-anchor="middle" class={b.len > 1 ? 'fig-sec-l' : 'fig-sec-l is-tight'}>{b.label}</text>
+            </g>
+          ))}
+          {row.halves.map((h) => (
+            <g>
+              <path d={bracket(r(bx(h.from) + 4), r(bx(h.from + h.len) - 4), y + 50)} class="fig-line" />
+              <text x={r(bx(h.from) + (h.len * BW) / 2)} y={y + 64} text-anchor="middle" class="fig-s">{h.label}</text>
+            </g>
+          ))}
+          <path d={bracket(bx(0) + 4, bx(8) - 4, y + 84)} class="fig-line" />
+          <text x={r(bx(0) + 4 * BW)} y={y + 98} text-anchor="middle" class="fig-t">{row.whole}</text>
+          {row.cads.map((c) => (
+            <g>
+              <path d={`M${bx(c.bar) - 2},${y - 4} l-6,-6 l12,0 Z`} class={c.open ? 'fig-b' : 'fig-a'} />
+              <text x={bx(c.bar) - 10} y={y - 7} text-anchor="end" class="fig-s">{c.label}</text>
+            </g>
+          ))}
+        </g>
+      );
+    })}
+  </svg>
+</Figure>

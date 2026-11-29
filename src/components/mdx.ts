@@ -98,6 +98,10 @@ import SourceFilter from './figures/SourceFilter.astro';
 // v3-09
 import RowLab from './embeds/RowLab.astro';
 
+// v5-01
+import PhraseLab from './embeds/PhraseLab.astro';
+import PhraseTypes from './figures/PhraseTypes.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -192,4 +196,8 @@ export const mdxComponents = {
   InventionToUse,
   // v3-09
   RowLab,
+
+  // v5-01
+  PhraseLab,
+  PhraseTypes,
 };

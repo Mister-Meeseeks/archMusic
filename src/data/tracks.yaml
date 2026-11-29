@@ -2240,3 +2240,48 @@
     The original 1968 film recording, conducted by Goldsmith. A score often
     described as using twelve-tone and other post-tonal techniques, with
     unusual percussion; confirm how strictly serial it is.
+
+# ---------- v5-01: the phrase ----------
+- id: mozart-k331-uchida
+  title: "Piano Sonata No. 11 in A major, K. 331: I. Andante grazioso"
+  artist: Wolfgang Amadeus Mozart; Mitsuko Uchida
+  year: 1984
+  youtube: jmm2hMDLOoU        # Mitsuko Uchida - Topic, "... K. 331 "Alla Turca": I. Tema (Andante grazioso) con variazioni", 13:58
+  spotify: 0XVpU0znEFsQ8oUfRtH51a  # Mozart: The Piano Sonatas (5 CDs), 13:58
+  search: Mitsuko Uchida Mozart Piano Sonata K. 331 Andante grazioso
+  rights: embed-official
+  listened: false
+  notes: >-
+    Uchida's Philips sonata cycle (℗ 1984), the theme and six variations as
+    one track; both sites have it at 13:58. The theme's first eight bars (the
+    period) take roughly the first 20–25 seconds, then repeat. Times estimated.
+
+- id: mozart-k331-say
+  title: "Piano Sonata No. 11 in A major, K. 331: I. Andante grazioso"
+  artist: Wolfgang Amadeus Mozart; Fazıl Say
+  year: 2016
+  youtube: neSXUUKafkk        # Fazıl Say - Topic, 14:13
+  spotify: 67P27XJlQeJWf3YC7G8Taf  # Mozart: Complete Piano Sonatas (Warner Classics), 14:13
+  search: Fazil Say Mozart Piano Sonata K. 331 Andante grazioso
+  rights: embed-official
+  listened: false
+  notes: >-
+    Say's complete sonatas (℗ 2016); both sites have it at 14:13. Known for
+    free, personal phrasing, so it pairs with Uchida for comparing how two
+    performers shape the same eight bars. Confirm by ear that the difference is
+    audible in the theme.
+
+- id: beethoven-op2no1-levit
+  title: "Piano Sonata No. 1 in F minor, Op. 2 No. 1: I. Allegro"
+  artist: Ludwig van Beethoven; Igor Levit
+  year: 2019
+  youtube: 2NaGFZDeNZo        # Igor Levit - Topic, 3:42
+  spotify: 0UdrIqOLucWFrrXdbgdwJM  # Beethoven: The Complete Piano Sonatas (Sony Classical), 3:42
+  search: Igor Levit Beethoven Piano Sonata No. 1 Op. 2 No. 1 Allegro
+  rights: embed-official
+  listened: false
+  notes: >-
+    The opening eight bars are the textbook sentence (Caplin's example):
+    a rising two-bar idea on F minor, the same idea on the dominant, then
+    fragments that speed up to a half cadence. They last about the first ten
+    seconds. Check whether Levit takes the exposition repeat.

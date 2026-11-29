@@ -1183,3 +1183,53 @@ main { padding: 0 1rem 6rem; }
 .w-plot path.rl-prof { stroke: var(--ink); stroke-width: 1.2; opacity: 0.5; }
 .rl-prof-dot { fill: var(--ink); }
 .rl-quizclock { max-width: 17rem; }
+
+/* ---------- v5-01: PhraseLab ---------- */
+.ph-stack { display: grid; gap: 0.3rem; }
+.ph-row { display: grid; gap: 0.3rem; }
+.ph-verdict { text-align: center; font: 600 0.9rem var(--sans); padding: 0.25rem 0.4rem; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface-2); }
+.ph-verdict.is-period, .ph-verdict.is-sentence { border-color: var(--match); background: color-mix(in srgb, var(--match) 14%, var(--surface)); }
+.ph-verdict.is-deceptive, .ph-verdict.is-open, .ph-verdict.is-double-close { border-color: var(--tone-b); background: color-mix(in srgb, var(--tone-b) 12%, var(--surface)); }
+.ph-half { text-align: center; font-size: 0.78rem; color: var(--ink); padding: 0.15rem 0.3rem; border-bottom: 2px solid var(--tone-a); }
+.ph-half.is-ext { border-bottom-style: dashed; color: var(--muted); }
+.ph-slot {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 0.05rem; min-width: 0;
+  padding: 0.3rem 0.45rem; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface);
+  color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.ph-slot:hover:not(:disabled) { border-color: var(--ink); }
+.ph-slot.is-sel { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.ph-slot.is-ext { border-style: dashed; cursor: default; }
+.ph-slot > span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ph-slot-bars { font-size: 0.66rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.ph-slot-unit { font-size: 0.82rem; font-weight: 600; }
+.ph-slot-role { font-size: 0.72rem; color: var(--muted); font-style: italic; }
+.ph-meter { display: grid; gap: 0.15rem; min-width: 0; }
+.ph-cad { font: 600 0.78rem var(--sans); }
+.ph-mrow { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem; align-items: center; }
+.ph-mlabel { font-size: 0.64rem; color: var(--muted); width: 3.6rem; }
+.ph-track { height: 0.45rem; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+.ph-fill { display: block; height: 100%; }
+.ph-fill.is-b { background: var(--tone-a); }
+.ph-fill.is-c { background: var(--match); }
+.ph-unitline { stroke: var(--muted); stroke-width: 1; opacity: 0.6; }
+.ph-extband { fill: color-mix(in srgb, var(--tone-b) 7%, transparent); }
+.ph-hyper { fill: var(--accent); }
+.ph-hyper.is-ext { fill: var(--muted); }
+.ph-mark { stroke: var(--tone-b); stroke-width: 2; }
+.ph-mark-head { fill: var(--tone-b); }
+.ph-cue { fill: color-mix(in srgb, var(--muted) 45%, transparent); }
+.ph-cue.is-peak { fill: var(--accent); }
+.ph-hit { fill: transparent; cursor: pointer; }
+.ph-hit:hover { fill: var(--band); }
+.ph-muted { color: var(--muted); }
+.ph-cuelist { margin: 0; padding-left: 1.1rem; font-size: 0.84rem; display: grid; gap: 0.1rem; }
+.ph-cuelist li.is-hit { color: var(--match); }
+.ph-cuebar { font-weight: 600; }
+@media (max-width: 560px) {
+  .ph-slot { padding: 0.25rem 0.3rem; }
+  .ph-slot-unit { font-size: 0.72rem; white-space: normal !important; }
+  .ph-slot-role { display: none; }
+  .ph-mlabel { width: auto; font-size: 0.58rem; }
+  .ph-mrow { grid-template-columns: 1fr; gap: 0; }
+}
