@@ -2348,3 +2348,103 @@
     gated-reverb fill: a huge, bright room sound cut off abruptly after each
     hit. Engineered by Hugh Padgham, who with Collins had found the effect on
     Peter Gabriel's third album (1980).
+
+# ---------- v4-06: sampling, looping, distortion, filtering, stretching ----------
+- id: beatles-strawberry-fields
+  title: Strawberry Fields Forever
+  artist: The Beatles
+  year: 1967
+  youtube: 10LSq_J5ol4        # The Beatles - Topic, Remastered 2009
+  spotify: 3Am0IbOxmvlSXro7N5iSfZ  # Magical Mystery Tour (Remastered 2009), 4:07
+  search: The Beatles Strawberry Fields Forever
+  rights: embed-official
+  listened: false
+  notes: >-
+    The opening flute sound is a Mellotron (tape-strip "sampler"), played by
+    Paul McCartney. Listen for real flute attacks and a slight tape waver.
+
+- id: seville-witch-doctor
+  title: Witch Doctor
+  artist: David Seville (Ross Bagdasarian)
+  year: 1958
+  youtube: BD9QqlrjSgU        # David Seville - Topic, "Witch Doctor (Classic Version)"
+  spotify: 2sbSOIo4s5x87DVi3X1sJj  # "Witch Doctor - 1958 recording", on Alvin & The Chipmunks (OST), 2:20
+  search: David Seville Witch Doctor 1958
+  rights: embed-official
+  listened: false
+  notes: >-
+    The high "witch doctor" voice was sung slowly and played back at double
+    speed (varispeed), raising pitch and formants together. Check that the
+    YouTube "Classic Version" is the 1958 recording and matches the Spotify
+    track (the Spotify listing says "1958 recording"); estimate cue times by ear.
+
+- id: kanye-through-the-wire
+  title: Through The Wire
+  artist: Kanye West
+  year: 2003
+  youtube: AE8y25CcE6s        # Kanye West - Topic
+  spotify: 4mmkhcEm1Ljy1U9nwtsxUo  # The College Dropout (2004), 3:41
+  search: Kanye West Through The Wire
+  rights: embed-official
+  listened: false
+  notes: >-
+    Built on a sped-up loop of Chaka Khan's "Through the Fire" (1984): the
+    "chipmunk soul" sound, with the formants raised along with the pitch.
+    Explicit lyrics; the edited version exists on Spotify if needed.
+
+- id: pete-rock-troy
+  title: They Reminisce Over You (T.R.O.Y.)
+  artist: Pete Rock & C.L. Smooth
+  year: 1992
+  youtube: 0xZHe8Q8Mlk        # Pete Rock - Topic (Elektra / Warner)
+  spotify: 2Mb3zpobD0CvJGWv6NpsPy  # Mecca And The Soul Brother (1992), 4:47
+  search: Pete Rock CL Smooth They Reminisce Over You
+  rights: embed-official
+  listened: false
+  notes: >-
+    A landmark of sampler-era hip-hop production: a looped saxophone phrase
+    (usually credited to Tom Scott and the California Dreamers, "Today", 1967)
+    over programmed sampled drums, with a dark, gritty texture. Confirm the
+    sample source and the SP-1200 attribution.
+
+- id: fatboy-slim-rockafeller-skank
+  title: The Rockafeller Skank
+  artist: Fatboy Slim
+  year: 1998
+  youtube: ZocZDQDLKg4        # Fatboy Slim - Topic; confirm it is the album version (6:54)
+  spotify: 7mCQK9YB25WZw1saUjfL4e  # You've Come A Long Way Baby (1998), 6:54
+  search: Fatboy Slim The Rockafeller Skank album version
+  rights: embed-official
+  listened: false
+  notes: >-
+    Candidate example of a slowed or stretched passage near the end of the
+    album version. Unverified: decide by ear whether it is varispeed (pitch
+    drops with tempo) or time-stretching (pitch holds, grains audible), or
+    replace it with a clearer time-stretch example.
+
+- id: stones-satisfaction
+  title: (I Can't Get No) Satisfaction
+  artist: The Rolling Stones
+  year: 1965
+  youtube: MSSxnv1_J2g        # The Rolling Stones - Topic (ABKCO), mono
+  spotify: 2PzU4IB8Dr6mxV3lHuaG34  # Out Of Our Heads, mono, 3:43
+  search: The Rolling Stones Satisfaction 1965 mono
+  rights: embed-official
+  listened: false
+  notes: >-
+    The riff is played through a Gibson Maestro FZ-1 Fuzz-Tone: hard-clipping
+    fuzz turning a single guitar line into a buzzing, sustained tone.
+
+- id: stardust-music-sounds-better
+  title: Music Sounds Better With You
+  artist: Stardust (Thomas Bangalter, Alan Braxe, Benjamin Diamond)
+  year: 1998
+  youtube: Hf244LCkkLc        # Stardust - Topic
+  spotify: 303ccTay2FiDTZ9fZ2AdBt  # Music Sounds Better With You (single), 6:43
+  search: Stardust Music Sounds Better With You
+  rights: embed-official
+  listened: false
+  notes: >-
+    Filter house: a looped phrase sampled from Chaka Khan's "Fate" (1981)
+    with a low-pass filter opening and closing over many bars. Check that the
+    Topic upload is the full 6:43 version and confirm cue times.

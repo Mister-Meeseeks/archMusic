@@ -106,6 +106,10 @@ import PhraseTypes from './figures/PhraseTypes.astro';
 import RoomLab from './embeds/RoomLab.astro';
 import PolarPatterns from './figures/PolarPatterns.astro';
 
+// v4-06
+import SampleLab from './embeds/SampleLab.astro';
+import SamplingGrid from './figures/SamplingGrid.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -208,4 +212,8 @@ export const mdxComponents = {
   // v4-07
   RoomLab,
   PolarPatterns,
+
+  // v4-06
+  SampleLab,
+  SamplingGrid,
 };

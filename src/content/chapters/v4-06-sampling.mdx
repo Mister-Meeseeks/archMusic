@@ -1,0 +1,27 @@
+---
+title: "Sampling, Looping, Distortion, Filtering, Stretching"
+volume: 4
+chapter: 6
+summary: (Write your one-sentence summary.)
+status: not-started
+# Copied from the teaching draft; adjust as your version changes. `npm run concepts` checks them.
+assumes: [sound-wave, phase, frequency, pitch, waveform, sine-wave, amplitude, inharmonicity, vowel-space, critical-band, beats, root, equal-temperament, chord-quality, swing, harmonics, spectrum, timbre, formant, resonance, vibrato, decibel, octave, semitone, interval, frequency-ratio, chord, major-minor, power-chord, roughness, consonance, beat, tempo, meter, subdivision, drum-kit, groove, sequencer, synthesizer, oscillator, filter, envelope, granular-wavetable, pitch-correction]
+introduces: [digital-audio, aliasing, headroom, sampler, sampling, sample-loop, varispeed, time-stretch, chopping, distortion, bitcrush]
+lintIgnore: [musical-borrowing] # only in the title of Schloss's book in the references ("Sample-Based Hip-Hop")
+---
+
+{/*
+  YOUR VERSION of Vol 4 ch. 6. Teaching draft: src/content/teaching/v4-06-sampling.mdx
+
+  Widgets:
+    <SampleLab initialMode="loop" modes={['loop']} />                     a held sung note with loop points, crossfade, zero-crossing snap; the seam magnified
+    <SampleLab initialMode="speed" modes={['speed']} source="voice" />    varispeed vs granular time-stretch/pitch-shift; waveforms on one time axis + average spectra (source="break" for the drum break)
+    <SampleLab initialMode="chop" modes={['chop']} />                     the break in eight slices, resequenced on eight steps; tempo, pitch, gate, lo-fi (12-bit, 26 kHz)
+    <SampleLab initialMode="distort" modes={['distort']} tones="fifth" shape="soft" />   transfer curve, waveform, exact spectrum, roughness; tones: sine|fifth|third|triad; shape: soft|hard|asym|crush
+    <SampleLab initialMode="filter" modes={['filter']} />                 one-knob DJ filter (low-pass left, high-pass right), resonance, a four-bar sweep
+    <SampleLab />                                                          all five benches, with a switch
+  Figure:
+    <SamplingGrid />   sampling, rounding to levels (bit depth), and aliasing, in three panels
+*/}
+
+Start writing here.

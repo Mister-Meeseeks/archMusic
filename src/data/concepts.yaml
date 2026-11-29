@@ -1643,7 +1643,8 @@
 - id: headroom
   term: Headroom and clipping
   category: Production
-  introducedIn: v4-08
+  introducedIn: v4-06 # v4-06: was v4-08; clipping is first taught with distortion
+  deepIn: v4-08
   aliases: [headroom, clipping, digital clipping, 0 dBFS, dBFS]
   def: >-
     A digital recording has a hard ceiling (0 dBFS, "decibels relative to full
@@ -2804,8 +2805,7 @@
 - id: sampling
   term: Sampling
   category: Production
-  introducedIn: v5-06
-  deepIn: v4-06
+  introducedIn: v4-06 # v4-06: was v5-06 (introducedIn), v4-06 (deepIn)
   aliases: [sampled loop, sampled loops, sampled break, sampled breaks]
   def: >-
     Recording a piece of existing sound (a drum break, a chord, a vocal
@@ -2891,11 +2891,11 @@
     instructions (which note, how hard, when) rather than sound. It turned
     music into editable data on a grid.
 
-# Sampler: belongs in chapter 4.6 (sampling) once that is written; move introducedIn there.
 - id: sampler
   term: Sampler
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v4-06 # v4-06: was v6-06
+  deepIn: v6-06
   aliases: [sampler, samplers]
   def: >-
     An instrument that records short snippets of sound (samples) and plays them
@@ -3602,3 +3602,99 @@
     loud, close sources registered well. Electrical recording, with
     microphones and amplifiers, captured quieter sounds, a wider range of
     frequencies, and the sound of the room.
+
+# ---------- v4-06: sampling, looping, distortion, filtering, stretching ----------
+# v4-06 also re-homes: sampling (was v5-06), sampler (was v6-06), headroom (was v4-08).
+- id: digital-audio
+  term: Sample rate and bit depth
+  category: Production
+  introducedIn: v4-06
+  aliases: [sample rate, sample rates, sampling rate, sampling rates, bit depth, bit depths]
+  def: >-
+    Digital audio stores a wave as a stream of numbers: measurements (samples)
+    taken at regular instants. The sample rate is how many per second (44,100
+    for a CD), and it must be more than twice the highest frequency to be kept.
+    The bit depth is how finely each measurement is rounded (16 bits, 65,536
+    levels, on a CD); the rounding error is heard as noise.
+
+- id: aliasing
+  term: Aliasing
+  category: Production
+  introducedIn: v4-06
+  aliases: [aliasing, aliased, Nyquist, Nyquist frequency, anti-aliasing]
+  def: >-
+    What happens to a frequency above half the sample rate (the Nyquist
+    frequency): it can't be represented, and comes back as a false, lower
+    frequency (an alias) that wasn't in the original. Recorders filter such
+    frequencies out first; crude samplers and bitcrushers let aliases through,
+    which is part of their sound.
+
+- id: varispeed
+  term: Varispeed (pitch and speed together)
+  category: Production
+  introducedIn: v4-06
+  aliases: [varispeed, vari-speed, chipmunk, chipmunks, chipmunk soul, tape speed]
+  def: >-
+    Playing a recording faster or slower, as a tape machine or turntable does.
+    Everything changes together: twice the speed is half the duration and an
+    octave higher in pitch, and a voice's formants rise with it, so a sped-up
+    singer sounds like a chipmunk.
+
+- id: time-stretch
+  term: Time-stretching and pitch-shifting
+  category: Production
+  introducedIn: v4-06
+  aliases: [time-stretch, time-stretching, time-stretched, timestretch, timestretching, pitch-shift, pitch-shifting, pitch-shifted, pitch shifter, pitch shifters, phase vocoder, phase vocoders]
+  def: >-
+    Changing a recording's duration without changing its pitch, or its pitch
+    without changing its duration: the two coupled quantities of varispeed,
+    pulled apart. Usually done by cutting the sound into short overlapping
+    grains or frames and reassembling them (granular methods, the phase
+    vocoder). The seams can be heard as smeared attacks, a metallic or
+    "phasey" color, or a stutter.
+
+- id: chopping
+  term: Chopping and flipping
+  category: Production
+  introducedIn: v4-06
+  aliases: [chopping up, chopped up, chop and flip, flipping a sample, flip a sample, flipped sample, resampling, resampled]
+  def: >-
+    Cutting a sample into pieces (often one per drum hit or chord) and
+    replaying them in a new order from pads or a sequencer, so a borrowed
+    passage becomes a new pattern. To flip a sample is to transform it so far
+    that it becomes something new. Resampling means recording the sampler's
+    own output back into it, to process it again.
+
+- id: sample-loop
+  term: Loop points and crossfades
+  category: Production
+  introducedIn: v4-06
+  aliases: [loop point, loop points, crossfade, crossfades, crossfaded, crossfading, zero crossing, zero crossings, sustain loop]
+  def: >-
+    A sampler holds a note longer than its recording by playing the attack once
+    and then repeating a stretch of the sustain (between two loop points). A
+    jump in the waveform where the loop wraps around is heard as a click; loop
+    points at zero crossings and a short crossfade across the join hide it.
+
+- id: distortion
+  term: Distortion (waveshaping, overdrive, fuzz)
+  category: Production
+  introducedIn: v4-06
+  aliases: [overdrive, overdriven, fuzz, fuzz pedal, fuzz pedals, fuzz box, fuzzbox, Fuzz-Tone, waveshaping, waveshaper, waveshapers, soft clipping, hard clipping, transfer curve, transfer curves, harmonic distortion]
+  def: >-
+    Bending a waveform's shape by passing every sample through a curve that
+    isn't a straight line. Soft clipping (overdrive) rounds the peaks; hard
+    clipping (fuzz) slices them flat. Either adds new harmonics, and on a chord
+    also sum and difference frequencies between the notes (intermodulation).
+    Symmetrical curves add odd harmonics only; asymmetrical ones add even
+    harmonics too.
+
+- id: bitcrush
+  term: Bitcrushing
+  category: Production
+  introducedIn: v4-06
+  aliases: [bitcrusher, bitcrushers, bitcrushing, bitcrushed, bitcrush, bit-crushing, bit crusher]
+  def: >-
+    Deliberately lowering the bit depth and the sample rate of a sound, so it
+    becomes gritty, noisy and full of aliases. An effect that imitates (and
+    exaggerates) the sound of early digital samplers.
