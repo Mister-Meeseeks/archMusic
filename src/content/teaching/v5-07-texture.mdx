@@ -1,0 +1,389 @@
+---
+title: "Layering, Texture, and Attention Management"
+volume: 5
+chapter: 7
+summary: A record can hold thirty tracks, but a listener follows two or three. How listeners sort layers into foreground and background, how many lines anyone can really follow, and how arrangers in every tradition steer attention over time by bringing layers in and out, from stop-time blues and big-band riffs to the breakdown, the drop, and Boléro.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [texture, monophony, heterophony, homophony, polyphony, counterpoint, imitation, fugue, auditory-scene-analysis, auditory-stream, grouping, fusion, masking, habituation, predictive-processing, register, timbre, pitch, interval, semitone, octave, chord, beat, tempo, drum-kit, groove, mixing, reverb, delay-effect, multitrack-recording, dynamics, tension, build-drop, frisson, song-sections, musical-form, twelve-bar-blues, cyclic-form, loop-arrangement, ostinato, call-and-response, hocket, modulation, key, sampling, synthesizer, raga, harmonics, root, cluster, subdivision, sequencer, strophic, colotomic-structure]
+introduces: [figure-ground, high-voice-superiority, textural-density, stop-time]
+lintIgnore: [meter, spectrum] # only in reference titles ("Rhythm, Meter", Music Theory Spectrum)
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. One new lab in two modes: **Arrange** (six layers of a loop across a timeline, with a simple model of where attention goes drawn underneath) and **Interplay** (one piece of material shared between two players as call and response, as two lines at once, or as a hocket). One new figure (four shapes of a texture curve) and three tables. Then write your version in `src/content/chapters/v5-07-texture.mdx`.
+
+The *Counterpoint* chapter named the four textures and reported how many voices listeners can count. This chapter doesn't re-teach either. It asks what happens over time: how arrangers decide what plays when, and how that steers a listener's attention across a whole song. It leans on *Auditory Scene Analysis* (streams), *Attention, Memory, Expectation* (habituation, limited attention), *Tension and Release* (the build and the drop), and *Cyclic and Process Forms* (arranging by layers). *Orchestration: how sources combine* covers which instruments blend or stand apart; this chapter covers when they play.
+</Callout>
+
+## The question
+
+Phil Collins's "In the Air Tonight" runs for well over three minutes with a drum machine, a few keyboard chords, a guitar, and a voice. There are real drums in the studio and everyone knows what they sound like. Then, at about the three-and-a-half-minute mark, they arrive: a single huge fill, and the song is transformed. Nothing about the drums is unusual except *when* they come in.
+
+<ListeningCue track="phil-collins-in-the-air-tonight" start="3:15" end="4:05">
+Start half a minute before the drums enter and listen to how bare the texture is. Then the fill. Ask yourself: would that fill mean anything if the drums had been playing since the first bar?
+</ListeningCue>
+
+A modern pop record can contain thirty, fifty, a hundred tracks. A symphony orchestra has a hundred players. Yet the *Counterpoint* chapter found that listeners can count only about three independent voices, and the *Attention* chapter that they follow one or two closely. So most of what's playing at any moment isn't being followed at all. It's heard, it shapes the sound, but attention is elsewhere.
+
+That makes arranging, in large part, the management of a scarce resource. This chapter asks how listeners divide a texture into what they follow and what they don't, how many layers they can really keep track of, and how composers, arrangers and producers use the entry and exit of layers over time to steer attention through a whole piece.
+
+<Callout kind="verify" title="In the Air Tonight">
+Check the drum entry time in this upload (the track note estimates about 3:40) and the instrumentation before it (drum machine, which one; keyboards; guitar). Retime the cue by ear.
+</Callout>
+
+## Texture over time
+
+The *Counterpoint* chapter defined **texture** as how many layers are sounding at once and how they relate, and named four types (monophony, heterophony, homophony, polyphony). Those names describe one moment. To talk about how texture changes across a piece we need a few more measurements.
+
+<DataTable title="Dimensions of texture" caption="What you can measure about a texture at any moment. The four named textures are mostly about the last row; this chapter is mostly about the first two, and how they change.">
+
+| Dimension | Thin end | Thick end | Example of a change |
+|---|---|---|---|
+| Number of layers | A voice alone | Full band plus strings | The drums enter |
+| Pitch span | Everything in one octave | Sub-bass to cymbals | A bass drops out for a breakdown |
+| Activity | Long held notes | Fast notes in every part | The hi-hats go from eighths to sixteenths |
+| Spacing | Gaps between registers | Every register filled | A pad fills the middle |
+| Relationship between layers | Every part in the same rhythm | Every part independent | A countermelody starts |
+
+</DataTable>
+
+Put the first three together and you have **textural density**: roughly, how much is going on at once. Plot it across a whole piece and you get a **texture curve**. Density is one of the dials of the *Tension and Release* chapter, and it's also one of the strongest cues that a new section has started (the *Form* chapter's boundary table). This chapter treats it as a tool in its own right.
+
+### Who does what
+
+Popular music has stable jobs for layers. The musicologist Allan Moore described rock as built from four functional layers: an **explicit beat** (the drums), a **functional bass** (the bass line, which carries the harmony's roots and locks with the kick drum), a **harmonic filler** in the middle (rhythm guitar, keyboards, pads), and a **melodic** layer on top (the voice, and instruments that take its place). Megan Lavengood, studying 1980s pop, added a fifth: a **novelty layer** of unusual, attention-grabbing sounds that come and go, such as a synth bell or an orchestral hit.
+
+That division is useful because each layer has a typical place in attention. The melody is meant to be followed. The beat and the bass are felt more than followed. The filler is the ground everything else stands on. And the novelty layer exists precisely to be noticed for a moment.
+
+<Callout kind="verify" title="Moore and Lavengood">
+Check Moore's four functional layers (*Rock: The Primary Text*, 2nd ed., 2001; also *Song Means*, 2012) and his exact names for them. Check that Lavengood's "novelty layer" comes from her 2020 *Music Theory Online* article (vol. 26, no. 3) or her dissertation, and how she defines it (is it defined by timbre, by function, or both?).
+</Callout>
+
+## Foreground and background
+
+### Figure and ground
+
+Psychologists of vision talk about **figure and ground**. In the famous drawing that's either a vase or two faces, you can see one shape as the object (the figure) and the rest as background, and the picture flips depending on which you pick. You can't see both as figure at the same time.
+
+Listening works in a similar way. In a band, one or two layers are usually in the **foreground**: they're the ones you follow, and you could sing them back afterwards. Others sit in a **middleground**: noticed, easy to switch to, but not followed continuously. The rest are **background**: the pad, the shaker, the held strings. Remove a background layer and you'd notice the sound got thinner, but you probably couldn't say what it had been playing.
+
+The terms are borrowed, and the analogy isn't exact. Hearing has no edges to define a shape, and a listener can move a layer from background to foreground at will, by deciding to listen to the bass. But the basic point holds: at any moment attention favors a few layers and treats the rest as setting.
+
+<Callout kind="note" title="A different 'middleground'">
+In music theory you'll also meet *foreground, middleground and background* as levels of Heinrich Schenker's analysis of tonal music, where they mean the surface of the notes and progressively simpler skeletons underneath. That's a different idea. This chapter uses the words in their everyday perceptual sense.
+</Callout>
+
+### What puts a layer in front
+
+Nothing forces a layer into the foreground, but several things make it likely. Most arrangers would recognize every row of this table, though the research behind them is uneven.
+
+<DataTable title="What brings a layer forward" caption="Things that tend to draw attention to a layer. They add up, and they can work against each other: a new sound in the bass can briefly steal attention from a familiar melody on top.">
+
+| Factor | Why it works | Evidence |
+|---|---|---|
+| It's new | New events capture attention; familiar ones habituate | Strong, from general psychology and from chills studies |
+| It's a voice, with words | We're tuned to voices and to language | Strong in general; less studied in music specifically |
+| It's on top | Changes in the highest line are noticed more readily | Good: EEG and behavioral studies |
+| It's loud, bright, close | Level and presence (the *Mixing* chapter's depth) | Good |
+| It moves when the rest is still | Activity and contrast stand out | Plausible; mostly from arranging practice |
+| It's distinctive in timbre or rhythm | It forms its own stream | Good, from scene analysis |
+| It has a recognizable shape | A tune or riff you know | Good, from memory research |
+
+</DataTable>
+
+Two of these deserve a closer look.
+
+**Height.** In a series of studies, Laurel Trainor and her colleagues played two simultaneous melodies and measured listeners' brain responses to occasional wrong notes. Wrong notes in the higher melody produced bigger responses than wrong notes in the lower one, in adults and even in infants a few months old. They call this **high-voice superiority**, and modeling of the inner ear suggests part of it comes from the ear's mechanics: a higher tone masks a lower one's harmonics less than the other way round. That's one reason melodies have mostly lived on top. The same group found the mirror image for timing: listeners detect a slightly early note more readily in the *lower* of two lines. Melody on top, timekeeping at the bottom: the layout of almost every band.
+
+**Novelty.** The most reliable way to pull attention to a layer is to bring it in. The *Attention* chapter described habituation: a stimulus that doesn't change fades from response. The flip side is that a change is an event, and attention moves to it. Studies of musical chills find them clustered at exactly these moments: a new voice or instrument entering, a sudden rise in loudness. Arranging exploits this constantly. A layer that has been playing for a minute has faded into the ground; take it away for eight bars and bring it back, and it's figure again.
+
+<Callout kind="check">
+A song's verse has drums, bass, piano and voice. In the chorus, a string section enters, playing long chords in the middle register. For the first few seconds of the chorus, where is a listener's attention likely to go? And a minute later?
+
+<Answer>
+For the first moments, partly to the strings: they're new, and newness captures attention even for a background layer. But they're held chords in the middle register, the classic filler role, and the voice is still on top, still carrying words. So within a few seconds most listeners' attention returns to the voice, and the strings settle into the ground, heard as the chorus being "bigger." A minute later the strings are pure background; take them out and the listener would notice the drop in fullness more than the loss of any line.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="high and low voices">
+Check: Fujioka, Trainor, Ross, Kakigi & Pantev (2005) on two-voice MMN responses; Marie & Trainor (2013) on infants; Trainor, Marie, Bruce & Bidelman (2014) on the peripheral (cochlear) model; Hove, Marie, Bruce & Trainor (2014, *PNAS*) on better timing detection in the lower voice. Are the effect sizes large, and do they hold for real music with different timbres? Check the chills claims against Sloboda (1991) and Grewe et al. (2007), as cited in the *Tension* chapter.
+</Callout>
+
+### Attention is steered, not commanded
+
+How much of the background do listeners actually take in? Sometimes very little. In one study, listeners heard an excerpt of Richard Strauss's *Also sprach Zarathustra* into which the researchers had inserted an electric-guitar solo. Some listeners were given a task, such as counting the timpani strokes. A large share of them didn't notice the guitar at all. The authors called this **inattentional deafness**, the hearing version of the famous video in which viewers counting basketball passes miss a person in a gorilla suit.
+
+That's a warning for anyone arranging. A beautifully written inner part is not guaranteed an audience. An arranger can make a layer *available* to attention, and raise its odds, but listeners choose.
+
+<Callout kind="verify" title="inattentional deafness">
+Check Koreimann, Gula & Vitouch (2014), "Inattentional deafness in music," *Psychological Research* 78: the excerpt (*Zarathustra*?), the inserted sound (electric-guitar solo?), the task, and the share of listeners who missed it. Check the gorilla reference (Simons & Chabris, 1999).
+</Callout>
+
+## How many layers can you follow?
+
+The *Counterpoint* chapter reported David Huron's voice-counting study: with up to three voices of the same timbre, listeners count accurately; beyond that they undercount. Counting isn't the same as following, though, and the follow-up question matters for arranging: can a listener attend to two lines at once, or only switch between them quickly?
+
+The evidence leans toward switching, with a twist. In experiments where listeners hear two melodies at once and must catch changes in either, performance is worse than with one melody. But it's better than you'd expect if they could only attend to one at a time, and it's best when the two lines fit together harmonically. Several researchers read this as **integrative listening**: rather than truly dividing attention, listeners hear the two lines as a single combined pattern, and notice when the pattern changes. That fits the experience of listening to a string quartet, where you can follow the first violin, or you can follow "the quartet," but following all four separately is beyond almost everyone.
+
+Composers seem to know the limit. Huron and Fantini found that in Bach's polyphonic keyboard works, new voices rarely enter in the middle of the texture, where entries are hardest to hear; they tend to come in at the top or the bottom. The fugue's habit of introducing voices one at a time, each with the same subject, is the same idea: help the ear set up one stream before asking it to take on another.
+
+<Callout kind="verify" title="divided attention">
+This section compresses a literature I'm not sure of. Check: Sloboda & Edworthy (1981) on attending to two melodies (key relatedness helped); Bigand, McAdams & Forêt (2000), "Divided attention in music," *International Journal of Psychology* 35(6), and whether "integrative listening" is their term or an interpretation; Crawley, Acker-Mills, Pastore & Weil (2002) on change detection in multi-voice music; Huron & Fantini (1989), "The avoidance of inner-voice entries," *Music Perception* 7(1). Is "switching, or listening to the combination" a fair summary of the field?
+</Callout>
+
+So what is a listener doing with the other twenty-seven tracks of a thirty-track mix? Mostly, hearing them as groups. Scene analysis fuses two guitars playing the same part into one sound and a choir of synth pads into one wash; *Orchestration* covers how that fusion is engineered. The rest is ground: felt as fullness, groove and color. A practical rule that arrangers repeat, without a study behind it, is **one thing in front at a time**: at any moment, decide what the listener should be following, and keep everything else out of its way.
+
+## Arranging as attention management
+
+### What's new gets noticed
+
+If novelty pulls attention and familiarity lets it go, an arranger has a simple, powerful tool: the timing of entrances and exits. Consider three ways to use six layers over a minute.
+
+<LayerLab initialMode="arrange" modes={['arrange']} preset="one" title="Layers and the spotlight" />
+
+<Callout kind="try">
+1. Play **One at a time**. Watch the spotlight row and the cell colors: each new layer is briefly the brightest thing in its column, then fades as the next arrives. Does your own attention follow the "+" marks?
+2. Play **All at once**. The same six layers, the same notes, but every one from the first bar. After the first block, nothing is new. Notice the "…" flags. How long before you stop listening closely?
+3. Play **Verse and chorus**. Find the drop-out (block 9, chords and lead alone) and the stop (block 10). What happens to your attention to the lead when everything else gets out of its way?
+4. Load **Blank** and bring in three layers on the same block. The lab flags it: three layers arriving together are heard as one event (the texture got bigger), and no one of them gets its moment.
+</Callout>
+
+The model under the grid is deliberately simple, and you should be suspicious of it: a fixed weight for each layer's role, plus a boost on entry that fades. It ignores loudness, words, the mix and the listener. Its value is in making one principle visible. The predicted spotlight doesn't follow what's loudest or busiest. It follows what changed.
+
+Real music shows the same principle at every scale. Stevie Wonder's "Superstition" opens with the drums alone, then a clavinet riff, then more clavinet parts and the bass, then the horns, and only then the voice: an introduction that teaches the listener the band one layer at a time. Robin Attas calls this kind of opening a **buildup introduction**, and it's common in rock and funk.
+
+<ListeningCue track="stevie-superstition" start="0:00" end="0:45">
+Count the entrances before the voice. Each one is easy to hear because it arrives alone, on top of a groove you already know.
+</ListeningCue>
+
+### Taking away
+
+Subtraction is as strong as addition, and often stronger. When a layer leaves, everything that remains becomes more exposed, and when it comes back, it's new again.
+
+"Billie Jean," in the *Form* chapter, uses a break with the voice removed to refresh the final choruses. Jamaican dub took subtraction further and made it the whole art. In a dub mix, the engineer pulls the vocal, the guitar, even the drums out of a reggae track and crashes them back in, so the listener's attention is thrown from part to part; the *Mixing* chapter described King Tubby doing this live at the desk.
+
+<ListeningCue track="tubby-rockers-uptown" start="0:00" end="1:00">
+Listen for parts disappearing and returning. Each return is louder in your attention than the part ever was while it simply played.
+</ListeningCue>
+
+### Stop-time
+
+The most concentrated form of subtraction is **stop-time**: the band plays a short hit, often on the first beat of each bar, and then falls silent while the singer or soloist carries on alone. It's an old device in blues and early jazz, and it does three things at once. It strips the texture to one voice, so the words land with nothing competing. It creates silence, which the *Tension* chapter showed is a powerful generator of anticipation. And it makes the band's return, when the full groove comes back for the refrain, a release.
+
+Muddy Waters's "Hoochie Coochie Man" is the textbook case. In each verse the band plays one short riff and stops; Muddy sings into the gap, a boast line by line; then the full band comes in under the refrain.
+
+<ListeningCue track="muddy-waters-hoochie-coochie" start="0:00" end="1:00">
+Listen for the stop-time riff and the gaps in which the voice is alone. Then the change at the refrain, where the band plays straight through. Which part of the verse do you remember?
+</ListeningCue>
+
+<Callout kind="verify" title="arrangement examples">
+Check: the order of entrances in the "Superstition" intro (drums, clavinet, second clavinet, bass, horns?) and their times; Attas (2015), "Form as process: The buildup introduction in popular music," *Music Theory Spectrum* 37(2), and her definition; the description of "Hoochie Coochie Man" (written by Willie Dixon; the stop-time riff in the verses; full band on the refrain) and the cue times; dub's techniques as described in Veal (2007), *Dub*.
+</Callout>
+
+## The pop arranger's toolkit
+
+Modern pop and dance producers have turned these principles into a standard set of moves. Few of them have been studied directly. Their logic comes from the principles above: novelty pulls attention, habituation lets it go, and a change is more noticeable than any state.
+
+<DataTable title="Arrangement moves" caption="Common devices in pop, rock and dance production, with what they do to attention and density. Most songs use several.">
+
+| Move | What happens | What it does |
+|---|---|---|
+| Buildup introduction | Layers enter one at a time before the voice | Teaches the band; each part gets its moment |
+| Thin verse, full chorus | Layers added at the chorus, removed for the next verse | Marks the form; the chorus sounds bigger because the verse was smaller |
+| Layer withholding | A layer (often the kick or bass) held back through the pre-chorus | Builds anticipation; its arrival marks the chorus |
+| Drop-out | One or more layers removed for a few bars | Exposes what's left; the return is new again |
+| Stop | Everything cuts for a beat or a bar | Silence; the downbeat after it lands hard |
+| Stop-time | The band plays only short hits while the voice continues | Puts the words in front; tension until the band returns |
+| Breakdown | The beat and bass stripped out, often for 8–32 bars | A rest for dancers; resets habituation before the build |
+| Build and drop | Tension piled up, then everything at once | The big release (*Tension and Release*) |
+| Fill or hook in the gaps | An instrument answers in the spaces the voice leaves | Keeps something in front at every moment, without collisions |
+| Something new every 8 bars | A small addition or change at each 8-bar boundary | Refreshes attention before it fades |
+
+</DataTable>
+
+The last row is producers' lore, not a finding. You'll hear it as "change something every 8 bars," or every 4, or 16. It's a sensible rule of thumb given habituation and the 8- and 16-bar blocks of the *Cyclic and Process Forms* chapter, and a good test when an arrangement feels flat: count the bars since anything changed.
+
+There is some evidence that these moves have become more common. In a 2025 study of 200 *Billboard* Hot 100 songs from 1958 to 2021, Emily Schwitzgebel coded every section change for "textural cues": short events just before a section change that signal it's coming, such as a layer withheld, a drum fill that speeds up, or a vocal swoop. Songs from after 1992 had significantly more of them than earlier songs. Her reading is that recent pop increasingly tells the listener, moment to moment, where they are in the form. A plausible reason is the competition for listeners' attention in the streaming era (a later chapter on technology takes this up), though the study doesn't test that.
+
+<Callout kind="verify" title="pop texture studies">
+Check Schwitzgebel (2025), "'Cueing' your playlist: Texture and teleology in post-millennial pop," *Music Theory Online* 31(1): the corpus (200 Hot 100 songs; 100 from 1958–1991 drawn from the McGill *Billboard* corpus, 100 from 1992–2021), the four cue types (rhythmic acceleration, layer withholding, melodic soar or swoop, upbeat activity), and the result (more cues per song after 1992). I haven't found a large corpus study that counts layers per section directly; check whether one exists (Spicer 2004 is analytical, not a corpus). The claim that the thin-verse, full-chorus pattern is near-universal in pop rests on analysts' observation, not counts.
+</Callout>
+
+## Call and response, and hocket
+
+So far, layers have entered and left at the scale of sections. Layers can also take turns at the scale of phrases, or even single notes.
+
+### Call and response
+
+**Call and response**, from the *Repetition* chapter, is a turn-taking texture: one voice or group plays a phrase, another answers. For attention, it's ideal. Only one party is in front at a time, and the handoff is itself an event that pulls attention across. A blues singer and a guitarist do it line by line, the guitar answering in the gaps the voice leaves. Gospel choirs do it with a leader. Big bands do it between whole sections.
+
+Count Basie's "One O'Clock Jump" shows how far that can go. It's a 12-bar blues built largely from riffs: short, repeated phrases, many of them worked out by the band rather than written down. Soloists play over riffs from the other sections. In the final choruses, the saxophones, trombones and trumpets each play their own riff at once, answering one another, and the texture builds to a climax from nothing more than call and response stacked in layers.
+
+<ListeningCue track="basie-one-oclock-jump" start="0:00">
+Listen first for the riffs behind each soloist. Then skip to the last minute or so, where the sections trade and stack riffs. How many layers can you follow there, compared with the solos?
+</ListeningCue>
+
+### Hocket
+
+At the extreme, the turn-taking happens note by note. In a **hocket**, a melody is split between two or more players, each playing some of the notes and resting on the others. The *Counterpoint* chapter met the idea in Balinese kotekan and Ugandan xylophone music. In fourteenth-century France the technique had a name, *hoquetus* (perhaps from a word for hiccup), and Guillaume de Machaut wrote a whole instrumental piece on it.
+
+<ListeningCue track="machaut-hoquetus-david" start="0:00" end="1:00">
+Listen to the upper parts. Each plays in fragments, and the fragments interlock into one hiccuping line. Can you hear it as two players, or only as one line?
+</ListeningCue>
+
+Whether a hocket sounds like one line or like two players trading notes is a scene-analysis question, exactly the one the *Auditory Scene Analysis* chapter answered for a single sequence of alternating tones. Close in pitch, alternating notes hold together as one stream at almost any speed; far apart in pitch and fast, they split into two. A difference of timbre pushes toward two as well.
+
+<LayerLab initialMode="interplay" modes={['interplay']} title="Two players, three ways to share" />
+
+<Callout kind="try">
+1. Play **Call and response**. The players never overlap; your attention moves with the phrase. Now switch to **Both at once**: the same two phrases, stacked. Can you follow both, or do you end up following the higher one? (That's high-voice superiority at work.)
+2. Choose **Hocket** with the registers the **same** and **Different timbres** off. At any speed it sounds like one melody: the two players are indistinguishable. Now switch **Different timbres** on and slow down to 3 or 4 notes a second. Can you now hear two players taking turns? (The readout ignores timbre, so it won't change; your ears will.)
+3. Put B **an octave lower** and speed up past about 6 notes a second. The readout switches to "two players," and you hear two broken parts, not a tune. That's why kotekan players stay in the same register.
+4. In the middle zone (octave apart and slow, or same register and fast) the readout says "your attention decides." Try listening for player A only, then for the whole line. It's the same sound.
+</Callout>
+
+<Callout kind="check">
+A singer and a lead guitarist are both playing busy melodic lines. The arrangement feels cluttered, but neither wants to play less. Using this chapter, suggest two fixes that keep both parts.
+
+<Answer>
+Turn the clash into call and response: have the guitar play in the gaps between the vocal phrases rather than under them, so only one is in front at a time. Or separate them in the ways that help streaming and attention: move the guitar to a different register (well below the voice, since the top line gets the attention anyway), simplify its rhythm so it moves when the voice is still, or push it back in the mix. A third option is subtraction over time: give the guitar the verses' gaps and the instrumental break, and keep it out of the chorus entirely.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="Basie and hocket">
+Check: "One O'Clock Jump" (Decca, July 1937) as a head arrangement built on riffs; which sections play which riffs in the last choruses, and the time they start in this upload; the etymology of *hoquetus* (often linked to the Old French *hoquet*, hiccup; check); that *Hoquetus David* is Machaut's (14th century, three parts on a chant tenor taken from the word "David" in an Alleluia), and that Munrow's instrumentation is editorial. The lab's readout uses the same approximate van Noorden boundaries as the streaming lab.
+</Callout>
+
+## The texture curve
+
+### Shapes over a whole piece
+
+Step back to the scale of a whole piece and the entrances and exits draw a shape. Plot the number of layers against time and a few shapes turn up again and again.
+
+<TextureCurves />
+
+Each shape is a different strategy for attention over minutes.
+
+- **Accumulation** keeps giving the listener something new until there's nothing left to add. Its risk is that the peak arrives at the end with nowhere further to go, so pieces built this way often end abruptly once they get there.
+- **Terraced** texture uses density to mark the form, the alternation of verse and chorus being as much a change of texture as of melody. Mark Spicer, writing about pop and rock, calls the layer-by-layer build of an opening (or of a whole song) **accumulative** form, and contrasts it with *cumulative* form, where the complete idea is withheld and heard whole only at the end. Most hits mix accumulation with terracing.
+- **Breakdown and drop** is terraced texture pushed to extremes, built on the 8- and 16-bar blocks of dance music (*Cyclic and Process Forms*).
+- **The late entrance** spends a long time with something missing, so its arrival is the piece's event.
+
+<Callout kind="try">
+Pick a song you know well and sketch its texture curve from memory: time across, layers up. Then listen with the sketch in front of you and correct it. Where were you wrong? Most people underestimate how much the texture changes, because the changes they don't notice are doing their job.
+</Callout>
+
+### Crescendo by addition
+
+Orchestral composers have used accumulation for centuries. In the eighteenth century, the Mannheim orchestra was famous for long crescendos over a repeated figure; in the early nineteenth, Rossini made a trademark of the "Rossini crescendo," a phrase repeated over and over, louder each time and with more instruments joining. The louder sound comes partly from each player playing harder, and partly from there simply being more players.
+
+Ravel's *Boléro* (1928) is the limit case, and the *Tension and Release* chapter has already met it as an experiment in tension without harmony. Look at it now as a texture curve. A snare drum plays the same rhythm from start to finish. Two melodies alternate, each repeated many times, and every statement is given to a new instrument or a new combination. For most of the piece the curve is a slow staircase upward: one instrument on the melody, then a new color, then more players on the accompaniment, then several instruments together on the tune. The *Orchestration* chapter looks at how those combinations fuse into new colors; here the point is the order. At every moment there's exactly one new thing to notice, and the ground keeps rising underneath it. Near the end, the music shifts suddenly into a new key, the one big harmonic event of fifteen minutes, then collapses.
+
+<ListeningCue track="ravel-bolero" start="0:00" end="1:30">
+The first statements: snare, plucked strings and a lone flute. Then jump to around 8:00 and to the last two minutes, and compare how many layers are playing.
+</ListeningCue>
+
+<Callout kind="verify" title="orchestral accumulation">
+Check Spicer (2004)'s definitions of accumulative and cumulative form (and that my one-line summary is fair). Check: the Mannheim crescendo (Johann Stamitz's orchestra, mid-18th century) and how it worked; the "Rossini crescendo" as described in standard sources (e.g. Gossett); Boléro's date (1928), the structure (two melodies, eighteen statements in all?), that the snare rhythm runs throughout, the late modulation (to E major, then back to C), and Ravel's own remark calling it an experiment, often quoted as "orchestral tissue without music." Retime the cues in this upload.
+</Callout>
+
+### When texture is the foreground
+
+Most music keeps the number of followable lines within the limits of attention. Some deliberately goes far past them. In György Ligeti's *Atmosphères* (1961), the orchestra's strings are divided so that dozens of players have their own parts, moving in slow, dense webs of near-identical lines. No one could follow any line; Ligeti called the technique *micropolyphony*. The result is heard not as many lines but as one evolving mass of sound, and the texture itself, its density, its register, its slow shifts of color, becomes the foreground. It's the counting limit used as material: give the ear far more than three lines and it stops counting and hears a surface.
+
+<ListeningCue track="ligeti-atmospheres" start="0:00" end="1:30">
+A huge cluster at the opening, then slow change. Try to follow any one line. What do you follow instead?
+</ListeningCue>
+
+<Callout kind="verify" title="Ligeti">
+Check the scoring of *Atmosphères* (strings divided into how many individual parts?), whether "micropolyphony" fits *Atmosphères* or mainly later works (*Lontano*, the *Requiem*'s Kyrie), and Ligeti's own definition.
+</Callout>
+
+### Other trajectories
+
+Not every tradition draws texture curves the same way. A Hindustani rāga performance, as the *Form* chapter noted, begins with a solo melodic exploration, then adds pulse, then speed, and only then the drums: a slow accumulation across an hour. A gamelan piece changes density by doubling and halving the speed of its elaborating parts, while its gong cycle stays fixed (*Cyclic and Process Forms*). The common thread is that density is a long-range shape, and composers in many traditions shape it deliberately.
+
+<Callout kind="check">
+A five-minute instrumental track starts with the full band at once and stays that way until the end. Using the ideas in this chapter, what would you change first, and why?
+
+<Answer>
+Take things away before adding anything. The track gives attention nothing to follow after the first few seconds, because nothing is ever new: everything habituates together. Remove most layers from the opening and bring them in one at a time (a buildup introduction), so each one is noticed. Then plan a texture curve: a thinner passage in the middle (a drop-out or breakdown) so the full texture can return as an event, and perhaps one layer held back until late. The material can stay the same; only the timing of the layers changes.
+</Answer>
+</Callout>
+
+## The architecture of texture
+
+<DataTable title="Layering and attention at a glance">
+
+| Idea | What it says | Example |
+|---|---|---|
+| Textural density | How much is playing at once: layers, span, activity | Thin verse, thick chorus |
+| Foreground and background | Attention favors one or two layers; the rest is setting | A voice over a band |
+| What brings a layer forward | Novelty, voice, height, level, contrast, familiarity | A new instrument at the chorus |
+| High-voice superiority | Changes are noticed more readily in the top line; timing more precisely in the bottom | Melody on top, bass and drums keeping time |
+| Limits of attention | About three lines counted; following two is hard, often switching or integrating | Fugue entries one at a time |
+| Arranging by entrance and exit | What's new gets noticed; what stays habituates | "Superstition," "In the Air Tonight" |
+| Subtraction | A drop-out exposes what remains and renews what returns | Dub; the breakdown; stop-time |
+| Turn-taking | Call and response and hocket share the foreground | Basie's riffs; *Hoquetus David*; kotekan |
+| The texture curve | Density across a piece as a form-level shape | Accumulation; terraced; breakdown and drop |
+| Texture as foreground | Past the limits, lines merge into a surface | Ligeti's *Atmosphères* |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Textural density and its dimensions (layers, span, activity, spacing), and the texture curve.
+2. Foreground, middleground and background, and the limits of the figure-and-ground analogy.
+3. What tends to bring a layer forward, with high-voice superiority and novelty as the best-supported factors.
+4. What the evidence says about following several lines at once: counting, switching, integrative listening; why composers bring voices in one at a time.
+5. Arranging as attention management: entrances, exits, the buildup introduction, drop-outs, stop-time, and why subtraction works.
+6. The pop arranger's toolkit, and which parts of it are lore rather than findings.
+7. Call and response and hocket as turn-taking textures, and the streaming conditions that make a hocket one line or two.
+8. Texture curves across whole pieces: accumulation (Rossini, *Boléro*), terraced, breakdown and drop, the late entrance; and texture as foreground in Ligeti.
+
+**Decisions for your rewrite:**
+
+- **The hook.** I opened with the drums in "In the Air Tonight." Alternatives: the inattentional-deafness experiment (a guitar solo nobody hears), or a thirty-track session where you solo each track and discover parts you'd never noticed.
+- **How much psychology.** The divided-attention evidence is thin and contested. You could cut it to a paragraph and point back to the *Counterpoint* chapter, or make it a centerpiece and be very explicit about the uncertainty.
+- **The lab's model.** The spotlight in the lab is a toy heuristic. Decide whether to keep it (it makes the principle visible) or show only the density curve and let readers judge attention by ear.
+- **Examples.** Swap in recordings you know: a song with a great drop-out, a big-band chart with riffs, a dance track whose breakdown you love. A strong exercise: pick one song and draw its texture curve for your version.
+- **Boundary with *Orchestration*.** I kept instrument combinations and fusion out. If your *Orchestration* chapter covers *Boléro* in detail, cut this chapter's account to the texture curve.
+
+**Misconceptions to watch for:**
+
+- "More layers means more for the listener." Past two or three followed lines, more layers mean more ground, not more figure.
+- "The loudest part is the one people follow." Novelty, words and height often beat level.
+- "Background parts don't matter." They're not followed, but they make the groove, the harmony and the sense of size; remove one and the change is felt.
+- "Arrangement is decoration on top of composition." In much music, especially loop-based music, the arrangement over time is the form.
+- "Listeners can follow every line of a fugue if they try hard enough." Trained listeners can follow more, but the counting limit holds for experts too; they switch, or hear the combination.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Attas, R. (2015). Form as process: The buildup introduction in popular music. *Music Theory Spectrum*, 37(2), 275–296.
+- Bigand, E., McAdams, S., & Forêt, S. (2000). Divided attention in music. *International Journal of Psychology*, 35(6), 270–278.
+- Butler, M. J. (2006). *Unlocking the Groove: Rhythm, Meter, and Musical Design in Electronic Dance Music*. Indiana University Press.
+- Crawley, E. J., Acker-Mills, B. E., Pastore, R. E., & Weil, S. (2002). Change detection in multi-voice music: The role of musical structure, musical training, and task demands. *Journal of Experimental Psychology: Human Perception and Performance*, 28(2), 367–378.
+- Fujioka, T., Trainor, L. J., Ross, B., Kakigi, R., & Pantev, C. (2005). Automatic encoding of polyphonic melodies in musicians and nonmusicians. *Journal of Cognitive Neuroscience*, 17(10), 1578–1592.
+- Hove, M. J., Marie, C., Bruce, I. C., & Trainor, L. J. (2014). Superior time perception for lower musical pitch explains why bass-ranged instruments lay down musical rhythms. *Proceedings of the National Academy of Sciences*, 111(28), 10383–10388.
+- Huron, D. (1989). Voice denumerability in polyphonic music of homogeneous timbres. *Music Perception*, 6(4), 361–382.
+- Huron, D., & Fantini, D. (1989). The avoidance of inner-voice entries: Perceptual evidence and musical practice. *Music Perception*, 7(1), 43–48.
+- Koreimann, S., Gula, B., & Vitouch, O. (2014). Inattentional deafness in music. *Psychological Research*, 78(3), 304–312.
+- Lavengood, M. (2020). The cultural significance of timbre analysis: A case study in 1980s pop music, texture, and narrative. *Music Theory Online*, 26(3).
+- Marie, C., & Trainor, L. J. (2013). Development of simultaneous pitch encoding: Infants show a high voice superiority effect. *Cerebral Cortex*, 23(3), 660–669.
+- Moore, A. F. (2001). *Rock: The Primary Text* (2nd ed.). Ashgate.
+- Schwitzgebel, E. (2025). "Cueing" your playlist: Texture and teleology in post-millennial pop. *Music Theory Online*, 31(1).
+- Sloboda, J. A., & Edworthy, J. (1981). Attending to two melodies at once: The effect of key relatedness. *Psychology of Music*, 9(1), 39–43.
+- Spicer, M. (2004). (Ac)cumulative form in pop-rock music. *Twentieth-Century Music*, 1(1), 29–64.
+- Trainor, L. J., Marie, C., Bruce, I. C., & Bidelman, G. M. (2014). Explaining the high voice superiority effect in polyphonic music: Evidence from cortical evoked potentials and peripheral auditory models. *Hearing Research*, 308, 60–70.
+- Veal, M. E. (2007). *Dub: Soundscapes and Shattered Songs in Jamaican Reggae*. Wesleyan University Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (volume, issue, pages), especially Bigand et al. 2000, Crawley et al. 2002, Huron & Fantini 1989, Sloboda & Edworthy 1981, Koreimann et al. 2014 and Trainor et al. 2014, which I'm citing from memory. Add a source for the Rossini crescendo and for *Boléro* (Orenstein's *Ravel: Man and Musician* is a standard one).
+</Callout>

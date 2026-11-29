@@ -114,6 +114,10 @@ import SamplingGrid from './figures/SamplingGrid.astro';
 import TraditionLab from './embeds/TraditionLab.astro';
 import KeyPatterns from './figures/KeyPatterns.astro';
 
+// v5-07
+import LayerLab from './embeds/LayerLab.astro';
+import TextureCurves from './figures/TextureCurves.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -224,4 +228,8 @@ export const mdxComponents = {
   // v2-06
   TraditionLab,
   KeyPatterns,
+
+  // v5-07
+  LayerLab,
+  TextureCurves,
 };

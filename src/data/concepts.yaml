@@ -3803,3 +3803,61 @@
     In Carnatic music, how each beat of the tāla is subdivided: in four
     (chatusra), three (tisra), five, seven, or nine. The cycle of beats stays
     the same; only the pulse inside each beat changes.
+
+# ---------- v5-07: layering, texture, and attention ----------
+- id: figure-ground
+  term: Foreground and background
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [figure and ground, figure-ground, middleground, foreground and background, foreground layer, foreground layers]
+  def: >-
+    How a listener sorts the layers of a texture by importance: one or two
+    in the foreground (usually the tune, the voice, or whatever just
+    changed), some in a middleground, and the rest heard as background that
+    supports without being followed. Borrowed from the figure and ground of
+    visual perception.
+
+- id: high-voice-superiority
+  term: High-voice superiority
+  category: Hearing
+  introducedIn: v5-07
+  aliases: [high-voice superiority, high voice superiority, high-voice superiority effect]
+  def: >-
+    The finding that, when several lines sound at once, changes in the
+    highest line are noticed more readily than changes in lower ones. One
+    reason melodies usually sit on top. Its partner finding is that timing is
+    judged more precisely in the lowest line, one reason the bass and drums
+    keep time.
+
+- id: textural-density
+  term: Textural density and the texture curve
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [textural density, texture curve, texture curves, density curve, density curves]
+  def: >-
+    How much is going on at once: how many layers are playing, how busy
+    they are, and how wide a range of pitch they cover. Plotted across a
+    whole piece, it makes a texture curve, one of the clearest pictures of a
+    piece's form.
+
+- id: stop-time
+  term: Stop-time
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [stop-time, stop time, stop chorus, stop-time chorus]
+  def: >-
+    An arranging device in which the band plays only short hits (often on
+    the first beat of each bar) and falls silent in between, while the
+    singer or soloist carries on alone. Common in blues and early jazz.
+
+- id: hocket
+  term: Hocket
+  category: Form & tension
+  introducedIn: v3-08 # v3-08 explains it briefly with kotekan; full treatment in v5-07
+  deepIn: v5-07
+  aliases: [hocket, hockets, hocketing, hocketed, hoquetus]
+  def: >-
+    A melody shared between two or more players or singers note by note, so
+    that each one's part is full of gaps that the others fill. Named in
+    medieval Europe; the same principle drives Balinese kotekan and much
+    African ensemble music.
