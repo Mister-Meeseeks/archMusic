@@ -1424,3 +1424,19 @@ main { padding: 0 1rem 6rem; }
 .ec-key { font-weight: 600; }
 .ec-key.is-v { color: var(--tone-a); }
 .ec-key.is-a { color: var(--tone-b); }
+
+/* v6-02: EnsembleLab, ExpressionLab */
+.ens-p0 { --ens: var(--tone-a); }
+.ens-p1 { --ens: var(--tone-b); }
+.ens-p2 { --ens: var(--match); }
+.ens-p3 { --ens: var(--c-check); }
+.w-plot .ens-line { stroke: var(--ens); stroke-width: 1.4; opacity: 0.8; }
+.ens-dot { fill: var(--ens); }
+.ens-key { fill: var(--ens); font-weight: 600; }
+.ens-gains .w-slider { min-width: 9rem; }
+.xp-ghost { fill: none; stroke: var(--muted); stroke-width: 1; opacity: 0.6; }
+.xp-note { fill: var(--tone-a); opacity: 0.85; }
+.xp-note.is-now { fill: var(--tone-b); opacity: 1; }
+.xp-db { fill: color-mix(in srgb, var(--tone-b) 55%, transparent); }
+.xp-blurbs { padding-left: 1.1rem; color: var(--muted); }
+.xp-blurbs li { margin: 0.1rem 0; }

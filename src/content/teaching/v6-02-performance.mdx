@@ -1,0 +1,429 @@
+---
+title: "Performance and Coordination"
+volume: 6
+chapter: 2
+summary: What performers add to a score or a plan, and how groups of people stay together. Expressive timing, loudness, and articulation, and a rule system that imitates them; interpretation and the authenticity debate; how string quartets lead and follow, what a conductor transmits, and why players a few metres apart, or a continent apart over the internet, drift; rhythm sections, cues, and trading fours; gamelan, Ewe drumming, and Hindustani duets; participatory and presentational performance; and live, recorded, and mimed shows.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [pitch, octave, chord, timbre, decibel, dynamics, vibrato, beat, tempo, meter, phrase, song-sections, through-composed, expressive-timing, tempo-change, click-track, groove, microtiming, drum-kit, walking-bass, comping, call-and-response, trading-fours, build-drop, cyclic-form, entrainment, phase, coupled-oscillators, sensorimotor-synchronization, phase-correction, raga, tala, sam, theka, tihai, balungan, colotomic-structure, irama]
+lintIgnore: [interval, beats, oscillator] # "two thirds" is a fraction; "beating time" is a conductor's time-beating, not acoustic beats; "oscillators" only inside "coupled oscillators"
+introduces: [performance-rules, authenticity, leader-follower, ictus, networked-performance, kendhang, sawal-jawab, participatory-presentational, in-ear-monitor, backing-track, performance-anxiety]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+This chapter has two halves. The first is about what a single performer adds to the notes; the second, much longer, is about how several performers stay together. Both build on earlier chapters rather than repeating them. Expressive timing (phrase-final lengthening, Repp's *Träumerei* measurements, the runner's ritardando) was introduced in <ChapterRef to="time" /> and used for phrasing in <ChapterRef to="phrase" />; here it's extended to loudness and articulation and to a working rule system. Tapping, phase correction, and coupled oscillators come from <ChapterRef to="body" />, which ended by promising this chapter; here they become a model of an ensemble.
+
+There are two labs. **Performance by rule** plays an eight-bar theme through five simplified rules from the KTH rule system, each with its own weight. **Playing together without a click** simulates a string quartet (or a duo) keeping time by phase correction, with leaders, followers, and network latency, and you can play one of the parts yourself. There's one figure (a conductor's beat pattern) and three tables. Improvisation itself belongs to <ChapterRef to="improvisation" />; this chapter covers only how improvising musicians stay together. Then write your version in `src/content/chapters/v6-02-performance.mdx`.
+</Callout>
+
+## The question
+
+Put the same score in front of two great pianists and you get two different pieces. Put four string players in a room with no conductor and no click, and they start together, stay together through a slowing and a speeding-up nobody wrote down, and stop together on a chord, without ever saying a word. A jazz band reaches the end of a tune none of them has played in this exact form before, and all five land on the last note at once.
+
+Two questions, then. What does a performer add to the notes, and is any of it systematic? And how do several people, each with a slightly noisy internal clock, stay together closely enough that listeners hear one performance rather than four? The first is an old question of aesthetics that measurement has made partly scientific. The second is a question about coupled timekeepers, and <ChapterRef to="body" /> has already given us most of the tools.
+
+## What the score leaves out
+
+### More than timing
+
+A score fixes pitches and rhythmic proportions. It says little about exactly how long each note lasts, how loud it is, how it begins and ends, or what it sounds like. <ChapterRef to="transmission" cap /> called this the gap between what notation keeps and what it leaves to the performer. Performers fill the gap in at least four ways:
+
+- **Timing**: <Term id="expressive-timing">expressive timing</Term>, the phrase arch and phrase-final lengthening of <ChapterRef to="time" />.
+- **Loudness**: <Term id="dynamics">dynamics</Term> beyond the few marks a composer writes. Within a single phrase marked *p*, a pianist's notes may vary by ten decibels or more.
+- **Articulation**: how connected the notes are, from *legato* (each note held until the next begins) to *staccato* (short and detached), and every shade in between; plus small breaths between groups.
+- **Sound**: tone colour, <Term id="vibrato">vibrato</Term>, and (on instruments that allow it) small deviations of intonation.
+
+Carl Seashore's team in Iowa measured violinists' and singers' pitch and timing in the 1930s, and found what every later study has confirmed: performers almost never play what's written, and the deviations aren't random. Seashore called them "artistic deviation from the regular." Players are often unaware of most of them.
+
+### Timing and loudness move together
+
+The parameters aren't independent. In many performances the phrase arch is an arch in both tempo and loudness: a phrase gets faster *and* louder toward its middle, slower *and* softer toward its end. Neil Todd modeled this coupling in 1992 ("the faster, the louder"), and it's one reason his model, a ball rolling over a hill, felt physical: a rolling body speeds up and gains energy together.
+
+Bruno Repp's measurements of 28 recordings of Schumann's *Träumerei* (met in <ChapterRef to="time" />) did more than show that pianists share a phrase shape. He used a statistical technique (principal components analysis) to separate the shared shape from the ways performances differed. Most of the variation fell along a few dimensions, and most pianists sat close to an average performance. A few stood out as strongly individual, among them Alfred Cortot and Vladimir Horowitz, each of whom left more than one recording in the sample. Repp's conclusion was a useful one for the rest of this chapter: there is a *grammar* of expressive performance that nearly everyone follows, and great individuality lives in the choices left over.
+
+<ListeningCue track="horowitz-traumerei" start="0:00">
+Horowitz's 1960s studio recording of *Träumerei*. The piece is one eight-bar phrase pair heard four times with small changes. Listen to how much he slows into each phrase ending, and to the climbing phrase in the middle of each statement: does the loudness rise with the speed?
+</ListeningCue>
+
+<ListeningCue track="argerich-traumerei" start="0:00">
+Martha Argerich's 1984 recording of the same piece. Compare the ends of the phrases. Which pianist lingers more? Which keeps the accompaniment moving underneath? Both are well within the shared grammar; the differences are what you'd hear as two personalities.
+</ListeningCue>
+
+<Callout kind="verify" title="what performers change">
+Check: Seashore (1938), *Psychology of Music*, and the phrase "artistic deviation from the regular" (wording and page); the "ten decibels within a *p* phrase" claim (find a measured example, e.g. Repp 1996 on dynamics in *Träumerei*, or drop the number); Todd (1992), "The dynamics of dynamics", for the tempo–loudness coupling; Repp (1992), *JASA* 92(5), for the 28 performances (by 24 pianists?), the principal components analysis, and which pianists stood out (Cortot and Horowitz are my recollection; check). Listen to both recordings before describing differences, and replace them if they don't contrast clearly.
+</Callout>
+
+### Performance by rule
+
+If expressive performance follows a grammar, can you write the grammar down and let a computer perform? Since the early 1980s Johan Sundberg and colleagues at the Royal Institute of Technology (KTH) in Stockholm have tried to do exactly that. Their method is **analysis by synthesis**: a professional musician (originally the violinist and teacher Lars Frydén) proposes a principle ("short notes are played a little shorter"), it's written as a rule that adjusts every note it applies to, a computer plays the result, and musicians judge whether it sounds better. The rules that survive form the **KTH rule system**, now implemented in a program called Director Musices.
+
+Each rule does one small thing, and each has a weight, *k*, that sets how much. A performance is the sum of all the rules at their chosen weights. Some rules mark structure (phrase arches, a breath at the end of a group, a final ritardando); some sharpen contrasts (long notes longer, short notes shorter); some follow pitch and harmony (higher notes louder, notes that clash with the chord emphasized). The final-ritardando rule is Friberg and Sundberg's runner: the tempo falls along the curve of a runner decelerating at a steady rate, which is what listeners preferred in their tests.
+
+<ExpressionLab />
+
+<Callout kind="try">
+1. Play **Deadpan**, then **All rules**. The notes are identical. Which sounds like a person?
+2. Set everything to zero, then turn the rules on one at a time. Which one alone makes the most difference? Most people find it's the phrase arch, and that **Punctuation** is subtle but makes the two-bar groups audible.
+3. Watch the strip under the roll while **Phrase arch** is at 1: the tempo line and the loudness bars rise and fall together. That's Todd's "faster, louder" coupling, built into the rule.
+4. Try **All doubled**. At what point does expression turn into mannerism? Is it the same point for every rule?
+5. Put **Final ritardando** at 2 with everything else at 0. A strong ritardando with no phrasing before it sounds like a machine braking. Expression works as a system.
+</Callout>
+
+The rule system has been tested in two ways. Listening tests show that listeners generally prefer rule performances to deadpan ones, and prefer moderate weights to extreme ones. Later work by Roberto Bresin and Anders Friberg showed that changing the weights can shift the emotion a performance conveys: slower tempo, softer level, and more legato for sadness; faster, louder, and more staccato for happiness or anger. Those cues are the ones <ChapterRef to="meaning" /> found listeners using to recognize emotion, here produced by rule. In machine learning, Gerhard Widmer's group took the opposite route, starting from thousands of notes measured in real performances (by the pianist Roland Batik, playing Mozart) and letting an algorithm discover rules; some of the rules it found resembled KTH rules.
+
+What rules don't capture is just as instructive. They don't decide which of several possible phrase structures a performance should project; that's an interpretation, and two great performances may disagree. They don't produce the individual surprises that made Cortot or Horowitz recognizable. And they work on a score, while much of the world's music has no score to apply them to. Eric Clarke's summary of the field still fits: expression is *generated* from the performer's understanding of the musical structure, using a small number of principles, plus an individual and stylistic component that principles don't predict.
+
+<Callout kind="check">
+A student plays a phrase with a strong ritardando at the end but in strict time everywhere else, and it sounds wooden. Using the rule system's language, why?
+
+<Answer>
+The student has applied one rule (final ritardando) at a high weight and every other rule at zero. In real performances, and in rule performances that listeners like, the ending slows *within* a phrase that has already been shaped: an arch in tempo and loudness, small breaths at group boundaries, contrasts between long and short notes. A ritardando that arrives out of nowhere sounds like an effect applied to the music rather than a consequence of it. Expression works because the deviations are consistent with each other and with the structure.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="the KTH rule system">
+Check: Sundberg, Askenfelt & Frydén (1983) as the start of the project; Friberg, Bresin & Sundberg (2006), "Overview of the KTH rule system for musical performance", for the rule list (Phrase arch, Punctuation, Duration contrast, High loud, Melodic charge, Final ritard, etc.), the *k* weights, and Director Musices; Friberg (1995) on the phrase-arch rule; Friberg & Sundberg (1999) for the stopping-runner ritardando (q and w values); Bresin & Friberg (2000) on emotional colouring by rule weights; Widmer (2002, 2003) on learning rules from Batik's Mozart performances; Clarke (1988) on generative principles. The lab's rules are simplified (stated in its caption); check that the "about 3 dB per octave" for High loud matches the published rule.
+</Callout>
+
+### Interpretation and the history of style
+
+Notes, plus a grammar of expression, plus individual choices: that's one model of performance. It leaves out history. Recordings of the early twentieth century show that the grammar itself changes. Robert Philip and Daniel Leech-Wilkinson, comparing many recordings across the century, found that string players then used much more *portamento* (audible slides between notes) and less continuous vibrato; pianists often played the hands slightly apart and changed tempo more freely; and orchestras' tempos were more flexible within a movement. Over the century, performance generally became steadier, more literal, and more uniform. A 1910 performance that its audience found deeply moving can sound mannered to us, and ours may sound stiff to listeners in 2100.
+
+This is the setting of the **historically informed performance** movement and the debate it provoked, one of the arguments about **authenticity** (a claim that a performance is true to something: here, to the composer's time) that <ChapterRef to="transmission" /> takes up in full. The movement's aim was to recover the instruments and practices of a composer's time. Richard Taruskin's objection was that the recovered style was mostly a modern one, faster, lighter, and more literal, and that its claim to authenticity hid a twentieth-century taste. Both sides agreed on the point this chapter keeps finding: the score underdetermines the performance, so every performance is a choice about what to add. Nicholas Cook's way of putting it is that a score is less like a text to be read aloud than a script for a social event.
+
+<Callout kind="verify" title="performance style over time">
+Check: Philip (1992), *Early Recordings and Musical Style*, and Leech-Wilkinson (2009), *The Changing Sound of Music* (free online from CHARM), for the trends named (portamento, vibrato, hand dislocation, tempo flexibility) and the "steadier and more literal" summary; Taruskin (1995); Cook (2013), *Beyond the Score*, and the "script" metaphor (Cook 2001, "Between process and product", *Music Theory Online*).
+</Callout>
+
+## Playing together
+
+### Each player is everyone else's click
+
+<ChapterRef to="body" cap /> ended with the key fact. A tapper with a metronome corrects toward a click that doesn't listen back. In an ensemble, every player is both a tapper and, for everyone else, the click. Each has a timekeeper with a few percent of jitter; each corrects toward what they hear from the others; and each correction changes what the others hear. Three things make this harder than tapping with a metronome:
+
+- **Everybody wobbles.** There's no fixed reference, so errors can wander for the whole group at once. A quartet can drift slower over a movement and nobody will be "wrong".
+- **Expression is deliberate deviation.** An ensemble playing rubato has to deviate from steady time *together*, so each player has to predict what the others are about to do, not just correct after the fact.
+- **Sound takes time to travel.** Sound covers about 343 metres a second, so each metre between two players adds about 3 ms. Two players at opposite sides of a large stage, 15 metres apart, hear each other about 45 ms late.
+
+### Leaders and followers
+
+Alan Wing and colleagues recorded professional string quartets playing a short passage many times, with small timing changes introduced on purpose, and estimated each player's <Term id="phase-correction">phase-correction</Term> gain toward each of the others. The two quartets they compared differed. In one, the first violinist corrected much less toward the others than they corrected toward her: an "autocratic" quartet with a clear leader. In the other, the gains were more even: a "democratic" quartet. Both stayed together well. Leadership, in this sense, is simply who corrects least. A leader isn't someone who gives signals; a leader is someone the others follow, and the gains show who that is.
+
+<EnsembleLab preset="democratic" presets={['democratic', 'leader', 'deaf']} />
+
+<Callout kind="try">
+1. Play **Everyone listens**. After the count-in, the four lines in the top plot bunch together and stay within a few tens of milliseconds of each other. The tempo plot wanders a little but settles.
+2. Play **Nobody listens**. Same players, same timing noise, but no correction. Within a few bars the lines fan out, and by the end the players are a quarter of a beat or more apart. Correction is what holds an ensemble together.
+3. Play **One leader**. The group stays together about as well, and after the run, **Estimated α** shows the first violin's gain as clearly the smallest. Now make the leader's natural tempo different: raise **Natural tempos differ** to ±4% and play both presets again. With a leader, the group takes the leader's tempo; in the democratic quartet it settles on a compromise.
+4. Choose **You play: Viola** in the leader preset and tap along. Then choose **Violin 1** and lead: try speeding up gradually. Do the others come with you?
+5. In any setup, set every α to 0.8. Over-correction makes the group jittery: each player chases errors the others are already fixing.
+</Callout>
+
+The lab simplifies in several ways (each player has one gain toward the average of the others, where Wing estimated a gain for every pair), but its main lesson matches the research: an ensemble without a clock is held together by mutual correction, and the pattern of correction gains is the ensemble's social structure, measurable from timing alone. Wing's group also argued that the amount of correction players use is close to optimal for keeping the group tight given their own timing noise.
+
+<Callout kind="verify" title="string quartet timing">
+Check: Wing, Endo, Bradbury & Vorberg (2014), "Optimal feedback correction in string quartet synchronization", *Journal of the Royal Society Interface* 11: the design (repeated performances of a passage, with perturbations?), the number of quartets (two), whether the first violinist in the "autocratic" quartet was a woman (I wrote "her"; check), the "autocracy"/"democracy" labels, the typical gain values, and the optimality claim.
+</Callout>
+
+### Adapting and anticipating
+
+Phase correction is reactive: it responds to errors that have already happened. At musical tempos that isn't enough, because during rubato the "error" is the music. Peter Keller and colleagues have argued that ensemble players combine three things:
+
+- **Adaptation**: phase and period correction, as in the lab.
+- **Anticipation**: predicting the others' upcoming timing, from the score, from rehearsal, and from what they're doing right now. Musicians differ in how much they predict a tempo change rather than tracking it after it happens, and in tapping experiments, people who predict more synchronize better (Pecenka and Keller).
+- **Attention divided between self and others**: each player has to monitor their own part and the ensemble at once.
+
+Keller and Merle van der Steen built adaptation and anticipation into one computational model (ADAM), which reproduces how well people stay with a tempo-changing partner. Pairs who mutually adapt do better than either one following a computer that doesn't adapt (Konvalinka and colleagues, from <ChapterRef to="body" />); and when both partners can predict as well as adapt, they do better still.
+
+### Seeing each other
+
+Musicians watch each other constantly. In string quartets, Andrew Chang and colleagues measured the body sway of each player with motion capture and asked, statistically, whose sway predicted whose a moment later. When one player was secretly assigned to lead, that player's sway predicted the others' more than the reverse. The sway carried the leadership. And the more the players' sway predicted each other overall, the better they rated their own performance.
+
+Particular gestures do particular jobs. A breath, a lift of the bow or the head, or a small nod before the first note sets the tempo and the moment of the downbeat together: the gesture's duration is one beat at the coming tempo. Wind players' breathing is audible and visible at once, so breaths cue entries in wind ensembles and choirs. Pianists playing duets, when they can't see each other, rely more on sound and stay together a little less well at the start of pieces, where there's nothing yet to hear.
+
+<Callout kind="verify" title="anticipation and visual cues">
+Check: Keller (2008, 2014) on anticipation, adaptation, and attention; Pecenka & Keller (2011) on prediction tendency and synchronization; van der Steen & Keller (2013) for ADAM; van der Steen, Jacoby, Fairhurst & Keller (2015) for the model's test against human partners; Chang, Livingstone, Bosnyak & Trainor (2017), *PNAS*, on body sway and Granger causality in string quartets (assigned leaders; the link between sway coupling and self-rated quality); Goebl & Palmer (2009) on duet pianists with and without visual and auditory feedback (I have their result only roughly: check what changed when they couldn't see or hear each other); Bishop & Goebl (2015, 2018) on cueing gestures.
+</Callout>
+
+### The conductor
+
+Large ensembles add a specialist whose only job is coordination. The history is short. Renaissance and Baroque ensembles were led from within, by a keyboard player or the first violinist, sometimes with someone audibly beating time with a roll of paper or a staff. (Jean-Baptiste Lully, the court composer of Louis XIV, famously died of an infection after striking his own foot with a time-beating staff in 1687.) The silent baton and the conductor who plays nothing arrived in the early nineteenth century, as orchestras grew and new music changed tempo more often; Carl Maria von Weber, Louis Spohr, and Felix Mendelssohn are usually named among the pioneers.
+
+What does the conductor transmit? Mainly two things. The first is time: the **ictus**, the point in each gesture where the beat falls, arranged in a standard pattern for each meter. The second is everything else: dynamics (a bigger gesture for louder), articulation (a sharp rebound for staccato, a smooth one for legato), entries cued by a look or a gesture to one section, and character.
+
+<BeatPattern />
+
+The **preparation**, the upbeat before the first note, may be the conductor's most important gesture: it gives tempo, dynamic, and the moment to breathe all at once, so the whole orchestra can begin together without anything yet to listen to.
+
+Where exactly do players perceive the beat in a moving baton? Geoff Luck and John Sloboda had people synchronize with recorded conductors' movements and found that the beat was perceived where the baton was accelerating most sharply, typically as it falls into and rebounds from the bottom of the stroke, rather than at the lowest point itself. And orchestras don't play exactly with the visible beat. Many play behind it, sometimes noticeably: a tradition associated especially with some German and Austrian orchestras, where the sound may follow the baton by a large fraction of a beat. The delay is a convention between the orchestra and its conductor, and it gives the players time to see the gesture and agree among themselves before sounding.
+
+Conductors aren't strictly necessary. The Orpheus Chamber Orchestra in New York has played without one since 1972, rotating leadership among its members, and Baroque orchestras are often led from the violin or the keyboard. But in a large orchestra the acoustics argue for a visual reference: light crosses the stage instantly, sound takes tens of milliseconds, so watching the same baton is a way to share one beat across distances that sound can't bridge in time.
+
+<Callout kind="check">
+Players at the back of a symphony orchestra are told to play "with the stick" rather than "with what they hear." Why does this make sense physically?
+
+<Answer>
+Sound from the front of the orchestra reaches the back many milliseconds late (about 3 ms per metre, so 40–50 ms across a big stage). If the back desks lined up with what they *heard*, they'd be late by that much relative to the front, and the sound arriving at the audience would be smeared. Light travels essentially instantly, so the baton is a reference everyone receives at the same moment. Lining up with the stick removes the distance from the problem. (The orchestra may then deliberately play a fixed amount behind the stick, but it does so together.)
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="conducting">
+Check: the history (time-beating in the Sistine Chapel and elsewhere; Lully's death in 1687 and the Te Deum; Weber, Spohr's claim of introducing the baton in London in 1820 and the doubts about it; Mendelssohn at Leipzig), using e.g. Galkin (1988), *A History of Orchestral Conducting*, or Bowen (2003), *The Cambridge Companion to Conducting*. Luck & Sloboda (2008, 2009) on acceleration as the cue for the beat (check which measure: absolute acceleration along the trajectory). Luck & Toiviainen (2006) on how far an ensemble lags a conductor; find a measured number for orchestral lag, and treat the "German orchestras play behind" claim as musicians' lore unless a measurement supports it. Orpheus Chamber Orchestra: founded 1972. Check whether the standard 4-pattern in the figure (down, left, right, up for the right hand) matches a conducting textbook (e.g. Rudolf, *The Grammar of Conducting*).
+</Callout>
+
+### Playing over a network
+
+The same problem appears in its purest form when musicians play together over the internet. Every link adds delay: the time to digitize and package the sound, the time to cross the network (light in fibre covers about 200 km per millisecond, so a continent is tens of milliseconds), and buffering at the other end.
+
+Chris Chafe and colleagues at Stanford had pairs of people clap a simple interlocking rhythm together while hearing each other through headphones with a controlled delay, from a few milliseconds up to nearly 80. The result had a clear shape. With very short delays the pairs tended to speed up. Around ten milliseconds or so they held tempo best. Beyond about 20–25 ms they slowed down steadily, and the longer the delay, the faster the slowdown; at the longest delays the performance began to break down. The slowing has a simple explanation: each player hears the other late, waits a little, and the waiting accumulates. The speeding up at very short delays has been put down to players' tendency to anticipate, the ensemble version of tapping ahead of a click.
+
+<EnsembleLab preset="network" presets={['network']} title="Two players over a network" />
+
+<Callout kind="try">
+1. Play the preset (40 ms of latency). Watch the tempo plot fall steadily while the two players stay tightly together. They aren't out of sync with each other; they're dragging each other down.
+2. Set **Latency** to 0 and play again. With **Anticipation** at 8 ms, the pair speeds up a little. Then try 10 ms of latency, then 25, then 70. Where does the tempo hold steadiest?
+3. Set **Period correction** to 0. The pair still slows a little at the start, then holds a slower tempo instead of slowing forever. In this model the steady slowdown depends on players adjusting their own tempo toward what they hear.
+4. Choose **You play: Violin 1** and play with 60 ms of latency. Can you resist the drag? Most people find the honest strategy is to stop listening closely and lead.
+</Callout>
+
+Musicians who play over networks use exactly that strategy, among others: one site leads and the other follows without correcting back, or everyone plays to a shared click, or the music is chosen to tolerate delay (slow, drone-based, or loosely coordinated). Chafe's own software for low-latency audio, JackTrip, became widely used during the COVID-19 lockdowns, when choirs and bands tried to rehearse from home and discovered the 25 ms threshold the hard way: within a city it can work, across an ocean it usually can't.
+
+<Callout kind="verify" title="network latency">
+Check: Chafe, Cáceres & Gurevich (2010), "Effect of temporal separation on synchronization in rhythmic performance", *Perception* 39(7): the delays tested (3–78 ms?), the acceleration at short delays and the delay with the most stable tempo (about 11.5 ms?), the deceleration beyond it, and the breakdown at long delays; Farner, Solvang, Sæbø & Svensson (2009) for a similar result with a 20–25 ms threshold; Rottondi et al. (2016) for a review of networked music performance; the speed of light in fibre (~200,000 km/s); JackTrip (Cáceres & Chafe 2010) and its use during 2020. Note that the lab's latency slider adds the same delay in both directions and that its "anticipation" is a stand-in for the explanation offered in the literature.
+</Callout>
+
+## Bands and grooves
+
+### The rhythm section
+
+A jazz or pop band coordinates without a conductor and usually without a score. <ChapterRef to="traditions" cap /> described how a jazz rhythm section shares the job of time: the ride cymbal and the walking bass agree on the beat, and the pianist's <Term id="comping">comping</Term> answers the soloist. Ingrid Monson's ethnography of jazz musicians, *Saying Something*, describes that agreement as a conversation, and the vocabulary musicians use for it is social: players "listen," "lay out," "push," "lay back," "hook up."
+
+Two jobs stand out.
+
+**Following the soloist.** The soloist leads the shape of each chorus, and the rhythm section reads it: the drummer builds intensity when the soloist climbs, the pianist leaves space when the soloist is busy and fills it when the soloist breathes, and the whole band may drop to half the volume for a quiet chorus without anyone saying so. Much of this is anticipation in Keller's sense, learned from playing together and from the conventions of the style: a soloist's long rising line almost always leads to a peak, and the drummer is there when it arrives.
+
+**Sitting in the pocket.** Musicians say a groove is "in the pocket" when the drums and bass have locked in with each other at a stable tempo and a consistent relationship of <Term id="microtiming">microtiming</Term>. As <ChapterRef to="groove" /> found, the measured effects of microtiming on listeners are smaller than musicians' talk suggests, but the pocket is at least partly a coordination fact: two players whose correction toward each other is strong and whose relative position is consistent, beat after beat. In the lab's terms, a tight pocket is high mutual correction and low noise between two players, with a chosen offset.
+
+### Cues and forms
+
+A band without a conductor uses a shared form, and cues at the joints. The form is the agreed map (the chorus of a jazz standard repeated for each soloist, or a song's verses and choruses), and everyone counts it. The cues come at the moments the map leaves open: who solos next, how many choruses, when to go back to the tune, how to end.
+
+Jazz has a rich repertoire of cues: a nod or a look to the next soloist; the soloist stepping back from the microphone; a hand patting the top of the head to mean "back to the *head*" (the tune); a raised fist for the last time through; a familiar ending figure ("tag" the last phrase two more times) that one player starts and everyone else recognizes. The drummer often marks the end of a chorus or section with a fill that tells everyone where "one" is about to be.
+
+**Trading fours** is the most structured exchange: after the solos, players alternate four-bar improvisations, often with the drummer answering each soloist in turn. It's <Term id="call-and-response">call and response</Term> inside a fixed form, and it's a test of coordination: each player has to start exactly at the top of their four bars, with no one else keeping time. Sometimes the exchange shortens to twos, or extends to eights.
+
+<ListeningCue track="brown-roach-jordu" start="0:00">
+Clifford Brown and Max Roach's quintet plays "Jordu" (1954). After the solos (Brown's trumpet, Harold Land's tenor saxophone, Richie Powell's piano), the horns and piano trade short solos with Max Roach's drums before Roach takes a full solo. While Roach plays alone, nobody is keeping time for the others. Count the bars and notice how every re-entry lands on the downbeat. Mark the time where the trading starts.
+</ListeningCue>
+
+<Callout kind="verify" title="rhythm section and cues">
+Check: Monson (1996), *Saying Something*, for the conversation metaphor and musicians' vocabulary; Berliner (1994), *Thinking in Jazz*, for the cues named (pat on the head for the head, raised fist for the last time, tags), and whether they're widespread conventions or particular bands' habits; "in the pocket" as musicians' term (Berliner, or Danielsen 2006 on funk). On "Jordu": confirm which take this is (*More Study in Brown* vs the 1954 album) and where the trading happens; the description of trading before the drum solo comes from a transcription site, not my listening.
+</Callout>
+
+### Clicks, in-ears, and backing tracks
+
+Many pop and rock shows today aren't coordinated the way a jazz band is. The drummer plays to a click track in their headphones, and so, often, does everyone else. The click came onto the stage with **in-ear monitors**: earphones, often custom-moulded, that give each player their own mix of the band (and the click) in place of the loudspeaker wedges that used to face the stage. In-ears spread from the 1990s for practical reasons: a clearer, quieter mix, less risk to hearing, freedom to move around a big stage, and a way to keep a band in time with pre-recorded material.
+
+That material is the **backing track**: parts played from a computer alongside the live band, from a few extra synthesizer layers to the whole arrangement. Once part of a show is fixed in advance, the band has to follow the machine, because the machine won't follow the band. The coordination problem of the rest of this chapter disappears, and so does its flexibility: no slowing down for a big moment, no extra chorus because the crowd is singing.
+
+At the far end is **miming** (lip-syncing): singing or playing along to a recording with no live sound, or very little. It's standard on many television shows and in dance-heavy stage shows, and it periodically causes scandals, which tells you something about what audiences think a live performance promises. Philip Auslander's argument in *Liveness* is that "live" is itself a category created by recording: before records, there was nothing for a performance to be "live" as opposed to. <ChapterRef to="transmission" cap /> told the rest of that story, and <ChapterRef to="technology" /> how click tracks reshaped recorded music.
+
+<Callout kind="verify" title="clicks and in-ears">
+Check: when in-ear monitors spread in touring (Chris Lindop and Jerry Harvey's work with major tours in the late 1980s and 90s is the usual story; find a source); the share of large tours using click tracks and backing tracks (probably no reliable number exists; say so if not); Auslander (1999/2008), *Liveness*, and that the "live as a category created by recording" summary is fair. Decide whether to name any lip-sync scandal (Milli Vanilli's 1990 Grammy, later revoked, is the classic; the 2013 US presidential inauguration anthem is another).
+</Callout>
+
+## Other ways to stay together
+
+Every tradition has to solve the same problems, and they solve them differently. Three examples.
+
+### Javanese gamelan: the drummer leads
+
+A Javanese gamelan has twenty or more players and no conductor. <ChapterRef to="pitch-grammars" cap /> described its layers: a <Term id="balungan">balungan</Term> skeleton melody, faster elaborating parts, and gongs marking the <Term id="colotomic-structure">colotomic</Term> cycle. Coordination is divided by role. A melodic instrument (often the rebab, a bowed lute, or the bonang, a row of small gongs) plays the introduction that tells everyone which piece and in which mode. From then on the **kendhang**, a set of two-headed hand drums, leads the tempo: the drummer speeds up, slows down, and signals the changes of **irama**, the "gear" in which the balungan slows while the elaborating parts double their density relative to it. The drummer also signals the ending, a gradual slowing to the final gong. The other players follow the drum, the cycle, and each other.
+
+Benjamin Brinner's study of Javanese gamelan musicians describes this as a network of interaction: who can signal what to whom, which signals are obligatory and which optional, and how a player's competence includes knowing everyone else's part well enough to predict it. The elaborating players don't just follow the drum; they anticipate the melody's next goal tone from the balungan and the conventions of the piece. It's anticipation in Keller's sense, built into the tradition's training.
+
+<ListeningCue track="java-tejanata" start="0:00">
+An eighteen-minute suite from the court of the Paku Alaman in Yogyakarta: a gendhing followed by two ladrang. Skip forward through it and listen for the changes of tempo and density, and for the drum leading each one. Mark where the tempo changes and whether the drum pattern changes first.
+</ListeningCue>
+
+### Ewe drumming: the master drummer
+
+In an Ewe dance-drumming ensemble (<ChapterRef to="traditions" />), the bell's timeline is the fixed reference everyone plays against, the support drums hold their parts, and the master drummer leads: choosing phrases, calling the support drums into responses, and signalling changes of section to drummers and dancers alike. Leadership here is closer to the conductor's (signals that others must obey) than to the quartet leader's (someone others correct toward). The reference and the leader are different instruments: the bell keeps the time, the master drum shapes the performance. And the dancers are part of the coordination, since their steps both mark the beat and respond to the master drum's calls.
+
+### Hindustani music: soloist and accompanist
+
+A Hindustani performance usually pairs a soloist (a singer, or a sitar or sarod player) with a tabla player. The roles are asymmetric. The soloist leads the raga and chooses when to elaborate; the tabla player keeps the <Term id="theka">theka</Term>, the pattern that marks the <Term id="tala">tāla</Term> cycle, so that both can always find <Term id="sam">sam</Term>, the cycle's first beat. But the tabla player isn't a metronome. In faster sections the roles can trade: in **sawal-jawab** ("question and answer"), the soloist plays a phrase and the tabla player answers it, the exchanges getting shorter and faster until both converge on a <Term id="tihai">tihai</Term> landing together on sam. The convergence on sam is the coordination target, and audiences often greet a well-landed sam with audible approval.
+
+Martin Clayton and colleagues have measured Indian duos from video and audio and find the signs of entrainment this chapter would predict: soloist and accompanist adjust to each other in both directions, with the soloist usually, but not always, leading. They also find that musicians mark the cycle with visible gestures (hand claps and waves among singers, head movements among instrumentalists), a visual channel running alongside the sound.
+
+<ListeningCue track="shankar-rakha-dhun" start="0:00">
+Ravi Shankar (sitar) and Alla Rakha (tabla), whose concerts made the sitar–tabla exchange famous in the West. Listen first for the theka keeping the cycle under the sitar, then (later in the piece) for passages where the two alternate short phrases. Mark one exchange and its landing.
+</ListeningCue>
+
+<DataTable title="How ensembles stay together" caption="A rough comparison. 'Reference' is what everyone measures their time against; 'leader' is who the others follow. Many ensembles mix these, and roles change within a performance.">
+
+| Ensemble | Reference | Leader | Main signals | Typical tempo |
+|---|---|---|---|---|
+| String quartet | Each other | Often the first violin; sometimes shared | Breath, bow and head movement, body sway | Flexible (rubato together) |
+| Symphony orchestra | The conductor's beat | The conductor | Beat pattern, preparation, cueing looks | Flexible, set by the conductor |
+| Jazz combo | Ride cymbal and bass together | The current soloist (for shape) | Nods, looks, hand signs, drum fills, the form | Steady, sometimes drifting |
+| Pop or rock tour | Often a click in the in-ears | The click, or the drummer | Set list, count-ins, the click | Fixed |
+| Javanese gamelan | Gong cycle | Kendhang (tempo); rebab or bonang (opening) | Drum patterns, melodic cues | Changes by irama |
+| Ewe dance drumming | Bell timeline | Master drummer | Drum calls; dancers' steps | Steady |
+| Hindustani duo | Tāla cycle (theka) | Soloist, with exchanges | Sam, tihais, visible gestures | Accelerating through a performance |
+| Sacred Harp singing | The leader's hand beat | A different singer for each song | Beat with the hand, facing each other | Steady, often fast |
+
+</DataTable>
+
+<Callout kind="verify" title="traditions">
+Check: the Javanese roles (buka by rebab or bonang depending on the piece; kendhang leading tempo, irama changes, and endings, *suwuk*) against Brinner (1995), *Knowing Music, Making Music*, Sumarsam (1995), or Spiller (2004); my description of irama as a doubling of elaborating density relative to the balungan; the structure of the Tejanata track (gendhing then ladrang Sembawa and ladrang Playon) and where its tempo changes are. The Ewe master drummer's role (Locke 1982; Chernoff 1979). Sawal-jawab (spelling, and that it's especially associated with Shankar–Alla Rakha concerts); Clayton (2007) and Clayton et al. (2020), *Music Perception* 38(2), on interpersonal entrainment in Indian duos, including the direction of leadership and the gesture findings. Hindustani performances "accelerating through a performance": typical (vilambit to madhya to drut), but check the wording.
+</Callout>
+
+## Performers and audiences
+
+### Participatory and presentational
+
+Everything so far has assumed a clear line between performers and listeners. Thomas Turino's *Music as Social Life* starts by questioning that line. He distinguishes two "fields" of live music-making, which he argues follow different values, and two more for recorded music.
+
+- **Participatory performance** has no audience, only participants and potential participants. Success means that as many people as possible join in. Turino's examples include Aymara panpipe ensembles in Peru, Shona *mbira* parties in Zimbabwe, and American old-time fiddle and square dance.
+- **Presentational performance** has artists who prepare and present music for an audience that listens, and success means the quality of what's presented.
+- **High fidelity** recording aims to capture a live performance, as if you were there.
+- **Studio audio art** is music made in the studio as a recorded artwork, with no live original.
+
+The fields shape the music itself, and that's what makes the frame useful here.
+
+<DataTable title="Turino's participatory and presentational fields" caption="After Turino (2008). These are tendencies, not rules: much real music mixes them, and the same song can move between fields (a hymn in a congregation and the same hymn sung by a concert choir).">
+
+| | Participatory | Presentational |
+|---|---|---|
+| Who's there | Participants, all potentially performing | Performers and an audience |
+| Measure of success | How many join in, and how intensely | The quality of the performance |
+| Form | Open, repetitive, cyclic; length set on the spot | Planned, often through-composed; fixed length |
+| Beginnings and endings | "Feathered": people drift in and out | Clear starts and ends |
+| Texture | Dense, with parts at many levels of difficulty | Clear, transparent, with featured soloists |
+| Tempo and rhythm | Steady, strong beat; little rubato | Can change tempo and meter freely |
+| Tuning and timbre | Wide tolerance; a "buzzy" sound that hides mistakes | Precise; mistakes exposed |
+| Virtuosity | Can discourage others; kept in check | Valued and displayed |
+
+</DataTable>
+
+Read this way, several earlier chapters' findings look like features of participatory music: the strong, steady beat that invites <Term id="entrainment">entrainment</Term> (<ChapterRef to="body" />), the cyclic forms of <ChapterRef to="cyclic-forms" />, and the participatory discrepancies of <ChapterRef to="groove" />, which make a sound "buzzy" and inclusive. And the coordination problems are different. A participatory ensemble needs to absorb beginners without falling apart, so it relies on a strong shared reference and forgiving structure. A presentational ensemble needs precision and flexible expression, so it relies on rehearsal, leaders, and the kinds of anticipation the string quartet studies measure.
+
+<ListeningCue track="sacred-harp-idumea" start="0:00">
+Sacred Harp singers recorded for the film *Cold Mountain* (2003) at a sing in Alabama. Sacred Harp is a participatory tradition with almost no audience: singers sit in a hollow square facing each other, by voice part, and take turns standing in the middle to lead a song by beating time with the hand. Notice the raw, loud, unblended sound, the strong beat, and the absence of rubato: everything Turino's table predicts.
+</ListeningCue>
+
+### The audience's part
+
+Even in presentational music, audiences aren't passive. The silent, motionless concert audience is a fairly recent and local invention: James Johnson's history of Parisian audiences traces how listeners in the late eighteenth and early nineteenth centuries went from talking, eating, and applauding mid-movement to sitting in reverent silence. Elsewhere, audiences respond in real time: shouts of approval at a well-landed sam in a Hindustani concert, call and response with a gospel preacher or a soul singer, a club crowd's hands going up at the drop (<ChapterRef to="tension" />), a stadium singing the chorus back to the band. The applause studies in <ChapterRef to="body" /> showed that an audience is itself an ensemble, able to synchronize without a leader. Christopher Small's word for the whole event, performers, audience, ushers, and all, is *musicking*: music as something people do together, not a thing they consume. <ChapterRef to="functions" cap /> takes up what that doing is for.
+
+### The performer's body
+
+Performing is also a physical and emotional ordeal. **Performance anxiety** (stage fright) is common among professional musicians: surveys of orchestral players regularly find that a large minority report it as a significant problem, and a sizeable share have used beta blockers, heart drugs that blunt the physical symptoms (trembling, racing pulse), before performances. The research is clear that some arousal helps and a lot hurts, but the popular "inverted U" curve, with a single best level of arousal, is a simplification; how anxiety affects a performance depends on the task, the person, and how they interpret their own racing heart. Treatments with reasonable evidence include cognitive-behavioural therapy and exposure (performing more, under gradually rising pressure); the evidence base is smaller than the problem deserves.
+
+<Callout kind="verify" title="audiences and performers">
+Check: Turino (2008), *Music as Social Life*, chapters 2–3: the four fields, the examples (Aymara sikuri, Shona mbira, old-time), and every row of the table (especially "feathered" beginnings and endings, wide tuning tolerance, and the claims about virtuosity); whether Turino discusses Sacred Harp (if not, say it's my example). The Sacred Harp description (hollow square, rotating leaders, beating time) against Miller (2008), *Traveling Home*, or Cobb (1978), *The Sacred Harp*; confirm the *Cold Mountain* recording was made at Liberty Church, Henagar, Alabama. Johnson (1995), *Listening in Paris*; Small (1998), *Musicking*. Performance anxiety: Fishbein et al. (1988), the ICSOM survey (24% reporting stage fright as a problem? 27% using beta blockers?); Kenny (2011), *The Psychology of Music Performance Anxiety*; Papageorgi et al. on the inverted-U; a recent review of treatments (e.g. Burin & Osório 2017).
+</Callout>
+
+## What we know, and how well
+
+<DataTable title="Performance and coordination: the evidence" caption="This chapter's main claims, sorted roughly from best to least established.">
+
+| Claim | Evidence | Strength |
+|---|---|---|
+| Performers deviate systematically from notated timing and loudness, especially at phrase boundaries | Measurements of many recordings and performances | Very strong |
+| Ensembles stay together by mutual error correction | Tapping and quartet studies; models | Strong |
+| Delays above about 20–25 ms make networked ensembles slow down | Clapping experiments, several labs | Strong for simple rhythms |
+| Leadership shows up in who corrects least and whose movement predicts others' | Quartet timing and motion-capture studies | Good, from a few small studies |
+| A small set of rules can produce performances listeners prefer to deadpan ones | KTH listening tests | Good; rules don't capture individuality |
+| Anticipation, not just correction, is needed at musical tempos | Tapping studies, models | Good |
+| Performance style has changed across the twentieth century | Comparisons of early and modern recordings | Good, though "why" is debated |
+| Participatory and presentational music follow different values that shape the sound | Ethnography (Turino and others) | A persuasive frame, not a measurement |
+| The beat in a conductor's gesture is perceived at peak acceleration | A few experiments | Suggestive |
+| Orchestras deliberately play behind the beat | Musicians' reports; little measurement | Lore with some support |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. What a performer adds to a score (timing, loudness, articulation, sound), and why the deviations are systematic rather than random.
+2. How timing and loudness covary in the phrase arch, and what Repp's *Träumerei* study showed about a shared grammar plus individuality.
+3. The KTH rule system: analysis by synthesis, rules with weights, what rules capture and what they miss.
+4. How performance style has changed over the recorded century, and how that bears on the authenticity debate.
+5. Why an ensemble without a click is a set of mutually correcting timekeepers, and what goes wrong with no correction or too much.
+6. Leadership as asymmetric correction (Wing's quartets), and leadership in body sway (Chang's quartets).
+7. Why anticipation is needed as well as correction, and what the ADAM model adds.
+8. What a conductor transmits (ictus, preparation, everything else), why a visual beat helps a large ensemble, and why orchestras may play behind it.
+9. Why delay makes networked musicians slow down, and the ~25 ms threshold.
+10. How jazz and pop bands coordinate: the rhythm section, following the soloist, forms and cues, trading fours, the pocket, click tracks and backing tracks.
+11. How gamelan, Ewe drumming, and Hindustani duos divide the jobs of reference and leadership.
+12. Turino's participatory and presentational fields, and how they shape the music itself.
+
+**Decisions for your rewrite:**
+
+- **The balance.** This draft gives expressive performance about a third and coordination two thirds. You could move most of expressive performance back toward <ChapterRef to="time" /> and <ChapterRef to="phrase" /> and make this chapter only about coordination, or the reverse.
+- **The hook.** I opened with the quartet that stops together. Alternatives: the 2020 lockdown choirs failing over video calls (latency as everyone's experience), or Lully's foot.
+- **Your own playing.** If you've played in any ensemble (a band, a choir, an orchestra), your experience of cues, leaders, and drifting is better than any example here. Run the ensemble lab as the viola and as the first violin and write about the difference.
+- **How much on conducting.** It's the most visible coordinator and one of the least studied. Keep it short, or go into the gesture research more deeply.
+- **Turino's frame.** It could organize the whole chapter (presentational coordination versus participatory coordination) rather than sitting near the end.
+- **Tone on clicks and backing tracks.** It's easy to sound nostalgic. The point is a trade: flexibility for reliability.
+
+**Misconceptions to watch for:**
+
+- "Expressive performance means playing however you feel." Most of it follows shared, learnable principles; individuality lives within them.
+- "The leader is the one giving signals." In the timing data, the leader is the one who corrects least, and whose movements the others follow.
+- "A good ensemble plays in perfect time." Good ensembles drift and flex *together*; tightness is about relative timing, not absolute.
+- "Latency just makes things sound messy." Over a network, it mostly makes the tempo sag, while the players can stay together with each other.
+- "The conductor is there to beat time." Beating time is the smallest part; preparation, balance, cueing, and interpretation matter more.
+- "Participatory music is simpler music." It's built for different values; dense textures and long cycles are hard in their own ways.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Auslander, P. (2008). *Liveness: Performance in a Mediatized Culture* (2nd ed.). Routledge.
+- Berliner, P. F. (1994). *Thinking in Jazz: The Infinite Art of Improvisation*. University of Chicago Press.
+- Bishop, L., & Goebl, W. (2018). Beating time: How ensemble musicians' cueing gestures communicate beat position and tempo. *Psychology of Music*, 46(1), 84–106.
+- Bresin, R., & Friberg, A. (2000). Emotional coloring of computer-controlled music performances. *Computer Music Journal*, 24(4), 44–63.
+- Brinner, B. (1995). *Knowing Music, Making Music: Javanese Gamelan and the Theory of Musical Competence and Interaction*. University of Chicago Press.
+- Chafe, C., Cáceres, J.-P., & Gurevich, M. (2010). Effect of temporal separation on synchronization in rhythmic performance. *Perception*, 39(7), 982–992.
+- Chang, A., Livingstone, S. R., Bosnyak, D. J., & Trainor, L. J. (2017). Body sway reflects leadership in joint music performance. *Proceedings of the National Academy of Sciences*, 114(21), E4134–E4141.
+- Chernoff, J. M. (1979). *African Rhythm and African Sensibility*. University of Chicago Press.
+- Clarke, E. F. (1988). Generative principles in music performance. In J. A. Sloboda (Ed.), *Generative Processes in Music* (pp. 1–26). Oxford University Press.
+- Clayton, M. (2007). Observing entrainment in music performance. *Musicae Scientiae*, 11(1), 27–59.
+- Clayton, M., Jakubowski, K., Eerola, T., et al. (2020). Interpersonal entrainment in music performance: Theory, method, and model. *Music Perception*, 38(2), 136–194.
+- Cook, N. (2013). *Beyond the Score: Music as Performance*. Oxford University Press.
+- Farner, S., Solvang, A., Sæbø, A., & Svensson, U. P. (2009). Ensemble hand-clapping experiments under the influence of delay and various acoustic environments. *Journal of the Audio Engineering Society*, 57(12), 1028–1041.
+- Fishbein, M., Middlestadt, S. E., Ottati, V., Straus, S., & Ellis, A. (1988). Medical problems among ICSOM musicians: Overview of a national survey. *Medical Problems of Performing Artists*, 3(1), 1–8.
+- Friberg, A. (1995). Matching the rule parameters of Phrase arch to performances of "Träumerei". *STL-QPSR*, 36(2–3), 63–70.
+- Friberg, A., Bresin, R., & Sundberg, J. (2006). Overview of the KTH rule system for musical performance. *Advances in Cognitive Psychology*, 2(2–3), 145–161.
+- Friberg, A., & Sundberg, J. (1999). Does music performance allude to locomotion? A model of final ritardandi derived from measurements of stopping runners. *Journal of the Acoustical Society of America*, 105(3), 1469–1484.
+- Goebl, W., & Palmer, C. (2009). Synchronization of timing and motion among performing musicians. *Music Perception*, 26(5), 427–438.
+- Johnson, J. H. (1995). *Listening in Paris: A Cultural History*. University of California Press.
+- Keller, P. E. (2014). Ensemble performance: Interpersonal alignment of musical expression. In D. Fabian, R. Timmers, & E. Schubert (Eds.), *Expressiveness in Music Performance* (pp. 260–282). Oxford University Press.
+- Kenny, D. T. (2011). *The Psychology of Music Performance Anxiety*. Oxford University Press.
+- Konvalinka, I., Vuust, P., Roepstorff, A., & Frith, C. D. (2010). Follow you, follow me: Continuous mutual prediction and adaptation in joint tapping. *Quarterly Journal of Experimental Psychology*, 63(11), 2220–2230.
+- Leech-Wilkinson, D. (2009). *The Changing Sound of Music: Approaches to Studying Recorded Musical Performances*. CHARM (online).
+- Luck, G., & Sloboda, J. A. (2009). Spatio-temporal cues for visually mediated synchronization. *Music Perception*, 26(5), 465–473.
+- Monson, I. (1996). *Saying Something: Jazz Improvisation and Interaction*. University of Chicago Press.
+- Pecenka, N., & Keller, P. E. (2011). The role of temporal prediction abilities in interpersonal sensorimotor synchronization. *Experimental Brain Research*, 211(3–4), 505–515.
+- Philip, R. (1992). *Early Recordings and Musical Style: Changing Tastes in Instrumental Performance, 1900–1950*. Cambridge University Press.
+- Repp, B. H. (1992). Diversity and commonality in music performance: An analysis of timing microstructure in Schumann's "Träumerei". *Journal of the Acoustical Society of America*, 92(5), 2546–2568.
+- Rottondi, C., Chafe, C., Allocchio, C., & Sarti, A. (2016). An overview on networked music performance technologies. *IEEE Access*, 4, 8823–8843.
+- Seashore, C. E. (1938). *Psychology of Music*. McGraw-Hill.
+- Small, C. (1998). *Musicking: The Meanings of Performing and Listening*. Wesleyan University Press.
+- Sundberg, J., Askenfelt, A., & Frydén, L. (1983). Musical performance: A synthesis-by-rule approach. *Computer Music Journal*, 7(1), 37–43.
+- Taruskin, R. (1995). *Text and Act: Essays on Music and Performance*. Oxford University Press.
+- Todd, N. P. M. (1992). The dynamics of dynamics: A model of musical expression. *Journal of the Acoustical Society of America*, 91(6), 3540–3550.
+- Turino, T. (2008). *Music as Social Life: The Politics of Participation*. University of Chicago Press.
+- van der Steen, M. C., & Keller, P. E. (2013). The ADaptation and Anticipation Model (ADAM) of sensorimotor synchronization. *Frontiers in Human Neuroscience*, 7, 253.
+- Widmer, G. (2003). Discovering simple rules in complex data: A meta-learning algorithm and some surprising musical discoveries. *Artificial Intelligence*, 146(2), 129–148.
+- Wing, A. M., Endo, S., Bradbury, A., & Vorberg, D. (2014). Optimal feedback correction in string quartet synchronization. *Journal of the Royal Society Interface*, 11(93), 20131125.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every citation's details (volumes, pages, years), especially: Friberg (1995) STL-QPSR title and pages; Bishop & Goebl (2018) title; Fishbein et al. (1988) authors and pages; Clayton et al. (2020) page range and full author list; Goebl & Palmer (2009) title; Luck & Sloboda (2009) (or 2008, "Exploring the spatio-temporal properties of simple conducting gestures"); Sundberg, Askenfelt & Frydén (1983) title; Keller (2014) chapter title and pages.
+</Callout>
