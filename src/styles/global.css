@@ -1424,3 +1424,23 @@ main { padding: 0 1rem 6rem; }
 .ec-key { font-weight: 600; }
 .ec-key.is-v { color: var(--tone-a); }
 .ec-key.is-a { color: var(--tone-b); }
+
+/* v6-01: SongFunctionQuiz */
+.sf-reveal { display: grid; gap: 0.5rem; }
+.sf-bars { display: grid; gap: 0.25rem; }
+.sf-bar { display: grid; grid-template-columns: minmax(6.5rem, 8rem) 1fr 2.8rem; gap: 0.6rem; align-items: center; font-size: 0.85rem; }
+.sf-bar-label { white-space: nowrap; }
+.sf-bar-value { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.sf-fill { display: block; height: 100%; background: var(--muted); opacity: 0.55; transition: width 0.2s ease-out; }
+.sf-bar.is-true .sf-fill { background: var(--match); opacity: 1; }
+.sf-bar.is-true .sf-bar-label, .sf-bar.is-true .sf-bar-value { color: var(--match); font-weight: 600; }
+.sf-you { color: var(--accent); font-weight: 600; font-size: 0.78rem; }
+.sf-cite { margin: 0; color: var(--muted); font-size: 0.75rem; overflow-wrap: anywhere; }
+.sf-matrices { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.8rem 1.4rem; }
+.sf-matrices .w-note { grid-column: 1 / -1; }
+.sf-matrix { width: 100%; border-collapse: collapse; font-size: 0.78rem; font-variant-numeric: tabular-nums; margin-top: 0.3rem; }
+.sf-matrix th, .sf-matrix td { padding: 0.25rem 0.3rem; text-align: center; border: 1px solid var(--rule); }
+.sf-matrix th { font-weight: 600; color: var(--muted); }
+.sf-matrix tbody th { text-align: left; }
+.sf-matrix td { background: color-mix(in srgb, var(--tone-a) var(--sf-a, 0%), transparent); }
+.sf-matrix td.is-diag { background: color-mix(in srgb, var(--match) var(--sf-a, 0%), transparent); font-weight: 600; }

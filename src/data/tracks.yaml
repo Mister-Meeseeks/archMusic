@@ -3097,3 +3097,72 @@
     Original album version. The famous passage where "I know" is repeated
     many times in place of a verse comes in the middle; check the count and
     the time by ear.
+
+# ---------- v6-01: functions ----------
+- id: cb-cook-rosie
+  title: Rosie
+  artist: C.B. Cook and prisoners at Parchman Farm (recorded by Alan Lomax)
+  year: 1947
+  youtube: b6qJdWhTsC0        # C.B. Cook - Topic (Rounder via UMG), 3:10
+  spotify: 3jAOkChv1huxdN9gNyHhlU  # Prison Songs, Vol. 1: Murderous Home (Alan Lomax Collection, Rounder 1997), 3:10
+  search: Rosie C.B. Cook Parchman Farm Lomax Prison Songs Murderous Home
+  rights: embed-official
+  listened: false
+  notes: >-
+    A gang work song in call and response from the Mississippi State
+    Penitentiary, 1947–48. Confirm by ear that the axe (or hoe) strokes are
+    audible and fall together on the beat. Not to be confused with John
+    Lomax's 1933 "Rosie" (YouTube DenvueFRhpU), a different performance.
+
+- id: seeger-we-shall-overcome
+  title: We Shall Overcome (live at Carnegie Hall)
+  artist: Pete Seeger
+  year: 1963
+  youtube: Sr56EOhKwmk        # Pete Seeger - Topic (Columbia), 8:13
+  spotify: 6BubbncdykB8UGRWiuFj7X  # The Complete Carnegie Hall Concert, June 8, 1963 (1989 reissue), 8:13
+  search: Pete Seeger We Shall Overcome live Carnegie Hall 1963
+  rights: embed-official
+  listened: false
+  notes: >-
+    The full performance from the 1989 complete-concert reissue. A shorter
+    cut (5:56, close to the original LP's 5:58) is on The Essential Pete
+    Seeger: Spotify 7kfXLa8qHHmdn3ANhe65FH, YouTube QLr9gyCA_jo (both
+    verified). Check by ear whether Seeger feeds the lines to the audience
+    and where the audience joins in.
+
+- id: ladysmith-nkosi-sikelel
+  title: Nkosi Sikelel' iAfrika
+  artist: Ladysmith Black Mambazo
+  year: 1992
+  youtube: gWDEMBUq-88        # Ladysmith Black Mambazo - Topic, 2:24
+  spotify: 7lVSnipG8QaGFLg001TAOn  # Favourites (Gallo, 1992), 2:24
+  search: Ladysmith Black Mambazo Nkosi Sikelel iAfrika
+  rights: embed-official
+  listened: false
+  notes: >-
+    Released 1992, credited to Sontonga and Shabalala only, so very likely
+    the hymn rather than the 1997 combined national anthem; confirm by ear.
+    Historical alternative: Griffiths Motsieloa and Company on 78
+    (Spotify 1Dw5212LaE8m1oDp1RHEsO, YouTube CkVzISFr2q8 on an
+    auto-generated label channel), often called the first recording (1923?).
+
+- id: nhs-discography-excerpts
+  title: Natural History of Song Discography (118 excerpts, 14 s each)
+  artist: Field recordings from 86 societies; compiled by Mehr et al. (2019)
+  year: 2019
+  youtube: null
+  spotify: null
+  search: Natural History of Song Discography excerpts Zenodo 7265514
+  rights: cc
+  listened: false
+  notes: >-
+    Used by the SongFunctionQuiz lab, which streams the 14-second excerpts
+    directly from Zenodo record 7265514 (nothing is copied into this repo).
+    The record is licensed CC BY-NC-SA 4.0, and its depositors state that the
+    excerpts are shared "under Fair Use, given their brief length"; the
+    underlying field recordings belong to their original labels and archives.
+    Fine for this non-commercial site with attribution, but decide before
+    going public whether that is enough, and keep the attribution in the
+    widget caption. Song #108 (Warlpiri women's secret ceremonies) is
+    excluded from the quiz; consider whether other sacred recordings should
+    be too.

@@ -4460,3 +4460,159 @@
     tempo, mode, loudness, pitch height, articulation, timbre, and more. Each
     is only a probabilistic hint; listeners combine several, and different
     combinations can express the same emotion (Juslin's lens model).
+
+# ---------- v6-01: music's functions ----------
+- id: social-bonding-hypothesis
+  term: Social bonding hypothesis
+  category: Culture
+  introducedIn: v2-07
+  deepIn: v6-01
+  aliases: [social bonding hypothesis, social-bonding hypothesis, coevolved system for social bonding]
+  def: >-
+    The proposal that human musicality evolved, biologically and culturally,
+    because making music and dancing together bonds groups (and parent and
+    infant) more widely than grooming or conversation can. Developed by
+    Dunbar, Savage, Tarr, and others; contested, chiefly by the
+    credible-signaling hypothesis.
+
+- id: musical-universal
+  term: Musical universal (strict and statistical)
+  category: Culture
+  introducedIn: v6-01
+  aliases: [musical universal, musical universals, statistical universal, absolute universal, absolute universals]
+  def: >-
+    A feature found in the music of every culture. Almost no feature passes
+    that strict test, so researchers mostly speak of statistical universals:
+    features found in far more of the world's music than chance would predict
+    (discrete pitches, small melodic steps, a steady beat, song for infants
+    and for dance). Universal does not necessarily mean innate.
+
+- id: musicality
+  term: Musicality
+  category: Culture
+  introducedIn: v6-01
+  aliases: [musicality]
+  def: >-
+    The set of human capacities that make music possible: hearing pitch and
+    relative pitch, finding and moving to a beat, remembering melodies,
+    singing, and taking pleasure in it. Distinguished from music, the
+    cultural product made with those capacities; only musicality can be a
+    biological adaptation (Honing and colleagues, 2015).
+
+- id: music-functions
+  term: Uses and functions of music
+  category: Culture
+  introducedIn: v6-01
+  aliases: [functions of music, uses and functions, Merriam's functions, functionalism, functionalist]
+  def: >-
+    Alan Merriam's distinction (1964): a music's uses are the situations in
+    which people use it (a wedding, hoeing, courtship); its functions are what
+    it does for the society (emotional expression, communication, validating
+    rituals, integrating the group, and so on). Lists of functions are a
+    useful map, but explaining a music by its function is widely criticized
+    (functionalism).
+
+- id: infant-directed-song
+  term: Infant-directed song
+  category: Culture
+  introducedIn: v6-01
+  aliases: [infant-directed song, infant-directed songs, infant-directed singing, play song, play songs]
+  def: >-
+    Singing to babies: lullabies to calm and play songs to excite. Found in
+    every documented culture and recognizable across them: higher, slower,
+    more repetitive, and warmer in tone than singing for adults. Infants
+    attend to it and relax to it, even in an unfamiliar style.
+
+- id: music-and-trance
+  term: Trance (and ecstasy)
+  category: Culture
+  introducedIn: v6-01
+  aliases: [possession trance, trance states, auditory driving, trance and ecstasy]
+  def: >-
+    A changed state of consciousness, often understood as possession by a
+    spirit, entered during ritual with music and dance. Gilbert Rouget argued
+    that music doesn't cause trance mechanically ("auditory driving") but
+    cues and shapes it in people who have learned to enter it. He contrasted
+    trance (noise, movement, company) with ecstasy (silence, stillness,
+    solitude).
+
+- id: credible-signaling-hypothesis
+  term: Credible-signaling hypothesis
+  category: Culture
+  introducedIn: v6-01
+  aliases: [credible-signaling hypothesis, credible signaling hypothesis, credible signalling hypothesis, coalition signaling, coalition signalling]
+  def: >-
+    The proposal (Mehr, Krasnow, Bryant, and Hagen, 2021) that musicality
+    evolved as a hard-to-fake signal: of a group's cohesion and coordination
+    to outsiders (coalition signaling), and of a parent's attention to an
+    infant (infant-directed song). On this view, social bonding is a result
+    of music, not its evolutionary reason.
+
+- id: sexual-selection-hypothesis
+  term: Sexual-selection hypothesis of music
+  category: Culture
+  introducedIn: v6-01
+  aliases: [sexual selection, sexual-selection hypothesis, sexually selected]
+  def: >-
+    Darwin's proposal (1871), revived by Geoffrey Miller (2000), that musical
+    ability evolved as a courtship display, like birdsong or a peacock's
+    tail. It has little support as the main explanation: much music isn't
+    courtship, and a study of over ten thousand twins found no link between
+    musical ability and mating success.
+
+- id: byproduct-hypothesis
+  term: Byproduct hypothesis ("auditory cheesecake")
+  category: Culture
+  introducedIn: v6-01
+  aliases: [auditory cheesecake, byproduct hypothesis, by-product hypothesis, transformative technology of the mind]
+  def: >-
+    Steven Pinker's proposal (1997) that music is not an adaptation but a
+    pleasurable invention that exploits capacities evolved for other reasons
+    (language, auditory scene analysis, emotional calls, motor control).
+    Aniruddh Patel's variant: music is an invention, but a "transformative
+    technology of the mind" that changes the minds that use it.
+
+- id: musical-identity
+  term: Musical identity
+  category: Culture
+  introducedIn: v6-01
+  aliases: [musical identity, musical identities, music and identity]
+  def: >-
+    The part of a person's or group's sense of self bound up with music: what
+    they make, listen to, and refuse to listen to, and what that says about
+    who they are. Strongest in adolescence; used to mark nation, generation,
+    class, religion, subculture, and scene.
+
+- id: cultural-omnivore
+  term: Cultural omnivore
+  category: Culture
+  introducedIn: v6-01
+  aliases: [cultural omnivore, cultural omnivores, omnivore, omnivores, omnivorousness, omnivorous]
+  def: >-
+    A person whose taste spans many genres, high and low. Peterson and Kern
+    (1996) found that high-status Americans had shifted from snobbery (only
+    classical music and opera) to omnivorousness, so that breadth itself
+    became the status marker; Bryson (1996) found the breadth had limits that
+    followed class.
+
+- id: reminiscence-bump
+  term: Reminiscence bump
+  category: Hearing
+  introducedIn: v6-01
+  aliases: [reminiscence bump, reminiscence bumps]
+  def: >-
+    The tendency for adults' most vivid memories, and their favourite music,
+    to come from their teens and early twenties. Especially strong for
+    music; young adults also show a smaller bump for the music of their
+    parents' youth.
+
+- id: experience-sampling
+  term: Experience sampling
+  category: Hearing
+  introducedIn: v6-01
+  aliases: [experience sampling, experience-sampling, experience sampling method]
+  def: >-
+    A research method in which participants are prompted at random moments
+    (by pager, phone, or text) to record what they're doing and feeling.
+    Applied to music, it shows that music is present in roughly a third to
+    half of waking episodes, but is rarely the main activity.

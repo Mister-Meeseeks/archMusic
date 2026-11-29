@@ -1,0 +1,2281 @@
+{
+ "_source": "Natural History of Song Discography (Mehr et al. 2019, Science): song metadata and World Music Quiz responses from github.com/themusiclab/nhs (data/nhs/NHSDiscography_Metadata.csv, NHSDiscography_WorldMusicQuiz.csv), CC BY-NC-SA 4.0. Audio: 14-second excerpts, Zenodo record 7265514. answers = share of quiz responses [dance, healing, love, lullaby].",
+ "participants": 29357,
+ "responses": 185832,
+ "order": [
+  "dance",
+  "healing",
+  "love",
+  "lullaby"
+ ],
+ "confusion": {
+  "dance": [
+   0.544,
+   0.228,
+   0.145,
+   0.084
+  ],
+  "healing": [
+   0.299,
+   0.433,
+   0.143,
+   0.125
+  ],
+  "love": [
+   0.23,
+   0.338,
+   0.262,
+   0.171
+  ],
+  "lullaby": [
+   0.072,
+   0.303,
+   0.168,
+   0.456
+  ]
+ },
+ "songs": [
+  {
+   "n": 1,
+   "type": "lullaby",
+   "culture": "Lardil",
+   "region": "Australia",
+   "area": "Oceania",
+   "place": "Mornington Island, Queensland, Australia",
+   "year": "1966",
+   "title": "Lullaby",
+   "citation": "\"Lullaby\" [Track 4]. On Songs from North Queensland [CD]. Canberra, Australia: Australian Institute of Aboriginal Studies (2013).",
+   "collector": "Alice M. Moyle",
+   "votes": 1520,
+   "answers": [
+    0.041,
+    0.871,
+    0.039,
+    0.048
+   ]
+  },
+  {
+   "n": 2,
+   "type": "healing",
+   "culture": "Anggor",
+   "region": "Melanesia",
+   "area": "Oceania",
+   "place": "Samanai Village, Green River (West Sepik Province), Papua New Guinea",
+   "year": "1987",
+   "title": "Healing Song",
+   "citation": "\"Healing Song\" [Track 9]. On Songs & Dances from Papua New Guinea [CD]. London: Topic Records (2001).",
+   "collector": "John Thornley",
+   "votes": 1616,
+   "answers": [
+    0.143,
+    0.691,
+    0.13,
+    0.037
+   ]
+  },
+  {
+   "n": 3,
+   "type": "lullaby",
+   "culture": "Blackfoot",
+   "region": "Plains and Plateau",
+   "area": "North America",
+   "place": "Browning, Montana, USA",
+   "year": "1966",
+   "title": "Lullaby",
+   "citation": "\"Lullaby\" [Track 9]. On An Historical Album of Blackfoot Indian Music [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "Bruno Nettl",
+   "votes": 1540,
+   "answers": [
+    0.277,
+    0.631,
+    0.064,
+    0.029
+   ]
+  },
+  {
+   "n": 4,
+   "type": "healing",
+   "culture": "Uttar Pradesh",
+   "region": "South Asia",
+   "area": "Asia",
+   "place": "Karimganj, Mainpuri District, Uttar Pradesh, India",
+   "year": "1994",
+   "title": "Untitled Karimganj healing track",
+   "citation": "\"Untitled Karimganj healing track\". Unpublished recording acquired from Susan Wadley (1994).",
+   "collector": "Susan Wadley",
+   "votes": 1572,
+   "answers": [
+    0.844,
+    0.117,
+    0.034,
+    0.005
+   ]
+  },
+  {
+   "n": 5,
+   "type": "dance",
+   "culture": "Emberá",
+   "region": "Central America",
+   "area": "Middle America and the Caribbean",
+   "place": "Chocó Department, Colombia",
+   "year": "1960",
+   "title": "Wadana dances",
+   "citation": "\"Wadana dances\" [Track 2]. On The Music of Some Indian Tribes of Colombia [LP]. London: British Institute of Recorded Sound (1972).",
+   "collector": "Brian Moser",
+   "votes": 1649,
+   "answers": [
+    0.065,
+    0.133,
+    0.312,
+    0.49
+   ]
+  },
+  {
+   "n": 6,
+   "type": "healing",
+   "culture": "Akan",
+   "region": "Western Africa",
+   "area": "Africa",
+   "place": "Dimbokro, Côte d'Ivoire",
+   "year": "1946-1952",
+   "title": "Drumming and singing for a medicine-man's dance",
+   "citation": "\"Drumming and singing for a medicine-man's dance\" [Track 6]. On Baoulé Côte d’Ivoire [LP]. Paris: Africavox (1946-1952).",
+   "collector": "Gilbert Rouget",
+   "votes": 1540,
+   "answers": [
+    0.868,
+    0.083,
+    0.042,
+    0.008
+   ]
+  },
+  {
+   "n": 7,
+   "type": "love",
+   "culture": "Guarani",
+   "region": "Eastern South America",
+   "area": "South America",
+   "place": "Asuncion, Paraguay",
+   "year": "1953",
+   "title": "Musiqueada jazmin guype",
+   "citation": "\"Musiqueada jazmin guype\" [Side 1, Track 3]. On Les Quatre Guaranis Chant, Guitares et Harpe Indienne [LP]. Paris: Éditions de la Boite à Musique (1953).",
+   "collector": "-",
+   "votes": 1612,
+   "answers": [
+    0.193,
+    0.016,
+    0.759,
+    0.033
+   ]
+  },
+  {
+   "n": 8,
+   "type": "love",
+   "culture": "Garifuna",
+   "region": "Central America",
+   "area": "Middle America and the Caribbean",
+   "place": "Barranco, Belize ",
+   "year": "pre-1982",
+   "title": "Paranda",
+   "citation": "\"Paranda\" [Track 7]. On Traditional Music of the Garifuna (Black Carib) of Belize [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "Carol and Travis Jenkins",
+   "votes": 1591,
+   "answers": [
+    0.784,
+    0.051,
+    0.15,
+    0.015
+   ]
+  },
+  {
+   "n": 9,
+   "type": "lullaby",
+   "culture": "Nahua",
+   "region": "Maya Area",
+   "area": "Middle America and the Caribbean",
+   "place": "Guerrero, Mexico",
+   "year": "1962",
+   "title": "Canción de cuna",
+   "citation": "\"Canción de cuna\" [Track 1]. On In Xóchitl in cuícatl [CD]. Mexico City: Instituto Nacional De Antropologia E Historia (1980).",
+   "collector": "José Raul Hellmer",
+   "votes": 1602,
+   "answers": [
+    0.016,
+    0.056,
+    0.197,
+    0.732
+   ]
+  },
+  {
+   "n": 10,
+   "type": "love",
+   "culture": "Kwakwaka'wakw",
+   "region": "Northwest Coast and California",
+   "area": "North America",
+   "place": "British Columbia, Canada",
+   "year": "1947-1953",
+   "title": "Love song",
+   "citation": "\"Love song\" [Side 4, Track 1]. On Indian Music of the Pacific Northwest Coast [LP]. New York: Folkways Records (1967).",
+   "collector": "Ida Halpern, Margaret Sargent McTaggart",
+   "votes": 1576,
+   "answers": [
+    0.218,
+    0.507,
+    0.162,
+    0.113
+   ]
+  },
+  {
+   "n": 11,
+   "type": "healing",
+   "culture": "Yapese",
+   "region": "Micronesia",
+   "area": "Oceania",
+   "place": "Falalop, Woleai, Yap, Federated States of Micronesia",
+   "year": "1984",
+   "title": "Song for sick people",
+   "citation": "\"Song for sick people\" [Track 29]. On Spirit of Micronesia [CD]. Wotton-under-Edge, Gloucestershire, United Kingdom: Saydisc Records (1995).",
+   "collector": "David Fanshawe",
+   "votes": 1559,
+   "answers": [
+    0.138,
+    0.268,
+    0.362,
+    0.232
+   ]
+  },
+  {
+   "n": 12,
+   "type": "love",
+   "culture": "Fulani",
+   "region": "Western Africa",
+   "area": "Africa",
+   "place": "Téra, Niger",
+   "year": "1972-1996",
+   "title": "Niger: Kompule",
+   "citation": "\"Niger: Kompule\" [Track 17]. On Chants d'amour [CD]. Ivry-sur-Seine, France: Auvidis/Unesco (1996).",
+   "collector": "Simha Arom",
+   "votes": 1579,
+   "answers": [
+    0.695,
+    0.132,
+    0.154,
+    0.019
+   ]
+  },
+  {
+   "n": 13,
+   "type": "dance",
+   "culture": "Yolngu",
+   "region": "Australia",
+   "area": "Oceania",
+   "place": "Arnhem Land, Australia ",
+   "year": "1949-1952",
+   "title": "Wadamiri",
+   "citation": "\"Wadamiri\" [Side 1, Track 5]. On Tribal Music of Australia [LP]. Washington, D.C.: Folkways Records (1953).",
+   "collector": "A.P. Elkin",
+   "votes": 1575,
+   "answers": [
+    0.77,
+    0.166,
+    0.049,
+    0.015
+   ]
+  },
+  {
+   "n": 14,
+   "type": "dance",
+   "culture": "Aymara",
+   "region": "Central Andes",
+   "area": "South America",
+   "place": "Cariquima, Colchane, Región de Tarapacá, Chile",
+   "year": "1974",
+   "title": "Tata San Juan",
+   "citation": "\"Tata San Juan\" [Track 2]. On Ameridian Music of Chile: Aymara, Qaqashqar, Mapuche [CD]. New York: Folkways Records (2002).",
+   "collector": "Christos Clair-Vasiliadis, Rodrigo Medina, Adalberto Salas, Mirka Stratigopoulou",
+   "votes": 1617,
+   "answers": [
+    0.02,
+    0.233,
+    0.231,
+    0.516
+   ]
+  },
+  {
+   "n": 15,
+   "type": "love",
+   "culture": "Pawnee",
+   "region": "Plains and Plateau",
+   "area": "North America",
+   "place": "Pawnee, Oklahoma, USA",
+   "year": "1936",
+   "title": "Man's love song",
+   "citation": "\"Man's love song\" [Side 1, Track 3]. On Music of the Pawnee [LP]. New York: Folkways Records (1965).",
+   "collector": "Gene Weltfish",
+   "votes": 1563,
+   "answers": [
+    0.45,
+    0.456,
+    0.067,
+    0.028
+   ]
+  },
+  {
+   "n": 16,
+   "type": "love",
+   "culture": "Kogi",
+   "region": "Northwestern South America",
+   "area": "South America",
+   "place": "Sierra Nevada de Santa Marta, Colombia",
+   "year": "1960-1961",
+   "title": "Amores nuevos",
+   "citation": "\"Amores nuevos\" [Track 3]. On The Music of Some Indian Tribes of Colombia [LP]. London: British Institute of Recorded Sound (1972).",
+   "collector": "Brian Moser",
+   "votes": 1577,
+   "answers": [
+    0.468,
+    0.29,
+    0.167,
+    0.075
+   ]
+  },
+  {
+   "n": 17,
+   "type": "love",
+   "culture": "Bai",
+   "region": "East Asia",
+   "area": "Asia",
+   "place": "Jianchuan, Dali, Yunnan, China",
+   "year": "1984",
+   "title": "Wugenqu",
+   "citation": "\"Wugenqu\" [Track 12]. On Baishibai Songs of the Minority Nationalities of Yunnan [CD]. Leiden, Netherlands: Pan Records (1995).",
+   "collector": "Zhang Xingrong",
+   "votes": 1590,
+   "answers": [
+    0.282,
+    0.225,
+    0.367,
+    0.127
+   ]
+  },
+  {
+   "n": 18,
+   "type": "love",
+   "culture": "Highland Scots",
+   "region": "British Isles",
+   "area": "Europe",
+   "place": "Castlebay, Barra, Outer Hebrides, Scotland",
+   "year": "1951",
+   "title": "S chunna mise mo leannan",
+   "citation": "\"S chunna mise mo leannan\" [Track 17]. On Gaelic Songs of Scotland: Women at Work in the Western Isles [CD]. Cambridge, MA: Rounder Records (2006).",
+   "collector": "Alan Lomax",
+   "votes": 1605,
+   "answers": [
+    0.105,
+    0.293,
+    0.366,
+    0.236
+   ]
+  },
+  {
+   "n": 19,
+   "type": "love",
+   "culture": "Saramaka",
+   "region": "Amazon and Orinoco",
+   "area": "South America",
+   "place": "Pikílío River, Suriname",
+   "year": "1967-1968",
+   "title": "Untitled Sĕkĕti songs",
+   "citation": "\"Untitled Sĕkĕti songs\" [Side 2, Track 2]. On Music from Saramaka: A Dynamic Afro-American Tradition [CD]. New York: Smithsonian Folkways Recordings (2002).",
+   "collector": "Richard and Sally Price",
+   "votes": 1610,
+   "answers": [
+    0.702,
+    0.152,
+    0.12,
+    0.026
+   ]
+  },
+  {
+   "n": 20,
+   "type": "dance",
+   "culture": "Blackfoot",
+   "region": "Plains and Plateau",
+   "area": "North America",
+   "place": "Browning, Montana, USA",
+   "year": "1966",
+   "title": "War or grass dance songs",
+   "citation": "\"War or grass dance songs\" [Track 9]. On An Historical Album of Blackfoot Indian Music [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "Bruno Nettl",
+   "votes": 1580,
+   "answers": [
+    0.575,
+    0.395,
+    0.02,
+    0.009
+   ]
+  },
+  {
+   "n": 21,
+   "type": "lullaby",
+   "culture": "Saami",
+   "region": "Scandinavia",
+   "area": "Europe",
+   "place": "Finnmark, Norway",
+   "year": "1955",
+   "title": "Mana gallaka noukat",
+   "citation": "\"Mana gallaka noukat\"  [Track 36]. On Lappish Joik Songs from Northern Norway [LP]. New York: Folkways Records (1961).",
+   "collector": "Wolfgang Laade and Dieter Christensen",
+   "votes": 1589,
+   "answers": [
+    0.08,
+    0.026,
+    0.091,
+    0.804
+   ]
+  },
+  {
+   "n": 22,
+   "type": "dance",
+   "culture": "Bahia Brazilians",
+   "region": "Eastern South America",
+   "area": "South America",
+   "place": "Mar Grande in Itaparica, Brazil",
+   "year": "1956",
+   "title": "Samba urbano",
+   "citation": "\"Samba urbano\" [Side 2, Track 1]. On Songs and Dances of Brazil [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "Carlo Castaldi",
+   "votes": 1553,
+   "answers": [
+    0.665,
+    0.031,
+    0.256,
+    0.048
+   ]
+  },
+  {
+   "n": 23,
+   "type": "healing",
+   "culture": "Seri",
+   "region": "Northern Mexico",
+   "area": "Middle America and the Caribbean",
+   "place": "Desemboque, Sonora, Mexico",
+   "year": "1946",
+   "title": "Cancion del curandero",
+   "citation": "\"Cancion del curandero\" [Side 1, Track 8]. On Folk Music of Mexico [LP]. Washington, D.C.: Library of Congress (1959).",
+   "collector": "Henrietta Yurchenco",
+   "votes": 1560,
+   "answers": [
+    0.115,
+    0.564,
+    0.195,
+    0.126
+   ]
+  },
+  {
+   "n": 24,
+   "type": "healing",
+   "culture": "Ye'kuana",
+   "region": "Amazon and Orinoco",
+   "area": "South America",
+   "place": "Kuamaña, Venezuela",
+   "year": "1970",
+   "title": "Mëdëjene",
+   "citation": "\"Mëdëjene\" [Track 6]. On Music of the Venezuelan Yekuana Indians [CD]. New York: Smithsonian Folkways Records (circa 2000).",
+   "collector": "Walter Coppens, Barbara Brändli, Jean François Nothomb",
+   "votes": 1570,
+   "answers": [
+    0.473,
+    0.404,
+    0.078,
+    0.045
+   ]
+  },
+  {
+   "n": 25,
+   "type": "dance",
+   "culture": "Aka",
+   "region": "Central Africa",
+   "area": "Africa",
+   "place": "Lobaye, Central African Republic",
+   "year": "1972-1977",
+   "title": "Monzoli",
+   "citation": "\"Monzoli\" [Disc 1, Track 7]. On Musical Anthology of the Aka Pygmies [CD]. Paris: Ocora Radio France (2002).",
+   "collector": "Simha Arom",
+   "votes": 1565,
+   "answers": [
+    0.684,
+    0.203,
+    0.098,
+    0.015
+   ]
+  },
+  {
+   "n": 26,
+   "type": "love",
+   "culture": "Nenets",
+   "region": "North Asia",
+   "area": "Asia",
+   "place": "Samburg, Yamalo-Nenetskiy, Russia",
+   "year": "1997",
+   "title": "My beloved wife",
+   "citation": "\"My beloved wife\" [Disc 1, Track 12]. On Voix du Finisterre Arctique: Voices from the Arctic Land's End [CD]. Paris: Buda Records (1998).",
+   "collector": "Henri Lecomte",
+   "votes": 1560,
+   "answers": [
+    0.036,
+    0.53,
+    0.211,
+    0.223
+   ]
+  },
+  {
+   "n": 27,
+   "type": "healing",
+   "culture": "Lunda",
+   "region": "Southern Africa",
+   "area": "Africa",
+   "place": "Jadotville, Katanga, Democratic Republic of the Congo",
+   "year": "1957",
+   "title": "Atufundi uyanganje",
+   "citation": "\"Atufundi uyanganje\" [Side A, Track 5]. On TR-48: Sons d'Afrique (Congo) [LP]. Johannesburg: International Library of African Music (1957).",
+   "collector": "Hugh Tracey",
+   "votes": 1522,
+   "answers": [
+    0.785,
+    0.095,
+    0.106,
+    0.014
+   ]
+  },
+  {
+   "n": 28,
+   "type": "love",
+   "culture": "Ojibwa",
+   "region": "Arctic and Subarctic",
+   "area": "North America",
+   "place": "Vineland, Minnesota, USA",
+   "year": "1971",
+   "title": "Love song, James Littlewolf",
+   "citation": "\"Love song, James Littlewolf\" [Track 12]. On Ojibway Music from Minnesota: A Century of Song for Voice and Drum [CD]. St. Paul, Minnesota, USA: Minnesota Historical Society Press (1997).",
+   "collector": "John Nichols",
+   "votes": 1549,
+   "answers": [
+    0.053,
+    0.384,
+    0.344,
+    0.219
+   ]
+  },
+  {
+   "n": 29,
+   "type": "dance",
+   "culture": "Greeks",
+   "region": "Southeastern Europe",
+   "area": "Europe",
+   "place": "Peloponnese, Greece",
+   "year": "pre-1953",
+   "title": "Agapisa mia orphani (I have fallen in love with an orphan)",
+   "citation": "\"Agapisa mia orphani (I have fallen in love with an orphan)\" [Track 2]. On Songs and Dances of Greece [LP]. New York: Folkways Records (1953).",
+   "collector": null,
+   "votes": 1581,
+   "answers": [
+    0.444,
+    0.014,
+    0.494,
+    0.048
+   ]
+  },
+  {
+   "n": 30,
+   "type": "dance",
+   "culture": "Sweden",
+   "region": "Scandinavia",
+   "area": "Europe",
+   "place": "Jämtland, Sweden",
+   "year": "1951",
+   "title": "Lapp nils polska efter munter-johan",
+   "citation": "\"Lapp nils polska efter munter-johan\" [Track 36]. On Vall- trall- & Lapp-Nils Låtar: Folk Tunes from Jämtland [CD]. Stockholm: Caprice Records/Sveriges Radio P2 (1996).",
+   "collector": "Matts Arnberg",
+   "votes": 1513,
+   "answers": [
+    0.605,
+    0.081,
+    0.132,
+    0.183
+   ]
+  },
+  {
+   "n": 31,
+   "type": "healing",
+   "culture": "Iroquois",
+   "region": "Eastern Woodlands",
+   "area": "North America",
+   "place": "Six Nations Reserve, Ontario, Canada",
+   "year": "1941",
+   "title": "Throwing songs of four individual medicine men and introductory songs of the medicine men",
+   "citation": "\"Throwing songs of four individual medicine men and introductory songs of the medicine men\" [Side 1, Track 6]. On Songs from the Iroquois Longhouse [LP]. Washington, D.C.: Library of Congress (1950).",
+   "collector": "William N. Felton",
+   "votes": 1579,
+   "answers": [
+    0.23,
+    0.611,
+    0.083,
+    0.076
+   ]
+  },
+  {
+   "n": 32,
+   "type": "dance",
+   "culture": "Iroquois",
+   "region": "Eastern Woodlands",
+   "area": "North America",
+   "place": "Allegany Reservation, Cattaraugus County, New York",
+   "year": "1980",
+   "title": "Three robin dance songs",
+   "citation": "\"Three robin dance songs\" [Track 3]. On Seneca Social Dance Music [LP]. New York: Folkways Records (1980).",
+   "collector": "Mary Frances Riemer",
+   "votes": 1544,
+   "answers": [
+    0.563,
+    0.26,
+    0.128,
+    0.049
+   ]
+  },
+  {
+   "n": 33,
+   "type": "healing",
+   "culture": "Maya (Yucatan Peninsula)",
+   "region": "Maya Area",
+   "area": "Middle America and the Caribbean",
+   "place": "Chanchichimilá, Yucatan, Mexico",
+   "year": "2001",
+   "title": "Rezo de santiguación",
+   "citation": "\"Rezo de santiguación\" [Track 13]. On Ki'ichkelem Tata Dios: Música Ritual del Oriente de Yucatán [CD]. Mexico City: Instituto Nacional de Antropologia e Historia (2003).",
+   "collector": "Victor Acevedo Martinez",
+   "votes": 1517,
+   "answers": [
+    0.145,
+    0.793,
+    0.041,
+    0.021
+   ]
+  },
+  {
+   "n": 34,
+   "type": "lullaby",
+   "culture": "Goajiro",
+   "region": "Northwestern South America",
+   "area": "South America",
+   "place": "Laguna de Los Pájaros, Paraguaipoa, Zulia, Venezuela",
+   "year": "1971",
+   "title": "Canción de cuna",
+   "citation": "\"Canción de cuna\" [Side 1, Track 5] On Chicha Maya: Folklore de la Guajira Venezolana [LP]. Caracas, Venezuela: Laffer (1971).",
+   "collector": "Luis T. Laffer",
+   "votes": 1564,
+   "answers": [
+    0.031,
+    0.402,
+    0.082,
+    0.485
+   ]
+  },
+  {
+   "n": 35,
+   "type": "dance",
+   "culture": "Gourara",
+   "region": "Northern Africa",
+   "area": "Africa",
+   "place": "Gourara, Algeria",
+   "year": "1975",
+   "title": "Dance with qarqabou",
+   "citation": "\"Dance with qarqabou\" [Track 7]. On Music of Gourara [CD]. France: Auvidis (1991).",
+   "collector": "Pierre Augier",
+   "votes": 1554,
+   "answers": [
+    0.885,
+    0.086,
+    0.025,
+    0.004
+   ]
+  },
+  {
+   "n": 36,
+   "type": "dance",
+   "culture": "Ojibwa",
+   "region": "Arctic and Subarctic",
+   "area": "North America",
+   "place": "Bemidji, Minnesota, USA",
+   "year": "1988",
+   "title": "Kingbird singers",
+   "citation": "\"Kingbird singers\" [Track 1]. On Ojibway Music from Minnesota: A Century of Song for Voice and Drum [CD]. St. Paul, Minnesota, United States: Minnesota Historical Society (1997).",
+   "collector": "Thomas Vennum Jr., Philip Nusbaum",
+   "votes": 1614,
+   "answers": [
+    0.76,
+    0.2,
+    0.035,
+    0.005
+   ]
+  },
+  {
+   "n": 37,
+   "type": "lullaby",
+   "culture": "Javaé",
+   "region": "Amazon and Orinoco",
+   "area": "South America",
+   "place": "Bananal Island, State of Tocantins, Brazil",
+   "year": "pre-1962",
+   "title": "Javahe: Lullaby-song, mother and child",
+   "citation": "\"Javahe: Lullaby-song, mother and child\" [Track 14]. On Brazilian Indian Music [CD]. New York: Folkways Records (2000).",
+   "collector": "Harald Schultz, Vilma Chiara",
+   "votes": 1575,
+   "answers": [
+    0.015,
+    0.298,
+    0.05,
+    0.636
+   ]
+  },
+  {
+   "n": 38,
+   "type": "healing",
+   "culture": "Bahia Brazilians",
+   "region": "Eastern South America",
+   "area": "South America",
+   "place": "Santa Brígida, Bahia, Brazil",
+   "year": "1998",
+   "title": "Bênção de cura",
+   "citation": "\"Bênção de cura\" [Track 10]. On Bahia singular e plural [CD]. Bahia, Brazil: Instituto de Radiodifusão Educativa da Bahia (1998).",
+   "collector": "Guilherme Ferreira de Lima, José Silva",
+   "votes": 1574,
+   "answers": [
+    0.018,
+    0.28,
+    0.576,
+    0.126
+   ]
+  },
+  {
+   "n": 39,
+   "type": "lullaby",
+   "culture": "Chewa",
+   "region": "Southern Africa",
+   "area": "Africa",
+   "place": "Chadza, Lilongwe, Malawi",
+   "year": "1958",
+   "title": "Alulu kalele mwana",
+   "citation": "\"Alulu kalele mwana\" [Side A, Track 4]. On Sons d' Afrique TR-76: Nyasaland Chewa [LP]. Johannesburg: International Library of African Music (1958).",
+   "collector": "Hugh Tracey",
+   "votes": 1534,
+   "answers": [
+    0.364,
+    0.195,
+    0.151,
+    0.291
+   ]
+  },
+  {
+   "n": 40,
+   "type": "lullaby",
+   "culture": "Aka",
+   "region": "Central Africa",
+   "area": "Africa",
+   "place": "Lobaye Region, Central African Republic",
+   "year": "1972-1977",
+   "title": "Mo boma",
+   "citation": "\"Mo boma\" [Disc 1, Track 15]. On Musical Anthology of the Aka Pygmies [CD]. France: Ocora Radio France (2002).",
+   "collector": "Simha Arom",
+   "votes": 1555,
+   "answers": [
+    0.118,
+    0.177,
+    0.117,
+    0.588
+   ]
+  },
+  {
+   "n": 41,
+   "type": "healing",
+   "culture": "Georgia",
+   "region": "Southeastern Europe",
+   "area": "Europe",
+   "place": "East Georgia",
+   "year": "2003",
+   "title": "Iavnana (Violet Mother)",
+   "citation": "\"Iavnana (Violet Mother)\" [Disc 2, Track 10]. On Songs of Survival: Traditional Music of Georgia [CD]. London: Topic Records (2007).",
+   "collector": "Michael Church",
+   "votes": 1576,
+   "answers": [
+    0.031,
+    0.285,
+    0.479,
+    0.205
+   ]
+  },
+  {
+   "n": 42,
+   "type": "dance",
+   "culture": "Ainu",
+   "region": "East Asia",
+   "area": "Asia",
+   "place": "Okaribe, Hokkaido, Japan",
+   "year": "1978",
+   "title": "Rimse",
+   "citation": "\"Rimse\" [Track 4]. On Ainu Songs Chants des Ainou [CD]. France: Auvidis (1993).",
+   "collector": "Kazuyuki Tanimoto, Jean-Jacques Nattiez",
+   "votes": 1559,
+   "answers": [
+    0.171,
+    0.581,
+    0.076,
+    0.172
+   ]
+  },
+  {
+   "n": 43,
+   "type": "lullaby",
+   "culture": "Highland Scots",
+   "region": "British Isles",
+   "area": "Europe",
+   "place": "Outer Hebrides, United Kingdom ",
+   "year": "pre-1952",
+   "title": "Ho ho vo laidi bheag",
+   "citation": "\"Ho ho vo laidi bheag\" [Side 2, Track 3]. On Songs and Pipes of the Hebrides [LP]. New York: Folkways Records (1961).",
+   "collector": "Polly Hitchhock",
+   "votes": 1605,
+   "answers": [
+    0.021,
+    0.257,
+    0.525,
+    0.196
+   ]
+  },
+  {
+   "n": 44,
+   "type": "lullaby",
+   "culture": "Seri",
+   "region": "Northern Mexico",
+   "area": "Middle America and the Caribbean",
+   "place": "El Desemboque, Sonora, Mexico",
+   "year": "1966",
+   "title": "Voice with rattle",
+   "citation": "\"Voice with rattle\" [Track EC 3402-3]. On Mexico, Sonora, Seri Indians, 1966 [sound tape reel]. Archives of Traditional Music (1969).",
+   "collector": "Thomas Bowen",
+   "votes": 1648,
+   "answers": [
+    0.22,
+    0.546,
+    0.082,
+    0.153
+   ]
+  },
+  {
+   "n": 45,
+   "type": "love",
+   "culture": "Tuareg",
+   "region": "Northern Africa",
+   "area": "Africa",
+   "place": "(approximate) Aïr Mountains, Niger",
+   "year": "pre-1960",
+   "title": "Ezzel n oufada aoua etteb ales ou n abaradh",
+   "citation": "\"Ezzel n oufada aoua etteb ales ou n abaradh\" [Side 1, Track 3]. On Tuareg Music of the Southern Sahara [LP]. New York: Folkways Records (1960).",
+   "collector": "Finola and Geoffrey Holiday",
+   "votes": 1488,
+   "answers": [
+    0.129,
+    0.568,
+    0.266,
+    0.037
+   ]
+  },
+  {
+   "n": 46,
+   "type": "dance",
+   "culture": "Garo",
+   "region": "South Asia",
+   "area": "Asia",
+   "place": "Madhupur, India",
+   "year": "pre-1994",
+   "title": "Dance of the morning dove (Dokrusuani)",
+   "citation": "\"Dance of the morning dove (Dokrusuani)\" [Track 7]. On Bangladesh: Les Garo de la forêt de Madhupur [CD]. Paris: Ocora Radio France: Distribution Harmonia Mundi (1994).",
+   "collector": "Ricardo Canzio",
+   "votes": 1615,
+   "answers": [
+    0.461,
+    0.121,
+    0.276,
+    0.142
+   ]
+  },
+  {
+   "n": 47,
+   "type": "love",
+   "culture": "Q'ero Quichua",
+   "region": "Central Andes",
+   "area": "South America",
+   "place": "Beyond the towns of Paucartambo and Ocongate, Cusco, Peru",
+   "year": "1964",
+   "title": "Love song",
+   "citation": "\"Love song\" [Track 31]. On Mountain Music of Peru [CD]. Washington, D.C.: Smithsonian Folkways Records (1991).",
+   "collector": "John Cohen",
+   "votes": 1616,
+   "answers": [
+    0.108,
+    0.217,
+    0.468,
+    0.207
+   ]
+  },
+  {
+   "n": 48,
+   "type": "lullaby",
+   "culture": "Kurds",
+   "region": "Middle East",
+   "area": "Middle East",
+   "place": "Bawale (near Sonqor), Kermanshah Province, Iran",
+   "year": "1962",
+   "title": "Laîlaî",
+   "citation": "\"Laîlaî\" [Side 2, Track 8]. On Kurdish Folk Music from Western Iran [LP]. New York: Folkways Records (1966).",
+   "collector": "Dieter and Nerthus Christensen",
+   "votes": 1598,
+   "answers": [
+    0.031,
+    0.446,
+    0.176,
+    0.347
+   ]
+  },
+  {
+   "n": 49,
+   "type": "lullaby",
+   "culture": "Fut",
+   "region": "Western Africa",
+   "area": "Africa",
+   "place": "Bafut, Cameroon",
+   "year": "1959",
+   "title": "Four lullabies",
+   "citation": "\"Four lullabies\" [Side 1, Track 8]*. On Music of the Cameroons [LP]. New York: Folkways Records (1961). *Note: The online track has an error. Track 8 is labelled \"Funeral song\" but is actually \"Four lullabies.\"",
+   "collector": "Robert and Pat Ritzenthaler",
+   "votes": 1590,
+   "answers": [
+    0.013,
+    0.203,
+    0.149,
+    0.636
+   ]
+  },
+  {
+   "n": 50,
+   "type": "dance",
+   "culture": "Hawaiians",
+   "region": "Polynesia",
+   "area": "Oceania",
+   "place": "Kaimu, Hawaii, USA",
+   "year": "1935",
+   "title": "Mele inoa no Hi'iaka; name chant for the goddess Hi'iaka",
+   "citation": "\"Mele inoa no Hi'iaka; name chant for the goddess Hi'iaka\" [Track 20]. On Nā Leo Hawai'i Kahiko: Voices of Old Hawaii [CD]. Honolulu: Bernice P. Bishop Museum (1997).",
+   "collector": "Vivienne Mader",
+   "votes": 1627,
+   "answers": [
+    0.679,
+    0.162,
+    0.13,
+    0.03
+   ]
+  },
+  {
+   "n": 51,
+   "type": "lullaby",
+   "culture": "Samoans",
+   "region": "Polynesia",
+   "area": "Oceania",
+   "place": "Ti'avea, Upolu, Samoa",
+   "year": "1979",
+   "title": "Tagi lullaby",
+   "citation": "\"Tagi lullaby\" [Track 16]. On Spirit of Polynesia [CD]. Wotton-under-Edge, Gloucestershire, United Kingdom: Saydisc Records (1993).",
+   "collector": "David Fanshawe",
+   "votes": 1558,
+   "answers": [
+    0.024,
+    0.212,
+    0.246,
+    0.518
+   ]
+  },
+  {
+   "n": 52,
+   "type": "love",
+   "culture": "Saami",
+   "region": "Scandinavia",
+   "area": "Europe",
+   "place": "Övre Soppero, Sweden",
+   "year": "1953",
+   "title": "A love song",
+   "citation": "\"A love song\" [Disc 3, Track 21]. On Yoik: A Presentation of Saami Folk Music [CD]. Stockholm, Sweden: Caprice (1997).",
+   "collector": "Matts Arnberg, Håkan Unsgaard, and Israel Ruong",
+   "votes": 1554,
+   "answers": [
+    0.061,
+    0.241,
+    0.125,
+    0.572
+   ]
+  },
+  {
+   "n": 53,
+   "type": "love",
+   "culture": "Hawaiians",
+   "region": "Polynesia",
+   "area": "Oceania",
+   "place": "Waikiki, Hawaii, USA",
+   "year": "1935",
+   "title": "Mele ho'oipoipo, love chant",
+   "citation": "\"Mele ho'oipoipo, love chant\" [Track 14]. On Na Leo Hawai'i Kahiko: Voices of Old Hawaii [CD]. Honolulu: Bernice P. Bishop Museum (1997).",
+   "collector": "Vivienne Mader",
+   "votes": 1646,
+   "answers": [
+    0.022,
+    0.691,
+    0.176,
+    0.111
+   ]
+  },
+  {
+   "n": 54,
+   "type": "healing",
+   "culture": "Kuna",
+   "region": "Central America",
+   "area": "Middle America and the Caribbean",
+   "place": "San Blas Islands, Panama",
+   "year": "pre-1983",
+   "title": "Aquanusa (stone) a healing oration sung by Wilfredo Morris",
+   "citation": "\"Aquanusa (stone) a healing oration sung by Wilfredo Morris\" [Side 1, Track 4]. On Music of the Indians of Panama: The Cuna (Tule) & Chocoe (Embera) Tribes [CD]. New York: Smithsonian Folkways Records (2001).",
+   "collector": "David Blair Stiffler",
+   "votes": 1584,
+   "answers": [
+    0.016,
+    0.401,
+    0.215,
+    0.369
+   ]
+  },
+  {
+   "n": 55,
+   "type": "lullaby",
+   "culture": "Marathi",
+   "region": "South Asia",
+   "area": "Asia",
+   "place": "Karnataka, India",
+   "year": "pre-1938",
+   "title": "Palna",
+   "citation": "\"Palna\" [Track 1]. On Marathi Songs from the Arnold Bake Collection [LP]. New Delhi: Archives and Research Centre for Ethnomusicology (1938).",
+   "collector": "Arnold A. Bake",
+   "votes": 1615,
+   "answers": [
+    0.152,
+    0.273,
+    0.333,
+    0.242
+   ]
+  },
+  {
+   "n": 56,
+   "type": "healing",
+   "culture": "Pawnee",
+   "region": "Plains and Plateau",
+   "area": "North America",
+   "place": "North Dakota, USA",
+   "year": "1936",
+   "title": "Peyote song",
+   "citation": "\"Peyote song\" [Side 1, Track 3F]. On Music of the Pawnee [LP]. New York: Folkways Records (1967).",
+   "collector": "Gene Weltfish",
+   "votes": 1604,
+   "answers": [
+    0.434,
+    0.426,
+    0.09,
+    0.05
+   ]
+  },
+  {
+   "n": 57,
+   "type": "love",
+   "culture": "Iwaidja",
+   "region": "Australia",
+   "area": "Oceania",
+   "place": "Croker Island, West Arnhem, Northern Territory, Australia",
+   "year": "2004",
+   "title": "Dangkarrarnaka",
+   "citation": "\"Dangkarrarnaka\" [Track 28]. On Jurtbirrk: Love Songs From North Western Arnhem Land [CD]. Batchelor, Northern Territory, Australia: Batchelor Press (2005).",
+   "collector": "Linda Barwick, Bruce Birch",
+   "votes": 1630,
+   "answers": [
+    0.262,
+    0.567,
+    0.108,
+    0.063
+   ]
+  },
+  {
+   "n": 58,
+   "type": "love",
+   "culture": "Melpa",
+   "region": "Melanesia",
+   "area": "Oceania",
+   "place": "Western Highlands Province, Papua New Guinea",
+   "year": "pre-2011",
+   "title": "Untitled Papua New Guinea love track.",
+   "citation": "\"Untitled Papua New Guinea love track.\" Unpublished recording acquired from Don Niles (2011).",
+   "collector": "Don Niles",
+   "votes": 1570,
+   "answers": [
+    0.177,
+    0.42,
+    0.261,
+    0.143
+   ]
+  },
+  {
+   "n": 59,
+   "type": "lullaby",
+   "culture": "Guarani",
+   "region": "Eastern South America",
+   "area": "South America",
+   "place": "Alto Izogog, Bolivia",
+   "year": "1991-1997",
+   "title": "Tapiti",
+   "citation": "\"Tapiti\" [Track 46]. On Le chant des engants du monde: vol. 6 Amérique du Sud (CD). Paris, France: Arion (1998).",
+   "collector": "Francis Corpataux",
+   "votes": 1613,
+   "answers": [
+    0.015,
+    0.087,
+    0.103,
+    0.795
+   ]
+  },
+  {
+   "n": 60,
+   "type": "healing",
+   "culture": "Meratus",
+   "region": "Southeast Asia",
+   "area": "Asia",
+   "place": "South Kalimantan, Indonesia",
+   "year": "1997-1998",
+   "title": "Belian (slow) - Meratus",
+   "citation": "\"Belian (slow) - Meratus\" [Track 4]. On Bornéo: Music of the Dayak and of the Punan [CD]. Paris, France: Buda Musique (1999).",
+   "collector": "Manuel Gomes",
+   "votes": 1518,
+   "answers": [
+    0.2,
+    0.599,
+    0.115,
+    0.087
+   ]
+  },
+  {
+   "n": 61,
+   "type": "love",
+   "culture": "Rwandans",
+   "region": "Central Africa",
+   "area": "Africa",
+   "place": "Nyanza, Rwanda",
+   "year": "1952",
+   "title": "Lama",
+   "citation": "\"Lama\" [Side A, Track 2]. On TR-181: Sons d' Afrique (Rwanda) [LP]. Johannesburg: International Library of African Music (1952).",
+   "collector": "Hugh Tracey",
+   "votes": 1495,
+   "answers": [
+    0.316,
+    0.277,
+    0.316,
+    0.09
+   ]
+  },
+  {
+   "n": 62,
+   "type": "lullaby",
+   "culture": "Ainu",
+   "region": "East Asia",
+   "area": "Asia",
+   "place": "Nibutani, Hokkaido, Japan",
+   "year": "1978",
+   "title": "Ihumke",
+   "citation": "\"Ihumke\" [Track 14]. On Ainu Songs Chants des Ainou [CD]. France: Auvidis (1993).",
+   "collector": "Kazuyuki Tanimoto, Jean-Jacques Nattiez",
+   "votes": 1605,
+   "answers": [
+    0.013,
+    0.186,
+    0.117,
+    0.684
+   ]
+  },
+  {
+   "n": 63,
+   "type": "dance",
+   "culture": "Maasai",
+   "region": "Eastern Africa",
+   "area": "Africa",
+   "place": "Arusha Baraza, Arusha district, Tanzania",
+   "year": "1950",
+   "title": "Embrukoi",
+   "citation": "\"Embrukoi\" [Track 20]. Tanzania Vocals Tanganyika [CD]. Utrecht, Netherlands: SWP Records; Grahamstown, South Africa: International Library of African Music (2003).",
+   "collector": "Hugh Tracey",
+   "votes": 1569,
+   "answers": [
+    0.268,
+    0.542,
+    0.161,
+    0.029
+   ]
+  },
+  {
+   "n": 64,
+   "type": "healing",
+   "culture": "Korea",
+   "region": "East Asia",
+   "area": "Asia",
+   "place": "Seoul, South Korea",
+   "year": "1991",
+   "title": "Changgunrŏi: Pyŏlsanggŏri, Sinjanggŏri, Taegamgŏri, T'ŏjudaegamgŏri",
+   "citation": "\"Changgunrŏi: Pyŏlsanggŏri, Sinjanggŏri, Taegamgŏri, T'ŏjudaegamgŏri\" [Disc 2, Track 7]. On Seoul Jaesu Kut & Kin'ogwi Kut [CD]. Seoul: National Center for Korean Traditional Performing Arts/Korean Broadcasting System (1997). *Note: the English liner notes list the track as Track 8 in Section 1.",
+   "collector": null,
+   "votes": 1535,
+   "answers": [
+    0.311,
+    0.475,
+    0.182,
+    0.032
+   ]
+  },
+  {
+   "n": 65,
+   "type": "love",
+   "culture": "Zulu",
+   "region": "Southern Africa",
+   "area": "Africa",
+   "place": "Mahlabatini, KwaZulu-Natal, South Africa",
+   "year": "1955",
+   "title": "Ngimthanda nje muhle",
+   "citation": "\"Ngimthanda nje muhle\" [Side B, Track 1] On The Zulu Songs of Princess Constance Magogo KaDinuzulu [LP]. Johannesburg: Gallo Records (1973).",
+   "collector": "Hugh Tracey",
+   "votes": 1519,
+   "answers": [
+    0.071,
+    0.498,
+    0.174,
+    0.256
+   ]
+  },
+  {
+   "n": 66,
+   "type": "healing",
+   "culture": "Turkmen",
+   "region": "Middle East",
+   "area": "Middle East",
+   "place": "Turkmen Sahra, Iran",
+   "year": "1972-1977",
+   "title": "Porkâni (Zekre Khanjar)",
+   "citation": "\"Porkâni (Zekre Khanjar)\" [Disc 3, Track 5]. On Hasht Behesht : A Selection of Iranian Regional Music [CD]. Tehran, Iran: Mahoor Institute of Culture and Art (2005).",
+   "collector": "Hossein Hamidi, Fuziye Majd, Manije Alipur.",
+   "votes": 1635,
+   "answers": [
+    0.588,
+    0.338,
+    0.067,
+    0.007
+   ]
+  },
+  {
+   "n": 67,
+   "type": "lullaby",
+   "culture": "Chukchee",
+   "region": "North Asia",
+   "area": "Asia",
+   "place": "Chukotka Autonomous Okrug, Russia",
+   "year": "pre-1997",
+   "title": "Berceuse / Lullaby",
+   "citation": "\"Berceuse / Lullaby\" [Track 22]. On Russian Far North: The Chukchi [CD]. Boulogne, France: Auvidis (1997).",
+   "collector": "Cécile Gueunoun",
+   "votes": 1624,
+   "answers": [
+    0.224,
+    0.422,
+    0.248,
+    0.107
+   ]
+  },
+  {
+   "n": 68,
+   "type": "dance",
+   "culture": "Lozi",
+   "region": "Southern Africa",
+   "area": "Africa",
+   "place": "Wuaskile Compound, Nkana Mine NR, Zambia",
+   "year": "1949",
+   "title": "Musahowelele likishi la Mulena",
+   "citation": "\"Musahowelele likishi la Mulena\" [Tape 72]. On C3X-10 [Acetate record]. Johannesburg, South Africa: International Library of African Music (1949).",
+   "collector": "Hugh Tracey",
+   "votes": 1588,
+   "answers": [
+    0.793,
+    0.116,
+    0.08,
+    0.011
+   ]
+  },
+  {
+   "n": 69,
+   "type": "love",
+   "culture": "Huichol",
+   "region": "Northern Mexico",
+   "area": "Middle America and the Caribbean",
+   "place": "San Sebastián, Mexico",
+   "year": "1898",
+   "title": "Canción de amor (canto de entretenimiento)",
+   "citation": "\"Canción de amor (canto de entretenimiento)\" [Track 14]. On Música y Cantos para la Luz y los Ocuridad: 100 años de Testimonios de los Pueblos Indígenas: Música y Cantos Huicholes Grabados por Carl Lumholtz [CD]. Mexico: Comisión para el Desarrollo de los Pueblos Indígenas (2005).",
+   "collector": "Carl Lumholtz",
+   "votes": 1609,
+   "answers": [
+    0.263,
+    0.247,
+    0.189,
+    0.301
+   ]
+  },
+  {
+   "n": 70,
+   "type": "lullaby",
+   "culture": "Kanaks",
+   "region": "Melanesia",
+   "area": "Oceania",
+   "place": "Vao, New Caledonia",
+   "year": "1984",
+   "title": "Deux berceuses de l'Ile des Pins",
+   "citation": "\"Deux berceuses de l'Ile des Pins\" [Track 15]. On Chants Kanaks [CD]. Arles, France: Harmonia Mundi (1990).",
+   "collector": "Jean-Michel Beaudet, Lionel Weiri",
+   "votes": 1583,
+   "answers": [
+    0.056,
+    0.152,
+    0.098,
+    0.694
+   ]
+  },
+  {
+   "n": 71,
+   "type": "lullaby",
+   "culture": "Greeks",
+   "region": "Southeastern Europe",
+   "area": "Europe",
+   "place": "Leros, Greece",
+   "year": "1998",
+   "title": "Lullaby",
+   "citation": "\"Lullaby\" [Disc 1, Track 6]. On Tēs Leros Ta Tragoudia [CD]. Leros, Greece: Music Folklore Archive (1998).",
+   "collector": "Anthony Dallaris",
+   "votes": 1604,
+   "answers": [
+    0.015,
+    0.162,
+    0.329,
+    0.494
+   ]
+  },
+  {
+   "n": 72,
+   "type": "dance",
+   "culture": "Tlingit",
+   "region": "Northwest Coast and California",
+   "area": "North America",
+   "place": "Yakutat, Alaska, USA",
+   "year": "pre-1981",
+   "title": "Tsimshian blanket dance song",
+   "citation": "\"Tsimshian blanket dance song\" [Side 2, Track 4]. On Southeast Alaska Folk Tradition, Vol. 1: Exploration and Discovery, 1786-1897 [LP]. New York: Folkways Records (1981).",
+   "collector": "John Ingalls and Barry Roderick",
+   "votes": 1526,
+   "answers": [
+    0.547,
+    0.399,
+    0.039,
+    0.014
+   ]
+  },
+  {
+   "n": 73,
+   "type": "lullaby",
+   "culture": "Tuareg",
+   "region": "Northern Africa",
+   "area": "Africa",
+   "place": "Timbuktu, Mali",
+   "year": "pre-1939",
+   "title": "Lullaby",
+   "citation": "\"Lullaby\" [Track 6, Song 3]. On African Music [LP]. New York: Folkways Records (1957).",
+   "collector": "Laura C. Boulton",
+   "votes": 1586,
+   "answers": [
+    0.064,
+    0.33,
+    0.295,
+    0.31
+   ]
+  },
+  {
+   "n": 74,
+   "type": "love",
+   "culture": "Nahua",
+   "region": "Maya Area",
+   "area": "Middle America and the Caribbean",
+   "place": "Morelos and Guerrero, Mexico",
+   "year": "1962-1968",
+   "title": "Canto de amor",
+   "citation": "\"Canto de amor\" [Track 2]. On In Xóchitl in Cuícatl [CD]. Mexico City: Instituto Nacional de Antropología e Historia (2002).",
+   "collector": "José Raul Hellmer",
+   "votes": 1567,
+   "answers": [
+    0.005,
+    0.064,
+    0.121,
+    0.81
+   ]
+  },
+  {
+   "n": 75,
+   "type": "healing",
+   "culture": "Kwakwaka'wakw",
+   "region": "Northwest Coast and California",
+   "area": "North America",
+   "place": "British Columbia, Canada",
+   "year": "1947-1953",
+   "title": "Little woman doctor song",
+   "citation": "\"Little woman doctor song\" [Side 3, Track 6]. On Indian Music of the Pacific Northwest Coast [LP]. New York: Folkways Records (1967).",
+   "collector": "Ida Halpern, Margaret Sargent McTaggart",
+   "votes": 1534,
+   "answers": [
+    0.014,
+    0.181,
+    0.159,
+    0.646
+   ]
+  },
+  {
+   "n": 76,
+   "type": "lullaby",
+   "culture": "Nyangatom",
+   "region": "Eastern Africa",
+   "area": "Africa",
+   "place": "Nakua, Nyangatom, South Omo Zone, Ethiopia",
+   "year": "2012",
+   "title": "Tolema, tolema-ey",
+   "citation": "\"Tolema, tolema-ey\". Unpublished recording acquired from Hannah Wild (2012).",
+   "collector": "Hannah Wild",
+   "votes": 1559,
+   "answers": [
+    0.073,
+    0.307,
+    0.243,
+    0.377
+   ]
+  },
+  {
+   "n": 77,
+   "type": "love",
+   "culture": "Alacaluf",
+   "region": "Southern South America",
+   "area": "South America",
+   "place": "Punta Arenas, Chile",
+   "year": "1996",
+   "title": "Lovers' song",
+   "citation": "\"Lovers' song\" [Track ALC001R001]. On AILLA's South American Languages Collection [Audio]. Austin: www.ailla.utexas.org (2006).",
+   "collector": null,
+   "votes": 1604,
+   "answers": [
+    0.027,
+    0.501,
+    0.155,
+    0.317
+   ]
+  },
+  {
+   "n": 78,
+   "type": "dance",
+   "culture": "Chachi",
+   "region": "Northwestern South America",
+   "area": "South America",
+   "place": "Esmeraldas, Ecuador",
+   "year": "pre-1986",
+   "title": "Festive song",
+   "citation": "\"Festive song\" [Track 6]. On Lowland Tribes of Ecuador [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "David Blair Stiffler",
+   "votes": 1529,
+   "answers": [
+    0.224,
+    0.317,
+    0.18,
+    0.279
+   ]
+  },
+  {
+   "n": 79,
+   "type": "dance",
+   "culture": "Chuuk",
+   "region": "Micronesia",
+   "area": "Oceania",
+   "place": "Lukaf, Pulap, Chuuk, Federated States of Micronesia",
+   "year": "1984",
+   "title": "Men's standing dance",
+   "citation": "\"Men's standing dance\" [Track 25]. On Spirit of Micronesia [CD]. Wotton-under-Edge, Gloucestershire, United Kingdom: Saydisc Records (1995).",
+   "collector": "David Fanshawe",
+   "votes": 1638,
+   "answers": [
+    0.788,
+    0.165,
+    0.04,
+    0.007
+   ]
+  },
+  {
+   "n": 80,
+   "type": "healing",
+   "culture": "Quechan",
+   "region": "Southwest and Basin",
+   "area": "North America",
+   "place": "Yuma Reservation, California, USA",
+   "year": "1922",
+   "title": "Third song when treating the sick",
+   "citation": "\"Third song when treating the sick\" [Track 8]. On Healing Songs of the American Indians [CD]. New York: Smithsonian Folkways Records (2000).",
+   "collector": "Frances Densmore",
+   "votes": 1579,
+   "answers": [
+    0.125,
+    0.568,
+    0.156,
+    0.151
+   ]
+  },
+  {
+   "n": 81,
+   "type": "healing",
+   "culture": "Hawaiians",
+   "region": "Polynesia",
+   "area": "Oceania",
+   "place": "Kalāhiki, South Kona, Hawaii, USA",
+   "year": "1923-1933",
+   "title": "Mele pule ho'ola no Hi'iaka, prayer chant for healing",
+   "citation": "\"Mele pule ho'ola no Hi'iaka, prayer chant for healing\" [Track 4]. On Na Leo Hawai'i Kahiko: Voices of Old Hawaii [CD]. Honolulu: Bernice P. Bishop Museum (1997).",
+   "collector": "Helen H. Roberts, Kenneth Emory, or Theodore Kelsey",
+   "votes": 1556,
+   "answers": [
+    0.03,
+    0.766,
+    0.147,
+    0.057
+   ]
+  },
+  {
+   "n": 82,
+   "type": "dance",
+   "culture": "Kanaks",
+   "region": "Melanesia",
+   "area": "Oceania",
+   "place": "Tiga Island, Loyalty Islands, New Caledonia",
+   "year": "1986",
+   "title": "Dance of Tiga: Uke cao naso",
+   "citation": "\"Dance of Tiga: Uke cao naso\" [Track 12]. On Chants Kanaks [CD]. Arles, France: Harmonia Mundi (1990).",
+   "collector": "Jean-Michel Beaudet, Lionel Weiri",
+   "votes": 1608,
+   "answers": [
+    0.84,
+    0.073,
+    0.079,
+    0.008
+   ]
+  },
+  {
+   "n": 83,
+   "type": "healing",
+   "culture": "Tunisians",
+   "region": "Northern Africa",
+   "area": "Africa",
+   "place": "Tunis, Tunisia",
+   "year": "2009",
+   "title": "Sīdī bū ra's el-‘ajmī",
+   "citation": "\"Sīdī bū ra's el-‘ajmī\" [Track 4]. On Stambeli: Music, Trance, and Alterity in Tunisia [CD]. Chicago: University of Chicago Press (2010).",
+   "collector": "Richard C. Jankowsky",
+   "votes": 1530,
+   "answers": [
+    0.799,
+    0.152,
+    0.036,
+    0.013
+   ]
+  },
+  {
+   "n": 84,
+   "type": "dance",
+   "culture": "Kurds",
+   "region": "Middle East",
+   "area": "Middle East",
+   "place": "Yekşawa, Iran",
+   "year": "1962",
+   "title": "Royne: Çî bû çit lê kirdim",
+   "citation": "\"Royne: Çî bû çit lê kirdim\" [Side B, Track 5]. On Kurdish Folk Music from Western Iran [CD]. New York: Folkways Records (1966).",
+   "collector": "Dieter and Nerthus Christensen",
+   "votes": 1573,
+   "answers": [
+    0.343,
+    0.445,
+    0.2,
+    0.012
+   ]
+  },
+  {
+   "n": 85,
+   "type": "love",
+   "culture": "Amhara",
+   "region": "Eastern Africa",
+   "area": "Africa",
+   "place": "Amhara Region, Ethiopia",
+   "year": "1967",
+   "title": "Shemonmuanaye",
+   "citation": "\"Shemonmuanaye\" [Side 2, Track 1]. On The Music of Ethiopia: Azmari Music of the Amharas [LP]. New York: Anthology Record and Tape Corporation (1969).",
+   "collector": "Ashenafi Kebede",
+   "votes": 1582,
+   "answers": [
+    0.289,
+    0.145,
+    0.44,
+    0.126
+   ]
+  },
+  {
+   "n": 86,
+   "type": "love",
+   "culture": "Mi'kmaq",
+   "region": "Eastern Woodlands",
+   "area": "North America",
+   "place": "Eel Ground, New Brunswick, Canada",
+   "year": "1911",
+   "title": "Micmac love song; Lenny Ward",
+   "citation": "\"Micmac love song; Lenny Ward\" [ATL 8861, Track 1.13]. On United States, Virginia and Maine; Canada, Quebec, New Brunswick, and Newfoundland; Various North American Indian Groups, 1909-1911 [Cylinder]. Bloomington, Indiana, USA: Indiana University Press (1979).",
+   "collector": "Wilson D. Wallis",
+   "votes": 1565,
+   "answers": [
+    0.288,
+    0.222,
+    0.33,
+    0.16
+   ]
+  },
+  {
+   "n": 87,
+   "type": "lullaby",
+   "culture": "Haida",
+   "region": "Northwest Coast and California",
+   "area": "North America",
+   "place": "Queen Charlotte Islands, British Columbia, Canada",
+   "year": "1979",
+   "title": "Lullaby song",
+   "citation": "\"Lullaby song\" [Disc 2, Track 2]. On Haida: Indian Music of the Pacific Northwest [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "Ida Halpern, David G. Duke",
+   "votes": 1623,
+   "answers": [
+    0.01,
+    0.29,
+    0.155,
+    0.545
+   ]
+  },
+  {
+   "n": 88,
+   "type": "dance",
+   "culture": "Mataco",
+   "region": "Southern South America",
+   "area": "South America",
+   "place": "Gran Chaco, Argentina",
+   "year": "1974",
+   "title": "Dance/chant ring of men",
+   "citation": "\"Dance/chant ring of men\" [Track 5]. On Argentina: The Indians of the Gran Chaco [CD]. New York: Lyrichord Discs Inc (2005).",
+   "collector": null,
+   "votes": 1487,
+   "answers": [
+    0.202,
+    0.617,
+    0.079,
+    0.102
+   ]
+  },
+  {
+   "n": 89,
+   "type": "dance",
+   "culture": "Saramaka",
+   "region": "Amazon and Orinoco",
+   "area": "South America",
+   "place": "Godo, Suriname",
+   "year": "1977",
+   "title": "Alesingo",
+   "citation": "\"Alesingo\" [Side 1, Track 3]. On From Slavery to Freedom: Music of the Saramaka Maroons, Suriname [LP]. New York: Lyrichord Discs . (1981).",
+   "collector": "Verna Gillis",
+   "votes": 1583,
+   "answers": [
+    0.757,
+    0.117,
+    0.085,
+    0.041
+   ]
+  },
+  {
+   "n": 90,
+   "type": "dance",
+   "culture": "Mentawaians",
+   "region": "Southeast Asia",
+   "area": "Asia",
+   "place": "Madobag, South Siberut, Kepulauan Mentawai, West Sumatra, Indonesia",
+   "year": "1992",
+   "title": "Urai turuk bilou",
+   "citation": "\"Urai turuk bilou\" [Track 16]. On Music of Indonesia: Music from the Forests of Riau and Mentawai [CD]. Washington, D.C.: Smithsonian/Folkways Recordings (1995).",
+   "collector": "Philip Yampolsky",
+   "votes": 1571,
+   "answers": [
+    0.506,
+    0.389,
+    0.073,
+    0.032
+   ]
+  },
+  {
+   "n": 91,
+   "type": "dance",
+   "culture": "Ewe",
+   "region": "Western Africa",
+   "area": "Africa",
+   "place": "Anlo-Afiadenyigba, Volta Region, Ghana",
+   "year": "1997",
+   "title": "Agbadza",
+   "citation": "\"Agbadza\" [Track 2]. On Ghana Rhythms of the People: Traditional Music and Dance of the Ewe, Dagbamba, Fante, and Ga People [CD]. Montpelier, Vermont, USA: Multicultural Media (2000).",
+   "collector": "Paschal Yao Younge, Maria A. Billings",
+   "votes": 1583,
+   "answers": [
+    0.877,
+    0.047,
+    0.071,
+    0.004
+   ]
+  },
+  {
+   "n": 92,
+   "type": "love",
+   "culture": "Thakali",
+   "region": "South Asia",
+   "area": "Asia",
+   "place": "Tukuche, Mid-Western Development Region, Nepal",
+   "year": "1959",
+   "title": "Nepali love song",
+   "citation": "\"Nepali love song\" [Side 1, Track 1]. On Songs and Dances of Nepal [LP]. New York: Folkways Records (1964).",
+   "collector": "Caspar Cronk",
+   "votes": 1484,
+   "answers": [
+    0.148,
+    0.447,
+    0.348,
+    0.058
+   ]
+  },
+  {
+   "n": 93,
+   "type": "lullaby",
+   "culture": "Kuna",
+   "region": "Central America",
+   "area": "Middle America and the Caribbean",
+   "place": "San Blas Islands, Panama",
+   "year": "pre-1983",
+   "title": "Lullaby for a little boy",
+   "citation": "\"Lullaby for a little boy\" [Track 2]. On Music of the Indians of Panama: The Cuna (Tule) & Chocoe (Embera) Tribes [CD]. New York: Smithsonian Folkways Records (2001).",
+   "collector": "David Blair Stiffler",
+   "votes": 1589,
+   "answers": [
+    0.065,
+    0.354,
+    0.102,
+    0.48
+   ]
+  },
+  {
+   "n": 94,
+   "type": "love",
+   "culture": "Chuuk",
+   "region": "Micronesia",
+   "area": "Oceania",
+   "place": "Truk Island, Caroline Islands, Federated States of Micronesia",
+   "year": "1907",
+   "title": "",
+   "citation": "\"Angi: Love song to a married woman” [Disc 1, Side B, Track 10]. On The Demonstration Collection of E.M. von Hornbostel and the Berlin Phonogramm-Archiv [LP]. New York: Folkways Records (1963).",
+   "collector": "Augustin Krämer",
+   "votes": 1499,
+   "answers": [
+    0.087,
+    0.534,
+    0.257,
+    0.122
+   ]
+  },
+  {
+   "n": 95,
+   "type": "lullaby",
+   "culture": "Ona",
+   "region": "Southern South America",
+   "area": "South America",
+   "place": "Lake Fagnano, Argentina",
+   "year": "1966",
+   "title": "Lullaby no. 45",
+   "citation": "\"Lullaby no. 45\" [Disc 2, Track 29]. On Selk'nam Chants of Tierra del Fuego, Argentina Vol 1 [CD]. New York: Smithsonian/Folkways Recordings (2004).",
+   "collector": "Anne Chapman",
+   "votes": 1499,
+   "answers": [
+    0.007,
+    0.562,
+    0.061,
+    0.371
+   ]
+  },
+  {
+   "n": 96,
+   "type": "healing",
+   "culture": "Ojibwa",
+   "region": "Arctic and Subarctic",
+   "area": "North America",
+   "place": "Waba cing, Minnesota, USA",
+   "year": "1909",
+   "title": "The approach of the thunderbirds",
+   "citation": "\"The approach of the thunderbirds\" [Track 1]. On Healing Songs of the American Indians [CD]. New York: Folkways Records (2000).",
+   "collector": "Frances Densmore",
+   "votes": 1598,
+   "answers": [
+    0.331,
+    0.566,
+    0.07,
+    0.033
+   ]
+  },
+  {
+   "n": 97,
+   "type": "love",
+   "culture": "Serbs",
+   "region": "Southeastern Europe",
+   "area": "Europe",
+   "place": "Brza, Serbia",
+   "year": "1990",
+   "title": "Omile mi un selo devojče (I fell in love with a girl in the village)",
+   "citation": "\"Omile mi un selo devojče (I fell in love with a girl in the village)\" [Track 27]. On Serbia: An Anthology of Serbian Folk Music [CD]. Lausanne, Switzerland: VDE-GALLO Records (1999).",
+   "collector": "Dimitrije O. Golemović, Dragoslav Dević, Katarina Knežević",
+   "votes": 1592,
+   "answers": [
+    0.035,
+    0.291,
+    0.453,
+    0.221
+   ]
+  },
+  {
+   "n": 98,
+   "type": "dance",
+   "culture": "Tzeltal",
+   "region": "Maya Area",
+   "area": "Middle America and the Caribbean",
+   "place": "Chiapas Highlands, Chiapas, Mexico",
+   "year": "pre-1972",
+   "title": "El bolonchón",
+   "citation": "\"El bolonchón\" [Track 12]. On Música Indígena de los Altos de Chiapas [CD]. Mexico City: Instituto Nacional de Antropología e Historia (2002).",
+   "collector": "Arturo Warman",
+   "votes": 1630,
+   "answers": [
+    0.401,
+    0.053,
+    0.46,
+    0.087
+   ]
+  },
+  {
+   "n": 99,
+   "type": "lullaby",
+   "culture": "Iglulik Inuit",
+   "region": "Arctic and Subarctic",
+   "area": "North America",
+   "place": "Arctic Bay, Nunavut, Canada",
+   "year": "1985",
+   "title": "Lullabies and aqausiit: Lullaby",
+   "citation": "\"Lullabies and aqausiit: Lullaby\" [Track 37]. On Songs of the Inuit Iglulik [CD]. Barcelona: Witness (2004).",
+   "collector": "Paula Conlon",
+   "votes": 1482,
+   "answers": [
+    0.034,
+    0.262,
+    0.087,
+    0.617
+   ]
+  },
+  {
+   "n": 100,
+   "type": "lullaby",
+   "culture": "Q'ero Quichua",
+   "region": "Central Andes",
+   "area": "South America",
+   "place": "Beyond the towns of Paucartambo and Ocongate, Cusco, Peru",
+   "year": "1964",
+   "title": "Lullaby",
+   "citation": "\"Lullaby\" [Track 32]. On Mountain Music of Peru [CD]. Washington, D.C.: Smithsonian Folkways Records (1991).",
+   "collector": "John Cohen",
+   "votes": 1582,
+   "answers": [
+    0.032,
+    0.296,
+    0.175,
+    0.496
+   ]
+  },
+  {
+   "n": 101,
+   "type": "lullaby",
+   "culture": "Iroquois",
+   "region": "Eastern Woodlands",
+   "area": "North America",
+   "place": "South side of St. Lawrence River, 10 miles west of Montreal, Canada",
+   "year": null,
+   "title": "Iroqois lullaby",
+   "citation": "\"Iroqois lullaby\" [Side 1, Track 2]. On Canada's Story in Song [LP]. New York: Folkways Records (1960).",
+   "collector": "Alan Mills",
+   "votes": 1600,
+   "answers": [
+    0.031,
+    0.204,
+    0.183,
+    0.583
+   ]
+  },
+  {
+   "n": 102,
+   "type": "healing",
+   "culture": "Nanai",
+   "region": "North Asia",
+   "area": "Asia",
+   "place": "Lidoga, Russia",
+   "year": "1996",
+   "title": "Shamanic song with uŋtu drum",
+   "citation": "\"Shamanic song with uŋtu drum\" [Track 8]. On Chants Chamaniques et Quotidiens du Bassin de l'Amour [CD]. Paris: Buda Musique (1997).",
+   "collector": "Henri Lecomte",
+   "votes": 1481,
+   "answers": [
+    0.342,
+    0.542,
+    0.068,
+    0.049
+   ]
+  },
+  {
+   "n": 103,
+   "type": "dance",
+   "culture": "Highland Scots",
+   "region": "British Isles",
+   "area": "Europe",
+   "place": "Outer Hebrides, United Kingdom ",
+   "year": "pre-1952",
+   "title": "Puirt-a-beul",
+   "citation": "\"Puirt-a-beul\" [Side 1, Track 3]. On Songs And Pipes of the Hebrides [LP]. New York: Folkways Records (1961).",
+   "collector": "Polly Hitchcock",
+   "votes": 1621,
+   "answers": [
+    0.696,
+    0.055,
+    0.171,
+    0.078
+   ]
+  },
+  {
+   "n": 104,
+   "type": "love",
+   "culture": "Kurds",
+   "region": "Middle East",
+   "area": "Middle East",
+   "place": "Indirgas, Iran",
+   "year": "1962",
+   "title": "Heyran",
+   "citation": "\"Heyran\" [Side 2, Track 2]. On Kurdish Folk Music from Western Iran [LP]. New York: Folkways Records (1966).",
+   "collector": "Dieter and Nerthus Christensen",
+   "votes": 1561,
+   "answers": [
+    0.039,
+    0.424,
+    0.51,
+    0.027
+   ]
+  },
+  {
+   "n": 105,
+   "type": "love",
+   "culture": "Kelabit",
+   "region": "Southeast Asia",
+   "area": "Asia",
+   "place": "South Kalimantan, Indonesia",
+   "year": "1997-1998",
+   "title": "Adtah ulus lagku ai-ai - kelabit",
+   "citation": "\"Adtah ulus lagku ai-ai - kelabit\" [Track 11]. On Bornéo: Music of the Dayak and of the Punan [CD]. Paris: Buda Musique (1999).",
+   "collector": "Manuel Gomes",
+   "votes": 1609,
+   "answers": [
+    0.052,
+    0.35,
+    0.234,
+    0.364
+   ]
+  },
+  {
+   "n": 106,
+   "type": "dance",
+   "culture": "Chukchee",
+   "region": "North Asia",
+   "area": "Asia",
+   "place": "Chukotka Autonomous Okrug, Russia",
+   "year": "pre-1997",
+   "title": "La danse des coquillages / Shell dance",
+   "citation": "\"La danse des coquillages / Shell dance\" [Track 1]. On Russian Far North: The Chukchi [CD]. Boulogne, France: PlayaSound (1997).",
+   "collector": "Cécile Gueunoun",
+   "votes": 1547,
+   "answers": [
+    0.49,
+    0.312,
+    0.169,
+    0.029
+   ]
+  },
+  {
+   "n": 107,
+   "type": "healing",
+   "culture": "Mataco",
+   "region": "Southern South America",
+   "area": "South America",
+   "place": "Gran Chaco, Argentina",
+   "year": "1974",
+   "title": "Poisonous bites song",
+   "citation": "\"Poisonous bites song\" [Track 14]. On Argentina: The Indians of the Gran Chaco [CD]. New York: Lyrichord Discs Inc (2005).",
+   "collector": null,
+   "votes": 1587,
+   "answers": [
+    0.12,
+    0.732,
+    0.084,
+    0.065
+   ]
+  },
+  {
+   "n": 108,
+   "type": "healing",
+   "culture": "Walbiri",
+   "region": "Australia",
+   "area": "Oceania",
+   "place": "Central and North-Central Australia",
+   "year": "1953",
+   "title": "Women's secret Yowalyu ceremonies",
+   "citation": "\"Women's secret Yowalyu ceremonies\" [Track 37A]. On Australian and New Guinea musical records (LP). Sydney, Australia: University of Sydney (1957).",
+   "collector": "A.P. Elkin",
+   "votes": 1621,
+   "answers": [
+    0.416,
+    0.482,
+    0.044,
+    0.057
+   ]
+  },
+  {
+   "n": 109,
+   "type": "healing",
+   "culture": "Kogi",
+   "region": "Northwestern South America",
+   "area": "South America",
+   "place": "Sierra Nevada de Santa Marta, Aracataca, Magdalena, Colombia",
+   "year": "1971",
+   "title": "Canto 'de curación'",
+   "citation": "\"Canto 'de curación'\" [Side 1, Track 7]. On Música Indígena y Folklórica de Colombia [LP]. Colombia: Importaciones Daro (1971).",
+   "collector": "Misión Colombo-Británica, Carlos Garibello, Manuel Benavides",
+   "votes": 1528,
+   "answers": [
+    0.045,
+    0.211,
+    0.085,
+    0.66
+   ]
+  },
+  {
+   "n": 110,
+   "type": "dance",
+   "culture": "Hopi",
+   "region": "Southwest and Basin",
+   "area": "North America",
+   "place": "Arizona, USA",
+   "year": "1924",
+   "title": "Hoop dance song",
+   "citation": "\"Hoop dance song\" [Track 14]. On Hopi Katcina Songs and Six Other Songs by Hopi Chanters [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "Jesse Walter Fewkes",
+   "votes": 1604,
+   "answers": [
+    0.805,
+    0.142,
+    0.046,
+    0.006
+   ]
+  },
+  {
+   "n": 111,
+   "type": "lullaby",
+   "culture": "Hopi",
+   "region": "Southwest and Basin",
+   "area": "North America",
+   "place": "Northeastern Arizona/Northwestern New Mexico, USA",
+   "year": "1950",
+   "title": "Sleep song",
+   "citation": "\"Sleep song\" [Track 8]. On A Cry from the Earth: Music of the North American Indians [CD]. New York: Smithsonian Folkways Recordings (2001).",
+   "collector": "William Rhodes",
+   "votes": 1566,
+   "answers": [
+    0.086,
+    0.264,
+    0.231,
+    0.419
+   ]
+  },
+  {
+   "n": 112,
+   "type": "healing",
+   "culture": "Otavalo Quichua",
+   "region": "Central Andes",
+   "area": "South America",
+   "place": "Otavalo, Ecuador",
+   "year": "pre-1960",
+   "title": "Séance de guérison magique",
+   "citation": "\"Séance de guérison magique\" [Side B, Track 2-3]. On Equateur: Indiens Jivaro, Cayapa, Otavalo [LP]. Paris: Vogue Contrepoint (1960).",
+   "collector": "Philippe Luzuy",
+   "votes": 1621,
+   "answers": [
+    0.398,
+    0.475,
+    0.06,
+    0.067
+   ]
+  },
+  {
+   "n": 113,
+   "type": "healing",
+   "culture": "Ganda",
+   "region": "Eastern Africa",
+   "area": "Africa",
+   "place": "Nkoko, Uganda",
+   "year": "1970",
+   "title": "Traditional doctor's cure",
+   "citation": "\"Traditional doctor's cure\" [Track 7]. On Uganda and Other African Nations: Feasts of the Savanna: Feasts of the Savanna: A Musical Journey through East and West Africa [CD]. Barre, VT: Multicultural Media (1997).",
+   "collector": "Jun Mori",
+   "votes": 1535,
+   "answers": [
+    0.214,
+    0.504,
+    0.044,
+    0.238
+   ]
+  },
+  {
+   "n": 114,
+   "type": "lullaby",
+   "culture": "Yapese",
+   "region": "Micronesia",
+   "area": "Oceania",
+   "place": "Falalop, Woleai, Yap, Federated States of Micronesia",
+   "year": "1984",
+   "title": "Cradle song",
+   "citation": "\"Cradle song\" [Track 31]. On Spirit of Micronesia [CD]. (1995). Great Britain: Saydisc Records (1995).",
+   "collector": "David Fanshawe",
+   "votes": 1645,
+   "answers": [
+    0.03,
+    0.511,
+    0.125,
+    0.334
+   ]
+  },
+  {
+   "n": 115,
+   "type": "dance",
+   "culture": "Yaqui",
+   "region": "Northern Mexico",
+   "area": "Middle America and the Caribbean",
+   "place": "Vicam, Sonora, Mexico",
+   "year": "1946",
+   "title": "Baile del venado: El palo verde",
+   "citation": "\"Baile del venado: El palo verde\" [Side 1, Track 10]. On Folk Music of Mexico [LP]. Washington, D.C.: Library of Congress (1959).",
+   "collector": "Henrietta Yurchenco",
+   "votes": 1577,
+   "answers": [
+    0.402,
+    0.446,
+    0.121,
+    0.031
+   ]
+  },
+  {
+   "n": 116,
+   "type": "healing",
+   "culture": "Mbuti",
+   "region": "Central Africa",
+   "area": "Africa",
+   "place": "Ituri Forest, Gombari District, Congo",
+   "year": "1952",
+   "title": "Curative song",
+   "citation": "\"Curative song\" [Side B, Track 9]. On TR-125: Sons d' Afrique (Congo Mbuti/Pygmy) [LP]. Johannesburg: International Library of African Music (1952).",
+   "collector": "Hugh Tracey",
+   "votes": 1591,
+   "answers": [
+    0.202,
+    0.503,
+    0.25,
+    0.044
+   ]
+  },
+  {
+   "n": 117,
+   "type": "lullaby",
+   "culture": "Phunoi",
+   "region": "Southeast Asia",
+   "area": "Asia",
+   "place": "Phongsali Province, Laos",
+   "year": "1997-2001",
+   "title": "Berceuse / Lullaby",
+   "citation": "\"Berceuse / Lullaby\" [Track 18]. On Music of Laos [CD]. Paris: Maison des Cultures du Monde (2004).",
+   "collector": "Véronique de Lavènere",
+   "votes": 1575,
+   "answers": [
+    0.014,
+    0.149,
+    0.177,
+    0.661
+   ]
+  },
+  {
+   "n": 118,
+   "type": "love",
+   "culture": "Navajo",
+   "region": "Southwest and Basin",
+   "area": "North America",
+   "place": "Navajo Nation Reservation, USA",
+   "year": "1952-1963",
+   "title": "I didn't care",
+   "citation": "\"I didn't care\" [Track 1]. On Traditional Navajo Songs [CD]. Phoenix, Arizona: Canyon Records (1998).",
+   "collector": "Raymond Boley",
+   "votes": 1600,
+   "answers": [
+    0.493,
+    0.419,
+    0.064,
+    0.024
+   ]
+  }
+ ]
+}
