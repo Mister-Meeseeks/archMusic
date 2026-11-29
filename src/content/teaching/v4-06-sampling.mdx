@@ -1,0 +1,405 @@
+---
+title: "Sampling, Looping, Distortion, Filtering, Stretching"
+volume: 4
+chapter: 6
+summary: Once sound can be stored, it becomes material. How a recording is turned into numbers, how samplers loop, chop and repitch it, why speed and pitch come welded together and what it costs to pull them apart, what distortion does to a waveform and a chord, the filter as a performance gesture, and why the flaws of every one of these machines became sounds people chase.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [sound-wave, phase, frequency, pitch, waveform, sine-wave, amplitude, inharmonicity, vowel-space, critical-band, beats, root, equal-temperament, chord-quality, swing, harmonics, spectrum, timbre, formant, resonance, vibrato, decibel, octave, semitone, interval, frequency-ratio, chord, major-minor, power-chord, roughness, consonance, beat, tempo, meter, subdivision, drum-kit, groove, sequencer, synthesizer, oscillator, filter, envelope, granular-wavetable, pitch-correction]
+introduces: [digital-audio, aliasing, headroom, sampler, sampling, sample-loop, varispeed, time-stretch, chopping, distortion, bitcrush]
+lintIgnore: [musical-borrowing] # only in the title of Schloss's book in the references ("Sample-Based Hip-Hop")
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the others. One new lab with five benches, each embedded where it's needed: **Loop points** (a held sung note and a sampler's loop), **Speed and pitch** (tape-style varispeed against granular time-stretching), **Chop** (a drum break in eight slices, resequenced), **Distortion** (a transfer curve, the waveform, and the exact spectrum of the result) and **Filter** (a DJ-style one-knob filter on a loop). Every sound in it is synthesized, so nothing copyrighted is bundled. Plus one figure and four tables. Then write your version in `src/content/chapters/v4-06-sampling.mdx`.
+
+This chapter follows *Synthesis* and borrows its filter, envelope and grains. It skips ahead of chapters 4.7 (recording, microphones, space) and 4.8 (mixing), so it says nothing about microphones or rooms and only touches clipping. Hip-hop's looped break and the history of the DJ get their full treatment in *Cyclic and Process Forms*; here the break is raw material on a workbench.
+</Callout>
+
+## The question
+
+The *Synthesis* chapter built sounds from nothing: an oscillator, a filter, an envelope. This chapter starts from the other end. Take a sound that already exists (a drum break on an old record, a singer's note, a guitar chord) and treat the recording itself as an instrument.
+
+That move rests on one fact. Once a sound is stored, it can be played back differently from how it was made: faster, slower, backwards, in pieces, in a new order, through a circuit that bends it out of shape. Every one of those operations has physics behind it, and every one leaves fingerprints: a click, a chipmunk voice, a buzz, a grainy smear. The surprising part of the story is that musicians kept falling in love with the fingerprints.
+
+The chapter takes the operations one at a time:
+
+<DataTable title="Operations on a recorded sound">
+
+| Operation | What it does | Its fingerprint |
+|---|---|---|
+| **Sampling** | Stores a sound as numbers | Noise and grit at low bit depths; aliases at low sample rates |
+| **Looping** | Repeats part of it seamlessly | Clicks at the seam; a pitch lurch in the vibrato |
+| **Varispeed** | Plays it faster or slower | Pitch moves with tempo; voices turn into chipmunks |
+| **Time-stretching** | Changes speed and pitch separately | Smeared attacks, a metallic shimmer, stutters |
+| **Chopping** | Cuts it into pieces and rearranges them | Truncated hits, a mechanical stammer |
+| **Distortion** | Bends the waveform's shape | New harmonics; muddy chords |
+| **Filtering** | Removes part of the spectrum | Sweeps; a vocal peak at the cutoff |
+
+</DataTable>
+
+## Turning sound into numbers
+
+### Samples, sample rate, bit depth
+
+A microphone turns a sound wave into a voltage that rises and falls with the air pressure. To store that voltage digitally, a converter measures it at regular instants, thousands of times a second, and writes each measurement down as a number. Each measurement is a **sample** (the word that later came to mean a borrowed snippet of a recording started here), and two settings decide how faithful the stream of numbers is.
+
+- **Sample rate**: how many measurements per second. A CD uses 44,100.
+- **Bit depth**: how finely each measurement is rounded. With 16 bits a measurement can take one of 65,536 levels; with 8 bits, only 256.
+
+<SamplingGrid />
+
+The rounding error is a small random wrongness on every sample, and it is heard as a faint hiss. Each extra bit halves the error, which lowers the hiss by about 6 <Term id="decibel">dB</Term>. So 16 bits gives a range of roughly 96 dB between the loudest sound the format can store and its noise floor; 8 bits gives only about 48 dB, and the hiss becomes part of the sound.
+
+The loudest storable sound is a hard ceiling. The largest number the format can hold is called 0 **dBFS** (decibels relative to full scale), and a signal pushed past it doesn't get louder: its peaks are sliced flat. That's **clipping**, and the space a recording leaves between its peaks and the ceiling is its **headroom**. The *Mixing* chapter returns to headroom in detail; this chapter returns to clipping when it gets to distortion, because a clipped wave is a distorted one.
+
+### Aliasing: the false tone
+
+The sample rate sets a limit on frequency. To capture a wave you need more than two samples per cycle, so the highest frequency a sample rate can represent is half that rate: 22,050 Hz at 44,100 samples a second, comfortably above the top of human hearing. That limit is called the **Nyquist frequency**.
+
+A frequency above the limit doesn't just vanish. Look at the right-hand panel of the figure: a fast wave lands on exactly the same samples as a slow one. Once it's sampled, nothing distinguishes them, so the fast wave plays back as a false, lower frequency: an **alias**. A tone at 30,000 Hz sampled at 44,100 comes back at 14,100 Hz. Aliases don't fall on the harmonic series of the original, so they sound like an inharmonic whine or a metallic grit. Every digital recorder therefore filters out everything above the Nyquist frequency before it samples. Some early samplers did that poorly, and a few let it happen on purpose, which is part of why they sound the way they do.
+
+<Callout kind="check">
+A sampler records at 26,000 samples per second. What is the highest frequency it can represent, and what happens to a cymbal's energy at 16,000 Hz if the input filter doesn't remove it?
+
+<Answer>
+Half the rate, 13,000 Hz. Energy at 16,000 Hz is 3,000 Hz above the limit, so it folds back to 13,000 − 3,000 = 10,000 Hz. It comes back as a false component at 10,000 Hz (more precisely, 26,000 − 16,000). It's unrelated to the cymbal's real spectrum and sounds like an added metallic sizzle.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="digital audio basics">
+Check: the CD format (44.1 kHz, 16 bits, about 96 dB theoretical dynamic range; the "6 dB per bit" rule is really 6.02 dB); the Nyquist–Shannon sampling theorem's statement (strictly more than twice the highest frequency); that rounding error behaves like noise only when the signal is complex enough (with simple, quiet signals it is correlated distortion, which is why dither is added; consider whether to mention dither). The 0 dBFS definition matches the *Mixing* chapter.
+</Callout>
+
+## The sampler
+
+A **sampler** is an instrument that records short sounds and plays them back from keys or pads, at any pitch and in any order. The idea is older than digital audio.
+
+### Tape: the Mellotron
+
+The Mellotron (from 1963, made in England, developed from the American Chamberlin) was a keyboard in which every key pulled a strip of magnetic tape across a playback head. Each strip held about eight seconds of a real instrument playing that note: flutes, strings, a choir. Hold a key longer than eight seconds and the note simply ran out; release it and a spring pulled the tape back to the start. It was a sampler with no memory chips, no looping, and a fixed library.
+
+<ListeningCue track="beatles-strawberry-fields" start="0:00" end="0:30">
+The opening bars: the breathy flutes are a Mellotron, played by Paul McCartney. Notice that each note has the attack of a real flute (it is a real flute, on tape) and a slightly wavering pitch, the tape's own wobble.
+</ListeningCue>
+
+### Digital: from the Fairlight to the MPC
+
+Digital samplers replaced tape strips with memory, and memory was expensive. That single fact shaped their sound for twenty years: designers saved memory with low sample rates, low bit depths and short sample times, and musicians worked within those limits.
+
+<DataTable title="Some landmark samplers" caption="Figures as usually quoted; see the verify note below. Prices and memory sizes are for the original models.">
+
+| Instrument | Year | Sample rate / bit depth | Sample time | Known for |
+|---|---|---|---|---|
+| Mellotron | 1963 | Tape | About 8 s per key | Flutes and strings on 1960s and 70s rock |
+| Fairlight CMI | 1979 | Up to about 30 kHz / 8 bits | Around 1 s per voice at full rate | The first commercial digital sampler; very expensive; the "orchestra hit" |
+| E-mu Emulator | 1981 | About 27.7 kHz / 8 bits | About 2 s | A sampling keyboard for (some) working musicians |
+| E-mu SP-1200 | 1987 | 26.04 kHz / 12 bits | 10 s in total | Gritty drums; the sound of late-1980s and 1990s New York hip-hop |
+| Akai MPC60 | 1988 | 40 kHz / 16 bits | About 13 s (expandable) | Pads, a sequencer and a famous swing setting in one box |
+| Software samplers | 1990s on | Anything | Limited by computer memory | Unlimited time; any bit depth; imitations of the old machines |
+
+</DataTable>
+
+Two machines matter most for popular music. The **E-mu SP-1200** combined a sampler with a drum machine's <Term id="sequencer">sequencer</Term>: you sampled drum hits (or whole phrases) off records, assigned them to pads, and programmed patterns. Its 12-bit, 26 kHz sound has a crunchy, slightly dirty character that producers still imitate. The **Akai MPC60**, designed with Roger Linn (who had built the LinnDrum), put sixteen rubber pads, a sampler and a sequencer together, and its successors became the standard instrument of hip-hop production.
+
+<Callout kind="verify" title="sampler history">
+Check every figure in the table: Mellotron dates, tape length (often quoted as 8 seconds), Streetly Electronics and the Chamberlin connection; Fairlight CMI (Peter Vogel and Kim Ryrie, 1979; Series I specifications vary by source); the "orchestra hit" (ORCH5, often said to come from a recording of Stravinsky's *Firebird*); E-mu Emulator specs; SP-1200 (1987; 26.04 kHz, 12 bits, 10 seconds, and which output channels had filters); MPC60 (1988, Linn's role, 40 kHz/16 bits, memory). McCartney on Mellotron on "Strawberry Fields Forever" (Lewisohn, *The Complete Beatles Recording Sessions*).
+</Callout>
+
+## Looping a note
+
+A sampler has a few seconds of a note. A player may hold the key for twenty. The standard solution is to play the start of the sample once (the attack, which gives the note its identity) and then repeat a stretch of the steady part for as long as the key is down. That stretch is the **loop**, marked by two **loop points**.
+
+Choosing them is harder than it sounds. When playback jumps from the loop's end back to its start, the waveform jumps too, unless the two points happen to match. A sudden step in a waveform is a click: a burst of energy at every frequency, repeated each time round. And a natural note isn't steady. It has vibrato, a slight tremor in loudness, a brightness that slowly changes. Loop a stretch that holds two and a half vibrato cycles and the pitch lurches on every repeat.
+
+Sampler designers and sound designers use three remedies:
+
+1. **Zero crossings.** Put both loop points where the waveform crosses zero going upward. Then at least the level matches at the join.
+2. **Crossfades.** Blend the last few milliseconds before the loop end with the material just before the loop start, so the join is smoothed over.
+3. **Musical lengths.** Make the loop hold a whole number of vibrato cycles, so the wobble continues smoothly across the seam.
+
+<SampleLab initialMode="loop" modes={['loop']} title="Looping a held note" />
+
+<Callout kind="try">
+1. Play **Careless loop**. You'll hear a regular tick, and the vibrato stumbles about twice a second. Look at the magnified seam: the line jumps at the dashed join.
+2. Choose **Zero crossings**. The tick is gone (the line now meets itself at the join), but the pitch still lurches: 0.43 s holds 2.3 vibrato cycles.
+3. Choose **Four vibrato cycles, crossfaded**. Now the loop is hard to find at all. Try setting the crossfade to 0, then back to 60 ms.
+4. Choose **A few waveform cycles**. A loop only 31 ms long turns a sung note into a static electronic buzz: no vibrato, no life. Early samplers with tiny memories often had to do exactly this.
+</Callout>
+
+The same problem appears at a larger scale. A producer who loops one bar of a record has to cut it at exactly the right length for the tempo, or the beat stumbles at every repeat. The DJs who looped breaks by hand, with two turntables, were solving the loop-point problem with their fingers (*Cyclic and Process Forms* tells that story).
+
+<Callout kind="check">
+Why does a crossfade at the loop point fix clicks, but not the pitch lurch from a loop that holds 2.3 vibrato cycles?
+
+<Answer>
+A click is a sudden step in the waveform, a matter of a few samples; a crossfade of a few tens of milliseconds smooths that step away. The lurch is a slower mismatch: at the loop end the pitch is partway through a vibrato cycle, and the loop start is at a different point in the cycle. A 60 ms crossfade blends the two pitches over 60 ms, which is still a jump in the vibrato pattern, just a softened one. Only choosing a loop length of whole vibrato cycles keeps the pattern continuous.
+</Answer>
+</Callout>
+
+## Speed, pitch and time
+
+### Varispeed: welded together
+
+Play a tape twice as fast and everything happens twice as quickly. Each cycle of every wave is squeezed into half the time, so every <Term id="frequency">frequency</Term> doubles: the music jumps up an octave and the tempo doubles. Play it at half speed and it drops an octave and drags. On a tape machine with a speed control (**varispeed**), or a turntable played at the wrong speed, pitch and tempo are welded together. A change of speed by a <Term id="frequency-ratio">ratio</Term> *r* shifts the pitch by 12 × log₂ *r* semitones: a 6% speed-up raises the pitch by about one semitone.
+
+There's a third thing welded on: the **formants**. A voice's vowel is set by the resonances of the vocal tract, fixed peaks in the spectrum that don't move when the singer changes note (the *Voice* chapter). Speed the tape up and the formants rise with everything else, as if the singer's throat had shrunk. That's why a sped-up voice doesn't sound like the same singer higher; it sounds like a smaller creature.
+
+Ross Bagdasarian, recording as David Seville, built a hit on exactly that in 1958. He sang his part slowly, at half speed, with the tape running slow, and played it back at normal speed: the voice came out an octave higher, at the right tempo, with its formants shifted up into cartoon territory. The same trick gave the world the Chipmunks later that year.
+
+<ListeningCue track="seville-witch-doctor" start="0:20" end="1:00">
+The "witch doctor" voice is Bagdasarian's own, recorded slow and played back fast. Compare it with his normal singing voice on the same record: same singer, same notes an octave apart, but a completely different timbre, because the formants moved too.
+</ListeningCue>
+
+Forty-five years later, sped-up soul samples became a style in hip-hop, sometimes called "chipmunk soul". Kanye West's "Through the Wire" (2003) is built on a sped-up loop of Chaka Khan's "Through the Fire": her voice raised by several semitones, thin, bright and childlike.
+
+<ListeningCue track="kanye-through-the-wire" start="0:00" end="0:40">
+The looped, sped-up Chaka Khan vocal under the rapping. Listen for the "small" quality of the voice: the formants have moved up along with the pitch. That's varispeed's signature.
+</ListeningCue>
+
+### Time-stretching: pulling them apart
+
+What if you want the tempo of a loop to match your track without changing its key? Or a voice an octave higher that still sounds like the same person? You need to change duration and pitch separately, and that is a much harder problem. A sound's duration and its frequencies are both just properties of one sequence of numbers; there's no knob inside a recording that holds one and moves the other.
+
+The *Synthesis* chapter met the trick that works: grains. Chop the recording into short overlapping pieces, each a few tens of milliseconds long and faded in and out. To make the sound last twice as long at the same pitch, play each grain at its normal speed (so its frequencies are unchanged) but space the grains half as far through the original, so each stretch of the recording is used twice. To shift the pitch without changing the length, do the opposite: play each grain faster or slower, but keep them at the original spacing. That's **time-stretching** and **pitch-shifting**.
+
+The trouble is the seams. Each grain is a fragment, and when fragments overlap, their waves don't line up. A drum hit that falls inside two grains is heard twice, a few milliseconds apart (a flam, or a smear). Overlapping grains of a steady tone interfere, giving a buzz or a "phasey" metallic color at the rate the grains repeat. Short grains preserve attacks but chop up low notes; long grains keep tones smooth but turn attacks into stutters. There is no grain size that's right for everything.
+
+Commercial tools are cleverer than the lab. Some slide each grain a little so its waveform lines up with its neighbor before blending. The **phase vocoder** works on the spectrum instead: it analyzes each short frame into its frequencies, then rebuilds the sound with the frames spaced further apart, keeping each frequency's wave continuous from frame to frame. Modern software detects attacks and treats them separately, so drums stay crisp. But every method trades one artifact for another, and stretching by large factors always shows.
+
+<SampleLab initialMode="speed" modes={['speed']} source="voice" title="Speed, pitch and time" />
+
+<Callout kind="try">
+1. With **Sung phrase** and **Varispeed**, raise the speed to × 1.50. The phrase gets shorter, higher, and smaller. In the spectrum, watch the whole curve, formant humps included, slide to the right: the vowel itself changes.
+2. Switch to **Time-stretch** at the same speed. The phrase is just as short, but the pitch stays put and the formant humps stay over the F1 and F2 markers. Now listen for what it costs: the vibrato and the note changes sound slightly rough.
+3. Set speed back to × 1.00 and pitch to +7 semitones. The pitch rises without changing the length, but the formants move too (the readout says × 1.50). A plain pitch-shifter moves the whole spectrum, formants included. Voice software that "preserves formants" does extra work to separate the vowel from the pitch.
+4. Switch to **Drum break**, time-stretch, speed × 0.60. Try grain sizes of 15, 60 and 200 ms. Small grains make a buzzy, ring-modulated tone out of the chord stab; large grains stutter the hi-hats and double the snare. Somewhere around 40–80 ms is least bad for this sound.
+5. Now varispeed the break to × 0.75: 72 BPM, down five semitones, the kick deeper, the chord in a new key. To a hip-hop producer in 1990, that slowed, darker break wasn't a fault. It was the point.
+</Callout>
+
+<DataTable title="Speed, pitch and formants" caption="What each method changes. A ✓ means the property moves when you turn the main control.">
+
+| Method | Duration | Pitch | Formants (vowel, "size") | Typical artifact |
+|---|---|---|---|---|
+| Varispeed (tape, turntable, sampler repitching) | ✓ | ✓ | ✓ | Chipmunk or giant; tempo and key locked together |
+| Time-stretch | ✓ | | | Smeared attacks, shimmer, stutter |
+| Pitch-shift | | ✓ | ✓ | Same as time-stretch, plus a changed vowel |
+| Formant-preserving pitch-shift | | ✓ | | Subtler; a slightly synthetic voice at large shifts |
+
+</DataTable>
+
+Producers use the artifacts as well as fighting them. In the late 1990s, extreme stretching of a vocal fragment, so slowed that the grains themselves become audible as a stuttering, metallic hum, was a recognizable gesture in big-beat and drum and bass records.
+
+<ListeningCue track="fatboy-slim-rockafeller-skank" start="4:30" end="5:30">
+A candidate for a stretched or slowed passage, near the end of the album version (start time estimated). Your job by ear: when the track slows, does the pitch drop with it (varispeed) or stay put while the sound turns grainy (time-stretch)? Either answer makes a good example; check before keeping it.
+</ListeningCue>
+
+<Callout kind="verify" title="speed and stretching">
+Check: the "Witch Doctor" recording method (Bagdasarian sang at half speed; some sources give the tape speeds) and the cue times; the Chipmunks' debut ("The Chipmunk Song", late 1958); "Through the Wire" sampling "Through the Fire" (WhoSampled; the amount of the speed-up; producer credit to Kanye West); the term "chipmunk soul". The phase vocoder (Flanagan & Golden 1966; Dolson 1986; Laroche & Dolson 1999 on phase coherence) and waveform-aligned overlap-add (Verhelst & Roelands 1993, WSOLA) for the "commercial tools" paragraph. The Fatboy Slim cue is a guess: confirm what actually happens near the end of the track, or replace it with a clearer stretched-vocal example (1990s jungle and drum and bass are full of them; find one with an official upload).
+</Callout>
+
+## Chopping and flipping
+
+A loop treats a recording as one unit. The sampler made a second approach possible: cut the recording into pieces (one per drum hit, one per beat, one per chord) and replay the pieces in a new order from pads or a sequencer. Producers call this chopping. To **flip** a sample is to rework it until it becomes something else: a new rhythm from an old break, a new chord progression from an old string line, a bass line made of a sliced horn note pitched down.
+
+Chopping also solves the problem the last section struggled with. If each slice is triggered separately on the grid, the tempo can change without stretching anything: play the slices closer together and the beat is faster, at the same pitch. Slow it down and gaps open between the hits; speed it up and each slice is cut short by the next. Producers in the SP-1200 era worked exactly this way, and also repitched slices individually, tuning a kick or turning one horn stab into a melody.
+
+The machines' limits shaped the method. With ten seconds of sample time in total, an SP-1200 producer couldn't store a long passage, so they sampled short fragments, often at a high playback speed (a 33 rpm record played at 45) to fit more music into memory, then pitched the result back down inside the sampler, which lowered the sample rate further and added grit. Low memory forced chopping; chopping became a style.
+
+<SampleLab initialMode="chop" modes={['chop']} title="Chopping a break" />
+
+<Callout kind="try">
+1. Play **In order**: the original bar. Then **A new beat**. Same eight slices, a different groove: slice 1 (kick and chord) returns on the second eighth, the snare slice moves.
+2. Tap steps in the row to build your own pattern. Tap the slices in the waveform to audition them.
+3. Raise **Tempo** to 130 BPM. The pitch doesn't change, but each slice is cut short by the next: the chord stab is truncated into a clipped chop. Turn off **Cut each slice at the next step** and they overlap instead.
+4. Lower **Pitch** to −4 semitones at 90 BPM: the heavier, slower sound of many 1990s beats. Then switch on **Lo-fi**: 12 bits at 26 kHz, the SP-1200's specifications. The difference is subtle on the drums and clearer on the decaying chord.
+</Callout>
+
+<ListeningCue track="pete-rock-troy" start="0:00" end="0:45">
+Pete Rock's production on "They Reminisce Over You (T.R.O.Y.)". The saxophone line is a sample of an older record, chopped and looped; the drums are programmed from sampled hits. Listen for the slightly gritty, dark texture of the whole beat, and for how the horn phrase repeats exactly, as only a sampler would.
+</ListeningCue>
+
+The most famous chopped source of all is the four-bar drum break from the Winstons' "Amen, Brother" (1969). Jungle and drum and bass producers in the early 1990s sped it up and chopped it into hits, rearranging the slices into rapid, stuttering new patterns that no drummer had played. It's the clearest case of a single recording becoming an instrument.
+
+<ListeningCue track="winstons-amen-brother" start="1:20" end="1:40">
+The original break. Now imagine it at 165 BPM, chopped into its snare and kick slices and rearranged into rolls. That is the basic sound of 1990s jungle.
+</ListeningCue>
+
+Finally, **resampling**: recording a sampler's own output back into it, to process it again. A chopped, repitched, filtered loop can be resampled as one new sound and then chopped again. Each pass adds the machine's fingerprints, which is part of why the result no longer sounds like its source.
+
+### The law
+
+Chopping raised a question the machines couldn't answer: who owns a sound? In the United States, two court cases set the terms. In *Grand Upright Music v. Warner Bros. Records* (1991), a judge ruled against Biz Markie for an uncleared sample of Gilbert O'Sullivan's "Alone Again (Naturally)". In *Bridgeport Music v. Dimension Films* (2005), an appeals court held that copying even a tiny fragment of a sound recording required a license: "Get a license or do not sample." Clearing every sample became expensive, which pushed producers toward obscure sources, unrecognizably flipped samples, re-played imitations of old records, and libraries of pre-cleared sounds. A later appeals court in another circuit (*VMG Salsoul v. Ciccone*, 2016) disagreed with *Bridgeport* about trivially small samples, so the law is not settled. The musicians whose playing was sampled were often never paid: G. C. Coleman, the Winstons' drummer, died without royalties from the break.
+
+<Callout kind="verify" title="sampling history and law">
+Check: SP-1200 sample time and the trick of sampling records at the faster speed (interviews with producers; Schloss 2004, *Making Beats*); Pete Rock's sample source on "T.R.O.Y." (usually given as Tom Scott and the California Dreamers, "Today", 1967) and whether the beat was made on an SP-1200; the jungle use of "Amen, Brother" and the claim that it is among the most sampled recordings; Coleman's death (2006?) and the 2015 crowdfunding for the band's Richard L. Spencer. Legal: *Grand Upright Music Ltd. v. Warner Bros. Records Inc.*, 780 F. Supp. 182 (S.D.N.Y. 1991) and its "Thou shalt not steal" opening; *Bridgeport Music, Inc. v. Dimension Films*, 410 F.3d 792 (6th Cir. 2005); *VMG Salsoul, LLC v. Ciccone*, 824 F.3d 871 (9th Cir. 2016). Have the legal summary read by someone who knows copyright law before publishing; law outside the US differs (e.g. the German *Metall auf Metall* case and the EU Court of Justice's 2019 *Pelham* ruling).
+</Callout>
+
+## Distortion: bending the waveform
+
+### The transfer curve
+
+Every effect so far has moved a recording around in time. **Distortion** leaves time alone and bends the shape of the waveform itself.
+
+The simplest way to describe it is a **transfer curve**: a rule that maps each input sample to an output sample. A straight diagonal line changes nothing (output equals input). A curve that bends over at the top and bottom squashes the peaks of the wave. Feed a louder signal into it and more of the wave reaches the bend, so the waveform changes more. Turning up the input to drive it harder into the curve is literally called the drive.
+
+- **Soft clipping**: a smooth curve that gradually flattens. Small signals pass almost unchanged; large ones get rounded tops. This is roughly what a tube amplifier does when pushed beyond its clean range, and it's what guitarists call **overdrive**.
+- **Hard clipping**: a straight line until a ceiling, then flat. The peaks are sliced off cleanly, as in digital clipping at 0 dBFS. Fuzz pedals clip hard, which is why **fuzz** sounds so buzzy.
+- **Asymmetric clipping**: the top and bottom of the wave clip differently, as in some single-tube circuits.
+
+What a bent waveform sounds like follows from the *Harmonics* chapter's lesson. A wave that repeats with the same period has the same fundamental frequency, so distortion doesn't change the pitch of a single note. But its new shape needs new harmonics to describe it. A sine wave clipped flat at top and bottom starts to look like a square wave, and a square wave is a fundamental plus odd harmonics. A curve that treats the top and bottom the same (symmetric) can only add odd harmonics (3, 5, 7...); an asymmetric curve adds even harmonics (2, 4, 6...) as well. Guitarists' talk of "warm" tube distortion often refers to that even-harmonic content, though how much it matters by ear is debated.
+
+### Distorting a chord
+
+With one note, distortion just adds harmonics. With two or more, it does something more drastic. Because the curve acts on the *sum* of the notes, it creates components at the sums and differences of the notes' frequencies and of their harmonics: **intermodulation**. A <Term id="power-chord">power chord</Term> of 110 Hz and 165 Hz (a perfect fifth, frequency ratio 3:2) produces new components at 55 Hz (165 − 110), 275 Hz (110 + 165), 220 Hz (2 × 165 − 110), and so on. Every one of them is a multiple of 55 Hz, so they all fall on one harmonic series: the chord just gets thicker, with a new bass note an octave below its root.
+
+A major third is different. With 110 Hz and 139 Hz (an equal-tempered third, close to 5:4), the difference is 29 Hz, and the products land at 29, 81, 168, 197, 249 Hz... close to each other and to the notes themselves. Many of them fall within a critical band of their neighbors, which is the recipe for <Term id="roughness">roughness</Term> from the *Consonance* chapter. Distort a full major triad and the result is a dense, beating mass. That is the acoustic reason distorted rock guitar leans so heavily on power chords.
+
+<SampleLab initialMode="distort" modes={['distort']} title="Distortion: curve, waveform, spectrum" />
+
+<Callout kind="try">
+1. Start with **One note**, **Soft clip**, and the drive at 0 dB. The spectrum is one blue line. Raise the drive slowly to +24 dB: orange lines appear at the odd harmonics (330, 550, 770 Hz...), and the waveform's tops flatten as the shaded input range pushes into the bend.
+2. Switch to **Hard clip** at the same drive. More, stronger high harmonics: the buzz of fuzz. Then **Asymmetric**: the even harmonics (220, 440 Hz...) appear.
+3. Choose **Power chord**, soft clip, +18 dB. Count the orange lines and note the roughness readout. Now **Major third** with the same settings. The roughness multiplies further, and the spectrum fills with closely spaced products. Play both: the third turns to a growl.
+4. **Major triad**, hard clip, +24 dB. Listen to how the chord quality almost disappears into the roar.
+</Callout>
+
+The lab's notes are steady, so it can't show one more effect that guitarists rely on. A real note starts loud and fades. Driven into a clipper, the loud start is flattened against the ceiling while the quieter tail still reaches it for a while, so the note comes out at a steadier level and seems to sustain longer. Distortion is partly a crude automatic level control.
+
+<Callout kind="check">
+The lab says the distorted power chord gains a component at 55 Hz, below both notes. Where does it come from, and why does it reinforce the chord instead of clashing?
+
+<Answer>
+It's the difference between the two notes' frequencies, 165 − 110 = 55 Hz, created because the distortion acts on their sum (intermodulation). For a perfect fifth (3:2), 55 Hz is the common fundamental of both notes: 110 is its second harmonic and 165 its third. So the new component, and all the other sum and difference products, fall on the harmonic series of 55 Hz, which the ear hears as one rich tone an octave below the root, not as a clash.
+</Answer>
+</Callout>
+
+### A short history of a happy accident
+
+Distortion started as a fault. Overloaded amplifiers, damaged speakers and failing studio consoles produced it; engineers spent decades removing it. A few records kept it in. A faulty preamp in a studio console is said to have given Marty Robbins's "Don't Worry" (1961) its fuzzy guitar solo; Gibson's Maestro FZ-1 Fuzz-Tone (1962) put the fault in a box; and Keith Richards used one on the riff of "(I Can't Get No) Satisfaction" (1965), reportedly intending it as a placeholder for a horn section.
+
+<ListeningCue track="stones-satisfaction" start="0:00" end="0:25">
+The riff, through a Fuzz-Tone. Hard clipping turns a single guitar line into a buzzing, sustained, almost brass-like tone. Compare it with the Kinks' slit-speaker sound below: two routes to the same idea.
+</ListeningCue>
+
+<ListeningCue track="kinks-you-really-got-me" start="0:00" end="0:30">
+Power chords, heavily distorted. Listen to how solid the two-note shapes stay. Now imagine the same riff with full major chords at this level of distortion.
+</ListeningCue>
+
+### Bitcrushing
+
+Distortion has a digital cousin. **Bitcrushing** lowers the bit depth and sample rate of a sound on purpose. At 4 bits there are only 16 levels, so the transfer curve becomes a staircase, and the rounding error is no longer a faint hiss but a loud, gritty buzz that follows the signal. Lower the sample rate and aliases appear: tones that weren't in the original, unrelated to its harmonics. Choose **Bitcrush** in the lab above, with **One note**: lower the bit depth to 3 or 4, then bring the sample rate down to about 4 kHz and watch red alias lines appear between the harmonics. Bitcrushers began as imitations of cheap early digital gear (video-game consoles, low-budget samplers) and became an effect in their own right.
+
+<Callout kind="verify" title="distortion">
+Check: the odd/even harmonic rule for symmetric and asymmetric transfer curves (any audio-effects text, e.g. Zölzer 2011, *DAFX*, chapter on nonlinear processing; Pakarinen & Yeh 2009 on guitar amplifier modeling); the claim about tube "warmth" and even harmonics, which is contested (keep it hedged); intermodulation products for the fifth and the third (the lab computes them exactly; cite Lilja 2009 or similar for the power-chord argument, as the *Consonance* chapter's verify note asks); Marty Robbins "Don't Worry" (Grady Martin's solo; the faulty console story); the Maestro FZ-1 (1962); Richards's intention to replace the fuzz riff with horns (his memoir *Life*, 2010); the Kinks' razor-slit speaker story (already flagged in the *Technology* chapter).
+</Callout>
+
+## Filtering as a gesture
+
+The *Synthesis* chapter's filter works on any sound, recorded or not. On a synthesizer it usually shapes each note. On a recording, especially a loop, it becomes something else: a slow gesture across many bars, played by hand.
+
+Turn a low-pass filter's cutoff down on a looping sample and the loop recedes, muffled, as if heard from the next room. Open it again over eight or sixteen bars and the full sound arrives with a rush: one of dance music's most reliable ways to build anticipation. A high-pass filter does the reverse, draining the bass and leaving a thin, tinny version of the loop. DJ mixers combine the two in a single knob: turn left for low-pass, right for high-pass, centre for off. Add resonance, a boost right at the cutoff, and the sweep acquires a vocal "wow" as the peak travels through the loop's harmonics.
+
+A filter can only remove; it can't add what isn't there. A loop with little high-frequency content can't be brightened by opening a filter. That's why producers often distort a sound first and filter it afterwards: the distortion supplies harmonics for the filter to carve.
+
+<SampleLab initialMode="filter" modes={['filter']} title="A one-knob filter" />
+
+<Callout kind="try">
+1. Play the break with the knob at the far left: the loop is a muffled thump. Press **Sweep open over four bars** and hear the loop come into focus.
+2. Move the knob right of centre. The kick disappears first; at the far right only the hi-hats and the top of the chord remain.
+3. Set resonance to +15 dB and sweep slowly by hand on the low-pass side. Watch the orange peak ride across the spectrum, picking out one harmonic of the chord after another.
+4. Switch to **Sung phrase** and sweep the low-pass side with high resonance. The filter's peak competes with the singer's own formants, and the vowel seems to change: the filter is acting like a second vocal tract.
+</Callout>
+
+French house producers in the late 1990s built whole tracks out of this gesture: a short loop of an old disco or funk record, with a filter opening and closing over it for minutes.
+
+<ListeningCue track="stardust-music-sounds-better" start="0:00" end="1:30">
+A looped guitar-and-bass phrase from an earlier record, run through a filter that opens and closes over many bars. Listen to the low end and the brightness come and go while the notes stay the same.
+</ListeningCue>
+
+<Callout kind="verify" title="filter house">
+Check: Stardust (Thomas Bangalter, Alan Braxe, Benjamin Diamond), "Music Sounds Better With You" (1998) and its sample of Chaka Khan's "Fate" (1981); that the filtering is audible in the album version's opening, and the cue times. Consider adding Daft Punk's "Around the World" (already in the tracks list) as a second filter example.
+</Callout>
+
+## Why the flaws became features
+
+Run through the chapter again and a pattern appears. The Mellotron's wobble and eight-second notes; the SP-1200's 12-bit grit; the chipmunk voice of a sped-up loop; the stutter of an over-stretched vocal; the amplifier pushed until it buzzes. Each was a limitation or a fault, an audible trace of the machine, and each became a sound that musicians sought out deliberately, often long after the limitation had been removed. Producers today run pristine digital audio through plugins that imitate the SP-1200, add tape wobble, crackle and bit reduction, and sped-up vocals remain a pop texture. Pitch correction (the *Intervals* chapter) followed the same path when its instant setting became the sound of "Believe".
+
+Why that happens isn't settled, and probably has several answers at once:
+
+- **Association.** A sound that was everywhere on records people loved comes to stand for them. The SP-1200's grit means "golden-age hip-hop"; tape wobble means "the past".
+- **Signature.** The musicologists Ragnhild Brøvig-Hanssen and Anne Danielsen describe *digital signatures*: moments when a technology is meant to be heard rather than hidden. An obvious artifact says "this was made with a machine, on purpose".
+- **Acoustics.** Some artifacts have real perceptual effects that people may like for their own sake: distortion adds harmonics, density and sustain; a slowed, darker break sits differently against a voice.
+- **Constraint as a style.** Limits force choices: short samples force chopping; low memory forces low rates. The choices harden into a style, and the style outlives the limit.
+
+<DataTable title="From fault to feature" caption="A summary of the chapter's operations. The &ldquo;feature&rdquo; column names one tradition each; most have many.">
+
+| Operation | The physics | The fault | Became the sound of |
+|---|---|---|---|
+| Sampling at low bit depth and rate | Fewer bits and samples per second | Hiss, grit, aliases | SP-1200-era hip-hop; lo-fi; bitcrushing |
+| Looping | Repeating a stretch of the recording | Clicks, frozen vibrato | Every sampled instrument; the loop as a form |
+| Varispeed | Every frequency × the speed ratio | Pitch, tempo and formants locked together | Chipmunks; "chipmunk soul"; slowed and pitched-down beats |
+| Time-stretching | Grains or frames reassembled | Smears, shimmer, stutters | Stretched-vocal gestures in electronic music |
+| Chopping | Slices retriggered on a grid | Truncated, mechanical repetition | Hip-hop production; jungle |
+| Distortion | A curved transfer function | New harmonics; intermodulation | Rock guitar and the power chord; distorted bass and drums |
+| Filtering | Removing part of the spectrum | Muffled or thin sound | The dance-music sweep; filter house |
+
+</DataTable>
+
+<Callout kind="verify" title="artifacts and aesthetics">
+Check Brøvig-Hanssen & Danielsen (2016), *Digital Signatures*, for the term and its definition; consider Harkins (2019), *Digital Sampling*, for the history of sampler aesthetics; and Schloss (2004) for producers' own accounts of valuing the SP-1200's sound. The four explanations are a summary of several arguments, not an established theory; the "acoustics" point in particular is plausible but thinly tested.
+</Callout>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. How sound becomes numbers: sample rate, bit depth, the noise floor, 0 dBFS and clipping, and why a frequency above half the sample rate returns as an alias.
+2. What a sampler is, and how memory limits shaped the sound of the Mellotron, the Fairlight, the SP-1200 and the MPC.
+3. Loop points: why a careless loop clicks or lurches, and the three remedies (zero crossings, crossfades, whole vibrato cycles).
+4. Why varispeed welds pitch, tempo and formants together, with the arithmetic (a speed ratio *r* is 12 × log₂ *r* semitones), and the chipmunk effect.
+5. How granular time-stretching and pitch-shifting pull them apart, what the phase vocoder does in outline, and why every method leaves artifacts.
+6. Chopping, flipping and resampling, and how slices let tempo change without pitch; the legal landscape in outline.
+7. Distortion as a transfer curve: soft versus hard clipping, odd versus even harmonics, intermodulation, and why power chords survive distortion while thirds turn to mud.
+8. Bitcrushing as deliberately low bit depth and sample rate.
+9. The filter as a performance gesture on a loop, and why distortion usually comes before the filter.
+10. The pattern of artifacts becoming features, and the competing explanations for it.
+
+**Decisions for your rewrite:**
+
+- **The hook.** I opened with the idea of a recording as an instrument. Alternatives: start with "Witch Doctor" (a 1958 novelty record that contains the whole pitch-and-speed problem), with the "Amen, Brother" drum break, or with a guitarist slitting a speaker cone.
+- **Order.** The chapter goes digital audio → sampler → loop → speed → chop → distortion → filter. You could group it into "time operations" (loop, speed, chop) and "shape operations" (distortion, filter), or put distortion first, since it's the oldest and needs no digital audio at all.
+- **The law.** The legal section is US-centred and could grow into a sidebar, or move to the *Technology* chapter, which already mentions *Grand Upright*.
+- **Examples.** Swap in tracks you know: a hip-hop beat you love and its source (WhoSampled helps), a fuzz record you like, a time-stretched vocal you've noticed, a lo-fi beat. The Fatboy Slim cue in particular needs your ears.
+- **Depth on digital audio.** I left out dither, oversampling and reconstruction filters. Decide whether the reader needs any of them.
+
+**Misconceptions to watch for:**
+
+- "A higher sample rate always sounds better." Above about 44 kHz, the extra range is beyond human hearing; the benefits of higher rates are mostly for processing.
+- "Pitch-shifting keeps the voice the same." A plain pitch-shift moves the formants too; only formant-preserving methods avoid the chipmunk.
+- "Distortion changes the pitch." It adds harmonics and intermodulation products; a single distorted note keeps its fundamental.
+- "Filters add brightness." They only remove; brightness has to be there first.
+- "Sampling is just copying." Chopping, repitching, filtering and resampling routinely make the source unrecognizable, which is both an art and the reason the law struggles with it.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Brøvig-Hanssen, R., & Danielsen, A. (2016). *Digital Signatures: The Impact of Digitization on Popular Music Sound*. MIT Press.
+- Dolson, M. (1986). The phase vocoder: A tutorial. *Computer Music Journal*, 10(4), 14–27.
+- Flanagan, J. L., & Golden, R. M. (1966). Phase vocoder. *Bell System Technical Journal*, 45(9), 1493–1509.
+- Harkins, P. (2019). *Digital Sampling: The Design and Use of Music Technologies*. Routledge.
+- Laroche, J., & Dolson, M. (1999). Improved phase vocoder time-scale modification of audio. *IEEE Transactions on Speech and Audio Processing*, 7(3), 323–332.
+- Lewisohn, M. (1988). *The Complete Beatles Recording Sessions*. Hamlyn.
+- Lilja, E. (2009). *Theory and Analysis of Classic Heavy Metal Harmony*. IAML Finland.
+- Pakarinen, J., & Yeh, D. T. (2009). A review of digital techniques for modeling vacuum-tube guitar amplifiers. *Computer Music Journal*, 33(2), 85–100.
+- Roads, C. (2001). *Microsound*. MIT Press.
+- Schloss, J. G. (2004). *Making Beats: The Art of Sample-Based Hip-Hop*. Wesleyan University Press.
+- Verhelst, W., & Roelands, M. (1993). An overlap-add technique based on waveform similarity (WSOLA) for high quality time-scale modification of speech. *Proceedings of IEEE ICASSP*, 554–557.
+- Zölzer, U. (Ed.). (2011). *DAFX: Digital Audio Effects* (2nd ed.). Wiley.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (publisher, year, volume, pages), especially Harkins 2019's subtitle, Lilja 2009's publisher, and the WSOLA page numbers.
+</Callout>
