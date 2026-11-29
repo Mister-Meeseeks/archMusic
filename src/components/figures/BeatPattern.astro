@@ -1,0 +1,78 @@
+---
+// A conductor's four-beat pattern (the performance chapter). Each beat's
+// path runs from one ictus (the point where the beat falls) to the next,
+// bending up through a rebound. Dots are placed at equal intervals of TIME,
+// so their spacing shows the baton's speed: fast into and out of each ictus,
+// slow at the top of each rebound. A stylized textbook pattern (down, in,
+// out, up), not a motion-capture trace; real conductors vary it endlessly.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+type P = [number, number];
+
+// ictus points for beats 1..4 (then back to 1)
+const ictus: P[] = [
+  [340, 236], // 1: down
+  [228, 214], // 2: in (to the conductor's left, for the right hand)
+  [470, 220], // 3: out
+  [352, 150], // 4: up
+];
+// rebound control points between beat k and beat k+1 (quadratic Bézier)
+const ctrl: P[] = [
+  [270, 120], // 1 → 2: rebound up and to the left
+  [330, 150], // 2 → 3: across, a shallow rebound
+  [470, 90], // 3 → 4: up from the right
+  [330, 20], // 4 → 1: the high point, then the long fall to the downbeat
+];
+
+const bez = (a: P, c: P, b: P, u: number): P => [
+  (1 - u) ** 2 * a[0] + 2 * (1 - u) * u * c[0] + u ** 2 * b[0],
+  (1 - u) ** 2 * a[1] + 2 * (1 - u) * u * c[1] + u ** 2 * b[1],
+];
+// time → curve parameter: u = tau + 0.85 sin(2 pi tau) / (2 pi), whose
+// derivative 1 + 0.85 cos(2 pi tau) is largest at the ictus (tau = 0, 1) and
+// smallest mid-beat. Like a bouncing ball: fastest at the bounce.
+const ease = (tau: number) => tau + (0.85 * Math.sin(2 * Math.PI * tau)) / (2 * Math.PI);
+
+const segs = ictus.map((a, k) => {
+  const b = ictus[(k + 1) % 4];
+  const c = ctrl[k];
+  const path = `M${a[0]},${a[1]} Q${c[0]},${c[1]} ${b[0]},${b[1]}`;
+  const dots: P[] = [];
+  const STEPS = 12;
+  for (let s = 1; s < STEPS; s++) {
+    dots.push(bez(a, c, b, ease(s / STEPS)));
+  }
+  return { path, dots };
+});
+
+// the preparatory beat: from above, falling into beat 1
+const prep = `M396,60 Q420,140 340,236`;
+---
+
+<Figure
+  title="A conductor's four-beat pattern"
+  caption="The standard pattern for four beats in a bar, as the conductor sees it (right hand): down, in to the left, out to the right, up. Each numbered point is an <em>ictus</em>, where the beat falls. Dots are spaced at equal steps of time, so where they crowd together the baton is moving slowly (the top of each rebound) and where they spread out it's moving fast (falling into and bouncing out of each ictus). The dashed line is the <em>preparation</em>, the upbeat before the music starts, which shows the tempo, the dynamic, and when to breathe. A stylized pattern, not a measurement: real conductors shrink, enlarge, and distort it all the time, and many hardly beat it at all."
+>
+  <svg viewBox="0 0 680 280" role="img" aria-label="Four-beat conducting pattern with numbered beat points and dots showing the baton's speed">
+    <path d={prep} class="fig-line is-ctl" />
+    <text x={404} y={52} class="fig-s">preparation</text>
+    {segs.map((s) => (
+      <path d={s.path} class="fig-sa" />
+    ))}
+    {segs.map((s) => s.dots.map(([x, y]) => <circle cx={r(x)} cy={r(y)} r={2.6} class="fig-b" />))}
+    {ictus.map(([x, y], k) => (
+      <g>
+        <circle cx={x} cy={y} r={6} class="fig-head" />
+        <text x={x + (k === 1 ? -14 : 12)} y={y + 18} text-anchor={k === 1 ? 'end' : 'start'} class="fig-t">{k + 1}</text>
+      </g>
+    ))}
+    <text x={340} y={268} text-anchor="middle" class="fig-s">1: down · 2: in · 3: out · 4: up</text>
+    <text x={20} y={30} class="fig-h">Ictus</text>
+    <text x={20} y={46} class="fig-s">where the beat falls:</text>
+    <text x={20} y={60} class="fig-s">the bottom of each bounce</text>
+    <text x={560} y={30} class="fig-h">Rebound</text>
+    <text x={560} y={46} class="fig-s">slows at the top,</text>
+    <text x={560} y={60} class="fig-s">then falls into the next beat</text>
+  </svg>
+</Figure>

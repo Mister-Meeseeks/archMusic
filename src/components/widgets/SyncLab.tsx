@@ -50,7 +50,7 @@ function click(run: Run, t: number) {
  * When (on the audio clock) the sound that was coming out of the speakers at
  * event time `evTs` (a performance.now() timestamp) had been scheduled.
  */
-function eventToAudioTime(ctx: AudioContext, evTs: number): number {
+export function eventToAudioTime(ctx: AudioContext, evTs: number): number {
   const ts = typeof ctx.getOutputTimestamp === 'function' ? ctx.getOutputTimestamp() : null;
   if (ts && ts.performanceTime && ts.contextTime !== undefined && ts.performanceTime > 0) {
     return ts.contextTime + (evTs - ts.performanceTime) / 1000;

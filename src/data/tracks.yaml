@@ -3479,3 +3479,94 @@
     (Spotify credits a 2024 Universal Digital Enterprises release of a
     "Bluebell Record" master; YouTube is distributed by Zebralution). The
     Odeon LP has no clear official reissue. Check provenance before going public.
+
+
+# ---------- v6-02: performance and coordination ----------
+
+- id: horowitz-traumerei
+  title: 'Kinderszenen, Op. 15: No. 7, Träumerei'
+  artist: Robert Schumann; Vladimir Horowitz
+  year: 1963
+  youtube: lwgpBiOkg9U        # Vladimir Horowitz - Topic (Sony Classical, "Schumann: Piano Music", ℗ 1963), 2:54
+  spotify: 1oVXi0MY7UMKlgj94maK6A  # Schumann: Piano Works (1963), 2:47
+  search: Horowitz Träumerei Kinderszenen 1963 Columbia
+  rights: embed-official
+  listened: false
+  notes: >-
+    Horowitz's Columbia studio recording (℗ 1963; recording year to check).
+    The YouTube and Spotify uploads differ by about 7 s, probably silence:
+    confirm by ear that they're the same performance. Repp (1992) included
+    several Horowitz recordings; check whether this one was among them.
+
+- id: argerich-traumerei
+  title: 'Kinderszenen, Op. 15: VII. Träumerei'
+  artist: Robert Schumann; Martha Argerich
+  year: 1983
+  youtube: OippNH2lREU        # Martha Argerich - Topic (DG, "Schumann: Kinderszenen; Kreisleriana", ℗ 1984), 2:55
+  spotify: 4SbAXtlOJ0eCL0XwFVi0Ij  # Schumann: Kinderszenen; Kreisleriana (DG, 1984), 2:55
+  search: Argerich Träumerei Kinderszenen Kreisleriana Deutsche Grammophon
+  rights: embed-official
+  listened: false
+  notes: >-
+    Argerich's DG studio recording, for comparison with Horowitz. Listen for
+    how each pianist shapes the phrase endings and the climbing phrase in the
+    middle of each statement.
+
+- id: java-tejanata
+  title: 'Gending: Tedjanata / Ladrang Sembawa / Ladrang Playon'
+  artist: Gamelan of the Paku Alaman court, Yogyakarta (Nonesuch Explorer Series)
+  year: 1971
+  youtube: FLrNKTmCVpA        # Nonesuch Explorer Series - Topic (℗ 1971 Nonesuch), 18:29
+  spotify: 6zgvei8wUoP8c5kp57HCSu  # Explorer Series: Indonesia - Java: Court Gamelan (2006 reissue), 18:29
+  search: Nonesuch Explorer Java Court Gamelan Tedjanata Sembawa Playon
+  rights: embed-official
+  listened: false
+  notes: >-
+    Same album as puspawarna (recorded by Robert E. Brown, 1971). A long
+    gendhing followed by two ladrang: the kendhang should lead the changes of
+    tempo and irama between sections. Mark the transitions by ear.
+
+- id: brown-roach-jordu
+  title: Jordu
+  artist: Clifford Brown & Max Roach Quintet
+  year: 1954
+  youtube: y46_0fmr34U        # Clifford Brown - Topic (UMG, "More Study In Brown"), 7:45
+  spotify: 2n6m6OWps3tPmLu98wWqSR  # More Study In Brown (EmArcy), 7:45
+  search: Clifford Brown Max Roach Jordu
+  rights: embed-official
+  listened: false
+  notes: >-
+    The More Study In Brown version (7:45); the 1954 album "Clifford Brown
+    and Max Roach" has a 7:50 version (YouTube mcx6eyDGhp4); check whether
+    they're different takes. After the solos, the horns and piano trade with
+    Max Roach before his drum solo. Find the time by ear.
+
+- id: shankar-rakha-dhun
+  title: Dhun
+  artist: Ravi Shankar (sitar), Alla Rakha (tabla)
+  year: null
+  youtube: naIqmoeIb6s        # Ravi Shankar - Topic ("Music of India - Ragas and Talas", Trunk Records), 10:30
+  spotify: 0HBFP1C2eUeE6KXCsuDUKI  # Music of India - Ragas and Talas (Remastered, 2011), 10:30
+  search: Ravi Shankar Alla Rakha Dhun Music of India Ragas and Talas
+  rights: embed-official
+  listened: false
+  notes: >-
+    A light-classical dhun (folk-based tune) with tabla. Find the original
+    recording date and label (the 2011 Trunk release is a reissue). Listen
+    for the theka under the sitar and for passages of alternating
+    sitar–tabla phrases; if there's no clear exchange, replace with a live
+    recording that has one (e.g. the 1967 Monterey Pop "Dhun").
+
+- id: sacred-harp-idumea
+  title: Idumea
+  artist: Sacred Harp Singers at Liberty Church
+  year: 2003
+  youtube: WKYkG7lt4vg        # Sacred Harp Singers - Topic (DMZ/Columbia, Cold Mountain soundtrack), 3:18
+  spotify: 2OOHRCD3QteTtxzAMSIdcf  # Cold Mountain (Music From the Miramax Motion Picture), 3:18
+  search: Sacred Harp Singers Idumea Cold Mountain
+  rights: embed-official
+  listened: false
+  notes: >-
+    Recorded for the Cold Mountain soundtrack (produced by T Bone Burnett,
+    arranged by Tim Eriksen) at a sing, reportedly at Liberty Church in
+    Henagar, Alabama: check. A participatory tradition captured on record.

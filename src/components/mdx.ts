@@ -153,6 +153,11 @@ import TimbreSeqLab from './embeds/TimbreSeqLab.astro';
 import RhythmPriorLab from './embeds/RhythmPriorLab.astro';
 import TresilloRoutes from './figures/TresilloRoutes.astro';
 
+// v6-02
+import EnsembleLab from './embeds/EnsembleLab.astro';
+import ExpressionLab from './embeds/ExpressionLab.astro';
+import BeatPattern from './figures/BeatPattern.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -302,4 +307,9 @@ export const mdxComponents = {
   // v6-05
   RhythmPriorLab,
   TresilloRoutes,
+
+  // v6-02
+  EnsembleLab,
+  ExpressionLab,
+  BeatPattern,
 };

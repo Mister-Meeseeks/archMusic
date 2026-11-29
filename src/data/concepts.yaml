@@ -4280,7 +4280,8 @@
 - id: authenticity
   term: Authenticity
   category: Transmission & notation
-  introducedIn: v6-03
+  introducedIn: v6-02 # v6-02: was v6-03 (HIP and Taruskin introduced briefly in the performance chapter)
+  deepIn: v6-03
   aliases: [authenticity, inauthentic, historically informed performance, historically informed]
   def: >-
     A claim that a performance is true to something: to the composer's
@@ -4858,3 +4859,137 @@
     that communities recognize as their heritage. The Convention lists
     traditions and funds their transmission; critics worry that listing can
     freeze a tradition or hand control of it to the state.
+
+# ---------- v6-02: performance and coordination ----------
+
+- id: performance-rules
+  term: KTH performance rules
+  category: Rhythm
+  introducedIn: v6-02
+  aliases: [KTH rule system, KTH rules, KTH performance rules, Director Musices, analysis by synthesis, analysis-by-synthesis]
+  def: >-
+    A system of rules, developed by Johan Sundberg, Anders Friberg and
+    colleagues at KTH in Stockholm, that turns a score into an expressive
+    performance. Each rule adjusts the timing, loudness, or articulation of
+    the notes it applies to (a phrase arch, a breath between groups, a final
+    ritardando, short notes shorter); each has a weight, and the performance
+    is their sum.
+
+- id: leader-follower
+  term: Leading and following
+  category: Rhythm
+  introducedIn: v6-02
+  aliases: [leader–follower, leader-follower, leaders and followers]
+  def: >-
+    In ensemble timing, leadership is asymmetric correction: the leader
+    corrects little toward the others, and the others correct toward the
+    leader. String quartets differ, some led by the first violin, some more
+    even ("democratic"). Leadership also shows in body movement, when the
+    leader's sway predicts the others'.
+
+- id: ictus
+  term: Ictus and beat pattern
+  category: Rhythm
+  introducedIn: v6-02
+  aliases: [ictus, ictuses, beat pattern, beat patterns, preparatory beat]
+  def: >-
+    The point in a conductor's gesture where the beat falls, usually the
+    bottom of each bounce. The ictuses of a bar form a standard beat pattern
+    (for four beats: down, in, out, up). The preparation, an upbeat gesture
+    before the first note, gives the tempo, dynamic, and moment to breathe.
+
+- id: networked-performance
+  term: Networked music performance
+  category: Culture & technology
+  introducedIn: v6-02
+  aliases: [networked music performance, networked performance, networked ensembles, networked musicians, JackTrip]
+  def: >-
+    Musicians playing together in real time over a network. Every link adds
+    delay; beyond about 20–25 ms each way, pairs who correct toward each
+    other slow down steadily (Chafe and colleagues), so networked ensembles
+    keep delays short, pick a leader, or play to a shared click.
+
+- id: kendhang
+  term: Kendhang
+  category: Instruments
+  introducedIn: v6-02
+  aliases: [kendhang, kendang]
+  def: >-
+    The two-headed hand drums of a Javanese gamelan. The kendhang player
+    leads the tempo: speeding up, slowing down, signalling changes of irama,
+    and bringing the piece to its end.
+
+- id: irama
+  term: Irama
+  category: Pitch grammars
+  introducedIn: v3-10
+  deepIn: v6-02
+  aliases: [irama]
+  def: >-
+    In Javanese gamelan, a level of density: the balungan slows while the
+    elaborating parts play more notes per balungan beat. Moving to a higher
+    irama makes the music slower and denser at once; the kendhang leads the change.
+
+- id: sawal-jawab
+  term: Sawal-jawab
+  category: Rhythm
+  introducedIn: v6-02
+  aliases: [sawal-jawab, sawal jawab]
+  def: >-
+    "Question and answer": in Hindustani music, an exchange in which the
+    soloist plays a phrase and the tabla player answers it, the exchanges
+    getting shorter and faster until both land together on sam.
+
+- id: trading-fours
+  term: Trading fours
+  category: Form & tension
+  introducedIn: v5-02
+  deepIn: v6-02
+  aliases: [trading fours, trade fours, traded fours, trading eights, trading twos, trading 4s]
+  def: >-
+    In jazz, players alternating short improvised solos of four bars each
+    (or eight, or two), often with the drummer answering each soloist in
+    turn: call and response inside a fixed form.
+
+- id: participatory-presentational
+  term: Participatory and presentational performance
+  category: Culture & technology
+  introducedIn: v6-02
+  aliases: [participatory performance, presentational performance, participatory music, presentational music, participatory field, presentational field, studio audio art]
+  def: >-
+    Thomas Turino's distinction between music-making where everyone present
+    is a potential participant and success means getting people to join in
+    (participatory), and music prepared by artists for an audience
+    (presentational). The two follow different values, which shape form,
+    texture, tempo, tuning, and the place of virtuosity.
+
+- id: in-ear-monitor
+  term: In-ear monitors
+  category: Production
+  introducedIn: v6-02
+  aliases: [in-ear monitor, in-ear monitors, in-ears, monitor wedges, stage monitors]
+  def: >-
+    Earphones that give each performer on stage their own mix of the band,
+    often with a click track, in place of loudspeakers facing the stage. They
+    made it routine for live bands to play in time with a click and with
+    pre-recorded parts.
+
+- id: backing-track
+  term: Backing tracks and miming
+  category: Production
+  introducedIn: v6-02
+  aliases: [backing track, backing tracks, lip-sync, lip-syncing, lip-synced, lip sync, miming, mimed]
+  def: >-
+    Pre-recorded parts played alongside a live performance, from a few extra
+    layers to the whole arrangement. Miming (lip-syncing) goes all the way:
+    the performer sings or plays along to a recording with little or no live sound.
+
+- id: performance-anxiety
+  term: Performance anxiety
+  category: Culture & technology
+  introducedIn: v6-02
+  aliases: [performance anxiety, stage fright, music performance anxiety]
+  def: >-
+    Fear and its physical symptoms (trembling, racing heart, dry mouth)
+    before and during performance. Common among professional musicians;
+    some use beta blockers to blunt the symptoms.
