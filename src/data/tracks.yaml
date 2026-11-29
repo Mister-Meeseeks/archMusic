@@ -2532,3 +2532,63 @@
     improvise within the cycle. The YouTube and Spotify releases are on
     different albums and may be different recordings; confirm, or replace one
     so both match. Check the recording date.
+
+# ---------- v4-04: orchestration ----------
+
+- id: debussy-faune
+  title: Prélude à l'après-midi d'un faune
+  artist: Claude Debussy; Cleveland Orchestra, Pierre Boulez
+  year: 1894
+  youtube: QmqYFFk9Q4k        # The Cleveland Orchestra - Topic, "CD 87a" (title matches the Spotify track)
+  spotify: 2r1ENw12wA3Hslg3rZce2u  # DG album: Prélude à l'après-midi d'un faune, Images, Printemps (1992), 8:54
+  search: Debussy Prelude a l'apres-midi d'un faune Boulez Cleveland
+  rights: embed-official
+  listened: false
+  notes: >-
+    Boulez's 1990s Cleveland recording (DG). Opens with the unaccompanied solo
+    flute in its low and middle register; harp and horns enter quietly after
+    the first phrase. Year is the composition's.
+
+- id: mussorgsky-promenade-piano
+  title: "Pictures at an Exhibition: Promenade 1 – Gnomus (piano)"
+  artist: Modest Mussorgsky; Vladimir Ashkenazy (piano)
+  year: 1874
+  youtube: oYYTeBvdixw        # Vladimir Ashkenazy - Topic, "Promenade 1 – I. Gnomus"
+  spotify: 2Mzl42BMeVTWqQP4z5C1Mh  # Ashkenazy, "piano version & orchestration" album (1983), 4:08
+  search: Mussorgsky Pictures at an Exhibition Promenade piano Ashkenazy
+  rights: embed-official
+  listened: false
+  notes: >-
+    The original piano version. The track runs Promenade 1 straight into
+    Gnomus; the Promenade is roughly the first 1:20 (estimate). The YouTube
+    and Spotify uploads are both Ashkenazy but may be different recordings
+    (he recorded the piece more than once); check by ear. Year is the
+    composition's.
+
+- id: ravel-promenade
+  title: "Pictures at an Exhibition (orch. Ravel): Promenade 1"
+  artist: Modest Mussorgsky, orch. Maurice Ravel; Berliner Philharmoniker, Herbert von Karajan
+  year: 1922
+  youtube: lphn3bNMa90        # Berliner Philharmoniker - Topic, "Promenade 1 (Recorded 1966)"
+  spotify: 5LbU36qWg3CtFBPcyOm0pz  # "Promenade 1 - Recorded 1966", Karajan/Berlin (2025 compilation), 1:50
+  search: Mussorgsky Ravel Pictures at an Exhibition Promenade Karajan 1966
+  rights: embed-official
+  listened: false
+  notes: >-
+    Karajan's 1966 Berlin recording (DG), the same recording on both
+    services. Ravel's orchestration opens with a solo trumpet answered by the
+    brass choir. Year is the orchestration's.
+
+- id: beatles-eleanor-rigby
+  title: Eleanor Rigby
+  artist: The Beatles
+  year: 1966
+  youtube: wbxTlxuECJA        # The Beatles - Topic, "Eleanor Rigby (Remastered 2009)", Revolver
+  spotify: 5GjPQ0eI7AgmOnADn1EO6Q  # Revolver (Remastered 2009), 2:07
+  search: The Beatles Eleanor Rigby Revolver
+  rights: embed-official
+  listened: false
+  notes: >-
+    George Martin's arrangement for double string quartet (four violins, two
+    violas, two cellos) and voices; no other band instruments. The strings
+    were recorded with close microphones and play short, detached chords.

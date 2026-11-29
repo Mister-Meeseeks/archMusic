@@ -3803,3 +3803,59 @@
     In Carnatic music, how each beat of the tāla is subdivided: in four
     (chatusra), three (tisra), five, seven, or nine. The cycle of beats stays
     the same; only the pulse inside each beat changes.
+
+# ---------- v4-04: orchestration ----------
+
+- id: orchestration
+  term: Orchestration
+  category: Instruments
+  introducedIn: v4-04
+  aliases: [orchestration treatise, orchestration treatises, orchestrators, orchestrating]
+  def: >-
+    Deciding which instruments play which notes, and how they combine: which
+    sounds fuse into one color, which stay apart as separate lines, and which
+    can be heard at all. In popular music the same job is usually called
+    arranging.
+
+- id: doubling
+  term: Doubling (unison and octave)
+  category: Instruments
+  introducedIn: v4-04
+  aliases: [unison doubling, octave doubling, doublings, doubled at the octave, doubled at the unison]
+  def: >-
+    Giving the same line to more than one instrument at once, either on the
+    same notes (unison) or an octave apart. Both fuse easily, because the
+    parts share a harmonic series and start together; doubling changes a
+    line's color and weight more than its loudness.
+
+- id: timbral-blend
+  term: Timbral blend
+  category: Instruments
+  introducedIn: v4-04
+  aliases: [timbral blend, blended timbre, blended timbres]
+  def: >-
+    Several instruments heard as one fused timbre, in which the individual
+    instruments are hard or impossible to pick out. Favored by doubling,
+    exactly matched rhythm, similar attacks, and darker (lower-centroid)
+    sounds.
+
+- id: tutti
+  term: Tutti
+  category: Instruments
+  introducedIn: v4-04
+  aliases: [tutti, tuttis]
+  def: >-
+    Italian for "all": the whole orchestra (or ensemble) playing at once,
+    usually as a few lines each doubled in many instruments and octaves. In a
+    concerto, also the passages where the orchestra plays without the soloist.
+
+- id: klangfarbenmelodie
+  term: Klangfarbenmelodie
+  category: Instruments
+  introducedIn: v1-03 # explained there with Webern's Bach; v4-04 treats it as an orchestral texture
+  deepIn: v4-04
+  aliases: [Klangfarbenmelodie, tone-color melody]
+  def: >-
+    "Tone-color melody" (Schoenberg's term, 1911): a line whose instrument
+    changes every few notes, so the color moves as well as the pitch. Webern's
+    orchestration of Bach's six-voice Ricercar is the classic example.

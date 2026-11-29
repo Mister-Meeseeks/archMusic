@@ -1,0 +1,124 @@
+---
+// The orchestral (and band) map: each instrument's sounding range on one
+// pitch axis, grouped by family, with the register where it is most often
+// used (and most comfortable) drawn darker. A piano keyboard runs along the
+// bottom, frequencies along the top. Ranges are the usual professional
+// sounding ranges from orchestration texts (Adler 2016; Rimsky-Korsakov);
+// the "most used" spans are rough. See the chapter's verify callout.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const LO = 21; // A0
+const HI = 108; // C8
+const X0 = 112;
+const X1 = 672;
+const x = (m: number) => r(X0 + ((m - LO) / (HI - LO)) * (X1 - X0));
+
+type Inst = [label: string, lo: number, hi: number, coreLo: number, coreHi: number];
+const GROUPS: { name: string; cls: string; items: Inst[] }[] = [
+  {
+    name: 'Woodwinds',
+    cls: 'is-a',
+    items: [
+      ['Piccolo', 74, 108, 79, 100],
+      ['Flute', 60, 96, 67, 91],
+      ['Oboe', 58, 91, 62, 84],
+      ['Clarinet', 50, 91, 55, 84],
+      ['Bassoon', 34, 75, 41, 67],
+    ],
+  },
+  {
+    name: 'Brass',
+    cls: 'is-b',
+    items: [
+      ['Trumpet', 54, 84, 60, 79],
+      ['Horn', 35, 77, 48, 72],
+      ['Trombone', 40, 72, 45, 67],
+      ['Tuba', 26, 65, 31, 58],
+    ],
+  },
+  {
+    name: 'Strings',
+    cls: 'is-c',
+    items: [
+      ['Violin', 55, 100, 55, 91],
+      ['Viola', 48, 88, 48, 79],
+      ['Cello', 36, 81, 36, 72],
+      ['Double bass', 28, 67, 28, 55],
+    ],
+  },
+  {
+    name: 'Others',
+    cls: 'is-d',
+    items: [
+      ['Harp', 23, 103, 36, 91],
+      ['Celesta', 60, 108, 72, 103],
+      ['Timpani', 38, 57, 40, 55],
+      ['Voices (S–B)', 40, 81, 45, 76],
+      ['Bass guitar', 28, 67, 28, 52],
+      ['Guitar', 40, 88, 40, 76],
+    ],
+  },
+];
+
+const ROW = 15;
+const rows: { y: number; label: string; lo: number; hi: number; cLo: number; cHi: number; cls: string }[] = [];
+const heads: { y: number; name: string }[] = [];
+let y = 40;
+for (const g of GROUPS) {
+  heads.push({ y, name: g.name });
+  y += 14;
+  for (const [label, lo, hi, cLo, cHi] of g.items) {
+    rows.push({ y, label, lo, hi, cLo, cHi, cls: g.cls });
+    y += ROW;
+  }
+  y += 6;
+}
+const KEY_Y = y + 4;
+const KEY_H = 26;
+const H = KEY_Y + KEY_H + 22;
+const BLACK = new Set([1, 3, 6, 8, 10]);
+const whites: number[] = [];
+for (let m = LO; m <= HI; m++) if (!BLACK.has(m % 12)) whites.push(m);
+const ww = (X1 - X0) / whites.length;
+const wx = new Map(whites.map((m, i) => [m, X0 + i * ww]));
+const blacks: number[] = [];
+for (let m = LO; m <= HI; m++) if (BLACK.has(m % 12)) blacks.push(m);
+const cs = [24, 36, 48, 60, 72, 84, 96, 108];
+const freqTicks = [50, 100, 200, 500, 1000, 2000, 4000];
+const mOf = (f: number) => 69 + 12 * Math.log2(f / 440);
+---
+
+<Figure
+  title="The orchestral map"
+  caption="Each bar is an instrument's sounding range, on the same pitch axis as the piano keyboard below (frequency of the fundamental along the top). The darker part is the register where the instrument is most used and most comfortable; the light ends are its extremes, which have their own colors (a bassoon's strained top, a flute's breathy, weak bottom). The middle of the map, roughly an octave either side of middle C (the dashed line), is crowded: almost every instrument can play there, which is where balance problems start. Ranges are the usual professional ones and vary by source, instrument, and player. Voices are the four choir parts combined; double bass and guitar sound an octave below where they're written, and this map shows where they sound."
+>
+  <svg viewBox={`0 0 680 ${H}`} role="img" aria-label="Ranges of orchestral and band instruments on one pitch axis">
+    {freqTicks.map((f) => (
+      <g>
+        <line x1={x(mOf(f))} x2={x(mOf(f))} y1="22" y2={KEY_Y} class="fig-thin" stroke-dasharray="2 4" opacity="0.5" />
+        <text x={x(mOf(f))} y="16" text-anchor="middle" class="fig-s">{f >= 1000 ? `${f / 1000} kHz` : `${f} Hz`}</text>
+      </g>
+    ))}
+    <line x1={x(60)} x2={x(60)} y1="22" y2={KEY_Y + KEY_H} class="fig-line" stroke-dasharray="4 3" />
+    {heads.map((h) => (
+      <text x="6" y={h.y + 8} class="fig-h">{h.name}</text>
+    ))}
+    {rows.map((row) => (
+      <g>
+        <text x={X0 - 6} y={row.y + 10} text-anchor="end" class="fig-s">{row.label}</text>
+        <rect x={x(row.lo)} y={row.y + 2} width={r(x(row.hi) - x(row.lo))} height="10" rx="3" class={`orchmap-range ${row.cls}`} />
+        <rect x={x(row.cLo)} y={row.y + 2} width={r(x(row.cHi) - x(row.cLo))} height="10" rx="3" class={`orchmap-core ${row.cls}`} />
+      </g>
+    ))}
+    {whites.map((m) => (
+      <rect x={r(wx.get(m)!)} y={KEY_Y} width={r(ww)} height={KEY_H} class={m === 60 ? 'fig-key-on' : 'fig-key-w'} />
+    ))}
+    {blacks.map((m) => (
+      <rect x={r(wx.get(m + 1)! - ww * 0.3)} y={KEY_Y} width={r(ww * 0.6)} height={KEY_H * 0.6} class="fig-key-b" />
+    ))}
+    {cs.map((m) => (
+      <text x={r(wx.get(m)! + ww / 2)} y={KEY_Y + KEY_H + 14} text-anchor="middle" class="fig-s">{`C${m / 12 - 1}`}</text>
+    ))}
+  </svg>
+</Figure>

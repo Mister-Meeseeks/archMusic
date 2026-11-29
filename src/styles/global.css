@@ -1252,3 +1252,51 @@ main { padding: 0 1rem 6rem; }
 .pp-ring { fill: none; stroke: var(--rule); stroke-width: 0.8; }
 .pp-axis { stroke: var(--rule); stroke-width: 0.8; }
 .pp-arrow { fill: var(--ink); }
+
+/* v4-04 */
+.orch-mask { fill: color-mix(in srgb, var(--tone-a) 14%, transparent); }
+.orch-mask-line { fill: none; stroke: var(--tone-a); stroke-width: 1.4; stroke-dasharray: 4 3; }
+.orch-acc { stroke: var(--tone-a); stroke-width: 1.2; opacity: 0.75; }
+.orch-mel { stroke: var(--tone-b); stroke-width: 2.5; }
+.orch-mel.is-masked { stroke-width: 1.2; stroke-dasharray: 2 2; opacity: 0.8; }
+.orch-mel-dot { fill: var(--tone-b); stroke: var(--tone-b); stroke-width: 1.5; }
+.orch-mel-dot.is-masked { fill: var(--bg); }
+.orch-note { stroke: var(--rule); stroke-width: 1; }
+.orch-note.is-out { fill: color-mix(in srgb, var(--match) 35%, var(--surface)); }
+.orch-note.is-weak { fill: color-mix(in srgb, var(--c-verify) 35%, var(--surface)); }
+.orch-note.is-covered { fill: color-mix(in srgb, var(--rough) 30%, var(--surface)); }
+.orch-note.is-now { stroke: var(--ink); stroke-width: 2; }
+.orch-note-label { font: 600 10px var(--sans); fill: var(--ink); pointer-events: none; }
+.orch-rate.is-out { color: var(--match); font-weight: 600; }
+.orch-rate.is-weak { color: var(--c-verify); font-weight: 600; }
+.orch-rate.is-covered { color: var(--rough); font-weight: 600; }
+.orch-h { stroke-width: 3; }
+.orch-h.orch-p1, .orch-on.orch-p1, .orch-swatch.orch-p1 { stroke: var(--tone-b); fill: var(--tone-b); background: var(--tone-b); }
+.orch-h.orch-p2, .orch-on.orch-p2, .orch-swatch.orch-p2 { stroke: var(--tone-a); fill: var(--tone-a); background: var(--tone-a); }
+.orch-h.orch-p3, .orch-on.orch-p3, .orch-swatch.orch-p3 { stroke: var(--match); fill: var(--match); background: var(--match); }
+.orch-h.orch-p4, .orch-on.orch-p4, .orch-swatch.orch-p4 { stroke: var(--c-check); fill: var(--c-check); background: var(--c-check); }
+.orch-on { stroke: none; }
+.orch-off { fill: var(--rough); }
+.orch-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.8rem; color: var(--muted); }
+.orch-legend-item { display: inline-flex; align-items: center; gap: 0.35rem; }
+.orch-swatch { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; }
+.orch-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem 0.9rem; padding: 0.5rem 0.6rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface-2); }
+.orch-panel > .w-label { min-width: 5.5rem; }
+.orch-select {
+  font: 0.9rem var(--sans);
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 0.25rem 0.4rem;
+  max-width: 100%;
+}
+.orchmap-range { fill: color-mix(in srgb, var(--muted) 22%, transparent); }
+.orchmap-range.is-a { fill: color-mix(in srgb, var(--tone-a) 22%, transparent); }
+.orchmap-range.is-b { fill: color-mix(in srgb, var(--tone-b) 22%, transparent); }
+.orchmap-range.is-c { fill: color-mix(in srgb, var(--match) 22%, transparent); }
+.orchmap-range.is-d { fill: color-mix(in srgb, var(--c-check) 22%, transparent); }
+.orchmap-core.is-a { fill: var(--tone-a); }
+.orchmap-core.is-b { fill: var(--tone-b); }
+.orchmap-core.is-c { fill: var(--match); }
+.orchmap-core.is-d { fill: var(--c-check); }
