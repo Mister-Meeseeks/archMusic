@@ -1,13 +1,13 @@
 ---
-title: "Narrative, Lyrics, Emotion, and Meaning"
+title: "Words and Music"
 volume: 5
 chapter: 8
 summary: (Write your one-sentence summary.)
 status: not-started
 # Copied from the teaching draft; adjust as your version changes. `npm run concepts` checks them.
-assumes: [pitch, note-names, octave, semitone, interval, chord, major-minor, scale, key, tonic, dominant, cadence, roman-numerals, beat, meter, tempo, subdivision, syncopation, accent, metrical-hierarchy, rhythmic-anticipation, anacrusis, hypermeter, phrase, motif, contour, step-leap, melodic-transformation, ornament, register, timbre, dynamics, tension, emotion-mechanisms, expectation-types, predictive-processing, song-sections, strophic, musical-form, sonata-form, hookline, ostinato, phonation-type, crooning, formant-tuning, vowel-space, resolution, counterpoint, imitation, fugue, formant, twelve-bar-blues, reverb, note-values, drone, simple-compound-meter, raga, atonality]
-lintIgnore: [consonance, spectrum, neumes] # in the draft, "consonant"/"consonance" mean speech sounds and a rhyme type; "Spectrum" only in a journal title; "neumatic" is a text-setting style, defined where used (neumes themselves are taught in 6.3)
-introduces: [cover-version, prosody, syllabic-setting, word-painting, rhyme-types, rap-flow, vocal-persona, mondegreen, program-music, musical-topic, lament-bass, leitmotif, musical-narrative, valence-arousal, emotion-cues]
+assumes: [pitch, octave, chord, major-minor, key, cadence, roman-numerals, beat, meter, tempo, subdivision, syncopation, accent, metrical-hierarchy, rhythmic-anticipation, anacrusis, hypermeter, phrase, contour, step-leap, ornament, register, song-sections, strophic, musical-form, hookline, phonation-type, crooning, formant-tuning, vowel-space, resolution, imitation, formant, twelve-bar-blues, reverb]
+lintIgnore: [consonance, neumes, emotion-cues] # "consonant" and "consonance" here mean speech sounds and a rhyme type, not consonance between notes; "neumatic" is a text-setting style, defined where used (neumes themselves are taught in the transmission chapter); "Emotional cues" only in a reference title (emotion cues are taught in the meaning chapter)
+introduces: [cover-version, prosody, syllabic-setting, word-painting, rhyme-types, rap-flow, vocal-persona, mondegreen]
 ---
 
 {/*
@@ -20,16 +20,12 @@ introduces: [cover-version, prosody, syllabic-setting, word-painting, rhyme-type
     <ProsodyLab line="never" lines={['never']} />    "I never said she stole my money": moving the beat moves the emphasis and the meaning
     <ProsodyLab />                                   all three lines, with a switch
                                                      (lines live in src/lib/prosody.ts: syllables, stresses, pitches, preset settings)
-    <EmotionCueLab hide />                           one tune, six cues (mode, tempo, register, loudness, articulation, timbre) and a
-                                                     hand-weighted valence/arousal model, hidden until the reader reveals it
-    <EmotionCueLab preset="sad" />                   start on a preset: neutral, happy, tender, sad, angry, mixed
 
   Tables: <DataTable title="..."> around a Markdown table (blank lines inside).
 
   Listening (tracks.yaml): weelkes-vesta, handel-every-valley, schubert-gretchen, schubert-erlkonig,
-    purcell-dido-lament, cohen-hallelujah, ella-every-time-goodbye, george-jones-stopped-loving,
-    withers-aint-no-sunshine, rakim-aint-no-joke, berlioz-fantastique-march, mozart-k332-uchida,
-    williams-imperial-march, outkast-hey-ya, springsteen-born-in-usa
+    cohen-hallelujah, ella-every-time-goodbye, george-jones-stopped-loving, withers-aint-no-sunshine,
+    rakim-aint-no-joke, outkast-hey-ya, springsteen-born-in-usa
 */}
 
 Start writing here.

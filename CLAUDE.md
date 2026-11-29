@@ -13,7 +13,11 @@ The owner is **learning this material as they go**. They have some rusty music t
 
 Section headings are plain textbook titles ("A vibrating string"), never "Step N:". Chapters read like a textbook, not a how-to guide. Refer to other sections by name, not number.
 
-Chapter ids look like `v1-05-consonance` (volume, chapter, slug). The `volume` and `chapter` frontmatter link a chapter to `src/data/outline.ts`.
+Chapter ids look like `v1-05-consonance` (volume, chapter, slug). The `volume` and `chapter` frontmatter link a chapter to `src/data/outline.ts`, where every chapter has a permanent `slug` (the end of its id).
+
+**Cross-references to other chapters use `<ChapterRef to="slug" />`, never a typed number.** It renders "chapter 5.6" from the outline, links to the chapter, and shows its title on hover. Use `cap` at the start of a sentence and `n` for a bare number in lists ("chapters <ChapterRef to="a" n /> and <ChapterRef to="b" n />"). It works for unwritten chapters too. Numbers typed where a component can't render (frontmatter, MDX comments, attributes, `.tsx`/`.yaml` files) go stale when chapters move, so prefer naming the chapter there.
+
+**Reordering chapters:** edit `outline.ts`, then rename the moved files (both `teaching/` and `chapters/`), update their `chapter:` frontmatter, and remap their keys (`v5-07` → `v5-06`) in `concepts.yaml` and comments. `ChapterRef`s update themselves; `npm run concepts` and `npm run build` catch what was missed.
 
 ## Introduced before use (important)
 

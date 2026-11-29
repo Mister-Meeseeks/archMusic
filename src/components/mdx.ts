@@ -136,8 +136,10 @@ import OrchestraMap from './figures/OrchestraMap.astro';
 import TransmissionLab from './embeds/TransmissionLab.astro';
 import NotationStack from './figures/NotationStack.astro';
 
-// v5-08 / v5-09
+// v5-08
 import ProsodyLab from './embeds/ProsodyLab.astro';
+
+// v5-09
 import EmotionCueLab from './embeds/EmotionCueLab.astro';
 
 export const mdxComponents = {
@@ -273,7 +275,9 @@ export const mdxComponents = {
   TransmissionLab,
   NotationStack,
 
-  // v5-08 / v5-09
+  // v5-08
   ProsodyLab,
+
+  // v5-09
   EmotionCueLab,
 };

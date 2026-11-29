@@ -1386,7 +1386,7 @@ main { padding: 0 1rem 6rem; }
   .nt-row { grid-template-columns: 1fr; gap: 0.3rem; }
 }
 
-/* v5-08: ProsodyLab; v5-09: EmotionCueLab */
+/* v5-08: ProsodyLab */
 .pr-barline { stroke: var(--muted); stroke-width: 1.2; }
 .pr-sub { stroke: var(--grid); stroke-width: 0.6; stroke-dasharray: 2 3; }
 .pr-note { fill: color-mix(in srgb, var(--ink) 55%, transparent); }
@@ -1410,6 +1410,8 @@ main { padding: 0 1rem 6rem; }
 .pr-key.is-weak { color: var(--tone-b); }
 .pr-key.is-pushed { color: var(--tone-a); }
 .pr-source { color: var(--muted); font-size: 0.78rem; }
+
+/* v5-09: EmotionCueLab */
 .ec-cues { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.4rem 1rem; }
 .ec-plane { fill: var(--surface); stroke: var(--rule); stroke-width: 1; }
 .ec-quad { font: italic 11px var(--sans); fill: var(--muted); }

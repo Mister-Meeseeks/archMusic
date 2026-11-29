@@ -877,7 +877,7 @@
 - id: emotion-mechanisms
   term: Mechanisms of musical emotion (BRECVEMA)
   category: Hearing
-  introducedIn: v1-06
+  introducedIn: v5-09 # was v1-06; the expectation chapter now covers expectancy and points here for the full list
   aliases: [BRECVEMA, emotional contagion, evaluative conditioning, brain stem reflex]
   def: >-
     Juslin's list of routes by which music can induce emotion, among them
@@ -4256,7 +4256,7 @@
 - id: cover-version
   term: Cover version
   category: Transmission & notation
-  introducedIn: v5-08 # v5-09 uses it first (persona and covers); full treatment in v6-03
+  introducedIn: v5-08 # first used in the words chapter (persona and covers); full treatment in v6-03
   deepIn: v6-03
   aliases: [cover version, cover versions, cover song, cover songs, cover record, cover records]
   def: >-
@@ -4301,7 +4301,7 @@
     heard in Gaelic psalm singing and African American lined hymns.
 
 
-# ---------- v5-08: words and music (+ v5-09 meaning and emotion) ----------
+# ---------- v5-08: words and music ----------
 - id: prosody
   term: Prosody (text setting)
   category: Words & meaning
@@ -4380,10 +4380,11 @@
     (1954) after her childhood hearing of the ballad line "and laid him on the
     green" as "and Lady Mondegreen."
 
+# ---------- v5-09: meaning and emotion ----------
 - id: program-music
   term: Program music and absolute music
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [program music, programme music, absolute music, symphonic poem, symphonic poems, tone poem, tone poems, idée fixe]
   def: >-
     Program music is instrumental music tied to a story, scene, or text the
@@ -4395,7 +4396,7 @@
 - id: musical-topic
   term: Topics (topic theory)
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [topic theory, musical topic, musical topics, topoi, pastoral topic, hunt topic, military topic, Sturm und Drang]
   def: >-
     Conventional styles that eighteenth- and nineteenth-century listeners
@@ -4408,7 +4409,7 @@
 - id: lament-bass
   term: Lament bass
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [lament bass, lament basses, descending tetrachord, chromatic tetrachord, passus duriusculus]
   def: >-
     A bass line that falls step by step through a fourth, from tonic down to
@@ -4419,7 +4420,7 @@
 - id: leitmotif
   term: Leitmotif
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [leitmotif, leitmotifs, leitmotiv, leitmotive, leading motive, leading motives]
   def: >-
     A short musical idea tied to a character, object, place, or idea, which
@@ -4429,7 +4430,7 @@
 - id: musical-narrative
   term: Musical narrative
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [musical narrative, musical narratives, musical narrativity, narrativity, expressive genre, expressive genres]
   def: >-
     The idea that instrumental music can tell a story, or at least follow
@@ -4441,7 +4442,7 @@
 - id: valence-arousal
   term: Valence and arousal
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [valence and arousal, valence–arousal, valence-arousal, circumplex, circumplex model]
   def: >-
     The two dimensions most used to map emotions: valence (unpleasant to
@@ -4452,7 +4453,7 @@
 - id: emotion-cues
   term: Emotion cues
   category: Words & meaning
-  introducedIn: v5-08
+  introducedIn: v5-09
   aliases: [emotion cues, emotional cues, cue utilization, lens model, emotion recognition]
   def: >-
     The features listeners use to recognize the emotion music expresses:

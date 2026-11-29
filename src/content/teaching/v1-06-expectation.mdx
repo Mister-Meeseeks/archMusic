@@ -2,25 +2,25 @@
 title: "Attention, Memory, Expectation, and Emotional Response"
 volume: 1
 chapter: 6
-summary: Music happens in time, so a listener has to hold the past, attend to the present, and guess the future. How memory, attention, and statistical prediction work while you listen, and how prediction (with several other mechanisms) turns patterned sound into feeling.
+summary: Music happens in time, so a listener has to hold the past, attend to the present, and guess the future. How memory, attention, and statistical prediction work while you listen, and how prediction turns patterned sound into feeling, from the pleasure of a confirmed guess to musical chills.
 status: teaching-draft
-updated: 2026-11-15
+updated: 2026-11-29
 assumes: [frequency, waveform, pitch, note-names, octave, semitone, interval, chord, major-minor, dominant-seventh, resolution, beat, tempo, meter, timbre, harmonics, auditory-scene-analysis, auditory-stream, grouping, consonance]
-lintIgnore: [groove, entrainment, tonic, dynamics] # forward references to chapters 2.2 and 2.5 by name; "Dynamics" and "Tonality" only in names and titles
-introduces: [predictive-processing, statistical-learning, surprisal, expectation-types, itpra, echoic-memory, short-term-memory, chunking, mere-exposure, habituation, emotion-mechanisms, frisson]
+lintIgnore: [groove, entrainment, tonic, dynamics] # forward references to the beat and groove chapters by name; "Dynamics" and "Tonality" only in names and titles
+introduces: [predictive-processing, statistical-learning, surprisal, expectation-types, itpra, echoic-memory, short-term-memory, chunking, mere-exposure, habituation, frisson]
 ---
 
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the earlier drafts. One new lab with two halves: **Learn a tone language** (an experiment you can run on yourself, about two minutes of listening) and **Guess the next note** (you against a small statistical model). Do the tone-language test *before* reading the section that explains it. Then write your version in `src/content/chapters/v1-06-expectation.mdx`.
 
-This chapter closes Volume I and supplies the theory the rest of the book keeps leaning on: melody (<ChapterRef to="melody" />) uses the statistics of expectation, the beat chapter (2.2) and groove (2.5) use prediction in time, and tension (5.4) and form (5.5) use prediction over minutes. Expect it to be the chapter you cross-reference most.
+This chapter closes Volume I and supplies the theory the rest of the book keeps leaning on: melody (<ChapterRef to="melody" />) uses the statistics of expectation, the beat chapter (<ChapterRef to="beat" />) and groove (<ChapterRef to="groove" />) use prediction in time, and tension (<ChapterRef to="tension" />) and form (<ChapterRef to="form" />) use prediction over minutes. The full treatment of musical emotion, beyond expectation, is in <ChapterRef to="meaning" />. Expect it to be the chapter you cross-reference most.
 </Callout>
 
 ## The question
 
 A pattern of air-pressure changes, lasting three minutes, makes a grown adult cry in a car. Nothing in it refers to anything: no words (or none that explain the tears), no pictures, no story. Why does patterned sound move people at all?
 
-There's no single answer, and this chapter will end with a list of several mechanisms. But one idea runs through most current research, and it ties together everything Volume I has built so far:
+There's no single answer: psychologists list several routes from sound to feeling, and <ChapterRef to="meaning" /> surveys them all. But one idea runs through most current research, and it ties together everything Volume I has built so far:
 
 > **Listening is predicting.** Your brain doesn't wait for the music to happen. It continually guesses what comes next, and much of what music makes you feel comes from those guesses being confirmed, delayed, or overturned.
 
@@ -30,7 +30,7 @@ To predict, you need three things, and they give this chapter its shape:
 2. **Attention**, to decide what to follow and when to listen hardest.
 3. **A model** of how music tends to go, learned from years of exposure.
 
-Then we'll see how the guesses turn into feelings, and what else, besides prediction, makes music emotional.
+Then we'll see how the guesses turn into feelings.
 
 ## Listening happens in time
 
@@ -104,7 +104,7 @@ Check Huron (1989), "Voice denumerability in polyphonic music of homogeneous tim
 
 Attention also has a *rhythm*. The psychologist Mari Riess Jones proposed that attention isn't spread evenly over time. When you hear a regular beat, your attention starts to pulse with it, peaking when the next beat is due. Events that arrive on the beat are perceived more accurately than identical events slightly early or late. This **dynamic attending** theory (Jones & Boltz, 1989; Large & Jones, 1999) links attention directly to the beat: the beat is, among other things, a schedule for when to listen hardest.
 
-That makes the beat a prediction too: a guess about *when*, separate from the guess about *what*. The beat chapter (2.2) builds on this.
+That makes the beat a prediction too: a guess about *when*, separate from the guess about *what*. <ChapterRef to="beat" cap /> builds on this.
 
 <Callout kind="verify" title="dynamic attending">
 Check the summary of Jones & Boltz (1989) and Large & Jones (1999), and find one clean experimental result to cite (for example, better pitch judgments for on-time tones; Jones, Moynihan, MacKenzie & Puente, 2002).
@@ -217,7 +217,7 @@ So far: listeners predict, from statistics learned over a lifetime and patterns 
 
 ### The brain as a prediction machine
 
-The broadest version of the answer is the theory of **predictive processing** (also called predictive coding). It holds that the brain is constantly generating predictions about incoming sensation and mainly processes the *difference*, the prediction error. Errors drive learning (update the model) and attention (look here, something unexpected). Applied to music, it suggests why both confirmation and surprise matter, and why the sweet spot lies between total predictability and chaos. The groove chapter (2.5) uses the same idea to explain why some rhythmic surprise feels good.
+The broadest version of the answer is the theory of **predictive processing** (also called predictive coding). It holds that the brain is constantly generating predictions about incoming sensation and mainly processes the *difference*, the prediction error. Errors drive learning (update the model) and attention (look here, something unexpected). Applied to music, it suggests why both confirmation and surprise matter, and why the sweet spot lies between total predictability and chaos. The groove chapter (<ChapterRef to="groove" />) uses the same idea to explain why some rhythmic surprise feels good.
 
 ### ITPRA
 
@@ -238,7 +238,7 @@ Two consequences explain a lot of music.
 **Contrastive valence.** When a negative fast response (a startle, a wrong prediction) is followed by a positive appraisal ("oh, it's fine, that's lovely"), the contrast makes the final feeling *more* positive than if nothing surprising had happened. Relief after a scare feels better than calm. Huron argues that much musical pleasure works this way: a moment of surprise, quickly reappraised as safe.
 
 <Callout kind="verify" title="ITPRA details">
-Check each ITPRA component against Huron (2006, chapters 1–2), including his claim that the prediction response is independent of whether the outcome is good, the misattribution argument (chapter 8 on the "prediction effect"), and contrastive valence. The tension chapter (5.4) also summarizes ITPRA; make sure the two summaries agree.
+Check each ITPRA component against Huron (2006, chapters 1–2), including his claim that the prediction response is independent of whether the outcome is good, the misattribution argument (chapter 8 on the "prediction effect"), and contrastive valence. The tension chapter (<ChapterRef to="tension" />) also summarizes ITPRA; make sure the two summaries agree.
 </Callout>
 
 ### Surprise and pleasure
@@ -247,41 +247,6 @@ If prediction errors drive feeling, is more surprise better? Not quite. Recent w
 
 <Callout kind="verify" title="Cheung et al. 2019">
 Check the design and findings of Cheung, Harrison, Meyer, Pearce, Haynes & Koelsch (2019), "Uncertainty and surprise jointly predict musical pleasure and amygdala, hippocampus, and auditory cortex activity," *Current Biology*: the number of chords, how they were presented (I believe as chord sequences stripped of melody and lyrics), and the exact shape of the interaction. Also see Gold et al. (2019) for a related inverted-U.
-</Callout>
-
-## Emotion: more than expectation
-
-Expectation explains a lot, but not everything. A sad song played to someone who has never heard anything like it can still sound sad. A sudden loud bang startles a newborn. A song from the summer you fell in love brings back the summer.
-
-### Perceived versus felt
-
-First, a distinction. Music can *express* an emotion that you recognize ("this sounds sad") without making you *feel* it, and it can make you feel something it doesn't express (a sad song you find beautiful and comforting). Researchers separate **perceived** emotion from **felt** emotion (Gabrielsson, 2002), and they often diverge. Perceived emotion is fairly consistent across listeners, and partly across cultures; felt emotion varies a lot more.
-
-Much of perceived emotion comes from cues music shares with the human voice: sad speech and sad music are both slow, quiet, low, and dark in timbre; happy speech and happy music are faster, louder, higher, and brighter (Juslin & Laukka, 2003). You hear the sadness the way you'd hear it in a voice.
-
-### Several routes to feeling
-
-Patrik Juslin and colleagues proposed that music induces emotion through a set of distinct mechanisms, each with its own brain systems, speed, and dependence on learning. The list has grown over the years; the current version goes by the acronym **BRECVEMA**:
-
-<DataTable title="How music can induce emotion" caption="After Juslin (2013) and Juslin & Västfjäll (2008). Several mechanisms often act at once, and they can pull in different directions.">
-
-| Mechanism | What happens | Musical example |
-|---|---|---|
-| **B**rain stem reflex | An automatic alarm response to sudden, loud, or harsh sound | The Haydn chord; a sudden crash after silence |
-| **R**hythmic locking | Your body falls into step with the beat, and arousal follows it | Wanting to move to a fast dance track |
-| **E**valuative conditioning | A piece becomes linked to whatever it was paired with | A song you always heard at happy family gatherings |
-| **C**ontagion | You "catch" the emotion expressed, as you would from a voice | A sobbing violin line makes you feel sad |
-| **V**isual imagery | The music evokes images you respond to | A slow swell that conjures a landscape |
-| **E**pisodic memory | It brings back a specific memory | "Our song" |
-| **M**usical expectancy | Predictions are confirmed, delayed, or overturned | Everything in this chapter so far |
-| **A**esthetic judgment | Appreciating skill, beauty, or originality | Being moved by a performance as a performance |
-
-</DataTable>
-
-The point of the list is that "music is emotional" isn't one fact. A film score can work through contagion and imagery, a dance track through rhythmic locking and the brain stem, a song from your past through episodic memory, all at the same time.
-
-<Callout kind="verify" title="BRECVEMA">
-Check the eight mechanisms and their names against Juslin (2013), *Physics of Life Reviews*, and the earlier six-mechanism version in Juslin & Västfjäll (2008), *Behavioral and Brain Sciences*. The "R" is "rhythmic entrainment" in Juslin's terms; I renamed it in the table because entrainment is introduced in <ChapterRef to="beat" />. Check Juslin & Laukka (2003) on shared voice and music cues and Gabrielsson (2002) on perceived versus felt emotion.
 </Callout>
 
 ### Chills
@@ -307,13 +272,17 @@ Some honest limits:
 Salimpoor's study found dopamine release in two places at two different times. Using ITPRA, which two responses do those match, and why might a composer care about both?
 
 <Answer>
-Dopamine during the anticipation fits Tension (and Imagination): the approach to an expected peak is itself rewarding. Dopamine at the peak fits the post-event responses: the Prediction reward plus a positive Reaction and Appraisal. A composer can work both: lengthen and intensify the approach (a rising line, a held dominant-seventh chord), and then make the arrival satisfying. The tension chapter (5.4) is about exactly this craft.
+Dopamine during the anticipation fits Tension (and Imagination): the approach to an expected peak is itself rewarding. Dopamine at the peak fits the post-event responses: the Prediction reward plus a positive Reaction and Appraisal. A composer can work both: lengthen and intensify the approach (a rising line, a held dominant-seventh chord), and then make the arrival satisfying. The tension chapter (<ChapterRef to="tension" />) is about exactly this craft.
 </Answer>
 </Callout>
 
 <Callout kind="verify" title="chills studies">
 Check Sloboda (1991) for the list of triggers and the size of the sample; Grewe et al. (2007); Blood & Zatorre (2001) (I believe 10 participants, PET); Salimpoor et al. (2011) (I believe 8 participants, PET with a dopamine tracer, plus fMRI); Mas-Herrero et al. (2014) on specific musical anhedonia and its prevalence. Check the Adele story: Michaeleen Doucleff, "Anatomy of a Tear-Jerker," *Wall Street Journal*, February 2012, and whether it quotes Sloboda. Check the timestamp of that section.
 </Callout>
+
+### Other routes to feeling
+
+Expectation explains a lot, but not everything. A sudden bang startles a newborn, who has no expectations to violate. A song from the summer you fell in love brings back the summer. A sad melody can sound sad, the way a sad voice does, to someone who has never heard anything like it. Psychologists separate the emotion music *expresses*, which you recognize ("this sounds sad"), from the emotion it makes you *feel*, and they list several routes to feeling besides prediction: reflexes, the body falling into step with the beat, learned associations, memories, catching the emotion you hear. <ChapterRef to="meaning" cap /> takes them up, along with how listeners recognize emotion in music at all. This chapter's claim is narrower: expectation is one of the main routes, and the one that the structure of music controls most directly.
 
 ## Familiarity, complexity, and boredom
 
@@ -357,20 +326,21 @@ Check Zajonc (1968), Peretz, Gaudreau & Bonnel (1998), Berlyne (1971), and the c
 
 ## The architecture of listening in time
 
-Volume I started with vibrations and ends with feelings. In between, the ear analyzes sound into frequencies (chapters <ChapterRef to="harmonics" n /> and <ChapterRef to="percept" n />), the brain regroups them into sources and streams (1.4) and judges how they fit together (1.5). This chapter adds time: memory holds what has passed, attention selects what to follow, and a learned statistical model predicts what's next. The feelings come partly from how those predictions fare and partly from other routes that bypass prediction altogether.
+Volume I started with vibrations and ends with feelings. In between, the ear analyzes sound into frequencies (chapters <ChapterRef to="harmonics" n /> and <ChapterRef to="percept" n />), the brain regroups them into sources and streams (<ChapterRef to="scene-analysis" />) and judges how they fit together (<ChapterRef to="consonance" />). This chapter adds time: memory holds what has passed, attention selects what to follow, and a learned statistical model predicts what's next. The feelings come partly from how those predictions fare, and partly from other routes that bypass prediction altogether.
 
 <DataTable title="Listening in time at a glance">
 
 | Process | What it does | Where it shows up later |
 |---|---|---|
-| Echoic and short-term memory | Holds a few seconds: the musical present | Melodic lines and their length (3.3); bars and patterns (2.2) |
-| Chunking and long-term memory | Holds patterns and pieces | Riffs, hooks, and repeated sections (5.5) |
-| Attention | Follows two or three streams; peaks on the beat | Texture and orchestration (4.4); groove (2.5) |
-| Statistical learning | Absorbs a style's probabilities | Melody (3.3); every harmony chapter |
-| Expectation (schematic, veridical, dynamic) | Predicts what and when | Tension (5.4); form (5.5) |
-| ITPRA and prediction errors | Turns predictions into feelings | Groove's sweet spot (2.5); builds and drops (5.4) |
-| Other emotion mechanisms | Reflexes, contagion, memory, and more | Timbre and production (Volume IV); music as a human system (Volume VI) |
-| Exposure and habituation | Liking rises with familiarity, then falls | Repetition versus contrast in form (5.5, 5.6) |
+| Echoic and short-term memory | Holds a few seconds: the musical present | Melodic lines and their length (<ChapterRef to="melody" n />); bars and patterns (<ChapterRef to="beat" n />) |
+| Chunking and long-term memory | Holds patterns and pieces | Riffs, hooks, and repeated sections (<ChapterRef to="form" n />) |
+| Attention | Follows two or three streams; peaks on the beat | Texture and orchestration (<ChapterRef to="orchestration" n />); groove (<ChapterRef to="groove" n />) |
+| Statistical learning | Absorbs a style's probabilities | Melody (<ChapterRef to="melody" n />); every harmony chapter |
+| Expectation (schematic, veridical, dynamic) | Predicts what and when | Tension (<ChapterRef to="tension" n />); form (<ChapterRef to="form" n />) |
+| ITPRA and prediction errors | Turns predictions into feelings | Groove's sweet spot (<ChapterRef to="groove" n />); builds and drops (<ChapterRef to="tension" n />) |
+| Chills | Peak moments: anticipation rewarded, then arrival | Builds and climaxes (<ChapterRef to="tension" n />); texture (<ChapterRef to="texture" n />) |
+| Other routes to feeling | Reflexes, associations, memories, and more | Meaning and emotion (<ChapterRef to="meaning" n />) |
+| Exposure and habituation | Liking rises with familiarity, then falls | Repetition versus contrast in form (<ChapterRef to="form" n />, <ChapterRef to="cyclic-forms" n />) |
 
 </DataTable>
 
@@ -384,14 +354,14 @@ Volume I started with vibrations and ends with feelings. In between, the ear ana
 5. Surprisal in bits, and what a model like IDyOM does with it.
 6. Schematic, veridical, and dynamic expectations, and why a known surprise still surprises (the Haydn).
 7. ITPRA, the prediction effect, and contrastive valence; why both surprise and uncertainty matter for pleasure.
-8. Perceived versus felt emotion, and the BRECVEMA mechanisms (expectation is one of eight).
+8. Why expectation is one route to feeling among several (the others are in <ChapterRef to="meaning" />).
 9. Chills: the triggers, the dopamine studies, and their limits.
 10. Mere exposure, habituation, and the inverted U.
 
 **Decisions for your rewrite:**
 
 - **The hook.** I opened with "why does patterned sound move people?" Alternatives: start with the tone-language experiment (the reader becomes the subject), or with the Haydn chord.
-- **How much to put here versus later.** ITPRA is also summarized in the tension chapter (5.4). Decide which chapter owns the full treatment; I've put the full version here and the tension chapter can shrink its summary to a refresher.
+- **How much to put here versus later.** ITPRA is also summarized in the tension chapter (<ChapterRef to="tension" />). Decide which chapter owns the full treatment; I've put the full version here and the tension chapter can shrink its summary to a refresher.
 - **How hard to lean on predictive processing.** It's an influential framework but also a very general one; critics say it can explain anything after the fact. Decide whether to present it as *the* theory or as one lens.
 - **Examples.** Swap in your own chills moment, your own "song that grew on me," and your own known surprise that still works.
 
@@ -417,15 +387,11 @@ Volume I started with vibrations and ends with feelings. In between, the ear ana
 - Cowan, N. (2001). The magical number 4 in short-term memory. *Behavioral and Brain Sciences*, 24(1), 87–114.
 - Darwin, C. J., Turvey, M. T., & Crowder, R. G. (1972). An auditory analogue of the Sperling partial report procedure. *Cognitive Psychology*, 3(2), 255–267.
 - Deutsch, D., Henthorn, T., & Lapidis, R. (2011). Illusory transformation from speech to song. *Journal of the Acoustical Society of America*, 129(4), 2245–2252.
-- Gabrielsson, A. (2002). Emotion perceived and emotion felt: Same or different? *Musicae Scientiae*, Special Issue 2001–2002, 123–147.
 - Gold, B. P., Pearce, M. T., Mas-Herrero, E., Dagher, A., & Zatorre, R. J. (2019). Predictability and uncertainty in the pleasure of music: A reward for learning? *Journal of Neuroscience*, 39(47), 9397–9409.
 - Grewe, O., Nagel, F., Kopiez, R., & Altenmüller, E. (2007). Listening to music as a re-creative process: Physiological, psychological, and psychoacoustical correlates of chills and strong emotions. *Music Perception*, 24(3), 297–314.
 - Huron, D. (1989). Voice denumerability in polyphonic music of homogeneous timbres. *Music Perception*, 6(4), 361–382.
 - Huron, D. (2006). *Sweet Anticipation: Music and the Psychology of Expectation*. MIT Press.
 - Jones, M. R., & Boltz, M. (1989). Dynamic attending and responses to time. *Psychological Review*, 96(3), 459–491.
-- Juslin, P. N. (2013). From everyday emotions to aesthetic emotions: Towards a unified theory of musical emotions. *Physics of Life Reviews*, 10(3), 235–266.
-- Juslin, P. N., & Laukka, P. (2003). Communication of emotions in vocal expression and music performance: Different channels, same code? *Psychological Bulletin*, 129(5), 770–814.
-- Juslin, P. N., & Västfjäll, D. (2008). Emotional responses to music: The need to consider underlying mechanisms. *Behavioral and Brain Sciences*, 31(5), 559–575.
 - Large, E. W., & Jones, M. R. (1999). The dynamics of attending: How people track time-varying events. *Psychological Review*, 106(1), 119–159.
 - Margulis, E. H. (2014). *On Repeat: How Music Plays the Mind*. Oxford University Press.
 - Mas-Herrero, E., Zatorre, R. J., Rodriguez-Fornells, A., & Marco-Pallarés, J. (2014). Dissociation between musical and monetary reward responses in specific musical anhedonia. *Current Biology*, 24(6), 699–704.
@@ -444,5 +410,5 @@ Volume I started with vibrations and ends with feelings. In between, the ear ana
 </div>
 
 <Callout kind="verify" title="references">
-Check every reference's details (volume, issue, pages, year), especially Gabrielsson 2002 (special issue pagination), Bharucha 1994 (chapter pages), Huron 1989 (pages), Cheung et al. 2019 (pages), and Gold et al. 2019.
+Check every reference's details (volume, issue, pages, year), especially Bharucha 1994 (chapter pages), Huron 1989 (pages), Cheung et al. 2019 (pages), and Gold et al. 2019.
 </Callout>
