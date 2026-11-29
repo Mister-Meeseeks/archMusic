@@ -2532,3 +2532,34 @@
     improvise within the cycle. The YouTube and Spotify releases are on
     different albums and may be different recordings; confirm, or replace one
     so both match. Check the recording date.
+
+- id: bsb-everybody
+  title: Everybody (Backstreet's Back)
+  artist: Backstreet Boys
+  year: 1997
+  youtube: 6M6samPEMpM        # BackstreetBoysVEVO, Official HD Video
+  spotify: 1di1BEgJYzPvXUuinsYJGP  # Backstreet's Back (European Version), Radio Edit, 3:45
+  search: Backstreet Boys Everybody Backstreet's Back
+  rights: embed-official
+  listened: false
+  notes: >-
+    The song Snowball the cockatoo danced to in Patel et al. (2009), who
+    played it at its original tempo and sped up and slowed down. The video
+    edit has a spoken intro; the radio edit starts with the music. Set cue
+    times by ear for the embed actually used.
+
+- id: sousa-stars-and-stripes
+  title: The Stars and Stripes Forever
+  artist: John Philip Sousa; "The President's Own" United States Marine Band
+  year: 1896
+  youtube: MVJRqp7OfH4        # United States Marine Band (official channel)
+  spotify: 27LWUpmP5CfLLBeqcRQrOx  # "Patriotic Music for All Occasions" (2008), US Military Bands / United States Marine Band, 3:38
+  search: Sousa Stars and Stripes Forever United States Marine Band
+  rights: embed-official
+  listened: false
+  notes: >-
+    A march, written for marching: the beat sits near the pace of a brisk
+    walk. The Spotify and YouTube entries are probably different
+    performances by the same band; check that the tempos are similar.
+    Performances by a US military band are probably public domain as works
+    of the US government; confirm before relying on that.

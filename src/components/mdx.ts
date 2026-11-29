@@ -114,6 +114,11 @@ import SamplingGrid from './figures/SamplingGrid.astro';
 import TraditionLab from './embeds/TraditionLab.astro';
 import KeyPatterns from './figures/KeyPatterns.astro';
 
+// v2-07
+import SyncLab from './embeds/SyncLab.astro';
+import CouplingLab from './embeds/CouplingLab.astro';
+import BodyMeter from './figures/BodyMeter.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -224,4 +229,9 @@ export const mdxComponents = {
   // v2-06
   TraditionLab,
   KeyPatterns,
+
+  // v2-07
+  SyncLab,
+  CouplingLab,
+  BodyMeter,
 };

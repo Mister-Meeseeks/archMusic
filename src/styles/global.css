@@ -1252,3 +1252,21 @@ main { padding: 0 1rem 6rem; }
 .pp-ring { fill: none; stroke: var(--rule); stroke-width: 0.8; }
 .pp-axis { stroke: var(--rule); stroke-width: 0.8; }
 .pp-arrow { fill: var(--ink); }
+
+/* v2-07 */
+.sync-early { fill: color-mix(in srgb, var(--tone-a) 7%, transparent); }
+.sync-silent { fill: color-mix(in srgb, var(--muted) 10%, transparent); }
+.w-play.sync-tap { min-width: 7rem; min-height: 3rem; justify-content: center; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.coupling-board { fill: var(--surface-2); stroke: var(--rule); stroke-width: 1.2; }
+.coupling-body { fill: var(--surface); stroke: var(--rule); stroke-width: 1.2; }
+.w-plot line.coupling-arm { stroke: var(--ink); stroke-width: 2.2; }
+.coupling-weight, .coupling-dot { stroke: var(--surface); stroke-width: 1; }
+.coupling-weight.m0, .coupling-dot.m0 { fill: var(--tone-a); }
+.coupling-weight.m1, .coupling-dot.m1 { fill: var(--tone-b); }
+.coupling-weight.m2, .coupling-dot.m2 { fill: var(--match); }
+.coupling-weight.m3, .coupling-dot.m3 { fill: var(--rough); }
+.coupling-weight.m4, .coupling-dot.m4 { fill: var(--c-check); }
+.coupling-weight.m5, .coupling-dot.m5 { fill: var(--accent); }
+.coupling-weight.m6, .coupling-dot.m6 { fill: var(--muted); }
+.coupling-weight.m7, .coupling-dot.m7 { fill: var(--ink); }
+.fig .fig-faint { opacity: 0.45; }
