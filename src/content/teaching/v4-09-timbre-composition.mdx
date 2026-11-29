@@ -1,0 +1,483 @@
+---
+title: "Timbre-Driven Composition: From Spectralism to Modern Pop"
+volume: 4
+chapter: 9
+summary: What happens when timbre stops being the color a piece is painted in and becomes the material it's made of. Schoenberg's "Farben," musique concrète and the Cologne studio, the spectral composers who rebuilt a trombone note out of an ensemble, drones and sound masses, the pop records you can name from a quarter of a second, and what the research says about whether a sequence of timbres can carry structure the way a melody does.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [frequency, pitch, sine-wave, harmonics, spectrum, fourier, timbre, inharmonicity, formant, timbre-space, spectral-centroid, spectral-flux, attack-transient, spectrogram, klangfarbenmelodie, fusion, auditory-scene-analysis, auditory-stream, grouping, masking, beats, roughness, consonance, critical-band, cluster, drone, octave, semitone, interval, cents, microtone, equal-temperament, just-intonation, note-names, register, chord, contour, atonality, integral-serialism, orchestration, doubling, timbral-blend, synthesizer, oscillator, filter, lfo, envelope, additive-synthesis, subtractive-synthesis, fm-synthesis, granular-wavetable, sampling, sampler, multitrack-recording, reverb, gated-reverb, mixing, sidechain, pitch-correction, missing-fundamental, octave-equivalence, frequency-ratio, major-minor, subdivision, groove, phase, standing-wave, resonance, key, tonic, melodic-transformation, cantus-firmus, canon, absolute-pitch, exciter-resonator, overtone-singing, twelve-tone-row, chopping, vibrato, sequencer, tempo, beat, texture, decibel]
+lintIgnore: [root, resolution, meter, tension, musical-borrowing, phasing] # "25th root of 5" (arithmetic); "resolution" in the hearing sense; "Meter" and "musical tension" only in reference titles (tension is taught in v5-03); "interpolation" between spectra, not musical borrowing; a "phasing" bass (detuned beating), not Reich's phasing
+introduces: [musique-concrete, elektronische-musik, spectral-music, instrumental-synthesis, micropolyphony, timbral-analogy, sonic-signature, supersaw, wobble-bass]
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the others. This is the last chapter of Volume IV, and it's meant to gather the volume up: every earlier chapter treated timbre as how a note sounds; this one asks what happens when the sound itself is what the piece is about. Two new labs. **Orchestrate a spectrum** is a Grisey-style score of one sound: you hand the partials of a brass-like low E to separate players and decide when they enter, how they're tuned, and how loosely they play, and you can hear one timbre turn into a chord. **A melody in tone color** lets you write a tune that moves only in brightness, test yourself on it, and hear Wessel's illusion, where timbre overrules pitch. Headphones help a lot for both. Then write your version in `src/content/chapters/v4-09-timbre-composition.mdx`.
+
+The chapter leans on <ChapterRef to="percept" /> (timbre space), <ChapterRef to="scene-analysis" /> (fusion and streaming), <ChapterRef to="consonance" /> (roughness and inharmonic spectra), <ChapterRef to="orchestration" /> (the *Boléro* mixture), and <ChapterRef to="synthesis" /> (additive and FM synthesis). It tries hard not to repeat <ChapterRef to="technology" />, which tells the stories of the 808, Auto-Tune and the studio as instrument; here they appear only as examples of one idea.
+</Callout>
+
+## The question
+
+A trombone plays a low E, as loud as it can, with a double bass hitting the E an octave below. Then, as the trombone fades, other instruments come in one by one from low to high: a clarinet a twelfth above, a cello on a G♯ two octaves and a third up, then higher instruments on stranger pitches, some of them a quarter tone off any note on a piano. For a few seconds you hear a chord being built. Then, as everything holds, the chord seems to melt into something else: one huge, glowing sound that resembles the trombone without being it. That's the opening of Gérard Grisey's *Partiels* (1975), and every note in it was taken from a machine analysis of the trombone's spectrum.
+
+Now a different experience. A song comes on the radio and you know what it is before the singer has sung a word, maybe before a single beat has gone by. You didn't recognize a melody or a chord progression: there wasn't time. You recognized a *sound*.
+
+These look like opposite ends of music, a Parisian ensemble piece and a pop record. They're the same idea. Through most of the history of Western composition, the "music" was the notes, pitches and rhythms on paper, and timbre was the color those notes were painted in: you could reorchestrate a piece, or play a song on a different instrument, and it remained the same piece. This chapter is about music where that stops being true, where the timbre is the material and changing it changes the work. It asks three questions: how composers got there, what the techniques are, and whether a listener can actually follow structure built out of timbre the way they follow a melody.
+
+## Color becomes the subject
+
+### "Farben"
+
+The first famous experiment is a chord that barely moves. The third of Arnold Schoenberg's Five Orchestral Pieces, Op. 16 (1909), later titled "Farben" ("colors"), is built for long stretches on one five-note chord, C–G♯–B–E–A, that shifts by small steps while the instruments holding it keep changing: flutes and clarinets give way to bassoon, horn and viola, and back, overlapping so that you never quite hear an entry. Schoenberg's note in the score asks the conductor not to balance the sound or bring out individual parts, and says the chord changes should be so gentle that only the change of color is noticed.
+
+<ListeningCue track="schoenberg-farben" start="0:00" end="1:00">
+Listen to the chord rather than for a melody. It hardly changes in pitch; what changes, every few seconds, is its color, as one group of instruments fades into another. Does the chord seem to "breathe"?
+</ListeningCue>
+
+Two years later, at the end of his *Harmonielehre*, Schoenberg named the idea behind it: *Klangfarbenmelodie*, a melody of tone colors (<ChapterRef to="percept" />). If a succession of pitches can make a melody, he asked, why not a succession of timbres? Webern's 1935 orchestration of Bach's six-part Ricercar, heard in <ChapterRef to="orchestration" />, is the version most people know: the pitches are Bach's, but the line is cut into fragments of two or three notes, each in a different instrument. "Farben" is closer to Schoenberg's dream: almost no pitch melody at all.
+
+<Callout kind="verify" title="Farben">
+Check: the chord (often given as C–G♯–B–E–A, with the opening scored for two flutes, clarinet, bassoon and viola, alternating with English horn, bassoon, horn, trumpet and bass); the title history (the movement titles were added at the publisher's request in 1912; "Farben" or "Sommermorgen an einem See: Farben"); the wording of Schoenberg's performance note; and whether scholars count it as Klangfarbenmelodie (it's disputed, as <ChapterRef to="orchestration" /> noted). The *Harmonielehre* date is 1911.
+</Callout>
+
+### Debussy and Varèse
+
+Debussy is often credited with letting color lead. In *Prelude to the Afternoon of a Faun* (heard in <ChapterRef to="orchestration" />) and especially in the ballet *Jeux* (1913), themes dissolve into shifting orchestral surfaces, and what you follow from moment to moment is often a change of instrumental color and register rather than a developing tune. Later composers, Boulez and the spectralists among them, pointed to *Jeux* as a starting point.
+
+Edgard Varèse went further and changed the vocabulary. He called music "organized sound" and himself a "worker in rhythms, frequencies, and intensities." *Ionisation* (1931) is scored for thirteen percussionists, two of them playing sirens. Most of its instruments have no definite pitch, so the piece is built from contrasts of attack, resonance, register and noise: the sliding wail of the sirens against dry wood and metal, with pitched sounds (piano, chimes, glockenspiel) held back until the end. Varèse spent decades waiting for electronic instruments that could give him sounds no orchestra could, and got them only near the end of his life, in the *Poème électronique* for the Philips Pavilion at the 1958 Brussels World's Fair.
+
+<ListeningCue track="varese-ionisation" start="0:00" end="1:00">
+No melody and almost no definite pitches. Follow the families of sound instead: the sirens' slow rise and fall, the dry rattles and wood, the deep drums. The "themes" are rhythms and colors.
+</ListeningCue>
+
+<Callout kind="verify" title="Debussy and Varèse">
+Check: Debussy's *Jeux* (1913) and its reputation among postwar composers (Boulez, Eimert's analysis in *Die Reihe* 5); Varèse's phrases "organized sound" and "a worker in rhythms, frequencies, and intensities" (from "The Liberation of Sound," lectures from 1936 onward, compiled by Chou Wen-chung, *Perspectives of New Music*, 1966); *Ionisation*'s scoring (13 players, 2 sirens, piano, chimes and glockenspiel entering near the end) and date (1929–31); and the *Poème électronique* (1958).
+</Callout>
+
+### Composing with recordings: musique concrète
+
+In 1948 Pierre Schaeffer, an engineer at French radio, recorded locomotives at a Paris depot and assembled the recordings, using disc-cutting lathes, into a three-minute piece, the *Étude aux chemins de fer*. He looped short fragments by cutting a groove that closed on itself, changed their speed, played them backward, and set them against each other. He called the result **musique concrète**, "concrete music": music made directly from recorded sound, rather than written in abstract notation for performers.
+
+<ListeningCue track="schaeffer-chemins-de-fer" start="0:00">
+Three minutes of trains. Notice when you stop hearing "a train" and start hearing rhythms, pitches and textures: a whistle as a pitch, wheels as a pattern. That shift is what Schaeffer was after.
+</ListeningCue>
+
+Schaeffer's most influential idea was about listening. He called each recorded fragment a *sound object* (*objet sonore*), and asked listeners to practice **reduced listening**: hearing the sound for its own shape (its attack, its grain, how its spectrum changes) rather than for what made it or what it means. The word he borrowed for sound heard without seeing its cause was *acousmatic*. That's a direct challenge to the ear's habits. <ChapterRef to="scene-analysis" cap /> described an auditory system built to identify *sources*; reduced listening asks you to stop doing that. Every chopped break and flipped sample of <ChapterRef to="sampling" /> descends from these experiments, though hip-hop producers usually *want* you to recognize the source.
+
+### Composing the timbre itself: the Cologne studio
+
+A few years later, at the West German Radio studio in Cologne, composers took the opposite route. Instead of recording the world, they built sounds from scratch out of the simplest material there is: sine waves. This was **elektronische Musik**, and its premise came straight from <ChapterRef to="harmonics" />: if every sound is a sum of sine waves (<Term id="fourier">Fourier</Term>), a composer who controls the sine waves controls timbre itself, not just which instrument plays.
+
+Karlheinz Stockhausen's *Studie II* (1954) is the textbook case. Every sound in it is a mixture of five sine tones, recorded one by one on tape and combined, with their frequencies drawn from a scale Stockhausen invented (steps of the 25th root of 5, rather than any musical interval). The mixtures aren't harmonic, so they don't fuse into ordinary pitched tones; they sound like small, bell-like or noisy chords. It's <Term id="additive-synthesis">additive synthesis</Term> (<ChapterRef to="synthesis" />), done by hand with tape, two decades before computers made it easy, and it was the first electronic piece to be published as a score.
+
+<ListeningCue track="stockhausen-studie-ii" start="0:00" end="1:00">
+Every sound you hear is five sine waves added together. Listen to how "in between" they are: not quite notes, not quite chords, not quite noise. (This is a fan upload; the Spotify link is the original tape.)
+</ListeningCue>
+
+The two studios argued fiercely at first, recorded sound against synthesized sound, and then merged. Stockhausen's *Gesang der Jünglinge* (1955–56) blended a boy's recorded voice with electronic tones so that each seemed to turn into the other.
+
+<Callout kind="verify" title="the early studios">
+Check: the *Étude aux chemins de fer* (recorded at the Batignolles depot; broadcast in October 1948 as one of the *Cinq études de bruits*) and Schaeffer's equipment (disc lathes and the "closed groove" loop); *objet sonore*, *écoute réduite* and *acousmatique* (Schaeffer's *Traité des objets musicaux*, 1966; the term "acousmatic" via Jérôme Peignot and the Pythagorean story); the Cologne studio (founded 1951–53, Herbert Eimert, Werner Meyer-Eppler); *Studie II*'s construction (five-tone mixtures, the 25th root of 5, 81 frequencies, the published score of 1956); and *Gesang der Jünglinge* (1955–56).
+</Callout>
+
+<DataTable title="Four ways of making timbre the subject, 1909–1956">
+
+| Approach | Example | What's composed | What it borrows from this volume |
+|---|---|---|---|
+| A chord whose color changes | Schoenberg, "Farben" (1909) | The order and overlap of instrumental colors | Blend and doubling (<ChapterRef to="orchestration" />) |
+| Percussion and noise | Varèse, *Ionisation* (1931) | Attacks, registers, pitched against unpitched | Instrument families (<ChapterRef to="instruments" />) |
+| Recorded sound as material | Schaeffer, *Étude aux chemins de fer* (1948) | Fragments of recordings, looped, reversed, sped up | Sampling (<ChapterRef to="sampling" />) |
+| Sound built from sine waves | Stockhausen, *Studie II* (1954) | Every partial of every sound | Additive synthesis (<ChapterRef to="synthesis" />) |
+
+</DataTable>
+
+## Spectralism
+
+### Music from inside the sound
+
+By the 1970s, two young French composers had a complaint about the music around them. Gérard Grisey and Tristan Murail, both students of Olivier Messiaen, felt that the serial music of <ChapterRef to="post-tonal" /> treated sounds as abstract points in a grid (a pitch, a duration, a loudness, each chosen by a series) and ignored what sounds actually are and how they're heard. In 1973 they and others founded an ensemble, L'Itinéraire, to play music that started from the opposite end: from the physics of sound and the psychology of hearing. "We are musicians," Grisey wrote, "and our model is sound, not literature; sound, not mathematics; sound, not theater."
+
+The result came to be called **spectral music**, or spectralism. Its core move is simple to state. Take a real sound, analyze its spectrum (<ChapterRef to="harmonics" />) with the electronic tools of the day, and use the frequencies you find as the pitches of the piece. Harmony is then not a choice among the twelve notes, but a set of partials; and because partials can belong to harmonic spectra, to <Term id="inharmonicity">inharmonic</Term> ones, or dissolve into noise, a spectral piece can move continuously between a fused timbre, a chord, and noise.
+
+### Instrumental synthesis
+
+The central technique is **instrumental synthesis**: additive synthesis, but with an ensemble instead of oscillators. Each partial of the model sound is given to a different instrument, at the right pitch and at a loudness that matches the partial's strength. Played together, the instruments should rebuild the sound.
+
+You've met a small version of this already. In <ChapterRef to="orchestration" />, Ravel's *Boléro* gave a horn tune two piccolos and a celesta on the horn's 3rd, 4th, 5th and 8th harmonics, and listeners hear one strange new instrument instead of four. Instrumental synthesis scales that up and turns it inside out. Ravel used the harmonic series to *color* a tune; Grisey makes the harmonic series the *subject*, and unfolds it slowly enough that you can watch the sound being assembled.
+
+It can never be a perfect copy, and that's the point. Every instrument playing a partial brings its own harmonics, its own attack and its own vibrato, so the ensemble's sound is a spectrum made of spectra. And the players' pitches have to be rounded to notes they can play. The result sits between the two things the ear knows how to hear: a single sound with a timbre, and several sounds making a chord. <ChapterRef to="scene-analysis" cap /> gave the cues that decide which one you hear (harmonicity, common onset, common fate), and spectral composers write directly on those cues.
+
+### How *Partiels* works
+
+*Partiels* is scored for eighteen players: winds, horns, a trombone, accordion or electric organ, percussion and strings. Here's its opening, step by step.
+
+1. **The model.** Grisey had a fortissimo trombone E2 (about 82 Hz) analyzed with a sonogram, an early analog version of the <Term id="spectrogram">spectrogram</Term> of <ChapterRef to="envelopes" />, which showed which partials were present, how strong each was, and when each appeared.
+2. **The attack.** The piece opens with that trombone note itself, with the double bass reinforcing the fundamental an octave lower on its open E string.
+3. **The resonance.** As the trombone fades, the ensemble enters, playing selected partials of the analyzed spectrum: the clarinet on the 3rd partial (a twelfth above), the cello on a G♯ for the 5th, and so on upward. They enter **from low to high**. That's the trombone's own behavior, slowed down enormously: in brass attacks the upper partials build up slightly later than the lower ones (<ChapterRef to="envelopes" />). The loudness marked for each instrument follows the partial's strength in the analysis.
+4. **The tuning.** Each partial is rounded to the nearest quarter tone. That keeps the 7th, 11th and 13th partials near their true positions, which equal temperament would miss by 30 to 50 <Term id="cents">cents</Term>.
+5. **The cycle.** The gesture (attack, resonance, fading away) repeats, but it doesn't repeat exactly. Over the following minutes, each return pushes the spectrum further from the harmonic series and toward inharmonicity and noise, then back. Grisey thought of this as a kind of breathing, the alternation of tension and relaxation built from how *harmonic* the sound is, in place of tonal harmony's movement away from and back to a home key.
+
+<ListeningCue track="grisey-partiels" start="0:00" end="1:30">
+The opening. Listen for three stages: the trombone and bass attack; the entries climbing upward, which you can hear as separate notes; and the moment, as everything holds, when the notes stop sounding like a chord and start sounding like one bright, slightly unstable tone. Then listen for the next cycle starting, and for how it differs.
+</ListeningCue>
+
+<Callout kind="verify" title="Partiels">
+Hasegawa (2009, drawing on Fineberg 2000) is my main source for steps 1–3: the fortissimo trombone E2, the bass octave below, the low-to-high entries matching selected partials (clarinet on the 3rd, cello G♯ on the 5th), loudness markings and entry order taken from the analysis, and the link to brass attacks. Check: the instrumentation (2 flutes, oboe, 2 clarinets, bass clarinet, 2 horns, trombone, accordion or electric organ, 2 percussion, 2 violins, 2 violas, cello, double bass); quarter-tone rounding; which partials Grisey chose (Wikipedia says the 5th and 9th are louder than the lower partials; check against the score or Fineberg); the description of the later cycles moving toward inharmonicity and noise (check Rose 1996, Féron's chapter, or Grisey's own notes); the "breathing" image; the Grisey quotation (usually cited from his "La musique: le devenir des sons," 1982, or the *Darmstädter Beiträge*); and the founding of L'Itinéraire in 1973 (with Michaël Lévinas, Roger Tessier and Hugues Dufourt; Dufourt is usually credited with the term "musique spectrale," 1979).
+</Callout>
+
+Here is a score of one sound. The lab isn't Grisey's analysis (it uses a generic brass-like spectrum on the same E), but it has the four things he was composing with: when each partial enters, how it's tuned, who plays it, and how exactly.
+
+<SpectralLab preset="partiels" title="Orchestrate a spectrum" />
+
+<Callout kind="try">
+1. Start with **One tone**: sixteen sine waves, exactly harmonic, starting together. You hear one low, brassy tone, not sixteen. (On small speakers the 82 Hz fundamental is missing, and you still hear the low E: the missing fundamental of <ChapterRef to="percept" />.)
+2. **Unfolding**: the same sixteen sines, entering one by one over six seconds. Each entry is heard as a new note, because it has its own onset. Now listen to the end, when they've all been sounding together for a couple of seconds. Do they start to merge back into one tone?
+3. **Partiels-style**: the model sound first, then instruments on the partials, rounded to quarter tones, entering over four seconds and played a little loosely. Compare it with step 2. The instruments' own harmonics and vibrato make each partial more of a separate "someone."
+4. **A chord**: partials 3–12 only, all entering together, rounded to semitones and played loosely. Look at the readout: the rounding moves the 11th partial by about 50 cents. Does this sound like a timbre, or like a chord on an out-of-tune organ? Now set **Tuning** to Exact and **Looseness** to 0 and listen to it pull back toward one sound.
+5. Pick any setting and click partial chips to remove some partials. With only partials 4–8 you have a major chord with a minor seventh (more or less); with all of them, a timbre.
+</Callout>
+
+<Callout kind="check">
+In step 4, the same ten frequencies can be heard as a single timbre or as a chord. Name the three things you changed to move between them, and the grouping cue each one works on.
+
+<Answer>
+**Tuning** (exact against rounded to semitones) works on *harmonicity*: partials that sit exactly on one harmonic series are grouped into one sound, and mistuned ones start to stand apart (the fusion lab of <ChapterRef to="scene-analysis" /> showed the same with one harmonic). **Looseness** works on two cues: *common onset* (the jittered entries give each partial its own start) and *common fate* (independent vibrato makes each partial wobble on its own instead of with the others). The third is **who plays it**: sine waves have nothing of their own, while an instrument's own harmonics, attack and vibrato mark it as a separate source. Spectral composers write on all three: the sound fuses when the cues agree, and separates when they're contradicted.
+</Answer>
+</Callout>
+
+### The harmony–timbre continuum
+
+The lab shows why the spectralists stopped thinking of harmony and timbre as different things. A chord is a set of frequencies, and so is a timbre. Which one you hear depends on how they're arranged: how harmonic they are, how close together, whether they start together and move together. Between "one note with a timbre" and "a chord of separate notes" there isn't a boundary, but a continuum that a composer can move along.
+
+Inharmonic spectra make the continuum richer. <ChapterRef to="consonance" cap /> showed, following Sethares, that a sound's spectrum decides which intervals sound smooth against it: with stretched partials, the smooth "octave" itself moves. Spectral composers exploited the same physics from the composing side. Tristan Murail's orchestral piece *Gondwana* (1980) is built from bell-like inharmonic spectra, computed with the formulas of <Term id="fm-synthesis">FM synthesis</Term> (<ChapterRef to="synthesis" />), and over the piece those bell chords gradually change into brass-like harmonic spectra and back. Murail also used *frequency shifting*: adding the same number of hertz to every partial, which keeps the spacing but destroys the harmonic ratios, so a familiar spectrum turns metallic.
+
+<ListeningCue track="murail-gondwana" start="0:00" end="2:00">
+The opening chords. Each one is voiced and balanced like a bell's spectrum, with a loud attack and a long decay. Do they sound like chords, like enormous bells, or something in between? (A fan upload; I couldn't find *Gondwana* on Spotify.)
+</ListeningCue>
+
+<Callout kind="try">
+Back in the lab, choose **Bent spectrum**. The partials are stretched (each lands a little higher than the true harmonic, increasingly so toward the top), but they still start together and stay steady. It sounds like a bell or a gong, with no single clear pitch. Slide **Bend the series** back toward 0 and listen for the moment it turns into a pitched tone again; then push it the other way, to compressed.
+</Callout>
+
+Kaija Saariaho, a Finnish composer who worked at IRCAM in Paris from the early 1980s, took the idea in another direction. In a 1987 essay she proposed replacing the old axis between consonance and dissonance with an axis between *sound* and *noise*: smooth, clear, periodic sounds at one end, grainy, breathy, noisy ones at the other, with tension rising toward noise. In *Lichtbogen* (1986), for nine players and live electronics, inspired by the northern lights, a flute's breath, string players pressing hard with the bow, and computer analysis of instrumental sounds all move along that axis.
+
+<ListeningCue track="saariaho-lichtbogen" start="0:00" end="2:00">
+Listen for the move between clear tones and breath or scratch: the flute's air noise, string sounds that thicken into grain. In Saariaho's terms, that's where the tension is.
+</ListeningCue>
+
+<Callout kind="verify" title="Murail and Saariaho">
+Check: *Gondwana* (1980, commissioned for Darmstadt?), its use of FM-derived bell spectra and the gradual transformation toward brass-like spectra (Murail's own account in "Spectra and pixies," 1984, and Fineberg 2000); frequency shifting as a Murail technique (it's central to *Désintégrations*, 1982, and later works); Saariaho's essay "Timbre and harmony: Interpolations of timbral structures" (*Contemporary Music Review* 2(1), 1987) and its sound–noise axis; *Lichtbogen*'s scoring and date (1985–86; nine players and live electronics) and the northern-lights story.
+</Callout>
+
+### What a listener hears
+
+How much of this a listener actually perceives is an open and fair question. Robert Hasegawa, writing about Grisey, points out that the partials of a spectral chord are played by instruments with spectra of their own, rounded to quarter tones, balanced by players in a hall. What reaches the ear is not the trombone, but, as he puts it, a hybrid in which you can hear both the instruments and their fusion. Spectral composers mostly agree; they wanted that ambiguity. But it means the claim "the harmony is the trombone's spectrum" is a claim about where the notes *came from*, not about what is heard. The analysis is a source, like a cantus firmus or a tone row (<ChapterRef to="post-tonal" />), and what matters to a listener is whether the result sounds the way it does for reasons they can hear. Here, unusually, there's a good argument that they can: the cues that make the opening of *Partiels* fuse and split are exactly the ones experiments have measured.
+
+<Callout kind="verify" title="Hasegawa">
+Check the paraphrase against Hasegawa (2009), "Gérard Grisey and the 'nature' of harmony," *Music Analysis* 28(2–3), especially the passage on a hybrid sonority in which both the instruments and their fusion can be heard.
+</Callout>
+
+## Timbre as form: mass, stillness, drone
+
+Spectralism is one way to make timbre carry a whole piece. It's not the only one. A group of composers and musicians, very different from one another, found that if you take away most of what normally holds attention (melody, harmonic movement, regular beats), attention moves inside the sound.
+
+### Sound masses
+
+György Ligeti's *Atmosphères* (1961), heard in <ChapterRef to="consonance" />, fills the orchestra with clusters so dense that dissonance stops registering as dissonance and becomes a texture. Ligeti's technique for keeping that mass alive he called **micropolyphony**: dozens of individual lines, each written out in detail, packed so closely in pitch and moving in such similar rhythms that no one can follow any of them. You hear the mass, not the lines. What moves is the mass's color, density and register. In *Lontano* (1967), a slow canon in many voices makes a fog of sound that every so often clears, as if a lens were coming into focus, onto a few open intervals. How texture steers attention is <ChapterRef to="texture" />'s subject; the point here is that the form of *Lontano*, its sense of going somewhere, is made almost entirely of changes in timbre and density.
+
+<ListeningCue track="ligeti-lontano" start="0:00" end="2:00">
+A single note, then a slowly widening mass of string and wind lines. Try to follow one line; you can't. Then listen to the whole changing color, which is what the piece asks you to follow. (Kubrick used *Lontano* in *The Shining*.)
+</ListeningCue>
+
+### One note
+
+Giacinto Scelsi's *Quattro pezzi su una nota sola* ("Four pieces on a single note," 1959) does exactly what it says. Each piece for chamber orchestra centers on one pitch. What changes is everything else about that pitch: microtonal inflections just above and below it, which create slow beating (<ChapterRef to="consonance" />); changes of instrument, mute, vibrato and dynamic; octave doublings that brighten it. It's Klangfarbenmelodie taken to its limit, a melody with no pitch movement at all.
+
+<ListeningCue track="scelsi-quattro-pezzi" start="0:00" end="1:30">
+The first piece, on F. Listen to how much happens inside one note: the slow wavering of microtonal neighbors, colors entering and leaving.
+</ListeningCue>
+
+Scelsi composed by improvising at the piano or on an early electronic keyboard, recording the results on tape and having assistants transcribe and orchestrate them. After his death, one of them, Vieri Tosatti, claimed he had effectively written the pieces. How to count authorship in that working method is still debated.
+
+<Callout kind="verify" title="Ligeti and Scelsi">
+Check: Ligeti's own definition of micropolyphony and which works it fits best (*Atmosphères* or the later *Requiem* and *Lontano*; see <ChapterRef to="texture" />'s verify note); *Lontano* (1967) as a canon, its use in *The Shining* (1980); *Quattro pezzi* (1959; pieces on F, B, A♭ and A?); Scelsi's working method (improvisations on the Ondiola, transcribed by assistants) and Tosatti's 1989 claim.
+</Callout>
+
+### Drones
+
+A <Term id="drone">drone</Term> is the most stripped-down timbral form. Hold one sound long enough and you begin to hear what's inside it: individual partials coming forward and receding as you move your head, beats between near-unison tones, combination tones. Several traditions arrived here independently.
+
+- **La Monte Young**, an American composer of the 1960s, built pieces from sustained tones in <Term id="just-intonation">just intonation</Term>, so that their harmonics line up exactly and the beating disappears. His *Dream House* installations in New York are rooms of continuously sounding sine-wave chords, where the sound changes as you walk through the room's standing waves.
+- **Éliane Radigue**, who had worked with Schaeffer and Pierre Henry in Paris, spent decades on one synthesizer, the ARP 2500, making hour-long drones that change so slowly you notice only that they *have* changed. Her *Trilogie de la Mort* (1985–93) is three such pieces.
+- **Sunn O)))**, a band formed in the late 1990s, does the same thing with electric guitars and bass, tuned very low and played through stacks of amplifiers at enormous volume. At that level and that register the sound is felt as much as heard, and the music is in the slow movement of distortion, feedback and overtones.
+
+<ListeningCue track="radigue-kyema" start="0:00" end="5:00">
+Five minutes of a sixty-minute piece. Don't wait for an event. Listen to the partials inside the drone, and notice, after a while, that the sound isn't the one it was a few minutes ago.
+</ListeningCue>
+
+<ListeningCue track="sunn-o-it-took-the-night-to-believe" start="0:00" end="2:00">
+Guitar drones at the bottom of the range, very slow, very distorted. Turn it up as far as is safe. The "melody," if there is one, is the overtones moving inside the distortion.
+</ListeningCue>
+
+Brian Eno's ambient music, from *Discreet Music* (1975) and *Music for Airports* (1978), is a gentler relative. It's built from loops and slow processes, which <ChapterRef to="cyclic-forms" /> covers. What links it to this section is Eno's aim: music that could be listened to or ignored, so that the color of the sound, rather than any event in it, is what fills the room.
+
+<Callout kind="verify" title="drone">
+Check: La Monte Young's just-intonation work (the Theatre of Eternal Music, from 1962; *The Well-Tuned Piano*; the *Dream House*, with Marian Zazeela, since 1993 at the MELA Foundation); Radigue's time at the Studio d'Essai with Schaeffer and Henry, the ARP 2500, *Trilogie de la Mort* (*Kyema* 1988, *Kailasha*, *Koumé*, finished 1993); Sunn O))) (Stephen O'Malley and Greg Anderson, from 1998; the influence of the band Earth); and Eno's dates and his "as ignorable as it is interesting" liner note to *Music for Airports*.
+</Callout>
+
+<DataTable title="Ways timbre carries a whole piece" caption="Each approach removes most of what normally carries form, and lets timbre take over.">
+
+| Approach | What's taken away | What carries the form | Examples |
+|---|---|---|---|
+| Changing colors on a near-static chord | Melody, harmonic movement | The sequence of instrumental colors | Schoenberg, "Farben" |
+| Instrumental synthesis | The distinction between chord and timbre | How harmonic, inharmonic or noisy the sound is | Grisey, *Partiels*; Murail, *Gondwana* |
+| Sound mass | Individually audible lines | Density, register, color of the mass | Ligeti, *Atmosphères*, *Lontano* |
+| One note | Pitch movement | Microtonal inflection, instrument, vibrato | Scelsi, *Quattro pezzi* |
+| Drone | Events | Partials, beating, slow spectral change | Young, Radigue, Sunn O))) |
+| Recorded sound | Instruments and notation | Sound objects, heard for their shape | Schaeffer, Henry |
+
+</DataTable>
+
+## The sound is the hook
+
+### Recognizing a record in a fraction of a second
+
+Popular music arrived at timbre-as-material by a different road: the recording studio. Once the record, not the song, became the work (<ChapterRef to="technology" />), the sound of the record became part of what was composed, and very often the part that listeners recognize first.
+
+There's good evidence for how fast that recognition is. In 1999 Glenn Schellenberg and colleagues played listeners clips of hit songs just 100 or 200 milliseconds long, far too short for a melody, a chord change, or even a single beat. Listeners matched them to song titles better than chance, and performance dropped when the clips were played backward or filtered, which disturbs timbre while keeping the overall spectrum or its timing. Carol Krumhansl's "Plink" study (2010) used 300- and 400-millisecond clips of popular songs; listeners often named the artist and title, and could place songs in their decade. Robert Gjerdingen and David Perrott found that listeners could classify genre from a quarter of a second. Nothing in a quarter of a second is a tune. It's a sound: a voice, a mix, a drum, a synthesizer patch.
+
+Call a sound that identifies a record, an artist or a genre on its own a **sonic signature**. The earlier chapters of this volume are, among other things, a catalog of them.
+
+<DataTable title="Signature sounds" caption="Each is a timbre that names a style on its own. The chapter column says where the sound is explained.">
+
+| Sound | How it's made | Where it's explained | Named a style |
+|---|---|---|---|
+| Acid squelch | Resonant low-pass filter swept by hand on a looping bass line | <ChapterRef to="synthesis" /> | Acid house |
+| 808 kick | A decaying, pitched analog drum sound, long enough to be a bass | <ChapterRef to="technology" /> | Electro, Miami bass, trap |
+| Gated reverb | A huge room cut off abruptly by a noise gate | <ChapterRef to="recording" /> | 1980s pop drums |
+| Hard pitch correction | Auto-Tune set to correct instantly | <ChapterRef to="technology" /> | Late-1990s pop to modern hip-hop |
+| Sidechain pumping | The whole mix ducking under every kick | <ChapterRef to="mixing" /> | French house, EDM |
+| Chopped break | A sampled drum break, cut up and resequenced | <ChapterRef to="sampling" /> | Jungle, drum and bass |
+| Supersaw | Seven detuned sawtooth waves | This chapter | Trance |
+| Reese bass | Two detuned sawtooth basses beating slowly | This chapter | Drum and bass |
+| Wobble bass | A bass filter swept by a tempo-locked LFO | This chapter | Dubstep |
+
+</DataTable>
+
+<Callout kind="verify" title="thin-slice recognition">
+Check: Schellenberg, Iverson & McKinnon (1999), *Psychonomic Bulletin & Review* 6(4): 100 and 200 ms excerpts of five popular songs, above-chance matching, and which manipulations (reversal, low-pass filtering) hurt performance at which durations; Krumhansl (2010), "Plink: 'Thin slices' of music," *Music Perception* 27(5): 300 and 400 ms clips, the proportion of correct artist and title identifications (I believe roughly a quarter at 400 ms), and the decade judgments; Gjerdingen & Perrott (2008), *Journal of New Music Research* 37(2): genre judgments from 250 ms. The table's "named a style" column is my shorthand.
+</Callout>
+
+### Detuned stacks: the supersaw and the Reese bass
+
+Two of the most recognizable sounds in dance music are built from the same piece of physics as <ChapterRef to="consonance" />'s first lab: **beats**. Two sawtooth oscillators a few cents apart drift in and out of phase; every pair of their harmonics beats, and the higher harmonics beat faster. The result is a sound that seems to move and swirl although it's holding still.
+
+Put two such saws in the bass and you get the **Reese bass**, named after "Just Want Another Chance" (1988), a record Kevin Saunderson released under the name Reese. Its slowly phasing, growling bass was taken up by the drum-and-bass producers of the mid-1990s, who made it the genre's signature. Stack seven saws, spread wider, and you get the **supersaw**: Roland built one into its JP-8000 synthesizer in 1997, and its shimmering wall of sound became the lead and pad of trance music. <ChapterRef to="synthesis" cap />'s pad preset, two saws detuned, is the same idea at its smallest.
+
+<ListeningCue track="reese-just-want-another-chance" start="0:00" end="1:00">
+Listen to the bass: one sustained line that seems to rotate or twist, because two slightly detuned oscillators are beating against each other. That sound has a genre's worth of descendants.
+</ListeningCue>
+
+### The wobble and the growl
+
+Dubstep, which grew up in South London in the early 2000s, made its signature from a <Term id="lfo">low-frequency oscillator</Term> (<ChapterRef to="synthesis" />). The **wobble bass** is a bass note whose filter cutoff is swept up and down by an LFO locked to the tempo, so that one held note pulses "wub-wub-wub" at a rate the producer changes from bar to bar: quarter notes, then eighths, then triplets. That's a striking thing. The rhythm isn't in the notes, it's in the timbre: the bass may hold a single pitch while its brightness plays the rhythm.
+
+American producers around 2010 pushed the same idea into a harsher sound, often built with FM and wavetable synthesis (<ChapterRef to="synthesis" />): the "growl," a bass that seems to talk, its formant-like peaks moving like a mouth shaping vowels.
+
+<ListeningCue track="skrillex-scary-monsters" start="0:30" end="1:30">
+Wait for the bass to come in (start time estimated). Its pitch barely moves; its spectrum changes on every beat, snarling and opening and closing. That's the part of the track you'd recognize.
+</ListeningCue>
+
+The other timbral form of dance music is the filter sweep: a whole track, or one part of it, passed through a low-pass filter whose cutoff rises over sixteen or thirty-two bars, so that the music gets brighter and brighter until the moment the full sound arrives. Producers stack white-noise sweeps, rising pitches and accelerating drum rolls on top. It's a form built almost entirely out of brightness, and <ChapterRef to="tension" /> explains why it works.
+
+<Callout kind="verify" title="dance-music sounds">
+Check: "Just Want Another Chance" (Reese, 1988, KMS) as the origin of the term "Reese bass" and its uptake in drum and bass (Renegade's "Terrorist," 1994, is often cited); the JP-8000's "Super Saw" (1996–97; seven saws, with detune and mix controls); dubstep's origins (Croydon, Big Apple Records, early 2000s; Skream, Benga, Digital Mystikz) and the wobble as tempo-synced LFO on the filter; the "growl" and the American dubstep of around 2010. Find a citable source for each, e.g. Butler's *Unlocking the Groove* or a *Sound On Sound* article.
+</Callout>
+
+### Records made of sound
+
+Some artists put timbre at the center of their whole approach. Three examples:
+
+- **Björk's *Medúlla*** (2004) is made almost entirely of human voices: choirs, beatboxers, an Inuit throat singer, her own voice layered and processed. Voices play the bass, the drums and the chords. It's orchestration (<ChapterRef to="orchestration" />) with a single instrument family, the voice of <ChapterRef to="voice" />.
+- **Bon Iver's *22, A Million*** (2016) runs Justin Vernon's voice through a custom harmonizer called the Messina, which splits one sung line into a chord of electronic voices that follow it. On "715 - CRΣΣKS" there's nothing else: one voice, turned into a choir by a machine. It's a pop cousin of instrumental synthesis, running in reverse: one source made into many, where Grisey made many into one.
+- **SOPHIE**, a Scottish producer, built every sound on her records from synthesis rather than samples, but designed them to sound like physical materials: latex, rubber, bubbles, metal. On "Faceshopping" (2018), the drums sound like things being hit, stretched and crushed. Her music is about what a sound *seems to be made of*, the source identification of <ChapterRef to="scene-analysis" /> turned into a compositional material.
+
+<ListeningCue track="bon-iver-715-creeks" start="0:00" end="1:00">
+One voice, through a harmonizer, and nothing else. Do you hear a singer with effects, or a choir? The harmonies follow every inflection, because they're all made from the same voice.
+</ListeningCue>
+
+<ListeningCue track="sophie-faceshopping" start="0:00" end="1:00">
+Listen to the drums and bass as materials: what does each one sound like it's made of? None of it was recorded from a physical object.
+</ListeningCue>
+
+<ListeningCue track="bjork-where-is-the-line" start="0:00" end="1:00">
+Everything you hear is a voice, including the bass and the percussion. Try to name what each voice is doing.
+</ListeningCue>
+
+Plenty of others belong on this list: Radiohead's *Kid A* (2000), with its chopped and processed vocals and ondes Martenot; Aphex Twin, who hid a picture of his own face in the spectrogram of "Windowlicker" (1999); Billie Eilish and Finneas's close, breathy intimacy (<ChapterRef to="recording" />, <ChapterRef to="mixing" />). In each case, if you played the songs' melodies and chords on a piano, you'd lose most of what makes them themselves.
+
+<Callout kind="verify" title="records made of sound">
+Check: *Medúlla* (2004; Rahzel, Dokaka, Tanya Tagaq, Mike Patton, the Icelandic and London choirs) and whether any non-vocal instruments appear; the Messina (built by engineer Chris Messina with Vernon; related to Francis Farewell Starlite's Prismizer) and whether "715 - CRΣΣKS" uses nothing else; SOPHIE's working method (often reported as the Elektron Monomachine and synthesis from scratch, with no samples) and the "materials" descriptions (from interviews); the *Kid A* details; the face in the "Windowlicker" spectrogram (it's in the B-side's second track, usually called "Equation" or "ΔMi⁻¹..."; correct which track before using this).
+</Callout>
+
+## Can timbre carry structure?
+
+### The problem
+
+Here's the skeptic's case. A melody carries structure because pitch has properties timbre seems to lack. Pitch runs along one clear dimension (higher and lower); its steps can be heard precisely, so a listener can tell a whole step from a half step; its intervals can be *transposed* (the same tune, started on another note, is still the same tune); and it's organized into scales and keys that let a listener predict, remember and compare. The psychologist Stephen McAdams, in a 1989 paper, put this as a test any "form-bearing dimension" must pass: listeners must be able to discriminate positions along it, group them into categories, remember them, and hear relationships between them.
+
+<ChapterRef to="percept" cap /> showed that timbre has at least three main dimensions (brightness, attack, and spectral change) rather than one, and that the dimensions found depend on which sounds are compared. That's already a problem for the first test. What about the rest? There are four kinds of evidence.
+
+### Timbre against pitch: streaming
+
+The strongest evidence that timbre can organize what you hear comes from streaming (<ChapterRef to="scene-analysis" />). In 1979 David Wessel described a demonstration that's now known as Wessel's illusion. Play three rising notes, over and over, and alternate the timbre on every note: bright, dark, bright, dark... Because three notes alternate with two timbres, each timbre lands on every other note of the pattern. With similar timbres you hear the rising three-note figure. With very different timbres, the ear groups the notes by timbre instead of by pitch order, and you hear two interleaved streams, each one *falling*.
+
+<TimbreSeqLab initialMode="wessel" modes={['wessel']} title="Timbre against pitch" />
+
+<Callout kind="try">
+1. Play with **Timbre difference** near 0. You should hear a rising figure, F–A–C, over and over.
+2. Raise the difference slowly. Somewhere along the way, the rising figure gives way to two falling lines, one bright and one dark. Where does it change for you? Is there a range where you can hear it either way?
+3. Now slow the **Speed** right down. The rising figure comes back, even with a large timbre difference. As with the gallop of <ChapterRef to="scene-analysis" />, streaming by timbre is stronger at faster rates.
+</Callout>
+
+Later studies, by Paul Iverson among others, found that the more two tones differ in timbre (in brightness and in attack), the more strongly they split into separate streams, roughly in proportion to their distance in timbre space. So timbre passes one test easily: it decides what belongs with what. That's what orchestrators use it for, and what Klangfarbenmelodie risks: change the color every few notes, and the line can come apart.
+
+### Contours without pitch
+
+Can a pattern of ups and downs in brightness be heard as a melody? Josh McDermott, Andriana Lehr and Andrew Oxenham tested this in 2008. They played listeners pairs of five-note sequences that varied in pitch, in brightness, or in loudness, with the second sequence shifted up or down as a whole, and asked whether the two had the same contour. Listeners could do it in all three dimensions. Contours in loudness and brightness were nearly as useful as pitch contours for recognizing familiar tunes, and listeners could even match a contour in one dimension to the same contour in another. Relative pitch, the ability to hear a pattern of ups and downs regardless of where it starts, turns out not to be special to pitch.
+
+But a follow-up (McDermott and colleagues, 2010) found where pitch *is* special. They measured how precisely listeners could compare the *sizes* of steps. Measured against how finely each dimension can be discriminated at all, step sizes were judged about as well, or better, in brightness and loudness as in pitch. Pitch's advantage is simply its fine resolution: listeners can tell apart many more positions along the pitch dimension than along brightness or loudness, which is what makes scales with many small steps possible.
+
+<TimbreSeqLab initialMode="contour" modes={['contour']} title="A melody in tone color" />
+
+<Callout kind="try">
+1. With **Carried by** set to Brightness, play the **Arch** contour. Every note is the same pitch. Does it still sound like a shape going up and down?
+2. Click columns to compose your own eight-note brightness melody. Then switch **Carried by** to Pitch and Loudness to hear the same contour in other dimensions. Which feels most like a melody?
+3. Choose **Test yourself**, and do ten pairs in each dimension. Then reduce the **Step size** and try again. Which dimension falls apart first as the steps get smaller?
+4. Try **Twinkle (start)** in Brightness. Could you recognize it if you didn't know?
+</Callout>
+
+<Callout kind="check">
+If listeners can follow brightness contours nearly as well as pitch contours, why doesn't anybody write brightness scales, the way every culture has pitch scales?
+
+<Answer>
+Because a scale needs many reliably distinguishable steps, and categories a listener can learn and return to. Pitch has very fine resolution (a few cents, <ChapterRef to="percept" />), a single clear dimension, and a repeating structure in octave equivalence, so it can be cut into many small, stable steps. Brightness has coarse resolution, depends on register and on the playback system (your speakers change it), and has no equivalent of the octave. So timbre can carry *contour* and *grouping* well, but not the fine, categorical, precisely remembered steps that tonal systems are built on. That's why timbral composers tend to build form from gradual processes (fused toward split, harmonic toward noise, dark toward bright) rather than from timbre "intervals."
+</Answer>
+</Callout>
+
+### Timbre intervals
+
+Could the *step* between two timbres be transposed, like a pitch interval? In the late 1970s Wessel and his colleague David Ehresman tested this with *timbral analogies*: "A is to B as C is to what?" If timbre space were like a map, the answer should lie where the step from A to B lands when you start it from C. Listeners' choices did tend toward that point. McAdams and Jean-Christophe Cunibile repeated the study in 1992 with more care and found partial support: some analogies worked and others didn't, and listeners varied a great deal. **Timbre intervals**, in other words, are real for some listeners and some sounds, but nothing like as robust as pitch intervals.
+
+### Timbre and tension
+
+The fourth kind of evidence concerns the spectralists' central claim, that timbre can do the work harmony does in creating and releasing tension. Studies by McAdams's group and by Morwaread Farbood and Khen Price (2017) asked listeners to rate tension continuously while timbral features changed. Rising roughness and brightness raised rated tension, with roughness the most reliable; in orchestral excerpts, timbre and texture often shaped tension as strongly as harmony did. That's support for Saariaho's sound–noise axis, although these studies use short excerpts, and say nothing about tension over a twenty-minute piece.
+
+### The limits
+
+Fred Lerdahl, in 1987, sketched how a "timbral hierarchy" might work: timbres organized by how they're made, so a composer could prolong and elaborate a timbre the way tonal music prolongs a key. It remains a proposal; nobody has shown that listeners hear such hierarchies. The honest summary is that timbre is a superb carrier of *grouping*, *identity* and *gradual change*, a good carrier of *contour*, a weak carrier of *intervals*, and, as far as anyone has shown, not a carrier of anything like a tonal system. The music in this chapter works because it uses timbre for what timbre is good at.
+
+<DataTable title="Can timbre carry structure? What the evidence suggests" caption="A summary of the studies in this section. Most are small, use short stimuli, and test synthesized or isolated sounds. The confidence column is my judgment.">
+
+| Question | Best current answer | Key studies | Confidence |
+|---|---|---|---|
+| Does timbre decide what groups together? | Yes, strongly; it can override pitch order | Wessel 1979; Iverson 1995 | High |
+| Can a listener follow a contour in brightness? | Yes, nearly as well as in pitch | McDermott et al. 2008 | Moderate to high |
+| Can timbre steps be heard precisely? | Coarsely; pitch's advantage is resolution | McDermott et al. 2010 | Moderate |
+| Can timbre intervals be transposed? | Sometimes, for some listeners | Ehresman & Wessel 1978; McAdams & Cunibile 1992 | Low to moderate |
+| Does timbre create tension? | Yes, especially roughness and brightness | Paraskeva & McAdams 1997; Farbood & Price 2017 | Moderate |
+| Is there a timbral "syntax" like tonality? | Proposed, not shown | Lerdahl 1987 | Low |
+| Do people recognize music by timbre alone? | Yes, in a few hundred milliseconds | Schellenberg et al. 1999; Krumhansl 2010 | High |
+
+</DataTable>
+
+<Callout kind="verify" title="timbre-structure studies">
+This whole section needs checking against the papers. Wessel (1979), "Timbre space as a musical control structure," *Computer Music Journal* 3(2): the three-note alternating-timbre demonstration and whether he describes the descending streams this way. Iverson (1995), *Journal of Experimental Psychology: Human Perception and Performance* 21(4): stream segregation predicted by timbre dissimilarity, static and dynamic attributes. McDermott, Lehr & Oxenham (2008), *Psychological Science* 19(12): five-note contours, transposition, cross-dimension matching, familiar-tune recognition. McDermott, Keebler, Micheyl & Oxenham (2010), *JASA* 128(4): interval discrimination in common units (their summary: pitch interval acuity is not better, and may be worse, once measured relative to basic discrimination thresholds). Ehresman & Wessel (1978), IRCAM report 13; McAdams & Cunibile (1992), *Philosophical Transactions of the Royal Society B* 336. Paraskeva & McAdams (1997, ICMC proceedings) and Farbood & Price (2017), *JASA* 141(1): which features raised rated tension. McAdams (1989), "Psychological constraints on form-bearing dimensions in music," *Contemporary Music Review* 4: the wording of his criteria. Lerdahl (1987), "Timbral hierarchies," *Contemporary Music Review* 2(1). The lab's brightness steps (a spectral bump moved in thirds of an octave) are my design, not any study's stimuli.
+</Callout>
+
+## The architecture of timbre
+
+Volume IV has followed timbre from the vibrating object to the finished record. This table gathers the volume: each chapter's main idea, and what a composer or producer does with it when timbre is the material.
+
+<DataTable title="Timbre, from source to composition" caption="Each row is one chapter of Volume IV; the last column is this chapter's question asked of it.">
+
+| Chapter | Its main idea | Timbre as material |
+|---|---|---|
+| <ChapterRef to="instruments" /> | Exciter, resonator, radiator set the spectrum | Extended techniques; percussion and noise (Varèse) |
+| <ChapterRef to="voice" /> | A buzz shaped by moving formants | Choirs of one voice (Björk, Bon Iver) |
+| <ChapterRef to="envelopes" /> | Every partial has its own envelope | Slowed-down attacks become form (*Partiels*) |
+| <ChapterRef to="orchestration" /> | Orchestration is applied scene analysis | Instrumental synthesis; mixtures; Klangfarbenmelodie |
+| <ChapterRef to="synthesis" /> | Every synthesis method controls a changing spectrum | Sine-tone composition (Cologne); FM spectra (Murail); signature patches |
+| <ChapterRef to="sampling" /> | Recorded sound as raw material; flaws become features | Musique concrète; the chopped break |
+| <ChapterRef to="recording" /> | The microphone and the room are part of the sound | Gated reverb; close-miked intimacy |
+| <ChapterRef to="mixing" /> | A mix is a stage built for the ear | The mix as the record's identity (dub, sidechain) |
+| This chapter | Timbre can be the subject, not the color | Fusion against separation, harmonic against noise, sound as signature |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. The difference between timbre as color applied to a composition and timbre as the material of one, with an example of each.
+2. "Farben" and Klangfarbenmelodie; what Debussy and Varèse added; Varèse's "organized sound."
+3. Musique concrète (Schaeffer, the sound object, reduced listening) and elektronische Musik (sine-tone synthesis in Cologne), and how they map onto sampling and synthesis.
+4. Spectralism's starting point (a reaction to serialism; the model is sound) and instrumental synthesis, with the *Boléro* mixture as a precursor.
+5. How the opening of *Partiels* works: the trombone model, the bass, the entries from low to high, loudness taken from the analysis, quarter-tone rounding, and the cycles toward inharmonicity.
+6. The harmony–timbre continuum, and the three cues (harmonicity, common onset, common fate) that move a sound along it; inharmonic spectra and FM-derived harmony in Murail; Saariaho's sound–noise axis.
+7. Sound masses, micropolyphony, Scelsi's single notes, and drone as forms carried by timbre.
+8. Sonic signatures in popular music, the evidence for split-second recognition, and how the supersaw, Reese and wobble basses are made.
+9. What the research says about timbre as a carrier of structure: strong for grouping and contour, weak for intervals, unproven for syntax.
+
+**Decisions for your rewrite:**
+
+- **The hook.** I opened with *Partiels* and a radio, side by side. Alternatives: open with "Farben" (the historical start), or with the thin-slice experiments (a quarter of a second is enough), or with the Wessel illusion as a puzzle.
+- **Balance.** This draft gives art music about two-thirds of the space. You could rebalance toward popular music, or split the chapter's pop section by genre. Decide whether the drone section (Young, Radigue, Sunn O)))) belongs here or in a later chapter on form.
+- **How much spectral technique.** I kept to instrumental synthesis, inharmonicity and frequency shifting. Fineberg (2000) describes more (ring-modulation and FM-derived harmonies, interpolation between spectra). Add them only if you'll use them.
+- **Examples.** Swap in records you love where the sound is the song: My Bloody Valentine's *Loveless*, Burial, Kraftwerk, Daft Punk, Arca, Frank Ocean's pitched voices, film scores (Jóhann Jóhannsson, Mica Levi's *Under the Skin*).
+- **Overlap.** <ChapterRef to="technology" cap /> tells the stories of the 808, Auto-Tune and the studio; I've kept them to one table row each here. Keep it that way, or move the signature-sound table there.
+
+**Misconceptions to watch for:**
+
+- "Spectral music reproduces the analyzed sound." It's a hybrid: the instruments bring their own spectra, and the rounding and the players change it. The ambiguity is intended.
+- "Timbre is the sound of the instrument." Composers here change timbre within one instrument, one note, or one voice, and build new timbres from many instruments.
+- "If listeners can follow brightness contours, timbre is as good as pitch." Contour, yes; fine steps, categories and memory, no.
+- "Drone music has nothing happening." Its events are inside the sound: partials, beats, slow spectral change.
+- "The production is just packaging." For a large part of popular music, the sound is what's recognized first, and what's copied.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Schoenberg, A. (1911). *Harmonielehre*. Universal Edition. (English: *Theory of Harmony*, trans. R. E. Carter, University of California Press, 1978.)
+- Varèse, E., & Chou, W. (1966). The liberation of sound. *Perspectives of New Music*, 5(1), 11–19.
+- Schaeffer, P. (1966). *Traité des objets musicaux*. Éditions du Seuil. (English: *Treatise on Musical Objects*, trans. C. North & J. Dack, University of California Press, 2017.)
+- Chion, M. (2009). *Guide to Sound Objects: Pierre Schaeffer and Musical Research* (trans. J. Dack & C. North). (Original 1983.)
+- Stockhausen, K. (1956). *Nr. 3: Elektronische Studien, Studie II*. Universal Edition.
+- Grisey, G. (1987). Tempus ex machina: A composer's reflections on musical time. *Contemporary Music Review*, 2(1), 239–275.
+- Murail, T. (1984). Spectra and pixies. *Contemporary Music Review*, 1(1), 157–170.
+- Saariaho, K. (1987). Timbre and harmony: Interpolations of timbral structures. *Contemporary Music Review*, 2(1), 93–133.
+- Fineberg, J. (2000). Guide to the basic concepts and techniques of spectral music. *Contemporary Music Review*, 19(2), 81–113.
+- Rose, F. (1996). Introduction to the pitch organization of French spectral music. *Perspectives of New Music*, 34(2), 6–39.
+- Hasegawa, R. (2009). Gérard Grisey and the "nature" of harmony. *Music Analysis*, 28(2–3), 349–371.
+- Schellenberg, E. G., Iverson, P., & McKinnon, M. C. (1999). Name that tune: Identifying popular recordings from brief excerpts. *Psychonomic Bulletin & Review*, 6(4), 641–646.
+- Krumhansl, C. L. (2010). Plink: "Thin slices" of music. *Music Perception*, 27(5), 337–354.
+- Gjerdingen, R. O., & Perrott, D. (2008). Scanning the dial: The rapid recognition of music genres. *Journal of New Music Research*, 37(2), 93–100.
+- Wessel, D. L. (1979). Timbre space as a musical control structure. *Computer Music Journal*, 3(2), 45–52.
+- Ehresman, D., & Wessel, D. (1978). *Perception of timbral analogies*. Rapports IRCAM 13. IRCAM.
+- McAdams, S., & Cunibile, J.-C. (1992). Perception of timbral analogies. *Philosophical Transactions of the Royal Society of London B*, 336, 383–389.
+- McAdams, S. (1989). Psychological constraints on form-bearing dimensions in music. *Contemporary Music Review*, 4(1), 181–198.
+- Iverson, P. (1995). Auditory stream segregation by musical timbre: Effects of static and dynamic acoustic attributes. *Journal of Experimental Psychology: Human Perception and Performance*, 21(4), 751–763.
+- McDermott, J. H., Lehr, A. J., & Oxenham, A. J. (2008). Is relative pitch specific to pitch? *Psychological Science*, 19(12), 1263–1271.
+- McDermott, J. H., Keebler, M. V., Micheyl, C., & Oxenham, A. J. (2010). Musical intervals and relative pitch: Frequency resolution, not interval resolution, is special. *Journal of the Acoustical Society of America*, 128(4), 1943–1951.
+- Farbood, M. M., & Price, K. C. (2017). The contribution of timbre attributes to musical tension. *Journal of the Acoustical Society of America*, 141(1), 419–427.
+- Lerdahl, F. (1987). Timbral hierarchies. *Contemporary Music Review*, 2(1), 135–160.
+- Siedenburg, K., Saitis, C., McAdams, S., Popper, A. N., & Fay, R. R. (Eds.). (2019). *Timbre: Acoustics, Perception, and Cognition*. Springer.
+- Demers, J. (2010). *Listening Through the Noise: The Aesthetics of Experimental Electronic Music*. Oxford University Press.
+- Butler, M. J. (2006). *Unlocking the Groove: Rhythm, Meter, and Musical Design in Electronic Dance Music*. Indiana University Press.
+
+</div>
+
+<Callout kind="verify" title="references">
+Check every reference's details (volume, issue, pages, year), especially Varèse & Chou 1966, the English Chion translation's publisher and year, Grisey 1987's pages, Rose 1996, McAdams 1989's issue, Ehresman & Wessel's report number, and the Siedenburg et al. handbook (Springer Handbook of Auditory Research, vol. 69). Paraskeva & McAdams (1997) is cited in the table but not listed; add it if you keep the claim.
+</Callout>

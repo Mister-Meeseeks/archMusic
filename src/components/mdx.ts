@@ -142,6 +142,10 @@ import ProsodyLab from './embeds/ProsodyLab.astro';
 // v5-09
 import EmotionCueLab from './embeds/EmotionCueLab.astro';
 
+// v4-09
+import SpectralLab from './embeds/SpectralLab.astro';
+import TimbreSeqLab from './embeds/TimbreSeqLab.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -280,4 +284,8 @@ export const mdxComponents = {
 
   // v5-09
   EmotionCueLab,
+
+  // v4-09
+  SpectralLab,
+  TimbreSeqLab,
 };

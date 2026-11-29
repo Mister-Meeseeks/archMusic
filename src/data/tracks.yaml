@@ -3097,3 +3097,181 @@
     Original album version. The famous passage where "I know" is repeated
     many times in place of a verse comes in the middle; check the count and
     the time by ear.
+
+# ---------- v4-09: timbre-driven composition ----------
+
+- id: schoenberg-farben
+  title: Five Orchestral Pieces, Op. 16, No. 3, "Farben"
+  artist: Arnold Schoenberg; The Cleveland Orchestra, Christoph von Dohnányi
+  year: 1909
+  youtube: uUzab3O7vBA        # The Cleveland Orchestra - Topic
+  spotify: 6glX4I6Zs9lRozJtnpFjRX  # Schoenberg: 5 Pieces for Orchestra/Chamber Symphony etc. (2 CDs) (Decca, 1996), 3:00
+  search: Schoenberg Five Pieces Op. 16 Farben Dohnanyi Cleveland
+  rights: embed-official
+  listened: false
+  notes: Dohnányi/Cleveland on both services. A second Cleveland Orchestra - Topic upload also exists (YB6SWMjLoWQ). Alternatives - Barenboim/Chicago SO spotify 2XNwnFrdMDpismp0VUZ7cU (3:58), and a 1949-version recording on London Symphony Orchestra - Topic (CoEIHNRkBkc).
+
+- id: varese-ionisation
+  title: Ionisation
+  artist: Edgard Varèse; Asko Ensemble (percussion), Riccardo Chailly
+  year: 1931
+  youtube: QtJnpjjCqf0        # Royal Concertgebouw Orchestra - Topic
+  spotify: 7GnG0QZ1YqdkpKBcAmdNAp  # Varèse: The Complete Works (Decca, 1998), 5:58
+  search: Varese Ionisation Chailly Asko Concertgebouw
+  rights: embed-official
+  listened: false
+  notes: From Chailly's Decca complete-works set. Spotify credits the RCO and Asko Ensemble, and the YouTube Topic upload is on the RCO's Topic channel, so they are probably the same recording. Confirm by ear. Alternatives - Boulez/Chicago SO spotify 1e9saI2bpbsn7d9G7WuxrZ (5:58); Ensemble Intercontemporain's own channel youtube wClwaBuFOJA; Berliner Philharmoniker/Roth youtube BbAXF_jJJC8.
+
+- id: schaeffer-chemins-de-fer
+  title: Étude aux chemins de fer
+  artist: Pierre Schaeffer
+  year: 1948
+  youtube: oX9AcbcHHjQ        # Pierre Schaeffer - Topic ("Cinq Études de Bruits: Étude aux Chemins de Fer")
+  spotify: 1z10L61tO8eZsbPM0B7JEu  # Adventures in Sound (2009), 2:57
+  search: Pierre Schaeffer Etude aux chemins de fer
+  rights: embed-official
+  listened: false
+  notes: The YouTube Topic title matches the Spotify track title (the Cinq études de bruits listing). Other Topic uploads are N3G0omHDJ8o and RFFJhbNzT60, and spotify 3Q9cy6JwBpHiF5a2OpKvob (Panorama of Musique Concrète, 2:53) is another listing. These are reissue labels, so the rights situation for 1948 radio material is murky.
+
+- id: stockhausen-studie-ii
+  title: Studie II
+  artist: Karlheinz Stockhausen (WDR Studio für elektronische Musik)
+  year: 1954
+  youtube: Yc_FfWnttGw        # Wellesz Theatre (fan/score-video channel)
+  spotify: 5ZJeDMhS5bBuxaFuV0RPRM  # Stockhausen: Gesang des Jünglinge, Studien I & II (Mono Version) (1960 listing), 2:59
+  search: Stockhausen Studie II 1954
+  rights: embed-unofficial
+  listened: false
+  notes: No official YouTube upload found. Both choices are the original WDR tape. Spotify's album looks like a reissue of the 1960 DG LP, and the label isn't stated. Alternatives - spotify 6bB1zOv4HQZJeJiABlECg7 (Electronic Music... It Started Here, 2016, 2:59); youtube ExByA7w34l0 (Mattia Olgiati, an educational series).
+
+- id: grisey-partiels
+  title: Partiels (from Les Espaces acoustiques)
+  artist: Gérard Grisey; Asko Ensemble, Stefan Asbury
+  year: 1975
+  youtube: Mmw8M_e2x_8        # Asko Ensemble - Topic
+  spotify: 0t4udC9LTXWm4NralNSrNo  # Grisey: Les espaces acoustiques (Kairos, 2005), 22:02
+  search: Grisey Partiels Asko Ensemble
+  rights: embed-official
+  listened: false
+  notes: The Asko recording from the Kairos complete cycle on both services. The conductor (Asbury) is from memory of the Kairos set, so check it. Alternatives - Ensemble Court-circuit/Valade spotify 3MoDjja80u7ORpn74UggPO (18:34), and the ensemble's own channel youtube 2LAtJHFJuog.
+
+- id: murail-gondwana
+  title: Gondwana
+  artist: Tristan Murail; Orchestre National de France, Yves Prin (probably)
+  year: 1980
+  youtube: q6WXzOIsBuQ        # Steven Loy (fan upload)
+  spotify: null
+  search: Tristan Murail Gondwana orchestra
+  rights: embed-unofficial
+  listened: false
+  notes: Not found on Spotify. Only fan uploads are on YouTube. A search snippet ties one upload to the 1980 Radio France live premiere (ONF/Prin), but which upload that is wasn't confirmed. Alternatives - youtube 87-6mahJMgw (Ryan Power, audio plus full score, useful for following the spectra); jAAWUcycEj0 (Green Vikram, the full Gondwana/Désintégrations/Time and Again album).
+
+- id: saariaho-lichtbogen
+  title: Lichtbogen
+  artist: Kaija Saariaho; Avanti! Chamber Orchestra, Hannu Lintu
+  year: 1986
+  youtube: SZYx9X_N-RQ        # Avanti! Chamber Orchestra - Topic
+  spotify: 3HjsnUdfXawQ8QaLuxq2Vn  # Saariaho, K.: Graal Theatre / Solar / Lichtbogen (Ondine, 2002), 16:34
+  search: Saariaho Lichtbogen Avanti Lintu
+  rights: embed-official
+  listened: false
+  notes: A search snippet ties the Avanti! Topic upload to the 2002 Ondine album, so it is probably the same recording as the Spotify track. Alternatives - Avanti!/Saraste (Finlandia, 1989) spotify 2bTJdhRz1CooI8co96VUfT (15:11); youtube -S5mQ3crEzI on "Kaija Saariaho (Official)".
+
+- id: ligeti-lontano
+  title: Lontano
+  artist: György Ligeti; Vienna Philharmonic, Claudio Abbado
+  year: 1967
+  youtube: eX7jxO3begc        # Wiener Philharmoniker - Topic
+  spotify: 34oNK2HkMEGOnqICC3EUQO  # Ligeti: Atmosphères; Volumina; Lux aeterna; Lontano (DG, 2012), 12:44
+  search: Ligeti Lontano Abbado Vienna Philharmonic
+  rights: embed-official
+  listened: false
+  notes: From the same DG album as the existing ligeti-atmospheres track, and the same Abbado/Wien Modern 1988 recording. Wiener Philharmoniker - Topic also has lEOX26aDtlk and q4UqIlohYSs with the same title, which are presumably listings on different albums of the same recording. The Wien Modern album's Spotify listing is 5aCnyTbYhMp5O9Hua0dEg3 (12:45). Avoid 36naMr7xwU0 and MtzIyLXpBjs, which are on Herbert von Karajan - Topic and are a different performance.
+
+- id: scelsi-quattro-pezzi
+  title: Quattro pezzi su una nota sola, I
+  artist: Giacinto Scelsi; Bavarian Radio Symphony Orchestra, Hans Zender
+  year: 1959
+  youtube: zlmnScCaILw        # Symphonieorchester des Bayerischen Rundfunks - Topic
+  spotify: 3vmpSU1qBTRsTm8GwaWaOO  # Musica Viva, Vol. 17 - Scelsi (NEOS, 2013), 2:55
+  search: Scelsi 4 pezzi su una nota sola Zender
+  rights: embed-official
+  listened: false
+  notes: First movement only (on F). Zender/BRSO on both services. Alternatives - spotify 0wabmW7lcYfcbMQHRxkNAh (same recording, another listing); Rundel/ORF RSO Wien spotify 2zykfht7wP6SJgaMmz0VeQ (2:57) with youtube c2VhYJklI2o (RSO-Wien - Topic).
+
+- id: radigue-kyema
+  title: Trilogie de la Mort, I. Kyema (Intermediate States)
+  artist: Éliane Radigue
+  year: 1988
+  youtube: FMfGLNrLvGA        # Eliane Radigue - Topic
+  spotify: 6SrDGaMF5zeQVoujQq4Pap  # Trilogie De La Mort (XI / Experimental Intermedia, 1994 listing), 61:22
+  search: Eliane Radigue Kyema Trilogie de la Mort
+  rights: embed-official
+  listened: false
+  notes: The 61-minute ARP piece, the same release on both services. The label is inferred from a search snippet (℗ 1998 Experimental Intermedia Foundation). Point the reader at a passage rather than expecting them to hear the whole thing.
+
+- id: sunn-o-it-took-the-night-to-believe
+  title: It Took the Night to Believe
+  artist: Sunn O)))
+  year: 2005
+  youtube: 7c6uMbP4--E        # Southern Lord Records
+  spotify: 7BzthK5pl4Z75h5eO3AtFK  # Black One (Southern Lord, 2005), 5:57
+  search: Sunn O))) It Took the Night to Believe
+  rights: embed-official
+  listened: false
+  notes: The shortest track on Black One, on the label's own channel. Another Spotify listing is 4TCFRjCHl5CNa9mAOxwbLx.
+
+- id: reese-just-want-another-chance
+  title: Just Want Another Chance (Original Mix)
+  artist: Reese (Kevin Saunderson)
+  year: 1988
+  youtube: _kOwlbMBO0U        # Kevin Saunderson - Topic ("Original Mix")
+  spotify: 2fLoViPlr6qskNBS19sO7j  # Just Want Another Chance (1988), 5:13
+  search: Reese Just Want Another Chance original mix
+  rights: embed-official
+  listened: false
+  notes: The Original Mix on both services. Other listings - youtube 6m4T0aqJNxo (also Original Mix), huc63rwSujw (Reese - Topic); spotify 3Ces6BWEv7NEtUHcpCpslg is a 2:24 edit.
+
+- id: skrillex-scary-monsters
+  title: Scary Monsters and Nice Sprites
+  artist: Skrillex
+  year: 2010
+  youtube: DXGY5bXBzhg        # Skrillex - Topic
+  spotify: 4rwpZEcnalkuhPyGkEdhu0  # Scary Monsters and Nice Sprites EP (Big Beat/mau5trap, 2010), 4:03
+  search: Skrillex Scary Monsters and Nice Sprites
+  rights: embed-official
+  listened: false
+  notes: Same audio on both services. The official music video is pRK-wU6tViw (Big Beat Records), which may add non-musical intro material. Another Topic upload is qrLuLROPCd0.
+
+- id: bon-iver-715-creeks
+  title: 715 - CRΣΣKS
+  artist: Bon Iver
+  year: 2016
+  youtube: WNYIoOJ-2yo        # Bon Iver - Topic
+  spotify: 4fLfKKoIWroefEjqpMDid7  # 22, A Million (Jagjaguwar, 2016), 2:12
+  search: Bon Iver 715 CREEKS
+  rights: embed-official
+  listened: false
+  notes: Album version on both services. Solo voice through the Messina harmonizer.
+
+- id: sophie-faceshopping
+  title: Faceshopping
+  artist: SOPHIE
+  year: 2018
+  youtube: lZ6ppVyWgCI        # SOPHIE (official artist channel), "Official Audio"
+  spotify: 3nW3QgnF3if5cro5gDEQFw  # Faceshopping (single, 2018), 4:09
+  search: SOPHIE Faceshopping
+  rights: embed-official
+  listened: false
+  notes: Official audio on the artist's channel. The official video is es9-P1SOeHU (flashing imagery, so avoid it for embedding).
+
+- id: bjork-where-is-the-line
+  title: Where Is the Line
+  artist: Björk
+  year: 2004
+  youtube: uhbQISEDdiE        # Björk - Topic
+  spotify: 0ADrOb3poNafd2Lm2HCakw  # Medúlla (One Little Indian, 2004), 4:41
+  search: Björk Where Is the Line Medúlla
+  rights: embed-official
+  listened: false
+  notes: Album version. Another Topic upload is sNB02IvwOTI, and another Spotify listing is 1GzjQRlfenhwXikSzP8BMw (4:41).
