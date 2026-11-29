@@ -2448,3 +2448,87 @@
     Filter house: a looped phrase sampled from Chaka Khan's "Fate" (1981)
     with a low-pass filter opening and closing over many bars. Check that the
     Topic upload is the full 6:43 version and confirm cue times.
+
+
+# ---------- v2-06: rhythmic traditions ----------
+- id: james-brown-cold-sweat
+  title: Cold Sweat (1967 Version)
+  artist: James Brown
+  year: 1967
+  youtube: B615TiDdjUc        # James Brown - Topic, "Cold Sweat (1967 Version)"
+  spotify: 2LYqFxBdmIt1PpoN4EH6Tq  # "Cold Sweat - 1967 Version", Gold (2007 compilation), 7:26
+  search: James Brown Cold Sweat 1967
+  rights: embed-official
+  listened: false
+  notes: >-
+    Often called the first fully formed funk record. Clyde Stubblefield on
+    drums and Bernard Odum on bass (check the session credits). The whole band hits the One;
+    the horns, guitar, and bass fill separate slots of the sixteenth-note
+    grid; one chord for long stretches. The full 7-minute album version;
+    confirm the YouTube upload is the same edit as the Spotify track.
+
+- id: munequitos-la-gitana
+  title: La Gitana
+  artist: Los Muñequitos de Matanzas (Guaguancó Matancero)
+  year: null
+  youtube: 79AhdmSCNsI        # Los Muñequitos De Matanzas - Topic
+  spotify: 3rTNwufFCkd3qlKhZVp6hE  # Guaguancó Matancero - Candela! Cuban Classics Vol. IV (2010 reissue), 2:52
+  search: Los Muñequitos de Matanzas La Gitana guaguancó
+  rights: embed-official
+  listened: false
+  notes: >-
+    An early recording by the Matanzas rumba group (founded 1952 as Conjunto
+    Guaguancó Matancero), reissued on a "Cuban Classics" compilation. Rumba
+    guaguancó: listen for the rumba clave (third stroke one pulse later than
+    son clave), the interlocking congas, and the stick pattern on wood
+    (cáscara/palitos). Confirm by ear that it is a guaguancó, that the clave
+    is audible, and its direction; find the original recording date.
+
+- id: shankar-mishra-gara-teental
+  title: Raga Mishra Gara, Teental (16 Beats)
+  artist: Ravi Shankar
+  year: 1968
+  youtube: D4U4vkQyVbM        # Ravi Shankar - Topic
+  spotify: 0YuUzX4Bw1UHxH07Fy7i48  # Ravi Shankar's Festival From India (1968), 7:45
+  search: Ravi Shankar Raga Mishra Gara Teental Festival From India
+  rights: embed-official
+  listened: false
+  notes: >-
+    A gat in tīntāl from the 1968 Festival From India album (an ensemble
+    album, so the instrumentation may be larger than sitar and tabla; check
+    the credits and the tabla player). Listen for the tabla's theka, the gat's
+    return to sam, and tihais landing on it. Check the tempo (madhya or drut)
+    and good cue times.
+
+- id: zakir-hussain-teentaal-solo
+  title: Raga - Teentaal Tabla - Solo Recital
+  artist: Zakir Hussain
+  year: 1992
+  youtube: 059QnVHmPxg        # Zakir Hussain - Topic (Saregama, album Ecstasy, released 1992-02-27)
+  spotify: null
+  search: Zakir Hussain Teentaal Tabla Solo Recital Ecstasy
+  rights: embed-official
+  listened: false
+  notes: >-
+    A tabla solo in tīntāl, presumably with a repeating melodic lehra marking
+    the 16-beat cycle. Tabla solos are dense with tihais: listen for any
+    phrase played three times that ends with a strong stroke together with
+    the lehra's return to its first note (sam). No Spotify ID found; find one
+    and confirm it is the same recording.
+
+- id: gnb-vatapi-ganapatim
+  title: Vatapi Ganapatim (Hamsadhvani, Ādi tāla)
+  artist: G. N. Balasubramaniam
+  year: null
+  youtube: Oj_5mEEx2Lo        # Music Today (label channel), album "Sangeeta Kalanidhi"
+  spotify: 5eCnvR1XziP6TDNCPiobK2  # Sangeethamrutham by G. N. Balasubramaniam (2010), with Lalgudi G. Jayaraman (violin), Palghat R. Raghu (mridangam), 7:56
+  search: G N Balasubramaniam Vatapi Ganapatim Hamsadhwani Adi
+  rights: embed-official
+  listened: false
+  notes: >-
+    Muthuswami Dikshitar's kriti in rāga Hamsadhvani, ādi tāla: perhaps the
+    best-known Carnatic composition. Keep the tāla with your hand (clap and
+    three finger counts, clap-wave, clap-wave) and listen to the mridangam
+    improvise within the cycle. The YouTube and Spotify releases are on
+    different albums and may be different recordings; confirm, or replace one
+    so both match. Check the recording date.

@@ -1,0 +1,94 @@
+---
+// Six reference patterns side by side, each drawn on its own cycle: time runs
+// clockwise from the top (the cycle's first beat). Small ticks are pulses,
+// spokes are beats (heavier where a bar or tala section starts), filled dots
+// are strokes of the reference pattern. Positions are computed from the same
+// onset lists used in src/lib/traditions.ts.
+import Figure from '../ui/Figure.astro';
+
+const r = (v: number) => Math.round(v * 10) / 10;
+
+type Cyc = {
+  title: string;
+  sub: string;
+  pulses: number;
+  beats: number;
+  groups: number[]; // beat indices where a bar/section starts
+  on: number[];
+  second?: number[]; // a second ring (inner), e.g. the offbeat hi-hat
+  labels?: { beat: number; text: string }[];
+  shade?: [number, number]; // beat range to shade (tintal's khali section)
+};
+
+const CYCLES: Cyc[] = [
+  { title: 'West African bell', sub: '12 pulses, 4 beats', pulses: 12, beats: 4, groups: [0], on: [0, 2, 4, 5, 7, 9, 11] },
+  { title: 'Son clave (3-2)', sub: '16 pulses, 2 bars', pulses: 16, beats: 8, groups: [0, 4], on: [0, 3, 6, 10, 12] },
+  { title: 'Rumba clave (3-2)', sub: '16 pulses, 2 bars', pulses: 16, beats: 8, groups: [0, 4], on: [0, 3, 7, 10, 12] },
+  { title: 'Jazz ride', sub: '1 bar, beats in threes', pulses: 12, beats: 4, groups: [0], on: [0, 3, 5, 6, 9, 11] },
+  {
+    title: 'Tīntāl',
+    sub: '16 beats, 4 + 4 + 4 + 4',
+    pulses: 16,
+    beats: 16,
+    groups: [0, 4, 8, 12],
+    on: [0, 4, 12],
+    labels: [
+      { beat: 0, text: 'X' },
+      { beat: 4, text: '2' },
+      { beat: 8, text: '0' },
+      { beat: 12, text: '3' },
+    ],
+    shade: [8, 12],
+  },
+  { title: 'Four-on-the-floor', sub: '16 steps; kick and open hat', pulses: 16, beats: 4, groups: [0], on: [0, 4, 8, 12], second: [2, 6, 10, 14] },
+];
+
+const COLS = 3;
+const CW = 680 / COLS;
+const RH = 230;
+const R = 64;
+const ang = (f: number) => f * 2 * Math.PI - Math.PI / 2;
+const P = (cx: number, cy: number, f: number, rad: number) => ({ x: r(cx + rad * Math.cos(ang(f))), y: r(cy + rad * Math.sin(ang(f))) });
+
+const shapes = CYCLES.map((c, i) => {
+  const cx = CW * (i % COLS) + CW / 2;
+  const cy = Math.floor(i / COLS) * RH + 112;
+  const ticks = Array.from({ length: c.pulses }, (_, k) => P(cx, cy, k / c.pulses, R));
+  const spokes = Array.from({ length: c.beats }, (_, b) => ({ a: P(cx, cy, b / c.beats, 10), b: P(cx, cy, b / c.beats, R + 8), strong: c.groups.includes(b), first: b === 0 }));
+  const dots = c.on.map((k) => P(cx, cy, k / c.pulses, R));
+  const inner = (c.second ?? []).map((k) => P(cx, cy, k / c.pulses, R - 20));
+  const labels = (c.labels ?? []).map((l) => ({ ...P(cx, cy, l.beat / c.beats, R + 20), text: l.text }));
+  let shadePath = '';
+  if (c.shade) {
+    const [b0, b1] = c.shade;
+    const a0 = P(cx, cy, b0 / c.beats, R + 8);
+    const a1 = P(cx, cy, b1 / c.beats, R + 8);
+    shadePath = `M ${cx} ${cy} L ${a0.x} ${a0.y} A ${R + 8} ${R + 8} 0 0 1 ${a1.x} ${a1.y} Z`;
+  }
+  return { c, cx, cy, ticks, spokes, dots, inner, labels, shadePath };
+});
+---
+
+<Figure
+  title="Reference patterns on their cycles"
+  caption="Six of the chapter's reference patterns, each drawn on one turn of its cycle, starting at the top and running clockwise. Small ticks are pulses; spokes are beats, heavier where a bar or a tāla section begins. Filled dots are the strokes of the reference pattern. For the bell and the claves, the pattern is asymmetric and sits across the beats; for the jazz ride and the kick, it reinforces them. Tīntāl's reference is not a stroke pattern but a pattern of claps (X, 2, 3, shown as dots) and a wave (0), with the wave's section shaded. The four-on-the-floor circle has a second, inner ring for the offbeat open hi-hat."
+>
+  <svg viewBox="0 0 680 470" role="img" aria-label="Six reference patterns drawn on circles: West African bell, son clave, rumba clave, jazz ride, tintal claps and wave, and four-on-the-floor">
+    {shapes.map((s) => (
+      <g>
+        {s.shadePath && <path d={s.shadePath} class="fig-band" />}
+        <circle cx={s.cx} cy={s.cy} r={R} class="fig-thin" />
+        {s.inner.length > 0 && <circle cx={s.cx} cy={s.cy} r={R - 20} class="fig-grid" />}
+        {s.spokes.map((sp) => (
+          <line x1={sp.a.x} y1={sp.a.y} x2={sp.b.x} y2={sp.b.y} class={sp.strong ? 'fig-line' : 'fig-grid'} stroke-width={sp.first ? 2.2 : sp.strong ? 1.2 : 0.8} />
+        ))}
+        {s.ticks.map((t) => <circle cx={t.x} cy={t.y} r="1.6" class="fig-head" />)}
+        {s.dots.map((d) => <circle cx={d.x} cy={d.y} r="6.5" class="fig-a" />)}
+        {s.inner.map((d) => <rect x={d.x - 5} y={d.y - 5} width="10" height="10" rx="2" class="fig-b" />)}
+        {s.labels.map((l) => <text x={l.x} y={l.y + 4} text-anchor="middle" class="fig-h">{l.text}</text>)}
+        <text x={s.cx} y={s.cy + R + 38} text-anchor="middle" class="fig-t">{s.c.title}</text>
+        <text x={s.cx} y={s.cy + R + 53} text-anchor="middle" class="fig-s">{s.c.sub}</text>
+      </g>
+    ))}
+  </svg>
+</Figure>

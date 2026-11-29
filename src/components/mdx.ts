@@ -110,6 +110,10 @@ import PolarPatterns from './figures/PolarPatterns.astro';
 import SampleLab from './embeds/SampleLab.astro';
 import SamplingGrid from './figures/SamplingGrid.astro';
 
+// v2-06
+import TraditionLab from './embeds/TraditionLab.astro';
+import KeyPatterns from './figures/KeyPatterns.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -216,4 +220,8 @@ export const mdxComponents = {
   // v4-06
   SampleLab,
   SamplingGrid,
+
+  // v2-06
+  TraditionLab,
+  KeyPatterns,
 };

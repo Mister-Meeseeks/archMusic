@@ -3412,17 +3412,6 @@
     a sound. It repeats, usually in the chorus, and it's designed as a single
     chunk.
 
-- id: tihai
-  term: Tihai
-  category: Rhythm
-  introducedIn: v5-01
-  aliases: [tihai, tihais, tihāī]
-  def: >-
-    In Hindustani music, a phrase played three times in a row, timed so that
-    its last note lands exactly on sam, the first beat of the tāla cycle. A
-    cadence made of rhythm: it signals an ending (of a composition, an
-    improvised passage, or a whole performance).
-
 # ---------- v4-07: recording, microphones, reverb, and space ----------
 - id: microphone-types
   term: Microphone types (dynamic, condenser, ribbon)
@@ -3698,3 +3687,119 @@
     Deliberately lowering the bit depth and the sample rate of a sound, so it
     becomes gritty, noisy and full of aliases. An effect that imitates (and
     exaggerates) the sound of early digital samplers.
+
+
+# ---------- v2-06: rhythmic traditions ----------
+- id: clave-direction
+  term: Clave direction (3-2 and 2-3)
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [clave direction, clave directions]
+  def: >-
+    Which half of the two-bar clave comes first: the three-stroke side (3-2)
+    or the two-stroke side (2-3). The direction is set by the song's melody
+    and arrangement; the other clave-based parts must line up with it.
+    Playing against it is called being "crossed" (cruzado).
+
+- id: tumbao
+  term: Tumbao
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [tumbao, tumbaos]
+  def: >-
+    The repeating one-bar pattern of the conga or the bass in Cuban son and
+    salsa. The bass tumbao is "anticipated": it plays on the "and" of 2 and
+    on 4, holding into the next bar, and leaves beat 1 empty.
+
+- id: walking-bass
+  term: Walking bass
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [walking bass, walking bass line, walking bass lines]
+  def: >-
+    A jazz bass line of steady quarter notes, one per beat, that outlines the
+    chords and steps or leaps toward the next chord's root. With the ride
+    cymbal, it keeps the time in swing.
+
+- id: comping
+  term: Comping
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [comping]
+  def: >-
+    Short for accompanying (or complementing): a jazz pianist's or guitarist's
+    chords placed irregularly, often just ahead of a beat, answering the
+    soloist instead of keeping a fixed pattern.
+
+- id: tala
+  term: Tāla (tāl)
+  category: Rhythm
+  introducedIn: v2-06 # v2-06: first used in passing in v3-10 and v5-06
+  aliases: [tala, talas, tāla, tālas, tāl, tāls, taal]
+  def: >-
+    A rhythmic cycle of Indian classical music: a fixed number of beats in
+    fixed groups, kept with claps and waves of the hand. Tīntāl (Hindustani)
+    has 16 beats as 4 + 4 + 4 + 4; ādi tāla (Carnatic) has 8 as 4 + 2 + 2.
+    Composition and improvisation are measured against it.
+
+- id: sam
+  term: Sam
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [sam, samam]
+  def: >-
+    The first beat of a tāla cycle (samam in Carnatic music): the point where
+    the cycle begins again and where phrases, tihais, and improvisations aim
+    to land, often marked by a strong stroke or a nod between performers.
+
+- id: tali-khali
+  term: Tālī and khālī
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [tālī, khālī, tali, khali]
+  def: >-
+    In a Hindustani tāl, the claps (tālī) and waves (khālī, "empty") that mark
+    the start of each section. In tīntāl: clap, clap, wave, clap, written X 2 0
+    3. The khālī section is also played differently on the tabla, usually
+    without the low drum.
+
+- id: theka
+  term: Theka and bols
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [theka, thekas, ṭhekā, bols]
+  def: >-
+    The theka is the basic tabla pattern that identifies a Hindustani tāl, one
+    stroke per beat. Its strokes are named by spoken syllables (bols): Dha,
+    Dhin, Tin, Ta, Na. Tīntāl's theka is Dha Dhin Dhin Dha | Dha Dhin Dhin Dha
+    | Dha Tin Tin Ta | Ta Dhin Dhin Dha.
+
+- id: tihai
+  term: Tihai
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [tihai, tihais]
+  def: >-
+    A phrase played three times, with equal gaps, calculated so that its last
+    stroke lands exactly on sam. A cadence for Hindustani rhythm; the Carnatic
+    counterparts are the mora and the longer korvai.
+
+- id: kriya
+  term: Kriyā
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [kriyā, kriya, kriyas, kriyās]
+  def: >-
+    The hand gestures that keep a Carnatic tāla: claps, finger counts, and
+    waves. Ādi tāla is clap and three finger counts, then clap-wave,
+    clap-wave.
+
+- id: nadai
+  term: Naḍai (gati)
+  category: Rhythm
+  introducedIn: v2-06
+  aliases: [naḍai, nadai, gati]
+  def: >-
+    In Carnatic music, how each beat of the tāla is subdivided: in four
+    (chatusra), three (tisra), five, seven, or nine. The cycle of beats stays
+    the same; only the pulse inside each beat changes.
