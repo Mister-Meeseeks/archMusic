@@ -13,7 +13,7 @@ introduces: [mixing, eq, compressor, sidechain, crest-factor, mastering, loudnes
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the others. The main exhibit is a **small mixing desk**: four synthesized parts (drums, bass, chords, lead) looping through real channel strips, with a live spectrum of every part and a map of where each one sits. It appears three times, set up for different sections. Use headphones, or at least speakers with some bass: half of this chapter is about the low end, and laptop speakers hide it. Then write your version in `src/content/chapters/v4-08-mixing.mdx`.
 
-This chapter leans on chapter 1.4 (masking and streams) and chapter 1.3 (decibels and equal loudness). It also borrows the filter from chapter 4.5. Chapter 4.7 (recording and space) introduces multitrack recording, stereo, reverb, and delay; this chapter recaps them briefly as mixing tools.
+This chapter leans on <ChapterRef to="scene-analysis" /> (masking and streams) and <ChapterRef to="percept" /> (decibels and equal loudness). It also borrows the filter from <ChapterRef to="synthesis" />. <ChapterRef to="recording" cap /> (recording and space) introduces multitrack recording, stereo, reverb, and delay; this chapter recaps them briefly as mixing tools.
 </Callout>
 
 ## The question
@@ -22,7 +22,7 @@ Give two engineers the same recording session: every instrument captured on its 
 
 That's the subject of this chapter. **Mixing** is everything that happens between "the parts are recorded" and "the record is finished": how loud each part is, where it sits between the speakers, which of its frequencies survive, how near or far it seems, and how the loudness of the whole thing moves from moment to moment. **Mastering** is the final polish on the finished mix.
 
-These used to be thought of as technical jobs, done after the "real" music was written. This chapter argues that they're composition by other means. Chapter 1.4 showed that what a listener hears in a piece depends on how their brain sorts the sound into streams, and that arrangers write to steer that sorting. A mix is the final, most detailed layer of that steering. Whole genres (dub, house, most modern pop) are defined as much by their mixes as by their notes.
+These used to be thought of as technical jobs, done after the "real" music was written. This chapter argues that they're composition by other means. <ChapterRef to="scene-analysis" cap /> showed that what a listener hears in a piece depends on how their brain sorts the sound into streams, and that arrangers write to steer that sorting. A mix is the final, most detailed layer of that steering. Whole genres (dub, house, most modern pop) are defined as much by their mixes as by their notes.
 
 ## What makes mixing possible
 
@@ -50,7 +50,7 @@ Engineers often describe a mix as a stage with three dimensions:
 2. **Width: left to right.** Where each part is panned.
 3. **Depth: front to back.** How near or far each part seems, set by its level, its brightness, and how much reverb it has relative to its direct sound.
 
-The metaphor is loose but useful, because each dimension gives parts a way to stay apart. Chapter 1.4 showed why parts need to stay apart. Two sounds that overlap in frequency, start together, and come from the same place are exactly what the auditory system fuses into one, or what lets the louder one mask the quieter. A good mix gives each part at least one dimension in which it stands alone.
+The metaphor is loose but useful, because each dimension gives parts a way to stay apart. <ChapterRef to="scene-analysis" cap /> showed why parts need to stay apart. Two sounds that overlap in frequency, start together, and come from the same place are exactly what the auditory system fuses into one, or what lets the louder one mask the quieter. A good mix gives each part at least one dimension in which it stands alone.
 
 <MixLab modes={['mix']} />
 
@@ -65,9 +65,9 @@ The metaphor is loose but useful, because each dimension gives parts a way to st
 
 ### Carving space
 
-The most common problem in a mix is masking: a louder part hides a quieter one in the same frequency range. Chapter 1.4 explained why. The ear analyzes sound in critical bands, and within a band a louder sound swamps a quieter one. Two parts competing for the same band don't add up to a richer sound. They add up to *mud*: a thick, indistinct low middle where nothing is clear.
+The most common problem in a mix is masking: a louder part hides a quieter one in the same frequency range. <ChapterRef to="scene-analysis" cap /> explained why. The ear analyzes sound in critical bands, and within a band a louder sound swamps a quieter one. Two parts competing for the same band don't add up to a richer sound. They add up to *mud*: a thick, indistinct low middle where nothing is clear.
 
-The tool for this is **EQ** (equalization). These are filters, the same physics as the synthesizer filter of chapter 4.5, but used for a different purpose. A synthesist filters to create a timbre. A mixing engineer mostly filters to make room. The two basic moves:
+The tool for this is **EQ** (equalization). These are filters, the same physics as the synthesizer filter of <ChapterRef to="synthesis" />, but used for a different purpose. A synthesist filters to create a timbre. A mixing engineer mostly filters to make room. The two basic moves:
 
 - **Low cut** (also called a high-pass filter): remove everything below some frequency. A guitar or a pad rarely needs anything below 100–300 Hz in a full band mix, and what's there competes with the bass and kick.
 - **High cut** (low-pass): remove everything above some frequency. Taking the top off a bass or a background part leaves the upper range clear for the voice and cymbals. It also pushes the part back, as the section on depth explains.
@@ -84,7 +84,7 @@ The general rule is to cut more than you boost. A part that seems too quiet is o
 | 60–250 Hz (bass) | Bass fundamentals, the body of kick and low piano | Boomy, bloated | Weak, no weight |
 | 250–500 Hz (low mids) | Lower harmonics of almost everything | *Mud*: cloudy, boxy | Hollow |
 | 500 Hz–2 kHz (mids) | The core of voices, guitars, keys, snare | Honky, nasal | Distant, scooped |
-| 2–5 kHz (upper mids) | Consonants, attack, *presence*; where the ear is most sensitive (chapter 1.3) | Harsh, fatiguing | Dull, buried |
+| 2–5 kHz (upper mids) | Consonants, attack, *presence*; where the ear is most sensitive (<ChapterRef to="percept" />) | Harsh, fatiguing | Dull, buried |
 | 5–10 kHz (highs) | Cymbals, sibilance ("s" sounds), brightness | Sharp, hissy | Dark, muffled |
 | 10–20 kHz ("air") | Shimmer, breath, room sound | Brittle | Closed-in |
 
@@ -113,7 +113,7 @@ There are acoustic and practical reasons for the center:
 
 Early stereo had no conventions yet. Many 1960s stereo mixes (including some of the Beatles' early albums) put the band in one speaker and the vocals in the other. This happened partly because the recordings were made on two- and four-track machines with parts already combined, and partly because stereo was an afterthought: the mono mix was the one the band cared about. On headphones those mixes can sound bizarre.
 
-Panning also helps scene analysis. Chapter 1.4 noted that location is a weaker grouping cue than pitch or timing. But it's not nothing. In a dense mix, two similar guitars panned apart are much easier to follow as two parts than the same guitars in the middle.
+Panning also helps scene analysis. <ChapterRef to="scene-analysis" cap /> noted that location is a weaker grouping cue than pitch or timing. But it's not nothing. In a dense mix, two similar guitars panned apart are much easier to follow as two parts than the same guitars in the middle.
 
 **Stereo width** is the overall spread of a mix. A mix with everything in the center sounds narrow, almost mono. A mix with parts spread to the edges, or with reverb and doubled parts that differ between the channels, sounds wide.
 
@@ -205,7 +205,7 @@ A natural recording has peaks far above its average level: a snare hit can be 15
 
 ### The loudness war
 
-Chapter 1.3 explained why louder sounds better, at least at first. The ear's equal-loudness contours mean a louder playback has more apparent bass and treble, and in a side-by-side comparison the louder version usually wins. In radio, jukeboxes, and record-company listening sessions, a louder master seemed to have an edge.
+<ChapterRef to="percept" cap /> explained why louder sounds better, at least at first. The ear's equal-loudness contours mean a louder playback has more apparent bass and treble, and in a side-by-side comparison the louder version usually wins. In radio, jukeboxes, and record-company listening sessions, a louder master seemed to have an edge.
 
 From the early 1990s, digital limiters made it possible to raise a master's average level a long way without clipping. Each new record was mastered a little louder than the last, and the average loudness of popular CDs rose by roughly 10 dB or more over two decades. The cost was the crest factor. Drums lost their attack, quiet passages vanished, and dense mixes became a fatiguing, unchanging wall. On a waveform display, a heavily limited master looks like a solid brick. Pushed far enough, masters clipped.
 
@@ -249,7 +249,7 @@ So far, mixing has sounded like making the parts clear. But some of the most inf
 
 ### The Wall of Sound
 
-Phil Spector's productions of the early 1960s went the opposite way from clarity. He packed a small Los Angeles studio (Gold Star) with musicians doubling the same parts: several guitars, pianos, and basses playing in unison, plus percussion. He fed the result into the studio's echo chambers until it fused into one dense, roaring mass, his "Wall of Sound." Individual instruments are hard to pick out by design. It's fusion (chapter 1.4) used on purpose: many sources, made to sound like one huge source. Spector cared about the mono mix, built for AM radio and jukeboxes.
+Phil Spector's productions of the early 1960s went the opposite way from clarity. He packed a small Los Angeles studio (Gold Star) with musicians doubling the same parts: several guitars, pianos, and basses playing in unison, plus percussion. He fed the result into the studio's echo chambers until it fused into one dense, roaring mass, his "Wall of Sound." Individual instruments are hard to pick out by design. It's fusion (<ChapterRef to="scene-analysis" />) used on purpose: many sources, made to sound like one huge source. Spector cared about the mono mix, built for AM radio and jukeboxes.
 
 <ListeningCue track="ronettes-be-my-baby" start="0:00" end="1:00">
 After the famous drum intro, try to count the instruments behind Ronnie Spector's voice. You'll hear the mass, the castanets, a rumble of low pianos and basses, but rarely a single instrument you can follow.
@@ -285,10 +285,10 @@ Wall of Sound details (Gold Star Studios, the echo chambers, doubled instruments
 
 | Dimension | Tools | What it solves | Perceptual basis |
 |---|---|---|---|
-| Height (frequency) | EQ: low cut, high cut, bands | Masking; mud | Critical bands and masking (chapter 1.4) |
+| Height (frequency) | EQ: low cut, high cut, bands | Masking; mud | Critical bands and masking (<ChapterRef to="scene-analysis" />) |
 | Width (left–right) | Panning, stereo width | Similar parts colliding; focus | Location as a (weak) grouping cue |
 | Depth (near–far) | Level, brightness, reverb, delay | Foreground versus background | Real-room distance cues |
-| Time (loudness over time) | Compression, sidechain, limiting | Uneven parts; punch; glue; pumping | Loudness perception (chapter 1.3) |
+| Time (loudness over time) | Compression, sidechain, limiting | Uneven parts; punch; glue; pumping | Loudness perception (<ChapterRef to="percept" />) |
 | The whole record | Mastering, loudness normalization | Consistency; translation across systems | Louder seems better, until levels are matched |
 
 </DataTable>
@@ -297,7 +297,7 @@ Wall of Sound details (Gold Star Studios, the echo chambers, doubled instruments
 
 <Callout kind="rewrite" title="What your version should be able to explain">
 1. Why multitrack recording made mixing a separate stage, and what a mixing desk does.
-2. The mix as a stage: frequency, left–right, and depth, and why giving each part its own space works (masking and grouping from chapter 1.4).
+2. The mix as a stage: frequency, left–right, and depth, and why giving each part its own space works (masking and grouping from <ChapterRef to="scene-analysis" />).
 3. EQ as a mixing tool (low cut, high cut, cut before you boost) and how it differs in purpose from a synthesizer's filter.
 4. Panning conventions and their reasons; phantom center; stereo width.
 5. The depth cues (level, brightness, reverb-to-direct ratio) and what reverb and delay are.
@@ -310,7 +310,7 @@ Wall of Sound details (Gold Star Studios, the echo chambers, doubled instruments
 - **The hook.** I opened with two engineers and one session. Alternatives: start with dub (a mix you can hear being made), or with the loudness war (a story with villains and a happy ending).
 - **How technical to get.** This draft explains compressors in some detail because they're invisible otherwise. You could cut the controls table and keep only the uses, leaving the details to the lab.
 - **Examples.** Swap in mixes you know well: a wide, spacious record (Steely Dan, Pink Floyd), a dry and close one (much of 1970s soul), a modern maximalist one (hyperpop, or the brick-walled rock of the mid-2000s). Comparing two mixes of the same song (an original and a remix or remaster) is the most direct demonstration if you can find a pair with official uploads.
-- **Overlap with chapters 4.6 and 4.7.** Chapter 4.7 now introduces multitrack recording, stereo, reverb and delay in depth, so the sections here that explain them from scratch (multitrack, stereo, the depth cues) can shrink to recaps that point back to it.
+- **Overlap with chapters <ChapterRef to="sampling" n /> and <ChapterRef to="recording" n />.** <ChapterRef to="recording" cap /> now introduces multitrack recording, stereo, reverb and delay in depth, so the sections here that explain them from scratch (multitrack, stereo, the depth cues) can shrink to recaps that point back to it.
 
 **Misconceptions to watch for:**
 

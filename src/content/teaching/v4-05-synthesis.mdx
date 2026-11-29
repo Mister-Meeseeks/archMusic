@@ -13,12 +13,12 @@ lintIgnore: [overblowing, time-stretch] # passing mentions; overblowing is taugh
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the others. This chapter's main lab is a playable **synthesizer** with a live waveform and spectrum display. Play it from the on-screen keys or your computer keyboard. Spend time with the presets first, then break them. Headphones help: some presets have a lot of low end. Then write your version in `src/content/chapters/v4-05-synthesis.mdx`.
 
-This chapter leans heavily on chapter 1.2 (harmonics and spectra). Envelopes and ADSR are now taught in *Envelopes and Spectral Evolution* (4.3), so the envelope section below can shrink to a recap that applies them to synth controls (the filter envelope is still new here).
+This chapter leans heavily on <ChapterRef to="harmonics" /> (harmonics and spectra). Envelopes and ADSR are now taught in *Envelopes and Spectral Evolution* (4.3), so the envelope section below can shrink to a recap that applies them to synth controls (the filter envelope is still new here).
 </Callout>
 
 ## The question
 
-Chapter 1.2 ended with a recipe for timbre: a sound's character comes from its <Term id="spectrum">spectrum</Term> (which harmonics, how strong) and from how that spectrum changes over the course of a note. A trumpet and a clarinet playing the same pitch differ in both.
+<ChapterRef to="harmonics" cap /> ended with a recipe for timbre: a sound's character comes from its <Term id="spectrum">spectrum</Term> (which harmonics, how strong) and from how that spectrum changes over the course of a note. A trumpet and a clarinet playing the same pitch differ in both.
 
 Turn that around. If timbre *is* a spectrum changing over time, then to make any sound you like, you only need a machine that can specify a spectrum and how it changes. That machine is a **synthesizer**, and the history of synthesis is a history of different strategies for that one job.
 
@@ -38,7 +38,7 @@ The problem is that a realistic spectrum is enormously complicated: dozens of ha
 
 ## Additive synthesis: build it from sine waves
 
-The most direct strategy is <Term id="fourier">Fourier</Term>'s idea run in reverse. Any steady periodic sound can be built by adding <Term id="sine-wave">sine waves</Term> at the right frequencies and strengths, so build it that way. This is **additive synthesis**. You met it already, in chapter 1.2's harmonic builder:
+The most direct strategy is <Term id="fourier">Fourier</Term>'s idea run in reverse. Any steady periodic sound can be built by adding <Term id="sine-wave">sine waves</Term> at the right frequencies and strengths, so build it that way. This is **additive synthesis**. You met it already, in <ChapterRef to="harmonics" />'s harmonic builder:
 
 <HarmonicBuilder recipes={['sine', 'saw', 'odd', 'brass', 'soft']} />
 
@@ -73,7 +73,7 @@ A subtractive synthesizer has three basic parts, connected in a chain:
 
 </DataTable>
 
-This is the same arrangement as the human voice. Chapter 1.2 showed that the vocal folds produce a buzz rich in harmonics, and the vocal tract shapes it, its <Term id="resonance">resonances</Term> creating the peaks called <Term id="formant">formants</Term>. A subtractive synth is a source and a filter, just like a singer. A resonant filter swept slowly even sounds like a voice saying "wow."
+This is the same arrangement as the human voice. <ChapterRef to="harmonics" cap /> showed that the vocal folds produce a buzz rich in harmonics, and the vocal tract shapes it, its <Term id="resonance">resonances</Term> creating the peaks called <Term id="formant">formants</Term>. A subtractive synth is a source and a filter, just like a singer. A resonant filter swept slowly even sounds like a voice saying "wow."
 
 <SignalChain />
 
@@ -201,7 +201,7 @@ Check: Chowning's discovery story (late 1960s; the 1973 *Journal of the Audio En
 
 Every method so far describes the *sound*. **Physical modeling** describes the *instrument*, and lets the sound emerge.
 
-The simplest example is a plucked string, and it takes only a few lines of code. Chapter 1.2 showed that a string's vibrations are <Term id="standing-wave">standing waves</Term>, and that the string's pitch is set by how long a wave takes to travel to the end and back. So model exactly that:
+The simplest example is a plucked string, and it takes only a few lines of code. <ChapterRef to="harmonics" cap /> showed that a string's vibrations are <Term id="standing-wave">standing waves</Term>, and that the string's pitch is set by how long a wave takes to travel to the end and back. So model exactly that:
 
 1. Fill a short loop of memory, a *delay line*, with random noise: that's the pluck, a burst of energy containing every frequency.
 2. Play the loop out, over and over. A loop of fixed length repeats once per trip around it, so it produces a pitch: the loop length sets the period, just as the string length does.
@@ -240,7 +240,7 @@ Check: Wolfgang Palm and the PPG Wave (dates; the Wave 2 around 1981), modern wa
 
 Before synthesizers, timbre came with the instrument. A composer could choose a clarinet or a violin and combine them, but couldn't design a new tone color. Synthesis made timbre a parameter you can write: a filter sweep is as composable as a melody, and an envelope as much a part of a sound's identity as its pitch.
 
-Combine that with the sequencer from chapter 2.5, and you get the foundations of electronic music: patterns played with machine precision, by sounds built from scratch, shaped in real time by a performer turning knobs. "I Feel Love" is the founding document, and it gets its own chapter in the Atlas.
+Combine that with the sequencer from <ChapterRef to="groove" />, and you get the foundations of electronic music: patterns played with machine precision, by sounds built from scratch, shaped in real time by a performer turning knobs. "I Feel Love" is the founding document, and it gets its own chapter in the Atlas.
 
 <DataTable title="Synthesis methods compared">
 
@@ -270,7 +270,7 @@ Combine that with the sequencer from chapter 2.5, and you get the foundations of
 
 **Decisions for your rewrite:**
 
-- **The hook.** I started from chapter 1.2's recipe for timbre. Alternatives: open with "I Feel Love," a record that sounded like the future in 1977, or with the Karplus–Strong surprise (random noise in a loop becomes a guitar string).
+- **The hook.** I started from <ChapterRef to="harmonics" />'s recipe for timbre. Alternatives: open with "I Feel Love," a record that sounded like the future in 1977, or with the Karplus–Strong surprise (random noise in a loop becomes a guitar string).
 - **How much history.** The chapter mixes method and history. You could separate them: a methods section, then a short history of instruments and records.
 - **Lab presets.** The presets are designed to demonstrate one idea each. Consider making a preset that imitates a specific instrument you know well, and describing how you got there.
 - **Examples.** Swap in records you love: Kraftwerk, Stevie Wonder's synth bass, Herbie Hancock, Daft Punk's filter sweeps, modern dubstep wavetable basses, Aphex Twin.

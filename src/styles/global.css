@@ -683,7 +683,7 @@ main { padding: 0 1rem 6rem; }
 .zone-edge { fill: color-mix(in srgb, var(--muted) 12%, transparent); }
 .zone-out { fill: color-mix(in srgb, var(--rough) 10%, transparent); }
 
-/* ---------- v5-05 form: letter colors (A, B, C...) shared by SongMap section kinds and the FormStrips figure ---------- */
+/* ---------- v5-04 form: letter colors (A, B, C...) shared by SongMap section kinds and the FormStrips figure ---------- */
 .sect-a, .fig-sec.is-a { fill: color-mix(in srgb, var(--tone-a) 30%, transparent); }
 .sect-b, .fig-sec.is-b { fill: color-mix(in srgb, var(--tone-b) 32%, transparent); }
 .sect-c, .fig-sec.is-c { fill: color-mix(in srgb, var(--match) 30%, transparent); }
@@ -1029,7 +1029,7 @@ main { padding: 0 1rem 6rem; }
 .poly-label { font: 600 12px var(--sans); fill: var(--ink); }
 .w-plot .st-lbl { stroke: none; font-weight: 600; }
 
-/* ---- v5-06: LoopLab and ArrangementView ---- */
+/* ---- v5-05: LoopLab and ArrangementView ---- */
 .lo-cell { fill: var(--surface-2); stroke: var(--rule); stroke-width: 1; cursor: pointer; }
 .lo-cell.is-on { stroke: none; opacity: 0.85; }
 .lo-cell:hover { stroke: var(--ink); }
@@ -1099,7 +1099,7 @@ main { padding: 0 1rem 6rem; }
 .pg-bar-fill.is-samvadi { background: var(--tone-a); }
 .pg-bar-num { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
 
-/* ---- v6-06: QuantizeLab and InventionToUse ---- */
+/* ---- v6-04: QuantizeLab and InventionToUse ---- */
 .qz-now { fill: color-mix(in srgb, var(--ink) 8%, transparent); }
 .qz-zero { stroke: var(--muted); stroke-width: 1.2; }
 .qz-target { stroke: var(--ink); stroke-width: 2; opacity: 0.45; }
@@ -1257,7 +1257,7 @@ main { padding: 0 1rem 6rem; }
 .env-stage { position: relative; }
 .env-head { position: absolute; width: 2px; margin-left: -1px; background: var(--ink); opacity: 0.55; pointer-events: none; }
 
-/* v5-07 */
+/* v5-06 */
 .ly-cellg { cursor: pointer; }
 .ly-cellg:hover .lo-cell { stroke: var(--ink); }
 .w-plot .ly-cell.is-on { transition: opacity 0.2s; }
@@ -1386,7 +1386,7 @@ main { padding: 0 1rem 6rem; }
   .nt-row { grid-template-columns: 1fr; gap: 0.3rem; }
 }
 
-/* v5-09: ProsodyLab and EmotionCueLab */
+/* v5-08: ProsodyLab; v5-09: EmotionCueLab */
 .pr-barline { stroke: var(--muted); stroke-width: 1.2; }
 .pr-sub { stroke: var(--grid); stroke-width: 0.6; stroke-dasharray: 2 3; }
 .pr-note { fill: color-mix(in srgb, var(--ink) 55%, transparent); }

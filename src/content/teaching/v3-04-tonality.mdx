@@ -13,7 +13,7 @@ introduces: [tonal-hierarchy, mode, relative-key, parallel-key, drone, pedal-poi
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the earlier drafts. One new lab with three parts: **Probe tones** (you rate how well notes fit a key, then compare with published results), **Key finding** (a computer guesses the key of a tune by counting), and **Modes** (the same notes with a different home, over a drone). Do the probe-tone experiment *before* reading the section about its results; it only works if you don't know the answer. Then write your version in `src/content/chapters/v3-04-tonality.mdx`.
 
-Chapter 3.3 introduced scales, keys, and the tonic in a few paragraphs. This chapter asks what "home" actually is, and then moves it around.
+<ChapterRef to="melody" cap /> introduced scales, keys, and the tonic in a few paragraphs. This chapter asks what "home" actually is, and then moves it around.
 </Callout>
 
 ## The question
@@ -36,7 +36,7 @@ So the <Term id="tonic">tonic</Term> is not a property of a set of notes. It's s
 Composers and improvisers establish a tonic with a handful of devices, mostly without thinking about it. Researchers have tested each one:
 
 - **Repetition and duration.** The note heard most often, and held longest, is a strong candidate. Melodies spend a lot of time on their tonic.
-- **Position.** First and last notes matter, last most of all: chapter 3.3 showed that tunes overwhelmingly end on the tonic. Notes on strong beats count more than notes between beats.
+- **Position.** First and last notes matter, last most of all: <ChapterRef to="melody" /> showed that tunes overwhelmingly end on the tonic. Notes on strong beats count more than notes between beats.
 - **The bass.** The lowest note carries more weight than the others. A held low note is the bluntest way to name home, which is why drones work (below).
 - **The tonic chord.** The major or minor chord built on the tonic, sounded at the start and end, confirms it.
 - **Telltale intervals.** Some intervals occur in only one or two places in a scale. In the major scale, the two half steps (E–F and B–C) and the one tritone (F–B) pin down where you are. Hearing B go up a half step to C points at C as home in a way that, say, D going to E does not. This is the *rare-interval* idea of Brown and Butler.
@@ -79,13 +79,13 @@ Read it as levels:
 3. **The other scale notes** come next.
 4. **The five notes outside the scale** fit worst.
 
-This is the hierarchy every chapter on harmony builds on: once a key is established, every note has a *place*, closer to home or farther from it. Chapter 3.3's observation that melodies end on the tonic, and that a phrase stopping on degree 2 sounds like a question, are both consequences of it.
+This is the hierarchy every chapter on harmony builds on: once a key is established, every note has a *place*, closer to home or farther from it. <ChapterRef to="melody" cap />'s observation that melodies end on the tonic, and that a phrase stopping on degree 2 sounds like a question, are both consequences of it.
 
 <Callout kind="check">
 In the C major row, B (degree 7) gets one of the *lowest* ratings among scale notes, 2.88, even though it's a semitone from home and sounds like it "wants" to go there. How can a note fit badly and pull strongly at the same time?
 
 <Answer>
-The probe-tone task asks how well a note fits as an *ending*, more or less: how stable it is. B is unstable, which is exactly why it pulls. An unstable note near a very stable one sounds like it should move there. Stability and pull are two sides of the same hierarchy: the lower a note's rating, the more it sounds like it is on its way somewhere, and when a stable note is a half step away, the direction is obvious. Chapter 3.6 makes this pull the engine of Western harmony.
+The probe-tone task asks how well a note fits as an *ending*, more or less: how stable it is. B is unstable, which is exactly why it pulls. An unstable note near a very stable one sounds like it should move there. Stability and pull are two sides of the same hierarchy: the lower a note's rating, the more it sounds like it is on its way somewhere, and when a stable note is a half step away, the direction is obvious. <ChapterRef to="function" cap /> makes this pull the engine of Western harmony.
 </Answer>
 </Callout>
 
@@ -99,7 +99,7 @@ Two explanations compete, and both are partly right.
 
 **Statistics.** The hierarchy matches how often each note actually occurs in Western tonal music. Krumhansl compared her profiles with note counts from pieces by Schubert, Mozart, and others, and the correlation was very high: the tonic is the most common note, then the fifth and third, and so on. On this view, listeners learn the hierarchy the way they learn the vocabulary of a language, by absorbing what usually happens. That is the <Term id="statistical-learning">statistical learning</Term> idea, applied to pitch.
 
-**Acoustics.** The tonic, fifth, and third are also the notes most closely related through the harmonic series (chapter 1.2): the fifth and the third are low harmonics of the tonic. So the hierarchy might partly follow from consonance, which is shared by all listeners, rather than from exposure. Models of the auditory system that know nothing about music can reproduce some of the probe-tone results from the sound alone. Leman (2000) argued that much of a probe-tone rating can be explained by short-term memory: how much the probe resembles what was *just played*. That's a more deflationary story: listeners may be matching the probe to the recent sound rather than consulting a learned, abstract key.
+**Acoustics.** The tonic, fifth, and third are also the notes most closely related through the harmonic series (<ChapterRef to="harmonics" />): the fifth and the third are low harmonics of the tonic. So the hierarchy might partly follow from consonance, which is shared by all listeners, rather than from exposure. Models of the auditory system that know nothing about music can reproduce some of the probe-tone results from the sound alone. Leman (2000) argued that much of a probe-tone rating can be explained by short-term memory: how much the probe resembles what was *just played*. That's a more deflationary story: listeners may be matching the probe to the recent sound rather than consulting a learned, abstract key.
 
 The evidence that learning matters a lot:
 
@@ -234,7 +234,7 @@ Check each example's mode and key by ear and against an analysis: Scarborough Fa
 
 ### A short history of the modes
 
-Medieval church music classified chants into eight modes, by their final note and range. In 1547 the theorist Heinrich Glarean added Ionian and Aeolian, which was a description of what musicians were already doing. Over the next century and a half, European music came to rely on just those two, major and minor, mainly because they suit harmony built on chords and the strong pull toward home that chapter 3.6 describes.
+Medieval church music classified chants into eight modes, by their final note and range. In 1547 the theorist Heinrich Glarean added Ionian and Aeolian, which was a description of what musicians were already doing. Over the next century and a half, European music came to rely on just those two, major and minor, mainly because they suit harmony built on chords and the strong pull toward home that <ChapterRef to="function" /> describes.
 
 The other modes never disappeared. They survived in folk music (much English, Irish, and Scottish folk song is Dorian or Mixolydian), came back into concert music with composers like Debussy and Vaughan Williams, became the basis of modal jazz, and are everywhere in rock, film, and video-game music. Today a film composer reaches for Lydian to make something sound wondrous, and a metal guitarist reaches for Phrygian to make it sound menacing, as deliberately as a painter picks a color.
 
@@ -255,14 +255,14 @@ The opening of a rāg performance, the *ālāp*, introduces the rāg's notes one
 </ListeningCue>
 
 <Callout kind="verify" title="drones and rāg">
-Check: the tanpura's tuning (usually *pa* and *sa*, sometimes *ma* or *ni*), and the description of *vādī* and *samvādī* if you add them (the rāg's most important and second-most important notes). Chapter 3.10 will go deeper into rāg.
+Check: the tanpura's tuning (usually *pa* and *sa*, sometimes *ma* or *ni*), and the description of *vādī* and *samvādī* if you add them (the rāg's most important and second-most important notes). <ChapterRef to="pitch-grammars" cap /> will go deeper into rāg.
 </Callout>
 
 ### The pedal point
 
 A **pedal point** is the same idea used temporarily. A note is held or repeated in the bass while the harmony above it moves, including through chords that don't contain it. The name comes from the organ, where a player can hold a low note with a foot. A pedal on the tonic, especially at the start or end of a piece, nails down home while the music above wanders. Pop and rock use the same device whenever the bass stays on one note under changing chords, and electronic dance music often holds a single bass note for many bars.
 
-Chapter 5.4 uses pedal points the other way round: held on a note *other* than the tonic, they build expectation for home.
+<ChapterRef to="tension" cap /> uses pedal points the other way round: held on a note *other* than the tonic, they build expectation for home.
 
 ## The pentatonic scale
 
@@ -273,7 +273,7 @@ With no half steps, the pentatonic scale has no notes that lean hard into a neig
 - **It's hard to play a wrong note.** Any combination sounds reasonable, which is why improvising on the black keys sounds fine and why pentatonic tunes are so singable. "Amazing Grace" and "Auld Lang Syne" are pentatonic.
 - **Home is set by the tune, not the scale.** The same five notes can center on C (major pentatonic) or on A (A C D E G, the **minor pentatonic**). The minor pentatonic is the backbone of blues and rock guitar soloing.
 
-Pentatonic scales appear in folk and traditional music across much of the world, from Scotland to West Africa to East Asia, though often tuned differently from the piano's. Chapter 3.2 asks why five- and seven-note scales turn up so widely.
+Pentatonic scales appear in folk and traditional music across much of the world, from Scotland to West Africa to East Asia, though often tuned differently from the piano's. <ChapterRef to="scales" cap /> asks why five- and seven-note scales turn up so widely.
 
 <Callout kind="verify" title="pentatonic">
 Check that "Amazing Grace" (as usually sung) and "Auld Lang Syne" are pentatonic, and the claims about where pentatonic scales occur. Be careful with "universal": the claim is that they are widespread, not that every culture uses them.
@@ -281,9 +281,9 @@ Check that "Amazing Grace" (as usually sung) and "Auld Lang Syne" are pentatonic
 
 ## How strong is home?
 
-The hierarchy can be strong or weak. A Bach chorale or a pop ballad establishes its key within a few seconds and never lets you forget it. A modal jazz solo, a raga, or a drone-based piece holds home steady while making the other notes vivid. Some music deliberately keeps home uncertain: an ambiguous melody, a pentatonic vamp that could be on either of two notes. Some twentieth-century composers abandoned the tonic altogether, writing music in which no note is home; chapter 3.9 asks what listeners hear in it.
+The hierarchy can be strong or weak. A Bach chorale or a pop ballad establishes its key within a few seconds and never lets you forget it. A modal jazz solo, a raga, or a drone-based piece holds home steady while making the other notes vivid. Some music deliberately keeps home uncertain: an ambiguous melody, a pentatonic vamp that could be on either of two notes. Some twentieth-century composers abandoned the tonic altogether, writing music in which no note is home; <ChapterRef to="post-tonal" /> asks what listeners hear in it.
 
-Even within one piece, home can move. That's the subject of chapter 3.6.
+Even within one piece, home can move. That's the subject of <ChapterRef to="function" />.
 
 <DataTable title="What makes a note home" caption="The cues listeners use, and the musical devices that exploit them.">
 

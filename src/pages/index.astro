@@ -38,7 +38,7 @@ const find = <T extends { data: { volume: number; chapter: number } }>(list: T[]
           </h2>
           <p>{vol.blurb}</p>
           <ol class="toc-list">
-            {vol.chapters.map((title, i) => {
+            {vol.chapters.map(({ title }, i) => {
               const n = i + 1;
               const t = find(teaching, vol.n, n);
               const m = find(mine, vol.n, n);

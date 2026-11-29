@@ -185,7 +185,7 @@
   listened: false
   notes: An unmistakable 4/4 beat from the first second (drums alone, then bass). Commonly cited at about 117 BPM; the tap-tempo exercise lets the reader check.
   duration: "4:54"
-  # v5-05 map: estimated from lrclib.net line timestamps (album version, 4:54); structure only.
+  # v5-04 map: estimated from lrclib.net line timestamps (album version, 4:54); structure only.
   map:
     verified: false
     sections:
@@ -453,7 +453,7 @@
     begins around 4:20, and the solo oboe cadenza (bar 268) comes around 4:30. Check these by ear
     (allow about ±10 s).
   duration: "7:16"
-  # v5-05 map: sonata form. ESTIMATES from bar counts (502 bars, exposition repeated, ~0.7 s/bar,
+  # v5-04 map: sonata form. ESTIMATES from bar counts (502 bars, exposition repeated, ~0.7 s/bar,
   # fermatas ignored). Letter kinds: a = first theme, b = second theme, c = development.
   map:
     verified: false
@@ -485,7 +485,7 @@
     the rain-bow"). This happens at the first sung line, a few seconds after the short orchestral intro.
     Alternative official YouTube upload: areSgU0fGp8 (WaterTower Music).
   duration: "2:46"
-  # v5-05 map: AABA, estimated from lrclib.net line timestamps (2:46 soundtrack version); structure only.
+  # v5-04 map: AABA, estimated from lrclib.net line timestamps (2:46 soundtrack version); structure only.
   map:
     verified: false
     sections:
@@ -1725,7 +1725,7 @@
     their pitch is a strike note that no single mode supplies. Check which mix
     the 2009 box-set listing is (original 1973 or the 2009 remix).
 
-# ---------- v5-06: cyclic and process forms ----------
+# ---------- v5-05: cyclic and process forms ----------
 - id: riley-in-c
   title: In C
   artist: Terry Riley
@@ -1875,7 +1875,7 @@
     The video edit may differ slightly from the album track; find the whistle
     passages by ear (the first is near the start, more near the end).
 
-# ---------- v6-06: how instruments and technology shape composition ----------
+# ---------- v6-04: how instruments and technology shape composition ----------
 - id: les-paul-how-high-moon
   title: How High the Moon
   artist: Les Paul and Mary Ford
@@ -2908,7 +2908,7 @@
     him in person. Compare the guitar figure with Simon & Garfunkel's.
 
 
-# ---------- Vol V ch. 9: narrative, lyrics, emotion, and meaning (v5-09) ----------
+# ---------- Vol V ch. 8-9: words and music; meaning and emotion (v5-08, v5-09) ----------
 
 - id: schubert-erlkonig
   title: 'Erlkönig, D. 328'

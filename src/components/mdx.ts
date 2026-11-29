@@ -6,12 +6,13 @@ import Answer from './ui/Answer.astro';
 import Callout from './ui/Callout.astro';
 import ListeningCue from './ui/ListeningCue.astro';
 import Term from './ui/Term.astro';
+import ChapterRef from './ui/ChapterRef.astro';
 import DataTable from './ui/DataTable.astro';
 import SignalChain from './figures/SignalChain.astro';
 import GroupingGrid from './figures/GroupingGrid.astro';
 import LeapRegression from './figures/LeapRegression.astro';
 import ScalePattern from './figures/ScalePattern.astro';
-import FormStrips from './figures/FormStrips.astro'; // v5-05
+import FormStrips from './figures/FormStrips.astro'; // v5-04
 import EqualLoudness from './figures/EqualLoudness.astro'; // v1-03
 import KeyboardRef from './embeds/KeyboardRef.astro';
 import GrooveLab from './embeds/GrooveLab.astro';
@@ -60,7 +61,7 @@ import HarmonicMap from './figures/HarmonicMap.astro';
 // v3-07
 import JazzLab from './embeds/JazzLab.astro';
 import PitchClock from './figures/PitchClock.astro';
-// v6-06
+// v6-04
 import QuantizeLab from './embeds/QuantizeLab.astro';
 import InventionToUse from './figures/InventionToUse.astro';
 
@@ -83,7 +84,7 @@ import ScaleTuningLab from './embeds/ScaleTuningLab.astro'; // v3-02
 import EdoErrors from './figures/EdoErrors.astro'; // v3-02
 import PitchGrammarLab from './embeds/PitchGrammarLab.astro'; // v3-10
 import OctaveMaps from './figures/OctaveMaps.astro'; // v3-10
-// v5-06
+// v5-05
 import LoopLab from './embeds/LoopLab.astro';
 import ArrangementView from './figures/ArrangementView.astro';
 // v5-02
@@ -118,7 +119,7 @@ import KeyPatterns from './figures/KeyPatterns.astro';
 import EnvelopeLab from './embeds/EnvelopeLab.astro';
 import EnvelopeShapes from './figures/EnvelopeShapes.astro';
 
-// v5-07
+// v5-06
 import LayerLab from './embeds/LayerLab.astro';
 import TextureCurves from './figures/TextureCurves.astro';
 
@@ -135,7 +136,7 @@ import OrchestraMap from './figures/OrchestraMap.astro';
 import TransmissionLab from './embeds/TransmissionLab.astro';
 import NotationStack from './figures/NotationStack.astro';
 
-// v5-09
+// v5-08 / v5-09
 import ProsodyLab from './embeds/ProsodyLab.astro';
 import EmotionCueLab from './embeds/EmotionCueLab.astro';
 
@@ -144,12 +145,13 @@ export const mdxComponents = {
   Callout,
   ListeningCue,
   Term,
+  ChapterRef,
   DataTable,
   SignalChain,
   GroupingGrid,
   LeapRegression,
   ScalePattern,
-  FormStrips, // v5-05
+  FormStrips, // v5-04
   EqualLoudness, // v1-03
   KeyboardRef,
   GrooveLab,
@@ -225,10 +227,10 @@ export const mdxComponents = {
   // v4-02
   VoiceLab,
   SourceFilter,
-  // v5-06
+  // v5-05
   LoopLab,
   ArrangementView,
-  // v6-06
+  // v6-04
   QuantizeLab,
   InventionToUse,
   // v3-09
@@ -254,7 +256,7 @@ export const mdxComponents = {
   EnvelopeLab,
   EnvelopeShapes,
 
-  // v5-07
+  // v5-06
   LayerLab,
   TextureCurves,
 
@@ -271,7 +273,7 @@ export const mdxComponents = {
   TransmissionLab,
   NotationStack,
 
-  // v5-09
+  // v5-08 / v5-09
   ProsodyLab,
   EmotionCueLab,
 };

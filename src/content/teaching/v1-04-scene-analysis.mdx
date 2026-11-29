@@ -13,7 +13,7 @@ introduces: [auditory-scene-analysis, fusion, grouping, auditory-stream, implied
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the earlier drafts. Two new labs: one for **fusion** (why a dozen sine waves sound like one note) and one for **streaming** (why a sequence of notes splits into separate lines). Both work best on headphones or decent speakers; laptop speakers lose the low harmonics. Then write your version in `src/content/chapters/v1-04-scene-analysis.mdx`.
 
-This chapter answers a question chapter 1.2 left open: *why* we hear a stack of harmonics as one note. It also lays groundwork for melody (chapter 3.3), orchestration (chapter 4.4), and mixing (chapter 4.8).
+This chapter answers a question <ChapterRef to="harmonics" /> left open: *why* we hear a stack of harmonics as one note. It also lays groundwork for melody (<ChapterRef to="melody" />), orchestration (<ChapterRef to="orchestration" />), and mixing (<ChapterRef to="mixing" />).
 </Callout>
 
 ## The question
@@ -35,9 +35,9 @@ The problem has two halves:
 
 ## One sound from many frequencies
 
-### The puzzle from chapter 1.2
+### The puzzle from <ChapterRef to="harmonics" />
 
-Chapter 1.2 showed that a single sung or played note is a stack of <Term id="harmonics">harmonics</Term>: sine waves at 1×, 2×, 3×... the fundamental frequency. Your <Term id="cochlea">cochlea</Term> pulls those frequencies apart: different places along it respond to different frequencies, so the low harmonics of a note excite separate places. The ear's first move is to take the sound *apart*.
+<ChapterRef to="harmonics" cap /> showed that a single sung or played note is a stack of <Term id="harmonics">harmonics</Term>: sine waves at 1×, 2×, 3×... the fundamental frequency. Your <Term id="cochlea">cochlea</Term> pulls those frequencies apart: different places along it respond to different frequencies, so the low harmonics of a note excite separate places. The ear's first move is to take the sound *apart*.
 
 And yet you hear one note, with one pitch and one tone color, not ten pure tones. The brain puts the pieces back together. Hearing a set of simultaneous frequencies as a single sound is called **fusion**.
 
@@ -62,7 +62,7 @@ The brain treats each of these as evidence for "one source." Take the evidence a
 In an opera house, a single unamplified singer can be heard over a full orchestra. Part of the reason is a trained singer's vibrato: a regular wobble in pitch, five or six times a second. How might vibrato help, given what you just heard?
 
 <Answer>
-Common fate. All of the singer's harmonics wobble together, in step with each other and out of step with every instrument in the orchestra. That shared motion binds the voice's harmonics into one object and separates them from everything else. (Operatic voices also have an extra-strong band of energy around 3,000 Hz, called the singer's formant, where the orchestra is weak. That's chapter 4.2.)
+Common fate. All of the singer's harmonics wobble together, in step with each other and out of step with every instrument in the orchestra. That shared motion binds the voice's harmonics into one object and separates them from everything else. (Operatic voices also have an extra-strong band of energy around 3,000 Hz, called the singer's formant, where the orchestra is weak. That's <ChapterRef to="voice" />.)
 </Answer>
 </Callout>
 
@@ -246,7 +246,7 @@ A phone speaker barely reproduces the low end, so the bass has to be heard throu
 </Callout>
 
 <Callout kind="verify" title="masking">
-Check the "upward spread of masking" claim (low frequencies mask higher ones more than the reverse) and the claim that masking is strongest within roughly the same frequency region (chapter 1.5 makes this precise).
+Check the "upward spread of masking" claim (low frequencies mask higher ones more than the reverse) and the claim that masking is strongest within roughly the same frequency region (<ChapterRef to="consonance" /> makes this precise).
 </Callout>
 
 ## Attention and knowledge
@@ -264,7 +264,7 @@ Scene analysis is the first layer of musical structure. Before melody, harmony, 
 | Question | The brain's answer | Musical consequence |
 |---|---|---|
 | Which frequencies are one sound? | Harmonic, start together, change together | One note from many harmonics; organ stops and *Boléro*'s fused timbres |
-| Which sounds are one line? | Close in pitch, close in time, similar timbre | Melodies move mostly by small steps (chapter 3.3) |
+| Which sounds are one line? | Close in pitch, close in time, similar timbre | Melodies move mostly by small steps (<ChapterRef to="melody" />) |
 | What's the rhythm? | Timing *within* a stream | The gallop disappears when the stream splits |
 | What can I hear at all? | Whatever isn't masked | Arranging and mixing as frequency planning |
 | What do I focus on? | Attention plus learned patterns | Repeated listening reveals more |
@@ -285,7 +285,7 @@ Scene analysis is the first layer of musical structure. Before melody, harmony, 
 **Decisions for your rewrite:**
 
 - **The hook.** I used the "one waveform, many sources" framing and Bregman's lake. Alternatives: start with the gallop (you can hear the brain change its mind), or with Tchaikovsky's melody that nobody plays.
-- **Depth on fusion.** This chapter covers it enough to answer chapter 1.2's question. Chapter 1.5 also touches fusion: the old theory that some intervals sound smooth because their notes partly fuse. Decide whether to foreshadow that.
+- **Depth on fusion.** This chapter covers it enough to answer <ChapterRef to="harmonics" />'s question. <ChapterRef to="consonance" cap /> also touches fusion: the old theory that some intervals sound smooth because their notes partly fuse. Decide whether to foreshadow that.
 - **Examples.** Swap in your own: a dense mix you love (Radiohead, Steely Dan, a big band chart), an implied-polyphony passage (Bach's cello suites, a jazz bass solo), or interlocking guitars (Talking Heads, African highlife and soukous guitar).
 
 **Misconceptions to watch for:**

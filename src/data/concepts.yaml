@@ -817,7 +817,7 @@
   term: ITPRA
   category: Hearing
   introducedIn: v1-06
-  deepIn: v5-04
+  deepIn: v5-03
   aliases: [ITPRA]
   def: >-
     David Huron's five-part model of responses around an expected event:
@@ -1106,7 +1106,7 @@
 - id: dominant
   term: Dominant
   category: Harmony & style
-  introducedIn: v3-06 # v3-06: was v5-04
+  introducedIn: v3-06 # v3-06: was v5-03
   aliases: [dominant chord, the dominant]
   def: >-
     The chord built on the fifth note of the scale (G–B–D in C major), often
@@ -1116,7 +1116,7 @@
 - id: cadence
   term: Cadence
   category: Harmony & style
-  introducedIn: v3-06 # v3-06: was v5-04
+  introducedIn: v3-06 # v3-06: was v5-03
   aliases: [cadence, cadences, authentic cadence, half cadence, deceptive cadence, plagal cadence]
   def: >-
     A conventional chord move that ends a phrase, like punctuation. Dominant to
@@ -1127,7 +1127,7 @@
 - id: suspension
   term: Suspension
   category: Harmony & style
-  introducedIn: v5-04
+  introducedIn: v5-03
   deepIn: v3-08
   aliases: [suspension, suspensions, sus4, suspended chord, suspended fourth]
   def: >-
@@ -1138,8 +1138,8 @@
 - id: modulation
   term: Modulation (key change)
   category: Harmony & style
-  introducedIn: v3-06 # v3-06: was v5-04
-  deepIn: v5-05
+  introducedIn: v3-06 # v3-06: was v5-03
+  deepIn: v5-04
   aliases: [key change, key changes, modulates to, modulated to, modulation to, modulating to, pivot chord]
   def: >-
     Moving to a new tonic: the music re-centers on a different home note.
@@ -1149,8 +1149,8 @@
 - id: pedal-point
   term: Pedal point
   category: Harmony & style
-  introducedIn: v3-04 # v3-04: moved earlier (was v5-04)
-  deepIn: v5-04
+  introducedIn: v3-04 # v3-04: moved earlier (was v5-03)
+  deepIn: v5-03
   aliases: [pedal point, pedal note, dominant pedal]
   def: >-
     A note held or repeated (usually in the bass) while the harmony changes
@@ -1159,7 +1159,7 @@
 - id: dynamics
   term: Dynamics
   category: Form & tension
-  introducedIn: v5-04
+  introducedIn: v5-03
   aliases: [dynamics, crescendo, crescendos, diminuendo, decrescendo]
   def: >-
     How loud or soft music is played, and how that changes. A crescendo is a
@@ -1168,8 +1168,8 @@
 - id: texture
   term: Texture
   category: Form & tension
-  introducedIn: v3-08 # v3-08: was v5-04; the four textures are taught there
-  deepIn: v5-07
+  introducedIn: v3-08 # v3-08: was v5-03; the four textures are taught there
+  deepIn: v5-06
   aliases: [musical texture, thin texture, thick texture, textural]
   def: >-
     How many layers are sounding at once and how they relate: a voice alone
@@ -1178,7 +1178,7 @@
 - id: tension
   term: Musical tension
   category: Form & tension
-  introducedIn: v5-04
+  introducedIn: v5-03
   aliases: [musical tension, tension and release, harmonic tension, tension curve, tension curves, tension ratings]
   def: >-
     The felt sense that music is unstable and going somewhere, and its
@@ -1188,8 +1188,8 @@
 - id: song-sections
   term: Song sections
   category: Form & tension
-  introducedIn: v5-01 # v5-01: moved earlier (was v5-02, before that v5-04); the phrase chapter needs verse and chorus for pop phrase lengths
-  deepIn: v5-05
+  introducedIn: v5-01 # v5-01: moved earlier (was v5-02, before that v5-03); the phrase chapter needs verse and chorus for pop phrase lengths
+  deepIn: v5-04
   aliases: [verse, verses, chorus, choruses, pre-chorus, bridge section]
   def: >-
     The building blocks of a pop song. Verses tell the story with changing
@@ -1199,7 +1199,7 @@
 - id: build-drop
   term: Build and drop
   category: Form & tension
-  introducedIn: v5-04
+  introducedIn: v5-03
   aliases: [build-up, buildup, the drop, a drop, riser, risers, breakdown]
   def: >-
     The central gesture of electronic dance music. A build stacks up tension
@@ -1209,8 +1209,8 @@
 - id: habituation
   term: Habituation
   category: Hearing
-  introducedIn: v1-06 # v1-06: was v5-04
-  deepIn: v5-04
+  introducedIn: v1-06 # v1-06: was v5-03
+  deepIn: v5-03
   aliases: [habituation, habituate, habituates, habituated]
   def: >-
     The fading of a response to a stimulus that keeps repeating unchanged.
@@ -1219,19 +1219,19 @@
 - id: frisson
   term: Frisson (musical chills)
   category: Hearing
-  introducedIn: v1-06 # v1-06: was v5-04
-  deepIn: v5-04
+  introducedIn: v1-06 # v1-06: was v5-03
+  deepIn: v5-03
   aliases: [frisson, musical chills, chills]
   def: >-
     Goosebumps or a shiver down the spine at a peak moment in music. Often
     triggered by a sudden change after a build: a new harmony, an entrance, a
     leap in loudness.
 
-# ---------- form (v5-05) ----------
+# ---------- form (v5-04) ----------
 - id: musical-form
   term: Form
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [musical form, letter scheme, formal sections, formal plan, formal boundary, formal boundaries]
   def: >-
     The large-scale plan of a piece: which sections it has, in what order, and
@@ -1241,7 +1241,7 @@
 - id: ternary-form
   term: Binary and ternary form
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [ternary form, binary form, ABA form, da capo, minuet and trio]
   def: >-
     Two basic plans. Binary form is two sections, A B, often each repeated.
@@ -1250,7 +1250,7 @@
 - id: strophic
   term: Strophic form and refrain
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [strophic, strophe, strophes, refrain, refrains]
   def: >-
     Strophic form repeats the same music for every verse (strophe) of the
@@ -1260,7 +1260,7 @@
 - id: aaba-form
   term: 32-bar song form (AABA)
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [AABA, 32-bar song form, 32-bar form, thirty-two-bar, middle eight]
   def: >-
     The standard plan of Tin Pan Alley and Broadway songs and many jazz
@@ -1270,7 +1270,7 @@
 - id: twelve-bar-blues
   term: 12-bar blues
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [12-bar blues, twelve-bar blues, 12-bar, twelve-bar, blues progression]
   def: >-
     A 12-bar chord cycle, in its basic version I I I I, IV IV I I, V IV I I,
@@ -1281,7 +1281,7 @@
 - id: rondo
   term: Rondo
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [rondo, rondos, rondo form]
   def: >-
     A form in which a main section keeps returning between contrasting
@@ -1291,7 +1291,7 @@
 - id: sonata-form
   term: Sonata form
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [sonata form, sonata-form, exposition, expositions, recapitulation, recapitulations, retransition, first theme, second theme]
   def: >-
     The main plan for first movements in the classical era. The exposition
@@ -1302,8 +1302,8 @@
 - id: relative-key
   term: Relative major and minor
   category: Harmony & style
-  introducedIn: v3-04 # v3-04: moved earlier (was v5-05)
-  deepIn: v5-05
+  introducedIn: v3-04 # v3-04: moved earlier (was v5-04)
+  deepIn: v5-04
   aliases: [relative major, relative minor, relative key]
   def: >-
     A major key and a minor key that use the same notes, with different tonics.
@@ -1312,7 +1312,7 @@
 - id: through-composed
   term: Through-composed
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [through-composed, through composed, durchkomponiert]
   def: >-
     Music that keeps moving to new material instead of bringing whole sections
@@ -1322,7 +1322,7 @@
 - id: coda
   term: Coda
   category: Form & tension
-  introducedIn: v5-05
+  introducedIn: v5-04
   aliases: [coda, codas]
   def: >-
     Italian for "tail": a closing section added after the main form is complete,
@@ -2737,11 +2737,11 @@
     made of harmonics. Best known from Tuva and Mongolia.
 
 
-# ---------- v5-06: cyclic and process forms ----------
+# ---------- v5-05: cyclic and process forms ----------
 - id: cyclic-form
   term: Cyclic form
   category: Form & tension
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [cyclic form, cyclic forms, cyclic structure, cyclic structures]
   def: >-
     Form built from a repeating cycle (a loop, a chord pattern, a rhythmic
@@ -2752,7 +2752,7 @@
 - id: minimalism
   term: Minimalism (music)
   category: Form & tension
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [minimalist music, musical minimalism, minimalist composer, minimalist composers]
   def: >-
     A style that grew up in the United States in the 1960s (La Monte Young,
@@ -2763,7 +2763,7 @@
 - id: process-music
   term: Process music
   category: Form & tension
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [process music, process piece, process pieces, musical process, musical processes]
   def: >-
     Music whose form is a rule worked out in sound: start the pattern, apply
@@ -2774,7 +2774,7 @@
 - id: additive-process
   term: Additive process
   category: Form & tension
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [additive process, additive processes, additive structure, subtractive process]
   def: >-
     Philip Glass's method of growing a figure by adding notes to it (two
@@ -2785,7 +2785,7 @@
 - id: loop-arrangement
   term: Arranging by layers
   category: Production
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [arranging by layers, arrangement by layers, arrangement view, layer-based arrangement]
   def: >-
     Building a track's form by switching the layers of a loop on and off over
@@ -2797,7 +2797,7 @@
 - id: breakbeat
   term: Breakbeat
   category: Rhythm
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [breakbeat, breakbeats, break beat, break beats, Amen break, merry-go-round]
   def: >-
     The break in a funk or soul record (a passage where everything drops out
@@ -2808,7 +2808,7 @@
 - id: sampling
   term: Sampling
   category: Production
-  introducedIn: v4-06 # v4-06: was v5-06 (introducedIn), v4-06 (deepIn)
+  introducedIn: v4-06 # v4-06: was v5-05 (introducedIn), v4-06 (deepIn)
   aliases: [sampled loop, sampled loops, sampled break, sampled breaks]
   def: >-
     Recording a piece of existing sound (a drum break, a chord, a vocal
@@ -2818,18 +2818,18 @@
 - id: dj-mixing
   term: DJ mixing and beatmatching
   category: Production
-  introducedIn: v5-06
+  introducedIn: v5-05
   aliases: [beatmatching, beatmatch, beatmatched, DJ set, DJ sets]
   def: >-
     Playing records continuously, blending the end of one into the start of
     the next. Beatmatching means adjusting the speed of the incoming record so
     its beats line up with the one already playing. Dance tracks often begin
     and end with drum-heavy passages made for this.
-# ---------- v6-06: how instruments and technology shape composition ----------
+# ---------- v6-04: how instruments and technology shape composition ----------
 - id: affordance
   term: Affordance
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-04
   aliases: [affordance, affordances]
   def: >-
     What a tool makes easy, hard, or possible for the person using it. The
@@ -2841,7 +2841,7 @@
 - id: technological-determinism
   term: Technological determinism
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-04
   aliases: [technological determinism, technologically determined, technological determinist]
   def: >-
     The view that new technologies cause cultural change more or less
@@ -2852,7 +2852,7 @@
 - id: phonograph-effect
   term: Phonograph effect
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-04
   aliases: [phonograph effect, phonograph effects]
   def: >-
     Mark Katz's term for any change in how music is made, performed, or heard
@@ -2863,7 +2863,7 @@
 - id: recording-format
   term: Recording formats (78, 45, LP, cassette, CD)
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-04
   aliases: [78 rpm, 78-rpm, 78s, 45 rpm, 45-rpm, long-playing record, long-playing records, compact cassette, cassettes, compact disc, compact discs]
   def: >-
     The physical carriers of recorded music, each with its own playing time:
@@ -2875,7 +2875,7 @@
 - id: daw
   term: Digital audio workstation (DAW)
   category: Culture & technology
-  introducedIn: v6-03 # v6-03: was v6-06 (MIDI and the DAW piano roll as notation)
+  introducedIn: v6-03 # v6-03: was v6-04 (MIDI and the DAW piano roll as notation)
   aliases: [digital audio workstation, digital audio workstations, DAW, DAWs]
   def: >-
     Software that records, edits, sequences, and mixes music on a computer,
@@ -2886,7 +2886,7 @@
 - id: midi
   term: MIDI
   category: Culture & technology
-  introducedIn: v6-03 # v6-03: was v6-06 (MIDI and the DAW piano roll as notation)
+  introducedIn: v6-03 # v6-03: was v6-04 (MIDI and the DAW piano roll as notation)
   aliases: [MIDI]
   def: >-
     Musical Instrument Digital Interface, a 1983 standard that lets keyboards,
@@ -2897,8 +2897,8 @@
 - id: sampler
   term: Sampler
   category: Culture & technology
-  introducedIn: v4-06 # v4-06: was v6-06
-  deepIn: v6-06
+  introducedIn: v4-06 # v4-06: was v6-04
+  deepIn: v6-04
   aliases: [sampler, samplers]
   def: >-
     An instrument that records short snippets of sound (samples) and plays them
@@ -2909,8 +2909,8 @@
 - id: turntablism
   term: Turntablism
   category: Culture & technology
-  introducedIn: v6-06
-  aliases: [turntablism, turntablist, turntablists, scratching] # v5-06: breakbeat aliases moved to the breakbeat concept (introduced in v5-06)
+  introducedIn: v6-04
+  aliases: [turntablism, turntablist, turntablists, scratching] # v5-05: breakbeat aliases moved to the breakbeat concept (introduced in v5-05)
   def: >-
     Using record players as instruments. It grew from the DJ's breakbeat
     (looping a record's drum break with two copies, credited to DJ Kool Herc in
@@ -2921,7 +2921,7 @@
   term: Pitch correction (Auto-Tune)
   category: Culture & technology
   introducedIn: v3-01
-  deepIn: v6-06
+  deepIn: v6-04
   aliases: [pitch correction, pitch-correction, Auto-Tune, autotune]
   def: >-
     Software that measures a singer's pitch and moves it toward the nearest
@@ -2932,7 +2932,7 @@
 - id: attention-economy
   term: Attention economy
   category: Culture & technology
-  introducedIn: v6-06
+  introducedIn: v6-04
   aliases: [attention economy]
   def: >-
     The idea that when content is abundant, listeners' attention is the scarce
@@ -3341,7 +3341,7 @@
   term: Period (antecedent and consequent)
   category: Form & tension
   introducedIn: v5-01
-  deepIn: v5-05
+  deepIn: v5-04
   aliases: [parallel period, parallel periods, contrasting period, contrasting periods, antecedent phrase, consequent phrase, double period]
   def: >-
     An eight-bar theme (in the classical norm) made of two phrases that begin
@@ -3353,7 +3353,7 @@
   term: Sentence (presentation and continuation)
   category: Form & tension
   introducedIn: v5-01
-  deepIn: v5-05
+  deepIn: v5-04
   aliases: [basic idea, basic ideas, contrasting idea, contrasting ideas, cadential idea, presentation phrase, continuation phrase, Satz]
   def: >-
     An eight-bar theme (in the classical norm) that states a two-bar basic
@@ -3596,7 +3596,7 @@
     frequencies, and the sound of the room.
 
 # ---------- v4-06: sampling, looping, distortion, filtering, stretching ----------
-# v4-06 also re-homes: sampling (was v5-06), sampler (was v6-06), headroom (was v4-08).
+# v4-06 also re-homes: sampling (was v5-05), sampler (was v6-04), headroom (was v4-08).
 - id: digital-audio
   term: Sample rate and bit depth
   category: Production
@@ -3737,7 +3737,7 @@
 - id: tala
   term: Tāla (tāl)
   category: Rhythm
-  introducedIn: v2-06 # v2-06: first used in passing in v3-10 and v5-06
+  introducedIn: v2-06 # v2-06: first used in passing in v3-10 and v5-05
   aliases: [tala, talas, tāla, tālas, tāl, tāls, taal]
   def: >-
     A rhythmic cycle of Indian classical music: a fixed number of beats in
@@ -3879,11 +3879,11 @@
     it.
 
 
-# ---------- v5-07: layering, texture, and attention ----------
+# ---------- v5-06: layering, texture, and attention ----------
 - id: figure-ground
   term: Foreground and background
   category: Form & tension
-  introducedIn: v5-07
+  introducedIn: v5-06
   aliases: [figure and ground, figure-ground, middleground, foreground and background, foreground layer, foreground layers]
   def: >-
     How a listener sorts the layers of a texture by importance: one or two
@@ -3895,7 +3895,7 @@
 - id: high-voice-superiority
   term: High-voice superiority
   category: Hearing
-  introducedIn: v5-07
+  introducedIn: v5-06
   aliases: [high-voice superiority, high voice superiority, high-voice superiority effect]
   def: >-
     The finding that, when several lines sound at once, changes in the
@@ -3907,7 +3907,7 @@
 - id: textural-density
   term: Textural density and the texture curve
   category: Form & tension
-  introducedIn: v5-07
+  introducedIn: v5-06
   aliases: [textural density, texture curve, texture curves, density curve, density curves]
   def: >-
     How much is going on at once: how many layers are playing, how busy
@@ -3918,7 +3918,7 @@
 - id: stop-time
   term: Stop-time
   category: Form & tension
-  introducedIn: v5-07
+  introducedIn: v5-06
   aliases: [stop-time, stop time, stop chorus, stop-time chorus]
   def: >-
     An arranging device in which the band plays only short hits (often on
@@ -3928,8 +3928,8 @@
 - id: hocket
   term: Hocket
   category: Form & tension
-  introducedIn: v3-08 # v3-08 explains it briefly with kotekan; full treatment in v5-07
-  deepIn: v5-07
+  introducedIn: v3-08 # v3-08 explains it briefly with kotekan; full treatment in v5-06
+  deepIn: v5-06
   aliases: [hocket, hockets, hocketing, hocketed, hoquetus]
   def: >-
     A melody shared between two or more players or singers note by note, so
@@ -4256,7 +4256,7 @@
 - id: cover-version
   term: Cover version
   category: Transmission & notation
-  introducedIn: v5-09 # v5-09 uses it first (persona and covers); full treatment in v6-03
+  introducedIn: v5-08 # v5-09 uses it first (persona and covers); full treatment in v6-03
   deepIn: v6-03
   aliases: [cover version, cover versions, cover song, cover songs, cover record, cover records]
   def: >-
@@ -4301,11 +4301,11 @@
     heard in Gaelic psalm singing and African American lined hymns.
 
 
-# ---------- v5-09: narrative, lyrics, emotion, and meaning ----------
+# ---------- v5-08: words and music (+ v5-09 meaning and emotion) ----------
 - id: prosody
   term: Prosody (text setting)
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [prosody, prosodic, text setting, text-setting, stress-meter alignment, misaccentuation, misaccented]
   def: >-
     How words are fitted to music: in linguistics, the rhythm, stress, and
@@ -4317,7 +4317,7 @@
 - id: syllabic-setting
   term: Syllabic and melismatic setting
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [syllabic setting, syllabic settings, syllabic text setting, neumatic, neumatic setting, one note per syllable]
   def: >-
     A syllabic setting gives each syllable one note, which keeps words clear
@@ -4329,7 +4329,7 @@
 - id: word-painting
   term: Word painting
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [word painting, word-painting, word paintings, madrigalism, madrigalisms, text painting, tone painting]
   def: >-
     Music that imitates or depicts the meaning of the word it sets: a rising
@@ -4340,7 +4340,7 @@
 - id: rhyme-types
   term: Rhyme types
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [perfect rhyme, perfect rhymes, slant rhyme, slant rhymes, family rhyme, family rhymes, internal rhyme, internal rhymes, multisyllabic rhyme, multisyllabic rhymes, assonance]
   def: >-
     Perfect rhyme matches the stressed vowel and everything after it
@@ -4352,7 +4352,7 @@
 - id: rap-flow
   term: Flow (rap)
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [rap flow, rap flows, rhyme density]
   def: >-
     The rhythm of a rapper's delivery against the beat: where syllables fall
@@ -4363,7 +4363,7 @@
 - id: vocal-persona
   term: Persona (the singer as character)
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [vocal persona, song persona, sung persona, the persona]
   def: >-
     The "I" of a song: a character the singer voices, distinct from the
@@ -4373,7 +4373,7 @@
 - id: mondegreen
   term: Mondegreen
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [mondegreen, mondegreens]
   def: >-
     A misheard lyric that makes a different sense. Named by Sylvia Wright
@@ -4383,7 +4383,7 @@
 - id: program-music
   term: Program music and absolute music
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [program music, programme music, absolute music, symphonic poem, symphonic poems, tone poem, tone poems, idée fixe]
   def: >-
     Program music is instrumental music tied to a story, scene, or text the
@@ -4395,7 +4395,7 @@
 - id: musical-topic
   term: Topics (topic theory)
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [topic theory, musical topic, musical topics, topoi, pastoral topic, hunt topic, military topic, Sturm und Drang]
   def: >-
     Conventional styles that eighteenth- and nineteenth-century listeners
@@ -4408,7 +4408,7 @@
 - id: lament-bass
   term: Lament bass
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [lament bass, lament basses, descending tetrachord, chromatic tetrachord, passus duriusculus]
   def: >-
     A bass line that falls step by step through a fourth, from tonic down to
@@ -4419,7 +4419,7 @@
 - id: leitmotif
   term: Leitmotif
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [leitmotif, leitmotifs, leitmotiv, leitmotive, leading motive, leading motives]
   def: >-
     A short musical idea tied to a character, object, place, or idea, which
@@ -4429,7 +4429,7 @@
 - id: musical-narrative
   term: Musical narrative
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [musical narrative, musical narratives, musical narrativity, narrativity, expressive genre, expressive genres]
   def: >-
     The idea that instrumental music can tell a story, or at least follow
@@ -4441,7 +4441,7 @@
 - id: valence-arousal
   term: Valence and arousal
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [valence and arousal, valence–arousal, valence-arousal, circumplex, circumplex model]
   def: >-
     The two dimensions most used to map emotions: valence (unpleasant to
@@ -4452,7 +4452,7 @@
 - id: emotion-cues
   term: Emotion cues
   category: Words & meaning
-  introducedIn: v5-09
+  introducedIn: v5-08
   aliases: [emotion cues, emotional cues, cue utilization, lens model, emotion recognition]
   def: >-
     The features listeners use to recognize the emotion music expresses:

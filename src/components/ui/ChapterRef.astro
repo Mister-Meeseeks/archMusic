@@ -1,0 +1,24 @@
+---
+// A cross-reference to another chapter, by its permanent slug from src/data/outline.ts.
+// The number is computed from the outline, so reordering chapters never breaks references.
+//   <ChapterRef to="texture" />       -> "chapter 5.6" (linked if the chapter has a page)
+//   <ChapterRef to="texture" cap />   -> "Chapter 5.6" (start of a sentence)
+//   <ChapterRef to="texture" n />     -> "5.6" (inside lists: "chapters 5.5 and 5.6")
+// Hovering shows the chapter's title. An unknown slug fails the build.
+import { findChapter, chapterLabel } from '../../data/outline';
+import { chapterHref } from '../../lib/concepts';
+
+interface Props {
+  to: string;
+  cap?: boolean;
+  n?: boolean;
+}
+const { to, cap = false, n = false } = Astro.props;
+const ch = findChapter(to);
+if (!ch) throw new Error(`ChapterRef: unknown chapter slug "${to}". Slugs live in src/data/outline.ts.`);
+const num = ch.volume >= 1 && ch.volume <= 6 ? `${ch.volume}.${ch.chapter}` : chapterLabel(ch.key);
+const text = n || !(ch.volume >= 1 && ch.volume <= 6) ? num : `${cap ? 'Chapter' : 'chapter'} ${num}`;
+const href = await chapterHref(ch.key);
+---
+
+{href ? <a class="chref" href={href} title={ch.title}>{text}</a> : <span class="chref" title={ch.title}>{text}</span>}

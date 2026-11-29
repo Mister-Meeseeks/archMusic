@@ -13,12 +13,12 @@ introduces: [exciter-resonator, mode-locking, helmholtz-motion, soundboard, symp
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the others. This chapter has one big lab, **Inside the instrument**, which you'll meet several times with different resonators selected. Headphones or decent speakers help: the low string and closed-pipe sounds lose their bottom on a laptop. Then write your version in `src/content/chapters/v4-01-instruments.mdx`.
 
-Chapter 1.2 explained *that* a vibrating string makes a harmonic series. This chapter goes inside real instruments: why a clarinet sounds hollow, why a bowed note is perfectly in tune with its own harmonics when a struck piano string isn't, why most drums have no pitch and a timpano does, and why a bell sounds faintly sad. It's the physics behind the timbres the rest of Volume IV works with, and behind the physical-modeling synthesis of chapter 4.5.
+<ChapterRef to="harmonics" cap /> explained *that* a vibrating string makes a harmonic series. This chapter goes inside real instruments: why a clarinet sounds hollow, why a bowed note is perfectly in tune with its own harmonics when a struck piano string isn't, why most drums have no pitch and a timpano does, and why a bell sounds faintly sad. It's the physics behind the timbres the rest of Volume IV works with, and behind the physical-modeling synthesis of <ChapterRef to="synthesis" />.
 </Callout>
 
 ## The question
 
-A violinist and a clarinetist play the same note, at the same loudness. You can tell them apart instantly, with your eyes closed, from the far end of a hall. Chapter 1.2 gave the first answer: their notes have different recipes of <Term id="harmonics">harmonics</Term>. But why? Where does a recipe come from?
+A violinist and a clarinetist play the same note, at the same loudness. You can tell them apart instantly, with your eyes closed, from the far end of a hall. <ChapterRef to="harmonics" cap /> gave the first answer: their notes have different recipes of <Term id="harmonics">harmonics</Term>. But why? Where does a recipe come from?
 
 The answer is that each instrument is a small physical machine, and the machine decides the recipe. Some of its parts are as simple as a stretched wire; some are as subtle as the curve of a brass bell. Instrument makers spent centuries learning, mostly by trial and error, how to shape those parts so that physics produces something musical. Seen this way, a Stradivarius and a marimba are feats of engineering as much as works of craft.
 
@@ -43,7 +43,7 @@ The three parts work very differently in two families of instruments:
 
 ### Why strings are harmonic, and how they're set going
 
-Chapter 1.2 showed the essentials. A string clamped at both ends can only vibrate in patterns that fit a whole number of half-waves between the ends, so its modes sit at 1×, 2×, 3×... the lowest frequency: a harmonic series. A pluck sets all the modes going at once, in proportions that depend on where you pluck. Pluck near the end and the high harmonics are strong (a bright, twangy sound); pluck in the middle and the sound is round and soft, with every even harmonic missing, because they all have a still point (a node) exactly in the middle.
+<ChapterRef to="harmonics" cap /> showed the essentials. A string clamped at both ends can only vibrate in patterns that fit a whole number of half-waves between the ends, so its modes sit at 1×, 2×, 3×... the lowest frequency: a harmonic series. A pluck sets all the modes going at once, in proportions that depend on where you pluck. Pluck near the end and the high harmonics are strong (a bright, twangy sound); pluck in the middle and the sound is round and soft, with every even harmonic missing, because they all have a still point (a node) exactly in the middle.
 
 The three ways of exciting a string give three characteristic sounds:
 
@@ -77,7 +77,7 @@ Check: Helmholtz's observation (*On the Sensations of Tone*, 1863; the vibration
 
 Stretch a string between two nails on a heavy table and pluck it. You'll barely hear it. A string is so thin that it slices through the air almost without pushing any of it: the air simply flows around it. A string by itself is a terrible radiator.
 
-So stringed instruments pass the vibration on. The string presses on a **bridge**, which rocks a large, thin, light plate: a piano's **soundboard**, the top of a violin or guitar. The plate moves a lot of air. But a plate is a resonator too, with modes of its own, and so is the air inside a hollow body. The body therefore acts as a **filter**: it boosts the string's harmonics near its own resonances and weakens others, just as the vocal tract shapes the buzz of the vocal folds into <Term id="formant">formants</Term> (chapter 1.2).
+So stringed instruments pass the vibration on. The string presses on a **bridge**, which rocks a large, thin, light plate: a piano's **soundboard**, the top of a violin or guitar. The plate moves a lot of air. But a plate is a resonator too, with modes of its own, and so is the air inside a hollow body. The body therefore acts as a **filter**: it boosts the string's harmonics near its own resonances and weakens others, just as the vocal tract shapes the buzz of the vocal folds into <Term id="formant">formants</Term> (<ChapterRef to="harmonics" />).
 
 These body resonances are a large part of what makes a violin a violin and a guitar a guitar, and a good violin different from a mediocre one. A violin has a few strong low resonances (the air in the body sloshing in and out of the f-holes, and the main modes of the wooden plates) and a group of resonances around 2–3 kHz, sometimes called the "bridge hill", which gives brilliance. Occasionally a body resonance is so strong that it fights the string, and one note comes out unsteady and growling: cellists call it the **wolf note**.
 
@@ -100,7 +100,7 @@ An ideal string bends freely. A real piano string is thick steel wire, and steel
 
 </DataTable>
 
-That's the **inharmonicity** chapter 1.2 mentioned. Its consequences run through the whole design of the piano:
+That's the **inharmonicity** <ChapterRef to="harmonics" /> mentioned. Its consequences run through the whole design of the piano:
 
 - **Stretched tuning.** If a tuner set each octave to an exact 2:1, the second mode of the lower note (slightly sharp of 2×) would clash with the fundamental of the upper note, producing slow beating. So tuners widen each octave slightly to match the partials. Across the keyboard the stretch accumulates: the top notes end up something like 20–30 <Term id="cents">cents</Term> sharp of equal temperament, and the bottom notes a similar amount flat. Plotted against key number, that's the famous **Railsback curve** (1938).
 - **Wound bass strings.** To make a low note, a string needs to be long, heavy, or slack. A piano can't be ten meters long, so its bass strings are wrapped in copper wire, which adds mass without adding much stiffness.
@@ -109,7 +109,7 @@ That's the **inharmonicity** chapter 1.2 mentioned. Its consequences run through
 <InstrumentLab initial="string" resonators={['string']} title="A string: pluck, bow, stiffen" />
 
 <Callout kind="try">
-1. Leave **Stiffness** at zero and **Pluck**. Move the pluck point toward the middle and watch the even modes vanish from the spectrum (you saw this in chapter 1.2's string lab too).
+1. Leave **Stiffness** at zero and **Pluck**. Move the pluck point toward the middle and watch the even modes vanish from the spectrum (you saw this in <ChapterRef to="harmonics" />'s string lab too).
 2. Switch to **Bow** and play. Same pitch, but buzzier and sustained: every harmonic, at 1/*n*.
 3. Now raise **Stiffness** to the maximum and **Pluck** again. The bars drift right of the dashed harmonic lines, and the verdict changes to "nearly harmonic". Listen for a faintly metallic, "clangy" edge, like a short treble piano string.
 4. Keep the stiffness and switch to **Bow**. The bars snap back onto the lines: the bow locks the string into one exactly repeating motion. That's mode locking. (The real physics is subtler, but the result is the same: a sustained bowed note is harmonic.)
@@ -138,7 +138,7 @@ A tube **open at both ends**, like a flute (open at the far end and, effectively
 
 A tube **closed at one end** is different. The pattern has to be still at the closed end and free at the open end. The lowest pattern that fits is a quarter of a wave, so the fundamental is an **octave lower** than an open tube of the same length. And the next patterns that fit are three quarters, five quarters, seven quarters...: only the **odd harmonics**, 1, 3, 5, 7.
 
-The clarinet is the classic closed pipe. Its tube is a cylinder, and the reed end acts as closed (more on why in a moment). That explains two famous clarinet facts at once: its low notes are surprisingly deep for its length (a clarinet and a flute are roughly the same length, but the clarinet reaches about an octave lower), and its low register has a hollow, woody tone with weak even harmonics. That's the "Hollow" recipe from chapter 1.2's harmonic builder.
+The clarinet is the classic closed pipe. Its tube is a cylinder, and the reed end acts as closed (more on why in a moment). That explains two famous clarinet facts at once: its low notes are surprisingly deep for its length (a clarinet and a flute are roughly the same length, but the clarinet reaches about an octave lower), and its low register has a hollow, woody tone with weak even harmonics. That's the "Hollow" recipe from <ChapterRef to="harmonics" />'s harmonic builder.
 
 <InstrumentLab initial="closed" resonators={['open', 'closed']} title="Open and closed pipes" />
 
@@ -208,7 +208,7 @@ Check: the conical-bore result (a complete cone closed at the apex has the modes
 
 A drumhead is a stretched membrane, fixed around its rim: the two-dimensional version of a string. And going from one dimension to two breaks the neat whole-number pattern completely.
 
-A drumhead's modes divide its surface into regions moving in opposite directions, separated by still **nodal lines**: straight **diameters** across the head and **circles** around its center. The simplest mode has the whole head bulging up and down together. The next has one nodal diameter, with one half going up while the other goes down. And so on. Their frequencies come from the mathematics of circles (the zeros of Bessel functions), and they're nowhere near whole-number multiples: for an ideal head, the first few modes are at 1, 1.59, 2.14, 2.30, 2.65, 2.92 times the lowest. That's why most drums have no clear pitch: their modes don't fit any harmonic series, so the brain can't find one fundamental to hear (chapter 1.4's grouping by harmonicity fails).
+A drumhead's modes divide its surface into regions moving in opposite directions, separated by still **nodal lines**: straight **diameters** across the head and **circles** around its center. The simplest mode has the whole head bulging up and down together. The next has one nodal diameter, with one half going up while the other goes down. And so on. Their frequencies come from the mathematics of circles (the zeros of Bessel functions), and they're nowhere near whole-number multiples: for an ideal head, the first few modes are at 1, 1.59, 2.14, 2.30, 2.65, 2.92 times the lowest. That's why most drums have no clear pitch: their modes don't fit any harmonic series, so the brain can't find one fundamental to hear (<ChapterRef to="scene-analysis" />'s grouping by harmonicity fails).
 
 Where you strike matters, because a stick can only excite modes that move at the point it hits:
 
@@ -268,7 +268,7 @@ Marimba and xylophone makers tame the bar by carving an arch out of its undersid
 </Callout>
 
 <ListeningCue track="gamelan-kebyar" start="0:00">
-Balinese gamelan, an orchestra mostly of bronze bars and gongs. Its instruments are made in pairs, one tuned slightly higher than its partner, so that together they produce a shimmering beating (chapter 1.5). The bars' inharmonic overtones are part of gamelan's character, and its tuning systems grew up around them.
+Balinese gamelan, an orchestra mostly of bronze bars and gongs. Its instruments are made in pairs, one tuned slightly higher than its partner, so that together they produce a shimmering beating (<ChapterRef to="consonance" />). The bars' inharmonic overtones are part of gamelan's character, and its tuning systems grew up around them.
 </ListeningCue>
 
 <Callout kind="verify" title="bars">
@@ -287,7 +287,7 @@ A church bell is the most elaborate resonator in this chapter: a thick, curved s
 
 That minor third, built into every tuned bell, is what gives bells their faintly sad, plaintive sound, even when a carillon plays a cheerful major-key melody.
 
-The puzzle is the pitch. When you hear a bell struck, you usually hear a **strike note**, close to the prime, but it often isn't produced by the prime mode at all. It's a pitch the brain constructs from the upper partials, the way it constructs the missing fundamental (chapter 1.3) from harmonics. Tuning bells so that the modes line up this well is a lost-and-found art: the Hemony brothers mastered it in the seventeenth-century Netherlands, and it was largely forgotten until bellfounders rediscovered it around 1900, cutting metal from the inside of the bell on a lathe while measuring the modes against tuning forks.
+The puzzle is the pitch. When you hear a bell struck, you usually hear a **strike note**, close to the prime, but it often isn't produced by the prime mode at all. It's a pitch the brain constructs from the upper partials, the way it constructs the missing fundamental (<ChapterRef to="percept" />) from harmonics. Tuning bells so that the modes line up this well is a lost-and-found art: the Hemony brothers mastered it in the seventeenth-century Netherlands, and it was largely forgotten until bellfounders rediscovered it around 1900, cutting metal from the inside of the bell on a lathe while measuring the modes against tuning forks.
 
 <ListeningCue track="oldfield-tubular-bells" start="22:00">
 The end of Part One of *Tubular Bells*, where each instrument is announced in turn and the tubular bells come in last. Tubular bells (orchestral chimes) are metal tubes, closer to bars than to church bells, but they share the bell's trick: the pitch you hear, the strike note, isn't the frequency of any single mode. The start time here is a guess; find the bells by ear.
@@ -333,15 +333,15 @@ A bugle is one fixed tube; the player can only choose among its modes by changin
 
 ## What makes an instrument recognizable
 
-Put the pieces together and you can see why timbre (chapter 1.2's "recipe of harmonics") is only the beginning of an instrument's identity.
+Put the pieces together and you can see why timbre (<ChapterRef to="harmonics" />'s "recipe of harmonics") is only the beginning of an instrument's identity.
 
 - **The steady spectrum** comes from the exciter (a bow's sawtooth, a reed's pulses, a pluck's triangle) filtered by the resonator's modes and the radiator's resonances.
 - **The spectrum changes with register.** A body's resonances stay put while the notes move, so each note has its harmonics boosted differently, just as each vowel's formants stay put when you sing higher. A clarinet's low notes are hollow, its middle notes clearer, its top notes shrill. This is why a single "clarinet waveform" played across the whole keyboard sounds fake.
 - **The spectrum changes with loudness.** Harder bowing, blowing, or striking puts more energy into the upper harmonics, so loud notes are brighter, not just louder.
-- **The beginning and end** are as distinctive as the middle. The <Term id="attack-transient">attack transients</Term> of chapter 1.3 come straight from the physics: the bow's scratchy start before Helmholtz motion settles in; the chiff of a flute's jet finding its rhythm; the clang of a hammer before the high modes die; the way a plucked or struck note decays, with high modes fading first. Bowed and blown notes can swell and hold; struck and plucked ones can only fade.
+- **The beginning and end** are as distinctive as the middle. The <Term id="attack-transient">attack transients</Term> of <ChapterRef to="percept" /> come straight from the physics: the bow's scratchy start before Helmholtz motion settles in; the chiff of a flute's jet finding its rhythm; the clang of a hammer before the high modes die; the way a plucked or struck note decays, with high modes fading first. Bowed and blown notes can swell and hold; struck and plucked ones can only fade.
 - **Inharmonicity** gives struck metal, stiff strings, and drums their own colors: the clang of a bell, the shimmer of a gamelan, the slight metallic edge of a piano's top octave.
 
-This is also what physical-modeling synthesis (chapter 4.5) tries to capture: instead of copying a spectrum, it simulates the exciter, the resonator, and the feedback between them, and lets all these behaviors fall out on their own.
+This is also what physical-modeling synthesis (<ChapterRef to="synthesis" />) tries to capture: instead of copying a spectrum, it simulates the exciter, the resonator, and the feedback between them, and lets all these behaviors fall out on their own.
 
 ## Classifying instruments
 
@@ -400,9 +400,9 @@ Check: Hornbostel, E. M. von & Sachs, C. (1914), "Systematik der Musikinstrument
 **Decisions for your rewrite:**
 
 - **Scope.** I covered a lot of instruments. You could instead go deep on three (violin, clarinet, drum) and leave the rest to the summary table. The lab supports either approach.
-- **The math.** I kept formulas to one (the stiff-string law). You might drop it, or add the pipe-length formulas (*f* = speed of sound ÷ 2*L* for open pipes, ÷ 4*L* for closed), which connect to chapter 1.1's wavelengths.
+- **The math.** I kept formulas to one (the stiff-string law). You might drop it, or add the pipe-length formulas (*f* = speed of sound ÷ 2*L* for open pipes, ÷ 4*L* for closed), which connect to <ChapterRef to="vibrations" />'s wavelengths.
 - **Examples.** Swap in instruments you know or love: an electric guitar (where the pickup replaces the body as the radiator), a didgeridoo, a steel pan (an idiophone tuned so that each note area has harmonic modes), a mbira.
-- **Overlap with chapter 4.2.** The voice is a source-filter instrument too (vocal folds as a lip-reed-like exciter). Decide how much to foreshadow it.
+- **Overlap with <ChapterRef to="voice" />.** The voice is a source-filter instrument too (vocal folds as a lip-reed-like exciter). Decide how much to foreshadow it.
 
 **Misconceptions to watch for:**
 

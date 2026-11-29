@@ -1,5 +1,5 @@
 // The grid and the player: a model for what a sequencer's or DAW's "quantize"
-// command does to a performance (v6-06).
+// command does to a performance (v6-04).
 //
 // A two-bar drum-and-bass groove is "played" by a simulated human. Every hit
 // has a fixed, recorded deviation from the straight sixteenth-note grid,

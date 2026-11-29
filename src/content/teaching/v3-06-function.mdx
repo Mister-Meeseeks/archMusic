@@ -13,12 +13,12 @@ introduces: [harmonic-function, dominant, leading-tone, cadence, secondary-domin
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the earlier drafts. One new lab, the **progression lab**: build a chord progression from Roman-numeral buttons colored by function, hear it in four voices, and watch its roots move around the circle of fifths. There's also one figure, a map of how chords flow in a major key. Then write your version in `src/content/chapters/v3-06-function.mdx`.
 
-Chapter 3.5 was about the inside of chords. This chapter is about the *grammar between* them: why some chords sound like arrivals and others like departures. It builds on chapter 3.4 (what makes a note feel like home) and is the chapter that chapter 5.4 (tension) and chapter 5.5 (form) quietly lean on. Those chapters introduced the dominant and the cadence in a hurry; this is the proper treatment.
+<ChapterRef to="harmony" cap /> was about the inside of chords. This chapter is about the *grammar between* them: why some chords sound like arrivals and others like departures. It builds on <ChapterRef to="tonality" /> (what makes a note feel like home) and is the chapter that <ChapterRef to="tension" /> (tension) and <ChapterRef to="form" /> (form) quietly lean on. Those chapters introduced the dominant and the cadence in a hurry; this is the proper treatment.
 </Callout>
 
 ## The question
 
-Play G7 on a piano and stop. Almost anyone raised on Western music, trained or not, feels that something is missing. Play C next and the feeling goes away. Nothing about G7 is broken. It isn't especially rough (chapter 1.5 showed that a G7 voiced well is milder than plenty of chords that sound perfectly settled). Yet it *points*.
+Play G7 on a piano and stop. Almost anyone raised on Western music, trained or not, feels that something is missing. Play C next and the feeling goes away. Nothing about G7 is broken. It isn't especially rough (<ChapterRef to="consonance" /> showed that a G7 voiced well is milder than plenty of chords that sound perfectly settled). Yet it *points*.
 
 The idea that chords have jobs in a key, that some are home, some are departures, and some are the road back, is called **harmonic function**. It's the central idea of Western harmony from about 1650 to 1900, it still runs most film music, hymns, jazz standards, and a good share of pop, and it's what most people mean when they say a song "resolves."
 
@@ -32,7 +32,7 @@ This chapter asks three questions:
 
 ### Three families
 
-Chapter 3.5 built seven <Term id="diatonic-chords">chords from the C major scale</Term> and named them with <Term id="roman-numerals">Roman numerals</Term>: I, ii, iii, IV, V, vi, vii°. In music of the common practice they don't behave like seven equals. They fall into three families:
+<ChapterRef to="harmony" cap /> built seven <Term id="diatonic-chords">chords from the C major scale</Term> and named them with <Term id="roman-numerals">Roman numerals</Term>: I, ii, iii, IV, V, vi, vii°. In music of the common practice they don't behave like seven equals. They fall into three families:
 
 - **Tonic.** I is home: the chord a piece starts from and ends on. vi (and, more weakly, iii) can stand in for it, because they share two of its three notes. A minor (A C E) contains C and E; so does C major (C E G).
 - **Dominant.** V (and V7, and vii°) is the chord of maximum pull toward home. It's the road back.
@@ -60,13 +60,13 @@ Call it the **phrase model**: away from home, through a gathering pull, back. I�
 
 There are three overlapping explanations. None is enough on its own.
 
-**1. The leading tone.** G7 contains B, the seventh note of the scale, a semitone below C. A note a semitone from the tonic, inside the chord that most often precedes the tonic, has a strong tendency to rise into it. That note is called the **leading tone**. Melodies everywhere tend to settle by step onto stable notes (chapter 3.3), and the leading tone is the closest neighbor home has.
+**1. The leading tone.** G7 contains B, the seventh note of the scale, a semitone below C. A note a semitone from the tonic, inside the chord that most often precedes the tonic, has a strong tendency to rise into it. That note is called the **leading tone**. Melodies everywhere tend to settle by step onto stable notes (<ChapterRef to="melody" />), and the leading tone is the closest neighbor home has.
 
-**2. The tritone squeezes inward.** G7 also contains F. B and F are a <Term id="interval">tritone</Term> apart, the interval that splits the octave exactly in half and the only one in the major scale that is neither a perfect nor a major/minor third-or-sixth relative of the tonic triad. In the move to C, B rises a semitone to C and F falls a semitone to E. Both notes of the most unstable interval in the key resolve by the smallest possible step into the two most stable notes of the tonic chord. Chapter 3.5's voice-leading lab shows the same move: two voices, two semitones.
+**2. The tritone squeezes inward.** G7 also contains F. B and F are a <Term id="interval">tritone</Term> apart, the interval that splits the octave exactly in half and the only one in the major scale that is neither a perfect nor a major/minor third-or-sixth relative of the tonic triad. In the move to C, B rises a semitone to C and F falls a semitone to E. Both notes of the most unstable interval in the key resolve by the smallest possible step into the two most stable notes of the tonic chord. <ChapterRef to="harmony" cap />'s voice-leading lab shows the same move: two voices, two semitones.
 
-**3. The bass falls a fifth.** G down to C is a fifth (or up a fourth). Root motion by a falling fifth is the most common root motion in tonal music by a wide margin. The eighteenth-century theorist Jean-Philippe Rameau built a whole theory on it. He noted that G is the third harmonic of C (chapter 1.2), so moving from G to C is, in his picture, returning to the note that generates the other. That's a historical explanation, not a proven one, but the statistic it explains is real.
+**3. The bass falls a fifth.** G down to C is a fifth (or up a fourth). Root motion by a falling fifth is the most common root motion in tonal music by a wide margin. The eighteenth-century theorist Jean-Philippe Rameau built a whole theory on it. He noted that G is the third harmonic of C (<ChapterRef to="harmonics" />), so moving from G to C is, in his picture, returning to the note that generates the other. That's a historical explanation, not a proven one, but the statistic it explains is real.
 
-And over all three: **habit.** Dominant-to-tonic is the most common way to end a phrase in several centuries of music. Your expectations were trained on that history (chapter 1.6), and expectation is what turns a chord into a question.
+And over all three: **habit.** Dominant-to-tonic is the most common way to end a phrase in several centuries of music. Your expectations were trained on that history (<ChapterRef to="expectation" />), and expectation is what turns a chord into a question.
 
 <Callout kind="check">
 In G major, which chord is the dominant, and which note is the leading tone? What does the dominant seventh chord's tritone resolve to?
@@ -96,7 +96,7 @@ The lab has twelve presets and a palette of sixteen chords. Each chord card is c
 
 ## Cadences: the punctuation of phrases
 
-A **cadence** is a conventional chord move that ends a phrase. Chapter 5.4 introduced the idea as punctuation; here is the full set. The names come from classical theory, but every one of them is everywhere in popular music.
+A **cadence** is a conventional chord move that ends a phrase. <ChapterRef to="tension" cap /> introduced the idea as punctuation; here is the full set. The names come from classical theory, but every one of them is everywhere in popular music.
 
 <DataTable title="Cadences" caption="Strength is about how final the ending feels, not how loud or rough it is. In the strongest authentic cadence, both chords are in root position and the melody lands on the tonic note.">
 
@@ -110,7 +110,7 @@ A **cadence** is a conventional chord move that ends a phrase. Chapter 5.4 intro
 
 </DataTable>
 
-The half cadence makes the most sense alongside chapter 3.3's antecedent and consequent phrases: a first phrase that ends on V sounds like a question, and a second phrase that ends V–I answers it. Most of the tunes you know with a two-part "question and answer" shape work this way.
+The half cadence makes the most sense alongside <ChapterRef to="melody" />'s antecedent and consequent phrases: a first phrase that ends on V sounds like a question, and a second phrase that ends V–I answers it. Most of the tunes you know with a two-part "question and answer" shape work this way.
 
 <ListeningCue track="bach-passion-chorale" start="0:00" end="1:00">
 A Bach chorale is a string of short phrases, each ending at a pause (a fermata in the score). Each pause is a cadence. Listen for which pauses feel final (authentic: V–I) and which feel like commas (half cadences, ending on V). The last one is the most final of all.
@@ -134,7 +134,7 @@ Arrange the twelve notes so that each is a fifth above the last: C, G, D, A, E, 
 
 **Keys.** Neighboring notes on the circle are neighboring keys. C major and G major share six of their seven notes (G major swaps F for F♯). Each step clockwise adds a sharp; each step counterclockwise adds a flat. The seven roots of C major's chords sit together on one stretch of the circle, from F to B. Moving to a key next door on the circle is easy and smooth; moving to the far side is a jolt.
 
-**Root motion.** Progressions in the common practice mostly move their roots *counterclockwise*, one step at a time: a falling fifth. iii → vi → ii → V → I is the whole C major stretch of the circle walked backwards, ending at home. The jazz turnaround (I–vi–ii–V), the "Autumn Leaves" sequence, and long Baroque sequences (chapter 3.3) are all this same walk. Because each chord is the dominant of the next, or close to it, the chain builds momentum: every arrival is also a departure.
+**Root motion.** Progressions in the common practice mostly move their roots *counterclockwise*, one step at a time: a falling fifth. iii → vi → ii → V → I is the whole C major stretch of the circle walked backwards, ending at home. The jazz turnaround (I–vi–ii–V), the "Autumn Leaves" sequence, and long Baroque sequences (<ChapterRef to="melody" />) are all this same walk. Because each chord is the dominant of the next, or close to it, the chain builds momentum: every arrival is also a departure.
 
 <ListeningCue track="sinatra-fly-me" start="0:00" end="0:35">
 "Fly Me to the Moon" is a textbook circle-of-fifths tune. In the common lead-sheet key the chords run Am – Dm – G – C – F – B(ø) – E – Am: every root falls a fifth, walking counterclockwise all the way round, with one diminished fifth (F to B) to stay inside the key. Listen to how the melody steps down a scale while the harmony falls in fifths underneath it.
@@ -166,7 +166,7 @@ Tonicization is a visit. **Modulation** is a move: the music settles in a new ke
 
 The smoothest way to modulate uses a **pivot chord**, a chord that belongs to both keys. A minor is vi in C major and ii in G major. So C – Am – D7 – G starts in C, reinterprets A minor as G's predominant, and lands on G through G's own dominant (D7). The ear is moved before it notices. Neighboring keys on the circle share most of their chords, which is why moves to the next key along are the most common modulations. The dominant key (C to G) is the classic move, and the next-door minor key (C major to A minor, which uses the same seven notes) is another.
 
-Modulation is the engine of large forms. Chapter 5.5 shows how the largest classical forms are built on a move to a second key and back; chapter 5.4 shows the pop version, a final shift up a step to lift a song's ending.
+Modulation is the engine of large forms. <ChapterRef to="form" cap /> shows how the largest classical forms are built on a move to a second key and back; <ChapterRef to="tension" /> shows the pop version, a final shift up a step to lift a song's ending.
 
 <Callout kind="check">
 In the lab, build C – Am – V/V (D7) – V (G) and stop. Does it sound like it ended at home, or away from home? What would you need to add to make G sound like the *new* home rather than C's dominant?
@@ -196,7 +196,7 @@ The first sung section of "Johnny B. Goode." Three chords, I, IV, and V, each co
 
 Trevor de Clercq and David Temperley analyzed the chords of 100 rock songs from *Rolling Stone*'s list of the greatest of all time. Their corpus departs from the common-practice picture in several ways. IV is more common than V. Moves from IV to I are about as common as V to I. Moves from V to IV, which classical theory treats as "backwards," are routine. And the chord on the flattened seventh degree, **♭VII** (B♭ in C), is a staple.
 
-♭VII isn't in the C major scale. It comes from the Mixolydian <Term id="mode">mode</Term> (chapter 3.4), the major scale with a lowered seventh, or from C minor. A chord brought in from a parallel mode or key while staying in the original key is a **borrowed chord**, and the practice is called **modal mixture**. The ♭VII → IV → I progression is rock's own cadence. Every root falls a fourth (B♭ → F → C), which is the same as rising a fifth: on the circle it walks *clockwise* into home, the mirror image of the classical falling fifths. (The plagal IV → I makes the same clockwise step.) It reaches home without a dominant chord or a leading tone at all. Compare the **I ♭VII IV I** and **Round the circle** presets in the lab and watch which way the arrows turn.
+♭VII isn't in the C major scale. It comes from the Mixolydian <Term id="mode">mode</Term> (<ChapterRef to="tonality" />), the major scale with a lowered seventh, or from C minor. A chord brought in from a parallel mode or key while staying in the original key is a **borrowed chord**, and the practice is called **modal mixture**. The ♭VII → IV → I progression is rock's own cadence. Every root falls a fourth (B♭ → F → C), which is the same as rising a fifth: on the circle it walks *clockwise* into home, the mirror image of the classical falling fifths. (The plagal IV → I makes the same clockwise step.) It reaches home without a dominant chord or a leading tone at all. Compare the **I ♭VII IV I** and **Round the circle** presets in the lab and watch which way the arrows turn.
 
 <ListeningCue track="beatles-hey-jude" start="4:00" end="4:40">
 The long "na na na" ending of "Hey Jude" (in F) loops F – E♭ – B♭ – F: I – ♭VII – IV – I, for about four minutes. It feels completely settled, yet there isn't a dominant chord in sight.
@@ -238,11 +238,11 @@ Besides ♭VII, rock and film music often borrow **iv** (F minor in C major) and
 Is "dominant pulls to tonic" a fact about sound, or a convention? The evidence points mostly to convention, learned very well.
 
 - **People learn it without lessons.** In harmonic priming experiments, a target chord is identified faster, and judged in tune more readily, when the chords before it make it the expected next chord. Listeners with no musical training show the effect too (Bharucha and Stoeckig 1986; many follow-ups by Tillmann, Bigand, and colleagues). Brain-response studies find a distinct response to an out-of-place chord, again in nonmusicians (Koelsch and colleagues, 2000).
-- **The expectations match the statistics.** Computer models that do nothing but absorb chord sequences from a large corpus develop expectations very like listeners'. That's consistent with function being a learned summary of what usually comes next: the predictive picture of chapter 1.6.
-- **It isn't universal.** Raga, maqam, and gamelan (chapter 3.10) organize pitch around other principles: a drone, characteristic melodic phrases, interlocking cycles. They have no dominant–tonic engine. Even within Western music the blues and rock have rewritten parts of the system.
-- **The physics helps, but doesn't decide.** The leading tone's semitone step and the tritone's inward squeeze give the dominant a strong voice-leading pull, and fifth relationships are acoustically close (chapter 1.2). Those properties probably explain why this system rather than some other became the one people learned. They don't make it inevitable.
+- **The expectations match the statistics.** Computer models that do nothing but absorb chord sequences from a large corpus develop expectations very like listeners'. That's consistent with function being a learned summary of what usually comes next: the predictive picture of <ChapterRef to="expectation" />.
+- **It isn't universal.** Raga, maqam, and gamelan (<ChapterRef to="pitch-grammars" />) organize pitch around other principles: a drone, characteristic melodic phrases, interlocking cycles. They have no dominant–tonic engine. Even within Western music the blues and rock have rewritten parts of the system.
+- **The physics helps, but doesn't decide.** The leading tone's semitone step and the tritone's inward squeeze give the dominant a strong voice-leading pull, and fifth relationships are acoustically close (<ChapterRef to="harmonics" />). Those properties probably explain why this system rather than some other became the one people learned. They don't make it inevitable.
 
-The honest summary is that function is a *schema*: a set of expectations, built from exposure, partly grounded in acoustics and voice leading, that composers can satisfy, delay, or deny. Chapter 5.4 is about what happens when they do.
+The honest summary is that function is a *schema*: a set of expectations, built from exposure, partly grounded in acoustics and voice leading, that composers can satisfy, delay, or deny. <ChapterRef to="tension" cap /> is about what happens when they do.
 
 <Callout kind="verify" title="experimental evidence">
 Check: Bharucha &amp; Stoeckig 1986 (task and result: faster in-tune/out-of-tune judgments for related targets); whether nonmusicians showed the effect in that paper or in follow-ups (Tillmann, Bigand); Koelsch et al. 2000 (ERAN, nonmusicians); the self-organizing model of Tillmann, Bharucha &amp; Bigand 2000. Don't overstate how closely models match listeners.
@@ -279,7 +279,7 @@ Check: Bharucha &amp; Stoeckig 1986 (task and result: faster in-tune/out-of-tune
 
 - **The hook.** I started with the unfinished G7. Alternatives: start with "Sweet Home Alabama" (where's home?), or with the deceptive cadence, which demonstrates function by violating it.
 - **How much classical vocabulary.** Authentic/plagal/half/deceptive is standard and useful. I left out the finer distinctions (perfect vs imperfect authentic cadences, the Phrygian half cadence, the cadential 6/4) and Riemann's theory of function. Decide whether your readers need any of them.
-- **Rock and pop balance.** This draft gives about a third of the chapter to popular music. You might fold the rock material into chapter 3.7 (extended and modal harmony) instead, or expand it into its own section with more songs.
+- **Rock and pop balance.** This draft gives about a third of the chapter to popular music. You might fold the rock material into <ChapterRef to="extended-harmony" /> (extended and modal harmony) instead, or expand it into its own section with more songs.
 - **The figure.** The harmonic map is a simplification (iii is rare; vii° and V7 overlap). Decide whether to keep it as a map of habits or replace it with something more literal, such as the lab's circle.
 
 **Misconceptions to watch for:**

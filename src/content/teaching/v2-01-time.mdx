@@ -11,14 +11,14 @@ introduces: [inter-onset-interval, tempo-marking, click-track, expressive-timing
 ---
 
 <Callout kind="rewrite" title="How to use this draft">
-Same format as the other drafts. This chapter opens Volume II, so its job is to set up the vocabulary of time for the next six chapters, not to steal their material. Chapter 2.2 handles *how the brain finds a beat* and the hierarchy of strong and weak beats; chapter 2.3 handles subdivision, accent, and notes that land between the beats. Here: the big picture of timescales, events, tempo (including how it drifts and how performers shape it), and how meter is written.
+Same format as the other drafts. This chapter opens Volume II, so its job is to set up the vocabulary of time for the next six chapters, not to steal their material. <ChapterRef to="beat" cap /> handles *how the brain finds a beat* and the hierarchy of strong and weak beats; <ChapterRef to="syncopation" /> handles subdivision, accent, and notes that land between the beats. Here: the big picture of timescales, events, tempo (including how it drifts and how performers shape it), and how meter is written.
 
 There's one new lab with three modes (tempo, expressive timing, drift) and one figure. Then write your version in `src/content/chapters/v2-01-time.mdx`.
 </Callout>
 
 ## The question
 
-A melody is often described as notes in a row. Look at it another way: it is a plan for *when* things happen. Which moment the next note starts, how long the gap is, how fast the whole thing moves, and how the moments group into larger units. Change the pitches and you have a different melody. Change the timing and you often can't recognize it at all (chapter 3.3 showed this: strip a tune of its rhythm and it becomes a puzzle).
+A melody is often described as notes in a row. Look at it another way: it is a plan for *when* things happen. Which moment the next note starts, how long the gap is, how fast the whole thing moves, and how the moments group into larger units. Change the pitches and you have a different melody. Change the timing and you often can't recognize it at all (<ChapterRef to="melody" /> showed this: strip a tune of its rhythm and it becomes a puzzle).
 
 The previous volume treated sound as vibration: a <Term id="sound-wave">sound wave</Term> repeating hundreds or thousands of times a second. This volume is about time at a slower scale, the scale of events you can count, tap, and dance to. But the two scales turn out to be ends of one continuum, and the first thing to do is to see the whole of it.
 
@@ -32,7 +32,7 @@ The questions for this chapter:
 
 ## The timescales of music
 
-Chapter 1.1 measured a sound wave by its <Term id="period">period</Term>: the time one cycle takes. The A above middle C repeats every 2.3 milliseconds, 440 times a second. Now imagine slowing a sound down, step by step, and listening to what it becomes.
+<ChapterRef to="vibrations" cap /> measured a sound wave by its <Term id="period">period</Term>: the time one cycle takes. The A above middle C repeats every 2.3 milliseconds, 440 times a second. Now imagine slowing a sound down, step by step, and listening to what it becomes.
 
 - Thousands of repetitions per second: a **pitch**. You don't hear the individual cycles; you hear a steady tone.
 - Slow it to around 20 repetitions per second (every 50 ms) and the pitch dissolves into a buzz or a rattle. You start to sense separate events, but they're too fast to count.
@@ -46,7 +46,7 @@ Past that point, music is still organized, but not by anything you can feel as a
 
 The composer Karlheinz Stockhausen made this continuum the subject of a famous 1957 essay, "...how time passes...": pitch and rhythm, he argued, are the same thing (a periodic repetition) at different speeds. That's true physically. Perceptually there's a seam. Below about 50 milliseconds between events, the ear stops hearing *events* and starts hearing a *quality* (a buzz, a rattle, a pitch). Above it, events stay separate.
 
-Rhythm lives in the middle band: from roughly 100 milliseconds (about the fastest notes a listener can still follow one by one) to about 2 seconds (beyond which successive events no longer feel connected). Chapter 2.2 measures the narrower range in which a *beat* can be felt. The upper edge lines up with the span of the auditory "present" that chapter 1.6 described: the few seconds that <Term id="short-term-memory">short-term memory</Term> holds as a single scene. A beat is something you can hold the previous instance of in mind while waiting for the next.
+Rhythm lives in the middle band: from roughly 100 milliseconds (about the fastest notes a listener can still follow one by one) to about 2 seconds (beyond which successive events no longer feel connected). <ChapterRef to="beat" cap /> measures the narrower range in which a *beat* can be felt. The upper edge lines up with the span of the auditory "present" that <ChapterRef to="expectation" /> described: the few seconds that <Term id="short-term-memory">short-term memory</Term> holds as a single scene. A beat is something you can hold the previous instance of in mind while waiting for the next.
 
 <Callout kind="check">
 A drummer plays a roll: single strokes, faster and faster. At first you hear separate hits; eventually you hear a continuous rattle. Roughly how many strokes per second does it take to cross that line, and why doesn't the roll then turn into a pitch?
@@ -78,13 +78,13 @@ The IOI is not the same as the length of the note. A pianist can play the same f
 A drummer taps a cymbal on every eighth note, but lets every fourth one ring instead of damping it short. Did the rhythm change?
 
 <Answer>
-The pattern of onsets didn't change: every IOI is still one eighth note. So in the narrow sense, the rhythm is the same. But the ringing hits are longer and louder, so they stand out, and standing out is one way a note becomes an *accent* (chapter 2.3). Duration changes don't change the IOI rhythm, but they can change which events are heard as stronger, and that changes how the rhythm is grouped.
+The pattern of onsets didn't change: every IOI is still one eighth note. So in the narrow sense, the rhythm is the same. But the ringing hits are longer and louder, so they stand out, and standing out is one way a note becomes an *accent* (<ChapterRef to="syncopation" />). Duration changes don't change the IOI rhythm, but they can change which events are heard as stronger, and that changes how the rhythm is grouped.
 </Answer>
 </Callout>
 
 ### How precise is the ear?
 
-Very. In laboratory tests, listeners can notice that one gap in an otherwise steady series is a few percent longer or shorter than the rest: around 10–20 ms when the gaps are around 500 ms. Musicians are better than non-musicians, and everyone is better when the sequence is regular. That precision is why a drummer a few hundredths of a second late sounds "behind," and why chapter 2.5 can talk about rhythms whose feel depends on timing differences of 10–30 ms.
+Very. In laboratory tests, listeners can notice that one gap in an otherwise steady series is a few percent longer or shorter than the rest: around 10–20 ms when the gaps are around 500 ms. Musicians are better than non-musicians, and everyone is better when the sequence is regular. That precision is why a drummer a few hundredths of a second late sounds "behind," and why <ChapterRef to="groove" /> can talk about rhythms whose feel depends on timing differences of 10–30 ms.
 
 <Callout kind="verify" title="timing sensitivity">
 Check the timing discrimination figures: Drake & Botte (1993) and others put the threshold for noticing a change in IOI at roughly 2–5% of the interval in the 300–800 ms range (a Weber fraction), lower for musicians. Confirm the "10–20 ms at 500 ms" phrasing is fair. Check the claim about staccato vs legato being heard as the same rhythm (is there a source, or present it as an observation?).
@@ -155,7 +155,7 @@ Styles of music settle at characteristic tempos. Some of the reasons are physica
 
 The middle of that table, around 100–130 BPM, overlaps with the tempo people fall into when asked to tap at a comfortable rate, and with the rate of a brisk walk (about two steps a second). Dirk Moelants, analyzing large collections of recorded music, found that tempos bunch up around 120 BPM. Whether that's because of walking, because of how the brain keeps time, or because dance music has to suit a crowd is debated; probably all three.
 
-One more puzzle hides in that table. Ask a hundred people to tap along to the same song and some will tap twice as fast as others. They aren't wrong; they've picked a different level of the pulse. Studies of this find that it happens most with songs near the edges of the comfortable range, and that listeners drift toward that 100–130 middle. Chapter 2.2 explains why a single rhythm supports several speeds of beat at once.
+One more puzzle hides in that table. Ask a hundred people to tap along to the same song and some will tap twice as fast as others. They aren't wrong; they've picked a different level of the pulse. Studies of this find that it happens most with songs near the edges of the comfortable range, and that listeners drift toward that 100–130 middle. <ChapterRef to="beat" cap /> explains why a single rhythm supports several speeds of beat at once.
 
 ### Tempo and feeling
 
@@ -191,7 +191,7 @@ Clicks became standard in film scoring first (to synchronize music with picture)
 Machine tempo: every beat exactly the same length, from the first second to the last. Compare it in your mind with a live band recording you know well. Neither is better. Perfect steadiness is one aesthetic; a band that breathes and pushes is another.
 </ListeningCue>
 
-The click has costs too. Some players and producers feel that it flattens the music, removing the small pushes and pulls of a live band. Chapter 2.5 looks at the evidence on whether those tiny timing variations matter to how music makes you want to move.
+The click has costs too. Some players and producers feel that it flattens the music, removing the small pushes and pulls of a live band. <ChapterRef to="groove" cap /> looks at the evidence on whether those tiny timing variations matter to how music makes you want to move.
 
 <Callout kind="check">
 In the drift lab, a +6% drift was hard to hear without the click and obvious with it. Explain why, in terms of what the ear is comparing in each case.
@@ -283,7 +283,7 @@ That reading works for 2/4, 3/4, and 4/4, where each beat divides into two eight
 | 6/8 | 6 eighth notes | Compound | 2 beats, each split in 3 |
 | 9/8 | 9 eighth notes | Compound | 3 beats, each split in 3 |
 | 12/8 | 12 eighth notes | Compound | 4 beats, each split in 3 |
-| 5/4, 7/8 | 5 quarters, 7 eighths | Neither | Unequal groups (chapter 2.3) |
+| 5/4, 7/8 | 5 quarters, 7 eighths | Neither | Unequal groups (<ChapterRef to="syncopation" />) |
 
 </DataTable>
 
@@ -301,7 +301,7 @@ A slow 12/8: four slow beats per bar, each split into three. Listen for the pian
 </ListeningCue>
 
 <ListeningCue track="animals-rising-sun" start="0:00" end="0:40">
-The guitar picks out each chord in groups of three notes. Is it in 6/8 (two swaying beats of three per bar), or three beats per bar? Listen for where the bass notes and chord changes fall, and where your head wants to nod. People count this one both ways; chapter 2.2 explains why such ambiguities exist.
+The guitar picks out each chord in groups of three notes. Is it in 6/8 (two swaying beats of three per bar), or three beats per bar? Listen for where the bass notes and chord changes fall, and where your head wants to nod. People count this one both ways; <ChapterRef to="beat" /> explains why such ambiguities exist.
 </ListeningCue>
 
 <ListeningCue track="strauss-blue-danube">
@@ -328,13 +328,13 @@ Check the conventions: in compound meters the metronome mark counts the felt bea
 
 | Layer | What it is | Measured as | Picked up in |
 |---|---|---|---|
-| Onset | The start of a sound event | A moment in time | Chapters 2.3 (accent) and 2.5 (tiny timing shifts) |
+| Onset | The start of a sound event | A moment in time | Chapters <ChapterRef to="syncopation" n /> (accent) and 2.5 (tiny timing shifts) |
 | Inter-onset interval | The gap from one onset to the next | Milliseconds | Throughout Volume II |
-| Subdivision | Faster pulses inside the beat | 2, 3, or 4 per beat | Chapter 2.3 |
-| Beat and tempo | The pulse you tap; its speed | BPM | Chapter 2.2 (how it's found) |
-| Expressive timing | Deliberate bending of the tempo | Local BPM over time | Chapter 2.5 (feel) |
-| Meter | Beats grouped into bars | Time signature | Chapter 2.2 (strong and weak beats) |
-| Phrase, section, form | Spans held by memory | Seconds to minutes | Chapters 1.6, 5.1, 5.5 |
+| Subdivision | Faster pulses inside the beat | 2, 3, or 4 per beat | <ChapterRef to="syncopation" cap /> |
+| Beat and tempo | The pulse you tap; its speed | BPM | <ChapterRef to="beat" cap /> (how it's found) |
+| Expressive timing | Deliberate bending of the tempo | Local BPM over time | <ChapterRef to="groove" cap /> (feel) |
+| Meter | Beats grouped into bars | Time signature | <ChapterRef to="beat" cap /> (strong and weak beats) |
+| Phrase, section, form | Spans held by memory | Seconds to minutes | Chapters <ChapterRef to="expectation" n />, <ChapterRef to="phrase" n />, <ChapterRef to="form" n /> |
 
 </DataTable>
 
@@ -351,7 +351,7 @@ Check the conventions: in compound meters the metronome mark counts the felt bea
 **Decisions for your rewrite:**
 
 - **The opening.** I started with "a melody is a plan for when things happen" and moved straight to the timescale ladder. Alternatives: open with the drift experiment (a band speeding up), or with Grieg's accelerando, or with Stockhausen's claim that pitch and rhythm are one thing.
-- **Overlap with 2.2.** Chapter 2.2 also has a table of common meters and explains 6/8 versus 3/4. This chapter now does the *notation* and 2.2 the *perception*. Decide whether to trim 2.2's table to a refresher, or cut this chapter's meter section to a few lines.
+- **Overlap with 2.2.** <ChapterRef to="beat" cap /> also has a table of common meters and explains 6/8 versus 3/4. This chapter now does the *notation* and 2.2 the *perception*. Decide whether to trim 2.2's table to a refresher, or cut this chapter's meter section to a few lines.
 - **How much notation.** This is the only place the book explains time signatures properly. If your readers will never read a score, you could shorten it to the simple/compound idea.
 - **Examples.** Swap in your own: a live recording that audibly speeds up, a pianist whose rubato you love, a 6/8 song you know well.
 

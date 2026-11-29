@@ -1,4 +1,4 @@
-// The grid and the player (v6-06). A two-bar drum-and-bass groove, "played"
+// The grid and the player (v6-04). A two-bar drum-and-bass groove, "played"
 // by a simulated human with swing, a laid-back snare and random scatter,
 // loops while you quantize it: pull every hit toward a grid by 0–100%.
 // Quantizing to straight sixteenths removes the swing and the lay-back along

@@ -12,7 +12,7 @@ introduces: [diatonic-chords, chord-quality, roman-numerals, chord-symbol, seven
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the earlier drafts. One new lab, in three modes: **Building** (chords made from a scale), **Voicing** (one chord laid out many ways, with its roughness), and **Voice leading** (four voices moving through a progression). There's also one figure, on the four ways two voices can move. Then write your version in `src/content/chapters/v3-05-harmony.mdx`.
 
-This chapter is about the *inside* of chords: what they're built from and how their notes connect. It deliberately stops short of the big question of why chords go where they go (why G7 wants to go to C), which is chapter 3.6's subject. It leans on three earlier chapters: the Toolkit (triads), chapter 1.5 (roughness and the low interval limits), and chapter 1.4 (streams and fusion), which turns out to explain the old rules of voice leading.
+This chapter is about the *inside* of chords: what they're built from and how their notes connect. It deliberately stops short of the big question of why chords go where they go (why G7 wants to go to C), which is <ChapterRef to="function" />'s subject. It leans on three earlier chapters: the Toolkit (triads), <ChapterRef to="consonance" /> (roughness and the low interval limits), and <ChapterRef to="scene-analysis" /> (streams and fusion), which turns out to explain the old rules of voice leading.
 </Callout>
 
 ## The question
@@ -33,7 +33,7 @@ The first is the chord as an object. The third treats it as a moment in several 
 
 ### Stacking thirds
 
-Chapter 3.3 introduced the <Term id="scale">major scale</Term>: seven notes, C D E F G A B on the white keys. A chord can be built on any of those notes by the same recipe: **take every other note of the scale.** Start on C: C, (skip D), E, (skip F), G. That's the C major triad. Start on D: D, F, A. Start on G: G, B, D.
+<ChapterRef to="melody" cap /> introduced the <Term id="scale">major scale</Term>: seven notes, C D E F G A B on the white keys. A chord can be built on any of those notes by the same recipe: **take every other note of the scale.** Start on C: C, (skip D), E, (skip F), G. That's the C major triad. Start on D: D, F, A. Start on G: G, B, D.
 
 Each skip covers a third: two scale steps. So every one of these chords is a **stack of thirds**, and chords built this way from the notes of one scale are called **diatonic chords** ("diatonic" means "using the notes of the scale"). Almost all of the harmony in Western classical, folk, and popular music starts here.
 
@@ -61,7 +61,7 @@ A triad is two stacked thirds, and each can be major or minor. That gives four c
 
 </DataTable>
 
-Major and minor triads both contain a perfect fifth, the smoothest interval after the octave (chapter 1.5). The diminished triad replaces it with a tritone, and that's much of why it sounds unstable. The augmented triad divides the octave into three equal major thirds, so it has no obvious root: any of its notes could be the bottom of the stack. It never occurs in a major scale; it needs a note from outside.
+Major and minor triads both contain a perfect fifth, the smoothest interval after the octave (<ChapterRef to="consonance" />). The diminished triad replaces it with a tritone, and that's much of why it sounds unstable. The augmented triad divides the octave into three equal major thirds, so it has no obvious root: any of its notes could be the bottom of the stack. It never occurs in a major scale; it needs a note from outside.
 
 Building on each degree of C major gives a fixed pattern:
 
@@ -83,7 +83,7 @@ Building on each degree of C major gives a fixed pattern:
 
 The table uses two naming systems, because harmony is talked about in two ways.
 
-**Roman numerals** name a chord by the scale degree it's built on: I for the chord on degree 1, V for the chord on degree 5. Capitals mean a major chord, lower case a minor one, and ° diminished. Their advantage is that they ignore the key. The progression I–V–vi–IV is C–G–Am–F in C major, G–D–Em–C in G major, and E–B–C♯m–A in E major, and it sounds like the same progression in all three, just as a transposed melody sounds like the same melody (chapter 3.3). Analysts, classical theory, and session musicians calling out changes ("go to the four") all use numerals.
+**Roman numerals** name a chord by the scale degree it's built on: I for the chord on degree 1, V for the chord on degree 5. Capitals mean a major chord, lower case a minor one, and ° diminished. Their advantage is that they ignore the key. The progression I–V–vi–IV is C–G–Am–F in C major, G–D–Em–C in G major, and E–B–C♯m–A in E major, and it sounds like the same progression in all three, just as a transposed melody sounds like the same melody (<ChapterRef to="melody" />). Analysts, classical theory, and session musicians calling out changes ("go to the four") all use numerals.
 
 **Chord symbols** name the actual chord: a root letter plus a suffix for the quality. C, Cm, C°, C+, and (coming next) C7, Cmaj7, Cm7. A **lead sheet**, the standard score in jazz and pop, is just a melody with chord symbols written above it. It tells the player *what* chord to play and leaves *how* (the voicing, the rhythm, the inversion) to them. That's the fifty-pianists problem from the start of the chapter, by design.
 
@@ -105,7 +105,7 @@ In G major: G is I, Em is vi, C is IV, D is V. So it's I–vi–IV–V. In C maj
 
 ## Seventh chords
 
-Stack one more third on a triad and you reach the seventh above the root. These four-note chords are **seventh chords**. Chapter 1.5 met one of them already, the <Term id="dominant-seventh">dominant seventh</Term> (G B D F). There are five common types, and each has its own color:
+Stack one more third on a triad and you reach the seventh above the root. These four-note chords are **seventh chords**. <ChapterRef to="consonance" cap /> met one of them already, the <Term id="dominant-seventh">dominant seventh</Term> (G B D F). There are five common types, and each has its own color:
 
 <DataTable title="Seventh chords on C" caption="Each is a triad plus one more third. The suffixes are the standard jazz and pop chord symbols. In C major, the diatonic sevenths are Cmaj7, Dm7, Em7, Fmaj7, G7, Am7, and Bm7♭5.">
 
@@ -121,7 +121,7 @@ Stack one more third on a triad and you reach the seventh above the root. These 
 
 The major seventh is worth pausing on, because it contains the sharpest dissonance in the table: the major seventh between C and B is just a semitone short of an octave, and the B rubs against the C an octave up. Yet in a lush voicing it sounds gentle. That's the first hint of a theme of this chapter: how dissonant a chord sounds depends heavily on how it's voiced.
 
-In jazz, seventh chords are the *basic unit*, not an embellishment: a plain triad sounds bare in that style. And the stacking doesn't have to stop. Keep adding thirds and you get the <Term id="extensions">ninths, elevenths, and thirteenths</Term> from chapter 1.5. Stack all six thirds above C and you've used every note of the scale: C E G B D F A. Any diatonic chord is a slice of that tower.
+In jazz, seventh chords are the *basic unit*, not an embellishment: a plain triad sounds bare in that style. And the stacking doesn't have to stop. Keep adding thirds and you get the <Term id="extensions">ninths, elevenths, and thirteenths</Term> from <ChapterRef to="consonance" />. Stack all six thirds above C and you've used every note of the scale: C E G B D F A. Any diatonic chord is a slice of that tower.
 
 ### Not everything is thirds
 
@@ -146,19 +146,19 @@ A chord's notes can be arranged so that any of them is the lowest. Which note is
 
 Chord symbols show an inversion with a slash: **C/E** means "a C chord with E in the bass." These **slash chords** are everywhere in pop piano parts and lead sheets.
 
-(Don't confuse this with **inversion** of a melody from chapter 3.3, which flips a melody upside down. Same word, different idea. Chord inversion changes which note is lowest; the chord's notes stay the same.)
+(Don't confuse this with **inversion** of a melody from <ChapterRef to="melody" />, which flips a melody upside down. Same word, different idea. Chord inversion changes which note is lowest; the chord's notes stay the same.)
 
-Why does the bass note matter so much? Part of the answer is simply that we attend to the lowest and highest lines most closely (chapter 1.4 noted the extra salience of the outer voices). Part is the harmonic series. In a root-position major triad in close position, the three notes C, E, G are very nearly harmonics 4, 5, and 6 of a C two octaves below. So the whole chord fits one harmonic series, with its implied fundamental on the root. The ear's machinery for finding pitch (chapter 1.2's puzzle of why a stack of harmonics sounds like one note) can find a single "root" for the chord, and that root agrees with the bass. In first or second inversion, the bass is no longer that implied fundamental, and the chord feels lighter, less anchored.
+Why does the bass note matter so much? Part of the answer is simply that we attend to the lowest and highest lines most closely (<ChapterRef to="scene-analysis" /> noted the extra salience of the outer voices). Part is the harmonic series. In a root-position major triad in close position, the three notes C, E, G are very nearly harmonics 4, 5, and 6 of a C two octaves below. So the whole chord fits one harmonic series, with its implied fundamental on the root. The ear's machinery for finding pitch (<ChapterRef to="harmonics" />'s puzzle of why a stack of harmonics sounds like one note) can find a single "root" for the chord, and that root agrees with the bass. In first or second inversion, the bass is no longer that implied fundamental, and the chord feels lighter, less anchored.
 
-Common-practice composers treated the three positions differently. Root position was the stable default. First inversion was used freely, especially to make bass lines move by step. Second inversion was considered unstable, used only in a few specific situations, because the fourth between the bass and the root above it counted as a dissonance (chapter 1.5's "third kind" of dissonance).
+Common-practice composers treated the three positions differently. Root position was the stable default. First inversion was used freely, especially to make bass lines move by step. Second inversion was considered unstable, used only in a few specific situations, because the fourth between the bass and the root above it counted as a dissonance (<ChapterRef to="consonance" />'s "third kind" of dissonance).
 
 <Callout kind="verify" title="root perception">
-The idea that a chord has a perceived root, computed from how well its notes fit one harmonic series, is Terhardt's (1974) theory, developed by Parncutt (1988). Check: (1) that close-position C E G corresponds to harmonics 4:5:6 (in just intonation exactly; in equal temperament the E is 14 cents sharp of the 5th harmonic, as chapter 1.2 noted); (2) how well the model predicts listeners' root judgments, especially for minor triads (10:12:15), where it's weaker; (3) the salience of outer voices (Huron 2001; Palmer & Holleran 1994).
+The idea that a chord has a perceived root, computed from how well its notes fit one harmonic series, is Terhardt's (1974) theory, developed by Parncutt (1988). Check: (1) that close-position C E G corresponds to harmonics 4:5:6 (in just intonation exactly; in equal temperament the E is 14 cents sharp of the 5th harmonic, as <ChapterRef to="harmonics" /> noted); (2) how well the model predicts listeners' root judgments, especially for minor triads (10:12:15), where it's weaker; (3) the salience of outer voices (Huron 2001; Palmer & Holleran 1994).
 </Callout>
 
 ## Voicing: spacing the notes
 
-Chapter 1.5 introduced <Term id="voicing">voicing</Term>: how a chord's notes are spread across octaves. Its lab showed that the same chord gets muddier as it moves down, because the notes' harmonics fall inside each other's critical bands. Now we can look at the choices a pianist, arranger, or orchestrator actually makes:
+<ChapterRef to="consonance" cap /> introduced <Term id="voicing">voicing</Term>: how a chord's notes are spread across octaves. Its lab showed that the same chord gets muddier as it moves down, because the notes' harmonics fall inside each other's critical bands. Now we can look at the choices a pianist, arranger, or orchestrator actually makes:
 
 - **Close position:** the notes packed together, as close as they'll go. C E G C.
 - **Open position:** skip a chord tone each time, so the notes are spread over more than an octave. C G E C.
@@ -175,7 +175,7 @@ Chapter 1.5 introduced <Term id="voicing">voicing</Term>: how a chord's notes ar
 5. Try **maj7** in close position at C3, then **Open**, which puts the B more than an octave from any C: the roughness roughly halves. Then **Spread**: the recipe happens to put a B right below a C again, and the roughness comes back. What matters is not how spread out the chord is overall but which pairs of notes end up close together.
 </Callout>
 
-The pattern that every orchestration manual teaches, wide intervals low and close intervals high, is the harmonic series' own pattern. Its first harmonics are an octave apart, then a fifth, then a fourth, and they get closer as they go up. Spacing a chord that way keeps every pair of notes outside each other's critical band (chapter 1.5) and lets the chord's notes line up with the bass's harmonics. The ear hears the result as clear, full, and well balanced. Stack the same notes close together low down and you get the opposite: notes inside each other's critical bands and harmonics colliding, which is mud.
+The pattern that every orchestration manual teaches, wide intervals low and close intervals high, is the harmonic series' own pattern. Its first harmonics are an octave apart, then a fifth, then a fourth, and they get closer as they go up. Spacing a chord that way keeps every pair of notes outside each other's critical band (<ChapterRef to="consonance" />) and lets the chord's notes line up with the bass's harmonics. The ear hears the result as clear, full, and well balanced. Stack the same notes close together low down and you get the opposite: notes inside each other's critical bands and harmonics colliding, which is mud.
 
 Jazz pianists push the idea further. In a band, the bass player plays the root, so the pianist often leaves it out entirely. These **rootless voicings** put the third and seventh (the notes that define a seventh chord's quality) and the extensions in a compact group in the middle of the keyboard, out of the bass's way. Bill Evans's trio recordings are the classic model.
 
@@ -187,7 +187,7 @@ The solo piano opening. Listen to the chords' inner notes rather than the melody
 A guitarist strums a C major chord on the lowest strings and it sounds muddy. The same chord in a higher position sounds clean. A keyboard player playing with a bass player is told "get out of the bass's way." Explain both with one idea.
 
 <Answer>
-Critical bands are wide, relative to the intervals between notes, at low frequencies (chapter 1.5). A third low down puts the two notes, and many of their harmonics, inside the same critical band, so they roughen each other: mud. Higher up, the same third is comfortably wider than a critical band. The keyboard player's chords collide with the bass in the same way: low, close chord tones next to the bass line pile roughness into the register where it's worst, and also mask the bass (chapter 1.4). So keep the low register sparse (roots, fifths, octaves) and put the thirds and sevenths higher, which is exactly the shape of the harmonic series.
+Critical bands are wide, relative to the intervals between notes, at low frequencies (<ChapterRef to="consonance" />). A third low down puts the two notes, and many of their harmonics, inside the same critical band, so they roughen each other: mud. Higher up, the same third is comfortably wider than a critical band. The keyboard player's chords collide with the bass in the same way: low, close chord tones next to the bass line pile roughness into the register where it's worst, and also mask the bass (<ChapterRef to="scene-analysis" />). So keep the low register sparse (roots, fifths, octaves) and put the thirds and sevenths higher, which is exactly the shape of the harmonic series.
 </Answer>
 </Callout>
 
@@ -232,7 +232,7 @@ The smooth version isn't hand-written. The lab computes it, chord by chord: it t
 
 ### Why parallel fifths?
 
-For centuries, harmony students were taught never to write parallel fifths or octaves, and many were never told why. Chapter 1.4 gave the answer, following David Huron (2001). The rules of voice leading are largely rules for keeping each voice a separate <Term id="auditory-stream">auditory stream</Term>:
+For centuries, harmony students were taught never to write parallel fifths or octaves, and many were never told why. <ChapterRef to="scene-analysis" cap /> gave the answer, following David Huron (2001). The rules of voice leading are largely rules for keeping each voice a separate <Term id="auditory-stream">auditory stream</Term>:
 
 - **Small steps** hold each voice together, because notes close in pitch group into one stream.
 - **No crossing** keeps the ear from swapping two voices.
@@ -274,7 +274,7 @@ Some notes in a chord have strong tendencies, and good voice leading respects th
 
 Switch the voice-leading lab to **C F G7 C** and watch both happen. Then try **Dm7 G7 Cmaj7**, the core move of jazz harmony. With smooth voice leading, the three upper voices travel only four semitones in total: each chord's seventh slides down a half step to become the next chord's third, and the other notes hold. That chain of half steps is why the progression sounds so seamless, and why jazz musicians practice it in every key.
 
-Why these notes pull the way they do, and why G7 wants to go to C in the first place, is a question about keys and expectation rather than about chords themselves. That's chapter 3.6.
+Why these notes pull the way they do, and why G7 wants to go to C in the first place, is a question about keys and expectation rather than about chords themselves. That's <ChapterRef to="function" />.
 
 <Callout kind="check">
 Using the lab's Dm7 G7 Cmaj7 with smooth voice leading: which notes are held from one chord to the next, and which move? What's the largest move any upper voice makes?
@@ -290,11 +290,11 @@ Check the list of voice-leading principles against a standard text (Aldwell & Sc
 
 ## Two kinds of chord color
 
-This chapter and chapter 1.5 between them separate two things that get lumped together as "how tense a chord sounds."
+This chapter and <ChapterRef to="consonance" /> between them separate two things that get lumped together as "how tense a chord sounds."
 
 **Sensory roughness** comes from the sound itself: which intervals the chord contains, how low it sits, and how it's spaced. It's what the Voicing lab's bar measures. A close Cmaj7 at C3 is rough; a spread one is smooth. Same chord, different voicing, different roughness.
 
-**Contextual pull** comes from where the chord sits in the key and what listeners have learned to expect next. G7 sounds like it wants to go to C even voiced very smoothly; chapter 5.4's lab showed the identical C major chord sounding like home or like a step away, depending only on what came before.
+**Contextual pull** comes from where the chord sits in the key and what listeners have learned to expect next. G7 sounds like it wants to go to C even voiced very smoothly; <ChapterRef to="tension" />'s lab showed the identical C major chord sounding like home or like a step away, depending only on what came before.
 
 <DataTable title="Where a chord's character comes from" caption="The first three rows are vertical (the chord as a sound); the last two are horizontal (the chord as a moment in time).">
 

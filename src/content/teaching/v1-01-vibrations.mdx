@@ -11,7 +11,7 @@ introduces: [sound-wave, simple-harmonic-motion, sine-wave, waveform, amplitude,
 ---
 
 <Callout kind="rewrite" title="How to use this draft">
-Same format as the other drafts. This is the book's physics foundation, and later chapters already lean on it: chapter 1.2 assumes you know what a sine wave and a waveform are, chapter 1.3 assumes amplitude, and chapter 1.5 assumes phase. The physics is settled, so there are fewer "the science is uncertain" flags than usual. The verify callouts here are mostly about numbers and examples.
+Same format as the other drafts. This is the book's physics foundation, and later chapters already lean on it: <ChapterRef to="harmonics" /> assumes you know what a sine wave and a waveform are, <ChapterRef to="percept" /> assumes amplitude, and <ChapterRef to="consonance" /> assumes phase. The physics is settled, so there are fewer "the science is uncertain" flags than usual. The verify callouts here are mostly about numbers and examples.
 
 One lab with three views (**One vibration**, **Two waves together**, **Inside the air**) and one figure. Headphones help for the low end. Then write your version in `src/content/chapters/v1-01-vibrations.mdx`.
 </Callout>
@@ -85,7 +85,7 @@ Flip that number over and you get the **period**: the time one cycle takes. They
 
 A 100 Hz tone repeats every 1/100 of a second, so its period is 10 milliseconds. A 1,000 Hz tone has a period of 1 millisecond. Middle C, at about 261.6 Hz, has a period of about 3.8 milliseconds.
 
-The two views are good for different jobs. Frequency is natural for talking about pitch: double the frequency and you go up an octave. Period is natural for looking at a graph of a sound, or for thinking about timing. Chapter 1.3 will show that part of how the ear finds pitch may be by timing exactly this: the repeat of the period.
+The two views are good for different jobs. Frequency is natural for talking about pitch: double the frequency and you go up an octave. Period is natural for looking at a graph of a sound, or for thinking about timing. <ChapterRef to="percept" cap /> will show that part of how the ear finds pitch may be by timing exactly this: the repeat of the period.
 
 A graph of pressure (or of a string's position) over time is called a **waveform**. A sine wave is the smoothest waveform there is. Real instruments make more complicated shapes, as you'll see at the end of this chapter.
 
@@ -104,7 +104,7 @@ A graph of pressure (or of a string's position) over time is called a **waveform
 
 What's remarkable is how *small* those pressure swings are. Normal air pressure at sea level is about 101,000 pascals (the pascal is the standard unit of pressure). Ordinary conversation, at a meter away, wobbles that pressure by about **0.02 pascals**: two parts in ten million. The faintest sound a young listener can hear is a swing of about **0.00002 pascals**. At that level the air molecules move back and forth by a distance smaller than the diameter of an atom. At the other extreme, sound starts to become painful at around 20 pascals and above, a million times the amplitude of the faintest audible sound.
 
-That enormous range is why sound levels are usually measured on a compressed, logarithmic scale rather than in pascals, and why amplitude and how loud something *sounds* aren't the same thing. Bigger amplitude generally sounds louder, but loudness is a perception and depends heavily on frequency too. Chapter 1.3 takes that apart.
+That enormous range is why sound levels are usually measured on a compressed, logarithmic scale rather than in pascals, and why amplitude and how loud something *sounds* aren't the same thing. Bigger amplitude generally sounds louder, but loudness is a perception and depends heavily on frequency too. <ChapterRef to="percept" cap /> takes that apart.
 
 <Callout kind="verify" title="pressure numbers">
 Check: standard atmospheric pressure 101,325 Pa; conversational speech about 0.02 Pa at 1 m (about 60 dB SPL); the threshold of hearing 20 µPa at 1 kHz (the 0 dB SPL reference); pain threshold roughly 20–60 Pa (120–130 dB SPL). Check the "smaller than an atom" claim: at 1 kHz and 20 µPa, particle displacement works out to roughly 10⁻¹¹ m (p ÷ (ρ·c·2πf)), against an atomic diameter of roughly 10⁻¹⁰ m.
@@ -137,7 +137,7 @@ The low notes of a bass guitar have wavelengths as long as a bus. The top of hea
 
 - **Why bass goes around corners.** Waves bend around obstacles that are small compared to their wavelength, and pass straight by them; they cast "shadows" behind obstacles that are large compared to it. An 8-meter bass wave flows around a doorway, a car, a person. A 2-centimeter treble wave is blocked by your own head. That's why the music from a party down the street is all bass, and why turning your head changes the treble you hear but not the bass. (Walls also let low frequencies through more easily than high ones, for a separate reason: a heavy wall resists being shaken back and forth quickly far better than slowly. Either way, the bass gets through.)
 - **Why you can't tell where a subwoofer is.** Your brain locates sounds partly by comparing what arrives at your two ears. When a wave is many meters long, your two ears, 20 centimeters apart, receive almost the same part of it. That's why one subwoofer can sit anywhere in a room, while the small speakers that carry the higher frequencies must be placed with care.
-- **Why small speakers can't make deep bass.** To make a long-wavelength wave of any strength, a speaker has to push a lot of air a long way, because the push has to last a long time per cycle. A phone's speaker is too small to move enough air at 50 Hz. This is also why the lab sounds empty at the bottom of its range on a laptop. (Chapter 1.3 explains why you can still often hear the *pitch* of a bass line on a phone.)
+- **Why small speakers can't make deep bass.** To make a long-wavelength wave of any strength, a speaker has to push a lot of air a long way, because the push has to last a long time per cycle. A phone's speaker is too small to move enough air at 50 Hz. This is also why the lab sounds empty at the bottom of its range on a laptop. (<ChapterRef to="percept" cap /> explains why you can still often hear the *pitch* of a bass line on a phone.)
 - **Why rooms boom at some notes.** Sound reflects off walls. When a wavelength fits neatly between two walls (when the room is exactly half a wavelength long, or a whole number of half-wavelengths), the reflections line up and reinforce each other, building up a strong, lingering tone at that frequency. These are a room's **room modes**. In a room 5 meters long the first one falls at about 34 Hz (a 10-meter wavelength), with others at 69 Hz, 103 Hz, and so on. In a small room, bass notes near those frequencies boom and others nearly vanish, depending on where you sit. Headphones skip the room entirely, which is one reason mixes are often checked on both.
 
 <Callout kind="verify" title="wavelength effects">
@@ -178,7 +178,7 @@ A related idea is **polarity**: which direction a signal pushes. Flip a signal's
 
 ## When waves meet
 
-When two sound waves overlap, the air can't follow both at once. It does something simple: the pressures **add**. At each moment, at each spot, the air pressure is the sum of what each wave alone would have produced. This is **superposition**, and it's why a single eardrum, moving in and out along a single path, can carry an entire orchestra (chapter 1.4 takes up how the brain unpicks the sum again).
+When two sound waves overlap, the air can't follow both at once. It does something simple: the pressures **add**. At each moment, at each spot, the air pressure is the sum of what each wave alone would have produced. This is **superposition**, and it's why a single eardrum, moving in and out along a single path, can carry an entire orchestra (<ChapterRef to="scene-analysis" /> takes up how the brain unpicks the sum again).
 
 Adding waves of the same frequency has striking consequences, called **interference**:
 
@@ -201,7 +201,7 @@ Interference sounds like a laboratory curiosity, but it shapes a lot of music te
 
 - **Noise-cancelling headphones** listen to the noise outside with a small microphone, then play the same noise with its polarity flipped, so the two cancel at your ear. It works best on steady, low sounds like engine hum, whose long periods give the electronics time to match the wave precisely. High, unpredictable sounds (voices, clattering) get through more, so the headphones block those with padding instead.
 - **A speaker wired backward.** If one of a pair of speakers is connected with its wires swapped, its cone moves out while the other moves in. In the bass, where the wavelengths are long enough that both speakers' sound reaches you nearly in step, the two cancel, and the music suddenly sounds thin. Audio engineers check polarity for exactly this reason.
-- **Two microphones on one instrument.** If a drum is picked up by a mic at 10 cm and another at 50 cm, the far mic's sound arrives about a millisecond later. Mixed together, some frequencies arrive in phase and reinforce while others arrive out of phase and cancel, and the drum sounds hollow and strangely colored. Mixing engineers spend real effort on this (chapter 4.8).
+- **Two microphones on one instrument.** If a drum is picked up by a mic at 10 cm and another at 50 cm, the far mic's sound arrives about a millisecond later. Mixed together, some frequencies arrive in phase and reinforce while others arrive out of phase and cancel, and the drum sounds hollow and strangely colored. Mixing engineers spend real effort on this (<ChapterRef to="mixing" />).
 - **Reflections in a room** are the same story: the direct sound and its reflection off a nearby wall combine at your ear. At some frequencies they reinforce, at others they cancel. Room modes, above, are the extreme case.
 
 <Callout kind="verify" title="interference examples">
@@ -226,7 +226,7 @@ Back in the lab, set **Wave B** to **2×**. Now B vibrates twice for each cycle 
 Now move **B's phase** with B at **2×** or **3×**. The *shape* changes dramatically. Listen closely: the *sound* barely changes, if at all.
 </Callout>
 
-This is the second big idea of the chapter, and the bridge to the next one: **complex waveforms can be built by adding sine waves**, and conversely, most sounds can be understood as sums of sine waves. A clarinet's waveform and a violin's look quite different, and chapter 1.2 shows that almost every musical note is a whole stack of sine waves at whole-number multiples of one frequency.
+This is the second big idea of the chapter, and the bridge to the next one: **complex waveforms can be built by adding sine waves**, and conversely, most sounds can be understood as sums of sine waves. A clarinet's waveform and a violin's look quite different, and <ChapterRef to="harmonics" /> shows that almost every musical note is a whole stack of sine waves at whole-number multiples of one frequency.
 
 And the experiment you just did shows something important about how we hear those stacks. In the 19th century Georg Ohm and Hermann von Helmholtz proposed that the ear mostly ignores the phases between the components of a steady sound and responds to which frequencies are present and how strong they are. That's largely true: the waveform's shape can change a lot without the sound changing much. It's not the whole truth (with some sounds, particularly when the components are close together or very low, phase changes are audible), but it's why the next chapter describes sounds by their frequency content rather than by their shape.
 
@@ -254,10 +254,10 @@ Check: the pattern length (twelve notes), the 1967 date, and the performers (Dou
 |---|---|---|---|
 | Frequency | Cycles per second | hertz (Hz) | Pitch |
 | Period | Time for one cycle (1 ÷ frequency) | milliseconds | Pitch, seen from the other side |
-| Amplitude | Size of the pressure swing | pascals (or a logarithmic scale, chapter 1.3) | Loudness, partly |
+| Amplitude | Size of the pressure swing | pascals (or a logarithmic scale, <ChapterRef to="percept" />) | Loudness, partly |
 | Wavelength | Distance between compressions (speed ÷ frequency) | meters | Nothing directly; shapes how sound fills a room |
 | Phase | Position within the cycle | degrees (360° per cycle) | Nothing alone; decisive when waves combine |
-| Waveform | The shape of the vibration over time | a graph | Tone color, partly (chapter 1.2) |
+| Waveform | The shape of the vibration over time | a graph | Tone color, partly (<ChapterRef to="harmonics" />) |
 
 </DataTable>
 
@@ -285,7 +285,7 @@ Check: the pattern length (twelve notes), the 1967 date, and the performers (Dou
 - "Sound is air moving from the source to you." The pattern travels; the air stays put.
 - "High notes travel faster." All frequencies travel at the same speed.
 - "Louder notes are higher." Amplitude and frequency are independent (nearly: see the note on strings).
-- "Amplitude *is* loudness." It's the physical cause; loudness is the perception, and they part ways (chapter 1.3).
+- "Amplitude *is* loudness." It's the physical cause; loudness is the perception, and they part ways (<ChapterRef to="percept" />).
 - "Phase doesn't matter." Alone, almost never. When waves combine, it can make the difference between double strength and silence.
 </Callout>
 

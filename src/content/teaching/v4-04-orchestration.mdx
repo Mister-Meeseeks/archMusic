@@ -6,14 +6,14 @@ summary: Orchestration is applied scene analysis. Which instruments fuse into on
 status: teaching-draft
 updated: 2026-11-29
 assumes: [bow-strokes, frequency, pitch, harmonics, spectrum, timbre, timbre-space, klangfarbenmelodie, spectral-centroid, attack-transient, decibel, critical-band, register, octave, interval, semitone, cents, note-names, middle-c, chord, voicing, root, major-minor, equal-temperament, auditory-scene-analysis, fusion, grouping, auditory-stream, masking, vibrato, singers-formant, formant, roughness, texture, homophony, polyphony, monophony, voice-leading, exciter-resonator, open-closed-pipe, reed, drum-kit, sine-wave, beats, backbeat, sound-wave, resonance, heterophony, fugue]
-lintIgnore: [missing-fundamental, figure-ground] # only in a reference title ("virtual pitch"); "foreground and background" only as a pointer to chapter 5.7
+lintIgnore: [missing-fundamental, figure-ground] # only in a reference title ("virtual pitch"); "foreground and background" only as a pointer to chapter 5.6
 introduces: [orchestration, doubling, timbral-blend, tutti]
 ---
 
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the others. The main exhibit is a new lab, **Orchestrate a melody**: a four-bar tune over four chords, played by modeled orchestral instruments. You choose who plays the tune, how it's doubled, and who plays the chords, and the lab shows two pictures of the result: a masking picture (can the tune be heard?) and a harmonic-series picture (will the doubling fuse?). It appears twice, set up for each picture. There's also a figure, the orchestral map, and a return of the chord-spacing lab from the chapter on harmony. Use headphones or decent speakers; the balance demonstrations depend on hearing a quiet line under a loud one. Then write your version in `src/content/chapters/v4-04-orchestration.mdx`.
 
-This chapter cashes in two earlier ones. Chapter 1.4 (scene analysis) gave the rules the ear uses to decide what belongs together, and chapter 4.1 (instruments) explained where each instrument's color comes from. Orchestration is the craft of using both on purpose. Chapter 4.8 (mixing) does the same job after the recording is made; this chapter is about doing it with the notes and the players, before anything is recorded.
+This chapter cashes in two earlier ones. <ChapterRef to="scene-analysis" cap /> (scene analysis) gave the rules the ear uses to decide what belongs together, and <ChapterRef to="instruments" /> (instruments) explained where each instrument's color comes from. Orchestration is the craft of using both on purpose. <ChapterRef to="mixing" cap /> (mixing) does the same job after the recording is made; this chapter is about doing it with the notes and the players, before anything is recorded.
 </Callout>
 
 ## The question
@@ -22,7 +22,7 @@ In 1928 Maurice Ravel wrote a piece that has almost nothing in it. Over a snare 
 
 What changes is who plays the tune. A flute, alone and soft. A clarinet. A bassoon, high in its range, sounding strained and plaintive. An oboe d'amore. A tenor saxophone. Then a horn with a celesta and two piccolos, which don't sound like three instruments at all but like a strange organ. Then woodwind choirs, then trombone, then the strings, until the whole orchestra plays it at once. Ravel called the piece "an experiment in a very special and limited direction": orchestral color with, as he put it, no music.
 
-That's **orchestration**: deciding which instruments play which notes, and how they combine. Notice what the question really is. Every instrument in an orchestra is a separate source, with its own harmonics and its own attack. Played together, they reach your ear as one summed pressure wave, and your auditory system has to sort it out (chapter 1.4). The orchestrator decides, note by note, what the listener's scene analysis will conclude: these three instruments are *one* new color; that line is *separate* from the chords under it; this melody is *in front*. Orchestration is applied scene analysis, practiced by ear for three centuries before anyone had a name for it.
+That's **orchestration**: deciding which instruments play which notes, and how they combine. Notice what the question really is. Every instrument in an orchestra is a separate source, with its own harmonics and its own attack. Played together, they reach your ear as one summed pressure wave, and your auditory system has to sort it out (<ChapterRef to="scene-analysis" />). The orchestrator decides, note by note, what the listener's scene analysis will conclude: these three instruments are *one* new color; that line is *separate* from the chords under it; this melody is *in front*. Orchestration is applied scene analysis, practiced by ear for three centuries before anyone had a name for it.
 
 <ListeningCue track="ravel-bolero" start="0:00" end="2:00">
 The opening: snare, pizzicato strings, and the first statement on solo flute in its low, soft register. Then the clarinet takes over. Notice that you hear the clarinet as the *same tune* in a different color, not as a new piece.
@@ -36,7 +36,7 @@ Composed 1928, premiered at the Paris Opéra on 22 November 1928. Ravel's descri
 
 ### The map
 
-Start with what's available. A modern symphony orchestra has four families: woodwinds (flutes, oboes, clarinets, bassoons), brass (horns, trumpets, trombones, tuba), strings (violins, violas, cellos, double basses), and percussion, plus harp, keyboards such as the celesta, and sometimes voices. The families come straight from chapter 4.1. Woodwinds and brass are air columns set going by an edge, a reed, or the lips. Strings are bowed or plucked strings with a wooden radiator. Percussion is everything struck.
+Start with what's available. A modern symphony orchestra has four families: woodwinds (flutes, oboes, clarinets, bassoons), brass (horns, trumpets, trombones, tuba), strings (violins, violas, cellos, double basses), and percussion, plus harp, keyboards such as the celesta, and sometimes voices. The families come straight from <ChapterRef to="instruments" />. Woodwinds and brass are air columns set going by an edge, a reed, or the lips. Strings are bowed or plucked strings with a wooden radiator. Percussion is everything struck.
 
 What the orchestrator needs to know first is *where* each one can play.
 
@@ -46,12 +46,12 @@ Two things in the map matter for everything that follows.
 
 First, the middle is crowded. Almost every instrument can play within an octave of middle C, which is also where most melodies and most chords sit. That's where instruments get in each other's way.
 
-Second, **an instrument isn't one color**. Each one sounds different in different parts of its range. Chapter 4.1 gave the reason: an instrument's body and bore have resonances that stay put while the notes move, and the player has to work differently at the extremes. Orchestration books describe every instrument register by register:
+Second, **an instrument isn't one color**. Each one sounds different in different parts of its range. <ChapterRef to="instruments" cap /> gave the reason: an instrument's body and bore have resonances that stay put while the notes move, and the player has to work differently at the extremes. Orchestration books describe every instrument register by register:
 
 - **The flute** is breathy and soft in its bottom octave, easily covered by almost anything; clear in the middle; brilliant and piercing at the top.
-- **The clarinet** has a dark, hollow bottom register (the *chalumeau*, where the odd harmonics dominate, as chapter 4.1 explained), a weak "throat" region in the middle, and a bright upper register (the *clarion*).
+- **The clarinet** has a dark, hollow bottom register (the *chalumeau*, where the odd harmonics dominate, as <ChapterRef to="instruments" /> explained), a weak "throat" region in the middle, and a bright upper register (the *clarion*).
 - **The bassoon** is a bass instrument with a strained, reedy, almost vocal top. Ravel's *Boléro* solo and the opening of Stravinsky's *The Rite of Spring* both put it up there on purpose, for exactly that strain.
-- **The horn** is round and mellow in the middle and turns brassy and cutting when played loud. Brass instruments in general get brighter, not just louder, as they're played harder (chapter 4.1): more of their energy moves into the upper harmonics.
+- **The horn** is round and mellow in the middle and turns brassy and cutting when played loud. Brass instruments in general get brighter, not just louder, as they're played harder (<ChapterRef to="instruments" />): more of their energy moves into the upper harmonics.
 
 So choosing an instrument is really choosing an instrument *in a register at a loudness*. A trumpet at the bottom of its range, played softly, is a different color from a trumpet screaming at the top.
 
@@ -78,7 +78,7 @@ Orchestration was mostly taught by apprenticeship until the nineteenth century, 
 
 </DataTable>
 
-These books read like collections of recipes. But much of what they say turns out to be scene analysis and psychoacoustics in disguise, the same way the old part-writing rules turned out to be (chapter 1.4). The rest of the chapter takes their main lessons one at a time and asks why they work.
+These books read like collections of recipes. But much of what they say turns out to be scene analysis and psychoacoustics in disguise, the same way the old part-writing rules turned out to be (<ChapterRef to="scene-analysis" />). The rest of the chapter takes their main lessons one at a time and asks why they work.
 
 <Callout kind="verify" title="treatises">
 Berlioz's dates (1844; revised 1855; Strauss's revised edition 1904/1905). Rimsky-Korsakov's *Principles* (begun 1873, completed by Maximilian Steinberg and published 1913; English translation 1922). Piston (1955, Norton). Adler (1st ed. 1982; 4th ed. 2016, Norton). Also consider Cecil Forsyth's *Orchestration* (1914) and Charles-Marie Widor's *Technique of the Modern Orchestra* (1904).
@@ -88,14 +88,14 @@ Berlioz's dates (1844; revised 1855; Strauss's revised edition 1904/1905). Rimsk
 
 ### Orchestration as scene analysis
 
-Chapter 1.4 gave the ear's rules for grouping. Frequencies are heard as one sound when they fit one harmonic series, start together, and change together. Notes are heard as one line when they're close in pitch and time and similar in timbre. An orchestrator uses the same rules in both directions:
+<ChapterRef to="scene-analysis" cap /> gave the ear's rules for grouping. Frequencies are heard as one sound when they fit one harmonic series, start together, and change together. Notes are heard as one line when they're close in pitch and time and similar in timbre. An orchestrator uses the same rules in both directions:
 
 - To make instruments **blend** into a single new color, make them behave like one source: same notes or harmonically related notes, exactly the same rhythm, similar attacks, similar brightness.
 - To keep a line **separate**, give it what the others don't have: its own register, its own rhythm, its own color, its own attack.
 
 **Timbral blend** is the name researchers use for the first case: several instruments heard as one fused timbre, in which you can no longer pick out the individual instruments, or can only with effort. Blend is a matter of degree. Two instruments can fuse completely, or be heard as a single enriched timbre in which one of them still colors the other, or stay audibly separate while still sounding like they belong together.
 
-The research on this is young and still small. Greg Sandell's experiments in the early 1990s found that pairs of instruments blend better when they're *darker* (a lower spectral centroid, chapter 1.3) and when their attacks are similar. Bright instruments and sharp attacks stick out. Stephen McAdams's group in Montreal has spent the last fifteen years turning the orchestration treatises into testable claims. They built a database of orchestral passages annotated by experts, and a taxonomy of what they call *orchestral grouping effects*: concurrent grouping (blend), sequential grouping (which notes form a line), and segmental grouping (where one orchestral "block" ends and the next begins). Their studies of blend find roughly what the treatises say, with the timbre-space dimensions of chapter 1.3 doing much of the explaining: matched attacks and low brightness favor blend, and an instrument that leads a blended pair (by playing slightly earlier or slightly darker) shapes how the pair sounds.
+The research on this is young and still small. Greg Sandell's experiments in the early 1990s found that pairs of instruments blend better when they're *darker* (a lower spectral centroid, <ChapterRef to="percept" />) and when their attacks are similar. Bright instruments and sharp attacks stick out. Stephen McAdams's group in Montreal has spent the last fifteen years turning the orchestration treatises into testable claims. They built a database of orchestral passages annotated by experts, and a taxonomy of what they call *orchestral grouping effects*: concurrent grouping (blend), sequential grouping (which notes form a line), and segmental grouping (where one orchestral "block" ends and the next begins). Their studies of blend find roughly what the treatises say, with the timbre-space dimensions of <ChapterRef to="percept" /> doing much of the explaining: matched attacks and low brightness favor blend, and an instrument that leads a blended pair (by playing slightly earlier or slightly darker) shapes how the pair sounds.
 
 <Callout kind="verify" title="blend research">
 Check Sandell (1995), "Roles for spectral centroid and other factors in determining 'blended' instrument pairings in orchestration," *Music Perception* 13(2), 209–246 (and his 1991 dissertation): centroid of the composite and similarity of attack as predictors. Check McAdams, Goodchild & Soden (2022), "A taxonomy of orchestral grouping effects derived from principles of auditory perception," *Music Theory Online* 28(3), and the ORCHARD database; Goodchild & McAdams (2018) in the *Oxford Handbook of Timbre*; Lembke & McAdams (2015) and Lembke, Levine & McAdams (2017) on leader/follower roles and the shape of the spectrum in blend. I'm confident about the general direction; check every specific claim.
@@ -109,7 +109,7 @@ The orchestrator's simplest tool is **doubling**: giving the same line to more t
 
 If the two instruments are *different*, unison doubling makes a composite color that neither has alone. Flute and oboe in unison sound like a sweeter oboe or a reedier flute, depending on which is louder. Flute and clarinet sound smooth and round. Trumpet and oboe sharpen each other. The treatises are full of these recipes.
 
-**Octave doubling** puts the second instrument an octave above or below. This works almost as well as unison for fusion, for a reason chapter 1.4 already gave: every harmonic of the upper note is also a harmonic of the lower one (the upper note's harmonics are the lower note's even harmonics). The ear has every reason to hear one source. An octave doubling usually sounds like the lower instrument with a brighter top, or a stronger version of the line. It's why the part-writing rules of chapter 1.4 forbid parallel octaves when the parts are supposed to be independent: octaves fuse. When the orchestrator *wants* one strong line, that's exactly the point.
+**Octave doubling** puts the second instrument an octave above or below. This works almost as well as unison for fusion, for a reason <ChapterRef to="scene-analysis" /> already gave: every harmonic of the upper note is also a harmonic of the lower one (the upper note's harmonics are the lower note's even harmonics). The ear has every reason to hear one source. An octave doubling usually sounds like the lower instrument with a brighter top, or a stronger version of the line. It's why the part-writing rules of <ChapterRef to="scene-analysis" /> forbid parallel octaves when the parts are supposed to be independent: octaves fuse. When the orchestrator *wants* one strong line, that's exactly the point.
 
 <OrchestraLab modes={['doubling']} initialMode="doubling" preset="solo" title="Doubling: one line, several instruments" />
 
@@ -124,7 +124,7 @@ If the two instruments are *different*, unison doubling makes a composite color 
 In **Sloppy unison**, every oboe partial still sits on the flute's harmonic series (it's playing the same notes). So why does it separate?
 
 <Answer>
-Because harmonicity is only one of the fusion cues. Common onset is another, and it's a strong one: harmonics that start more than a few tens of milliseconds apart are heard as separate events, just as an early-starting harmonic popped out of the tone in chapter 1.4's fusion lab. A late entry gives the ear a moment where the oboe is clearly a new sound, and once it has been heard as separate, it tends to stay that way (Bregman's old-plus-new rule). Ensembles rehearse attacks for exactly this reason. Slight tuning drift adds a second cue, beating, which also marks the two as different sources.
+Because harmonicity is only one of the fusion cues. Common onset is another, and it's a strong one: harmonics that start more than a few tens of milliseconds apart are heard as separate events, just as an early-starting harmonic popped out of the tone in <ChapterRef to="scene-analysis" />'s fusion lab. A late entry gives the ear a moment where the oboe is clearly a new sound, and once it has been heard as separate, it tends to stay that way (Bregman's old-plus-new rule). Ensembles rehearse attacks for exactly this reason. Slight tuning drift adds a second cue, beating, which also marks the two as different sources.
 </Answer>
 </Callout>
 
@@ -132,9 +132,9 @@ Because harmonicity is only one of the fusion cues. Common onset is another, and
 
 Ravel's horn, celesta, and piccolo statement in *Boléro* takes doubling one step further. The horn plays the tune. The celesta doubles it two and three octaves higher. And the two piccolos play the tune *in other keys*: one in G major and one in E major, so that above every horn note there's a piccolo a twelfth higher and another two octaves and a major third higher. Those are the intervals of the horn's 3rd and 5th harmonics. The celesta adds the 4th and 8th.
 
-In other words, Ravel built a set of extra harmonics out of instruments, the way an organ builder adds *mixture* stops that sound at the pitches of a note's upper harmonics (chapter 1.4). Every added part moves in exact parallel with the horn, starts with it, and sits on its harmonic series. So the ear does what it does with harmonics: it fuses them. Most listeners hear one instrument that doesn't exist, a horn with a bright, bell-like halo, and a few hear the piccolos as a faint, oddly bitonal glint.
+In other words, Ravel built a set of extra harmonics out of instruments, the way an organ builder adds *mixture* stops that sound at the pitches of a note's upper harmonics (<ChapterRef to="scene-analysis" />). Every added part moves in exact parallel with the horn, starts with it, and sits on its harmonic series. So the ear does what it does with harmonics: it fuses them. Most listeners hear one instrument that doesn't exist, a horn with a bright, bell-like halo, and a few hear the piccolos as a faint, oddly bitonal glint.
 
-There's a subtlety. The piccolos play in equal temperament, so the "5th harmonic" piccolo is a tempered major third above the octaves, about 14 cents sharp of the true harmonic, and the "3rd harmonic" piccolo is 2 cents flat. Chapter 1.4's fusion lab showed that a harmonic has to be mistuned by something like 2–3 percent (35–50 cents) before it reliably separates. Fourteen cents is well inside that, so the mixture still fuses.
+There's a subtlety. The piccolos play in equal temperament, so the "5th harmonic" piccolo is a tempered major third above the octaves, about 14 cents sharp of the true harmonic, and the "3rd harmonic" piccolo is 2 cents flat. <ChapterRef to="scene-analysis" cap />'s fusion lab showed that a harmonic has to be mistuned by something like 2–3 percent (35–50 cents) before it reliably separates. Fourteen cents is well inside that, so the mixture still fuses.
 
 <OrchestraLab modes={['doubling']} initialMode="doubling" preset="bolero" title="The Boléro mixture" />
 
@@ -159,7 +159,7 @@ Wikipedia's account (checked during drafting): horn in C, celesta two and three 
 
 The opposite problem is just as common: a line that's supposed to be heard, isn't. Every orchestration book warns about it, in particular brass covering everything else, and every pop arranger knows the version where the band buries the singer.
 
-Chapter 1.4 introduced the cause, **masking**: a loud sound makes a quieter one inaudible when the two are close in frequency, because they're competing for the same critical bands (chapter 1.5). Two details of masking matter enormously for orchestration.
+<ChapterRef to="scene-analysis" cap /> introduced the cause, **masking**: a loud sound makes a quieter one inaudible when the two are close in frequency, because they're competing for the same critical bands (<ChapterRef to="consonance" />). Two details of masking matter enormously for orchestration.
 
 1. **Masking spreads upward.** A loud sound masks frequencies above it much more than frequencies below it, and the louder it is, the further upward the masking reaches. A loud low chord casts a long shadow over everything above it.
 2. **Instruments are not equally loud.** A trumpet playing loudly produces far more sound than a flute playing loudly, by something like 10–15 dB. A section of sixteen violins is only about 12 dB louder than one violin (each doubling of players adds about 3 dB). The treatises encode this as equivalences: Rimsky-Korsakov's rule of thumb is that, playing loudly, one trumpet or trombone balances about two horns, and one horn balances about two woodwinds.
@@ -177,19 +177,19 @@ Combine them and you get the classic problem. Put loud brass chords in the middl
 6. Build your own fix for **Buried** using doubling: keep the loud trumpets and double the flute with an oboe at the unison, or a piccolo an octave above.
 </Callout>
 
-The masking model in the lab is a simplification: a standard textbook spreading function, with my rough instrument levels. It also ignores several things real listeners use, which work in the melody's favor. A line that moves while the accompaniment holds is helped by common onset: each new melody note is a new event. Vibrato marks a line as one source (chapter 1.4's opera singer). And listeners who know the tune hear more of it. Read the lab as "where the danger is," not as a verdict.
+The masking model in the lab is a simplification: a standard textbook spreading function, with my rough instrument levels. It also ignores several things real listeners use, which work in the melody's favor. A line that moves while the accompaniment holds is helped by common onset: each new melody note is a new event. Vibrato marks a line as one source (<ChapterRef to="scene-analysis" />'s opera singer). And listeners who know the tune hear more of it. Read the lab as "where the danger is," not as a verdict.
 
 <Callout kind="check" title="Five fixes">
 List the ways an orchestrator can rescue a buried line, and say which perceptual principle each one uses.
 
 <Answer>
-(1) **Thin or quiet the accompaniment**: less masking energy. (2) **Separate the registers**, preferably with the melody above a lighter accompaniment, since masking spreads upward: the melody gets its own critical bands. (3) **Change the color** to an instrument with strong partials where the accompaniment is weak (an oboe or trumpet instead of a flute; the singer's formant of chapter 4.2 is the voice's version): the melody escapes masking in some bands. (4) **Double the line**, at the unison or octave: more energy, more partials, without adding a separate stream. (5) **Separate it in time**: let the melody move while the accompaniment sustains, or put fills in the gaps between melodic phrases, so the melody's onsets aren't shared: common onset and old-plus-new.
+(1) **Thin or quiet the accompaniment**: less masking energy. (2) **Separate the registers**, preferably with the melody above a lighter accompaniment, since masking spreads upward: the melody gets its own critical bands. (3) **Change the color** to an instrument with strong partials where the accompaniment is weak (an oboe or trumpet instead of a flute; the singer's formant of <ChapterRef to="voice" /> is the voice's version): the melody escapes masking in some bands. (4) **Double the line**, at the unison or octave: more energy, more partials, without adding a separate stream. (5) **Separate it in time**: let the melody move while the accompaniment sustains, or put fills in the gaps between melodic phrases, so the melody's onsets aren't shared: common onset and old-plus-new.
 </Answer>
 </Callout>
 
 ### The singer and the band
 
-Popular music has the same problem, with the singer as the flute. A rock band's guitars and keyboards sit right in the voice's range, from a few hundred hertz to a few kilohertz, and amplification makes them very loud. Chapter 4.2 showed how operatic singers solve this physically, with the singer's formant. Pop singers have a microphone instead, and chapter 4.8 shows how a mixing engineer later carves space around the voice with filters.
+Popular music has the same problem, with the singer as the flute. A rock band's guitars and keyboards sit right in the voice's range, from a few hundred hertz to a few kilohertz, and amplification makes them very loud. <ChapterRef to="voice" cap /> showed how operatic singers solve this physically, with the singer's formant. Pop singers have a microphone instead, and <ChapterRef to="mixing" /> shows how a mixing engineer later carves space around the voice with filters.
 
 But arrangers solve most of it before anyone touches a fader, with the same five fixes. Guitars and keyboards play sparser parts, or move up or down an octave, while the voice is singing. Fills go in the gaps between vocal phrases (the old question-and-answer between voice and band in blues and gospel). A keyboard part that would sit in the voice's register gets voiced above or below it. A busy part becomes a sustained one under the voice, so its onsets don't collide with the words. The mix finishes the job; a well-arranged song needs much less of it.
 
@@ -201,7 +201,7 @@ The relative loudness of instruments: check typical maximum sound levels against
 
 ### Wide at the bottom, close at the top
 
-Chapter 3.5 showed the most important voicing rule in harmony and orchestration: spread chords wide in the low register and close in the high register, as the harmonic series does. Low notes a third apart fall inside each other's critical bands and turn to mud. High notes a third apart don't. That's why orchestral bass lines double roots and fifths in octaves, and why thirds and sevenths go to the violas, horns, and upper woodwinds. Here is that lab again.
+<ChapterRef to="harmony" cap /> showed the most important voicing rule in harmony and orchestration: spread chords wide in the low register and close in the high register, as the harmonic series does. Low notes a third apart fall inside each other's critical bands and turn to mud. High notes a third apart don't. That's why orchestral bass lines double roots and fifths in octaves, and why thirds and sevenths go to the violas, horns, and upper woodwinds. Here is that lab again.
 
 <VoicingLab initialMode="voicing" modes={['voicing']} />
 
@@ -226,18 +226,18 @@ Check the four terms (juxtaposition or stacking, interlocking, enclosure, overla
 
 ## Textures, orchestrated
 
-Chapter 3.8 named the basic textures: monophony, heterophony, homophony, and polyphony. Orchestration is where those textures get their colors, and the orchestral repertoire has a few standard ways of doing it.
+<ChapterRef to="counterpoint" cap /> named the basic textures: monophony, heterophony, homophony, and polyphony. Orchestration is where those textures get their colors, and the orchestral repertoire has a few standard ways of doing it.
 
 - **Melody and accompaniment.** The most common: one line in front, with chords or a pattern behind it. The orchestrator separates them by every means available: the melody in a distinct color (often a solo woodwind or the violins), in a register of its own, with its own rhythm, while the accompaniment is quieter, sustained or repetitive, and in another family. *Boléro* is this texture, eighteen times over.
 - **Solo against the orchestra.** One instrument exposed, everything else stepping back. The concerto is built on this, and so is any quiet solo passage. The orchestrator's job is to leave the soloist's register and band clear.
 - **Tutti** (Italian for "all"): the whole orchestra playing at once. A tutti isn't twenty independent parts. It's usually a few lines, each doubled in many octaves and many instruments, with the brass and timpani adding weight. Its power comes from fusion: dozens of instruments merging into a handful of enormous voices.
-- **Klangfarbenmelodie** ("tone-color melody," chapter 1.3). The opposite of *Boléro*: instead of one color sustained for a whole tune, the color changes every few notes, passing a single line between instruments. It puts chapter 1.4's question to the test. Timbre is a streaming cue, so changing the color every few notes threatens to break the line into fragments. Whether you hear one melody or many is the point. Schoenberg proposed it in 1911, and Webern made it his own; chapter 3.9 places it in post-tonal music.
+- **Klangfarbenmelodie** ("tone-color melody," <ChapterRef to="percept" />). The opposite of *Boléro*: instead of one color sustained for a whole tune, the color changes every few notes, passing a single line between instruments. It puts <ChapterRef to="scene-analysis" />'s question to the test. Timbre is a streaming cue, so changing the color every few notes threatens to break the line into fragments. Whether you hear one melody or many is the point. Schoenberg proposed it in 1911, and Webern made it his own; <ChapterRef to="post-tonal" /> places it in post-tonal music.
 
 <ListeningCue track="bach-webern-ricercar" start="0:00" end="1:00">
 Webern's 1935 orchestration of a Bach fugue: Bach's long theme, handed from instrument to instrument every few notes. Compare it with *Boléro*: there, one instrument per tune; here, several instruments per phrase. Can you still follow the theme as one line?
 </ListeningCue>
 
-How textures are built up and taken away over the course of a piece, and how they steer a listener's attention between foreground and background, is chapter 5.7's subject. This chapter stays with the moment: how the sounds that are playing *right now* fuse or separate.
+How textures are built up and taken away over the course of a piece, and how they steer a listener's attention between foreground and background, is <ChapterRef to="texture" />'s subject. This chapter stays with the moment: how the sounds that are playing *right now* fuse or separate.
 
 <DataTable title="Orchestral textures and how they're made" caption="Each texture is a different answer to the scene-analysis question: what should be heard as one thing, and what as separate?">
 
@@ -297,9 +297,9 @@ Eight string players and voices, no drums or guitars. Listen for the short, biti
 
 ### Doubling in the studio
 
-Rock arrangers use doubling constantly, often with a recording twist. A guitarist plays the same part twice on two tracks, and the two are placed one in each speaker (chapter 4.7). The takes differ by a few milliseconds and a few cents here and there, which is exactly a loose unison doubling: thicker and wider than one guitar, but still one part. Singers double-track their own voices for the same reason. Guitar and bass often play a riff in octaves, which fuses into one heavy line with a low core.
+Rock arrangers use doubling constantly, often with a recording twist. A guitarist plays the same part twice on two tracks, and the two are placed one in each speaker (<ChapterRef to="recording" />). The takes differ by a few milliseconds and a few cents here and there, which is exactly a loose unison doubling: thicker and wider than one guitar, but still one part. Singers double-track their own voices for the same reason. Guitar and bass often play a riff in octaves, which fuses into one heavy line with a low core.
 
-Phil Spector's Wall of Sound (chapter 4.8) was doubling as an aesthetic. He packed several guitars, pianos, and basses onto the same parts in one small room and let the studio's echo rooms (bare, hard-walled rooms that add a long, ringing tail; chapter 4.7) smear them together. The individual instruments vanish by design. In this chapter's terms, it's an orchestration built entirely for blend.
+Phil Spector's Wall of Sound (<ChapterRef to="mixing" />) was doubling as an aesthetic. He packed several guitars, pianos, and basses onto the same parts in one small room and let the studio's echo rooms (bare, hard-walled rooms that add a long, ringing tail; <ChapterRef to="recording" />) smear them together. The individual instruments vanish by design. In this chapter's terms, it's an orchestration built entirely for blend.
 
 ### Brian Wilson
 
@@ -310,27 +310,27 @@ The opening: French horn, then harpsichord and accordion-like keyboards, sleigh 
 </ListeningCue>
 
 <Callout kind="verify" title="band arranging">
-"Eleanor Rigby": a double string quartet (four violins, two violas, two cellos), arranged by George Martin, recorded April 1966 with close microphones (engineer Geoff Emerick); the often-told story that Martin was inspired by Bernard Herrmann's score for *Psycho*. Spector's Gold Star sessions and doubling (see chapter 4.8's verify callout). *Pet Sounds*'s instrumentation in general and "God Only Knows" in particular (French horn intro; harpsichord; sleigh bells; check which instruments double the bass line; the Wrecking Crew session players). The Cold Sweat horn section (check the personnel and whether the horns are mostly in unison).
+"Eleanor Rigby": a double string quartet (four violins, two violas, two cellos), arranged by George Martin, recorded April 1966 with close microphones (engineer Geoff Emerick); the often-told story that Martin was inspired by Bernard Herrmann's score for *Psycho*. Spector's Gold Star sessions and doubling (see <ChapterRef to="mixing" />'s verify callout). *Pet Sounds*'s instrumentation in general and "God Only Knows" in particular (French horn intro; harpsichord; sleigh bells; check which instruments double the bass line; the Wrecking Crew session players). The Cold Sweat horn section (check the personnel and whether the horns are mostly in unison).
 </Callout>
 
 ## The architecture of orchestration
 
 <DataTable title="Orchestration at a glance">
 
-| Goal | The ear's rule (chapter 1.4) | Orchestral means | Band equivalent |
+| Goal | The ear's rule (<ChapterRef to="scene-analysis" />) | Orchestral means | Band equivalent |
 |---|---|---|---|
 | Make instruments one color | Harmonicity, common onset, common fate | Unison and octave doubling; mixtures on the harmonic series; interlocked chords | Double-tracking; unison riffs; Wall of Sound; tight horn sections |
 | Keep a line separate | Its own register, rhythm, and timbre | Distinct color and register; lighter accompaniment | Leave the singer's register clear; fills between phrases |
-| Let the line be heard at all | Masking (spreads upward; depends on level) | Balance by numbers; bright-cored instruments for the tune; quiet low accompaniment | Sparse parts under the voice; then the mix (chapter 4.8) |
+| Let the line be heard at all | Masking (spreads upward; depends on level) | Balance by numbers; bright-cored instruments for the tune; quiet low accompaniment | Sparse parts under the voice; then the mix (<ChapterRef to="mixing" />) |
 | Make chords clear | Critical bands; the bass note's harmonic series | Wide spacing low, close high; roots and fifths in the bass | Bass plays roots; guitars and keys stay out of the low end |
-| Change the color, not the notes | Timbre as a dimension (chapter 1.3) | Re-orchestration (*Boléro*, *Pictures*); Klangfarbenmelodie | New instruments on a repeated riff; arrangement changes between sections |
+| Change the color, not the notes | Timbre as a dimension (<ChapterRef to="percept" />) | Re-orchestration (*Boléro*, *Pictures*); Klangfarbenmelodie | New instruments on a repeated riff; arrangement changes between sections |
 
 </DataTable>
 
 ---
 
 <Callout kind="rewrite" title="What your version should be able to explain">
-1. Orchestration as applied scene analysis: the orchestrator decides what fuses and what separates, using the cues of chapter 1.4.
+1. Orchestration as applied scene analysis: the orchestrator decides what fuses and what separates, using the cues of <ChapterRef to="scene-analysis" />.
 2. The orchestral map: the four families, where they can play, why the middle is crowded, and why an instrument's color depends on its register and loudness.
 3. What the treatises are, roughly what they contain, and why their rules can be explained by perception.
 4. Timbral blend, and what the research (Sandell; McAdams's group) says favors it.
@@ -347,7 +347,7 @@ The opening: French horn, then harpsichord and accordion-like keyboards, sleigh 
 - **How much research.** The blend research is real but young, and I've summarized it at a high level. You could cut it to one paragraph or build a section around one study once you've read it.
 - **The lab's honesty.** The instrument spectra and levels are caricatures and the masking model is a textbook simplification. Decide how much of that to say in the text and how much to leave to the caption.
 - **Examples.** Swap in your own: a film score you know (John Williams's orchestration is very treatise-like), a big-band chart (saxophone soli are a perfect blend example), a Motown record (strings plus horns plus a rhythm section), or Steely Dan's horn arrangements.
-- **Overlap.** Chapter 4.8 already tells the Wall of Sound story; here it's one paragraph. Chapter 5.7 covers foreground and background over time; keep this chapter to the sounds of the moment.
+- **Overlap.** <ChapterRef to="mixing" cap /> already tells the Wall of Sound story; here it's one paragraph. <ChapterRef to="texture" cap /> covers foreground and background over time; keep this chapter to the sounds of the moment.
 
 **Misconceptions to watch for:**
 

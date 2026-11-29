@@ -6,14 +6,14 @@ summary: What makes a string of notes a tune you can recognize anywhere. Scales 
 status: teaching-draft
 updated: 2026-11-15
 assumes: [absolute-pitch, scale, frequency, pitch, harmonics, note-names, octave, semitone, interval, frequency-ratio, register, timbre, chord, major-minor, beat, tempo, meter, auditory-stream, grouping, predictive-processing]
-lintIgnore: [aaba-form, imitation, fugue, pentatonic, raga] # forward mention; taught in v5-05; v3-08: passing mentions of fugue/imitation, taught in 3.8; v3-04: "pentatonic" in passing, taught in 3.4; v3-10: "rāga" named in passing, taught in 3.10
+lintIgnore: [aaba-form, imitation, fugue, pentatonic, raga] # forward mention; taught in v5-04; v3-08: passing mentions of fugue/imitation, taught in 3.8; v3-04: "pentatonic" in passing, taught in 3.4; v3-10: "rāga" named in passing, taught in 3.10
 introduces: [key, tonic, contour, step-leap, melodic-expectation, motif, melodic-transformation, melodic-sequence, phrase, ornament, gamaka]
 ---
 
 <Callout kind="rewrite" title="How to use this draft">
 Same format as the others. One new lab, with two modes: **Transform** (change a tune in different ways and hear which changes keep it recognizable) and **Statistics** (what the notes of real tunes actually do). Try the mystery-tune game before reading the section on what makes a tune the same tune. Then write your version in `src/content/chapters/v3-03-melody.mdx`.
 
-This is the first chapter from Volume III, so it introduces **scales** and the **tonic** itself, briefly. Chapter 5.4 (tension) also explains them, more quickly; once this chapter exists, that one can lean on it.
+This is the first chapter from Volume III, so it introduces **scales** and the **tonic** itself, briefly. <ChapterRef to="tension" cap /> (tension) also explains them, more quickly; once this chapter exists, that one can lean on it.
 </Callout>
 
 ## The question
@@ -31,7 +31,7 @@ Four ideas organize it:
 
 ## A melody is a stream
 
-Start with the most basic requirement. Chapter 1.4 showed that notes close in pitch and time hold together as one <Term id="auditory-stream">auditory stream</Term>, while notes far apart split into separate streams. A melody has to be a single stream, or it isn't heard as a melody at all.
+Start with the most basic requirement. <ChapterRef to="scene-analysis" cap /> showed that notes close in pitch and time hold together as one <Term id="auditory-stream">auditory stream</Term>, while notes far apart split into separate streams. A melody has to be a single stream, or it isn't heard as a melody at all.
 
 Diana Deutsch showed this vividly in 1972. She took "Yankee Doodle" and moved each note into a randomly chosen octave, keeping the note names (every C still a C, every D still a D) and the rhythm. Listeners almost never recognized it. The notes were "the same," but the line had been broken into fragments that jumped across registers, and the tune vanished.
 
@@ -42,7 +42,7 @@ You can try it below. Pick a tune, choose **Octave-scrambled**, and play. Then s
 <Callout kind="try">
 1. Choose **Yankee Doodle**, then **Octave-scrambled**. Even knowing what it is, you may find it hard to hear the tune.
 2. Click **Mystery tune**, choose **Octave-scrambled**, and play it *before* revealing the name. Can you name it? Then switch to **Original**.
-3. Deutsch found something else: once listeners were told the name, they could often *check* that the scrambled version matched. Knowing what to listen for helps, just as it did with the interleaved tunes in chapter 1.4.
+3. Deutsch found something else: once listeners were told the name, they could often *check* that the scrambled version matched. Knowing what to listen for helps, just as it did with the interleaved tunes in <ChapterRef to="scene-analysis" />.
 </Callout>
 
 <Callout kind="verify" title="Deutsch 1972">
@@ -75,14 +75,14 @@ The **natural minor scale** uses a different pattern: 2, 1, 2, 2, 1, 2, 2. On C 
 Notes of a scale are often numbered, starting from 1 on the bottom note. These numbers are **scale degrees**: in C major, C is degree 1, D is 2, G is 5, and B is 7.
 
 <Callout kind="note" title="why seven?">
-Why these particular seven out of twelve? That's chapter 3.2's question, and the answer involves the harmonic series (chapter 1.2), the math of stacking fifths, and some cultural choice. Plenty of traditions use five-note (pentatonic) scales, and some use intervals that fall between our twelve notes entirely (chapter 3.10).
+Why these particular seven out of twelve? That's <ChapterRef to="scales" />'s question, and the answer involves the harmonic series (<ChapterRef to="harmonics" />), the math of stacking fifths, and some cultural choice. Plenty of traditions use five-note (pentatonic) scales, and some use intervals that fall between our twelve notes entirely (<ChapterRef to="pitch-grammars" />).
 </Callout>
 
 ### Home
 
 A melody that uses the C major scale *and treats C as home* is **in the key of C major**. The home note is the **tonic**. Melodies tend to end there, and a phrase that stops anywhere else sounds unfinished.
 
-You can hear this in the lab. Play **Ode to Joy**. It's two phrases built from almost the same notes. The first ends on D (degree 2), and it sounds like a question, a comma. The second ends on C (degree 1), and it sounds like an answer, a full stop. Nothing distinguishes them except the last two notes. Chapter 5.4 shows how strongly listeners feel this pull toward the tonic, and how composers exploit it.
+You can hear this in the lab. Play **Ode to Joy**. It's two phrases built from almost the same notes. The first ends on D (degree 2), and it sounds like a question, a comma. The second ends on C (degree 1), and it sounds like an answer, a full stop. Nothing distinguishes them except the last two notes. <ChapterRef to="tension" cap /> shows how strongly listeners feel this pull toward the tonic, and how composers exploit it.
 
 <Callout kind="check">
 Most of the tunes in the lab are written in C major. Which note does every one of them end on? And how many of them *begin* on it?
@@ -116,7 +116,7 @@ What researchers have found matches what you probably just heard.
 
 **Rhythm matters too.** Remove the rhythm and many tunes get much harder to recognize. Keep the rhythm alone (clap it) and recognition is usually poor. Pitch and rhythm work together, and neither carries a familiar tune completely by itself.
 
-**Inversion and retrograde are mostly invisible to the ear.** Turning every interval upside down (**inversion**), or playing the tune backwards (**retrograde**), preserves its structure in a mathematical sense. Composers have used both for centuries, from Bach's fugues to Schoenberg's twelve-tone music (chapter 3.9). But listeners rarely recognize them spontaneously. They're relationships you can see on the page more easily than hear.
+**Inversion and retrograde are mostly invisible to the ear.** Turning every interval upside down (**inversion**), or playing the tune backwards (**retrograde**), preserves its structure in a mathematical sense. Composers have used both for centuries, from Bach's fugues to Schoenberg's twelve-tone music (<ChapterRef to="post-tonal" />). But listeners rarely recognize them spontaneously. They're relationships you can see on the page more easily than hear.
 
 <Callout kind="check">
 In **Same contour** mode, the lab keeps every up, down, and repeat, and the exact rhythm. Why does Twinkle, Twinkle still sound "sort of right," while Shuffled sounds like a different tune, even though Shuffled keeps every original note?
@@ -140,7 +140,7 @@ A move from one note to the next scale note (one or two semitones) is called a *
 
 Three patterns stand out, and they hold up far beyond these few children's songs, in large collections of melodies from many cultures:
 
-- **Small intervals dominate.** Most moves are steps or repeated notes; big leaps are rare. This tendency is called **pitch proximity**. It's the streaming rule from chapter 1.4 again: a melody built from small moves holds together as one stream.
+- **Small intervals dominate.** Most moves are steps or repeated notes; big leaps are rare. This tendency is called **pitch proximity**. It's the streaming rule from <ChapterRef to="scene-analysis" /> again: a melody built from small moves holds together as one stream.
 - **After a leap, melodies turn back.** In the lab's tunes, after a step the melody usually keeps going the same way. After a leap of five semitones or more, it almost never does: it turns back or repeats. Music theorists call the turn-back *gap-fill*: a leap opens a gap, and the melody steps back to fill it.
 - **Phrases tend to arch.** Across thousands of folk songs, David Huron found that phrases tend to rise and then fall, ending lower than their peak.
 
@@ -220,7 +220,7 @@ Check the cue time for the Beethoven development (estimated by bar counts), find
 
 ### Musical sentences
 
-Melodies are grouped into **phrases**, units something like sentences: a few seconds long, often four or eight bars, ending with a sense of arrival, often a longer note or a pause. Singers breathe between phrases. Listeners hear phrase boundaries using the same grouping cues as chapter 1.4: a long note, a gap in time, or a leap all suggest "something just ended."
+Melodies are grouped into **phrases**, units something like sentences: a few seconds long, often four or eight bars, ending with a sense of arrival, often a longer note or a pause. Singers breathe between phrases. Listeners hear phrase boundaries using the same grouping cues as <ChapterRef to="scene-analysis" />: a long note, a gap in time, or a leap all suggest "something just ended."
 
 Phrases often come in pairs that work like a question and an answer. The first phrase, the **antecedent**, ends somewhere open; the second, the **consequent**, starts the same way and ends at home. Ode to Joy is a perfect example: the same opening, a first ending on D, a second ending on C. Many folk songs, hymns, and pop melodies follow the pattern, sometimes extended into longer schemes like AABA.
 
@@ -269,7 +269,7 @@ It depends on what the tradition treats as the structure that must be preserved.
 </Callout>
 
 <Callout kind="verify" title="ornament details">
-Check the descriptions of meend and gamak and the claim that they are part of a rāga's identity (chapter 3.10 will go further); check the cue time for the ālāp, and the claim about ornamentation in Irish traditional music.
+Check the descriptions of meend and gamak and the claim that they are part of a rāga's identity (<ChapterRef to="pitch-grammars" /> will go further); check the cue time for the ālāp, and the claim about ornamentation in Irish traditional music.
 </Callout>
 
 ## The architecture of a melody
@@ -303,7 +303,7 @@ Check the descriptions of meend and gamak and the claim that they are part of a 
 **Decisions for your rewrite:**
 
 - **The hook.** I opened with "Happy Birthday" sung by anyone. Alternatives: open with the octave-scrambled "Yankee Doodle" (a tune destroyed without changing a note name), or with Beethoven's four-note motif.
-- **How much scale theory.** I kept scales brief because chapter 3.2 is about why scales exist. You could add the pentatonic scale here, since many folk tunes use it.
+- **How much scale theory.** I kept scales brief because <ChapterRef to="scales" /> is about why scales exist. You could add the pentatonic scale here, since many folk tunes use it.
 - **The statistics lab.** It's built from children's songs, which keeps it honest (you can play every tune it counts) but narrow. Consider whether to cite larger corpora more prominently, or to add a few tunes from other traditions.
 - **Examples.** Swap in melodies you love: a jazz standard's leap and fill, a Bollywood melisma, a hip-hop hook built from a two-note motif.
 
