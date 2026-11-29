@@ -4256,7 +4256,8 @@
 - id: cover-version
   term: Cover version
   category: Transmission & notation
-  introducedIn: v6-03
+  introducedIn: v5-09 # v5-09 uses it first (persona and covers); full treatment in v6-03
+  deepIn: v6-03
   aliases: [cover version, cover versions, cover song, cover songs, cover record, cover records]
   def: >-
     A new recording of a song already known from someone else's record. The
