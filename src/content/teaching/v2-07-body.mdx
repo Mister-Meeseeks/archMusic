@@ -1,0 +1,519 @@
+---
+title: "Rhythm and the Body: Entrainment, Dance, and Synchrony"
+volume: 2
+chapter: 7
+summary: Why a beat pulls the body along. Coupled oscillators from Huygens's clocks to a clapping audience; what tapping experiments reveal about how people stay with a beat; the tempo of walking; the motor system's role in listening; why almost no other animal dances; and what moving together does, and doesn't, do for a group.
+status: teaching-draft
+updated: 2026-11-29
+assumes: [frequency, pitch, beat, tempo, meter, subdivision, click-track, microtiming, sequencer, beat-induction, metrical-hierarchy, entrainment, negative-mean-asynchrony, vocal-learning, phase, resonance, syncopation, groove, backbeat, drum-kit, timeline-pattern, tumbao, expressive-timing]
+introduces: [coupled-oscillators, sensorimotor-synchronization, phase-correction, spontaneous-motor-tempo, interpersonal-synchrony]
+lintIgnore: [oscillator, swing, interval, frequency-ratio, temporal-coding, dynamics] # "oscillator" is the physicist's general word (anything that repeats on its own), not the synthesizer part taught in 4.5; "swing" is a pendulum's swing; "interval" is a time interval; "ratio" of coupling to spread; "phase-locking" and "dynamics" only in reference titles
+---
+
+<Callout kind="rewrite" title="How to use this draft">
+Same format as the earlier drafts. There are two new labs. **Tapping with a metronome** is an experiment on yourself: run a few trials of each condition before reading the explanation that follows it. It works best on a computer keyboard with wired headphones or speakers. On a phone, use the big Tap button, and expect the numbers to read later than you really are (the caption explains why). **Metronomes on a shared board** is a simulation of coupled oscillators. There's also one figure. Then write your version in `src/content/chapters/v2-07-body.mdx`.
+
+This chapter closes Volume II, so it leans on everything before it. The beat chapter (2.2) introduced entrainment, negative mean asynchrony, Grahn and Brett's imaging result, the newborn debate, and Snowball the cockatoo in a few lines each; here they get their full treatment. The groove chapter (2.5) and the traditions chapter (2.6) both promised this one.
+</Callout>
+
+## The question
+
+In February 1665 Christiaan Huygens, the Dutch physicist who had invented the pendulum clock, was ill in bed and watching two of his clocks hanging from the same wooden beam. He noticed something odd: the two pendulums were swinging in exact opposition, one left as the other went right. When he disturbed one of them, they drifted back into the same relationship within half an hour. When he moved one clock well away from the other, the effect vanished. He called it "an odd kind of sympathy."
+
+Now put on a song you like. Within a few seconds your foot or your head is moving with it, and you didn't decide that it should. The two events, three and a half centuries apart, are the same kind of thing. Two rhythmic systems, the pendulums or the music and you, were *coupled*, each able to nudge the other's timing, and they fell into step.
+
+Earlier chapters treated the beat mainly as something perceived: the brain infers it (chapter 2.2), syncopation pulls against it (chapter 2.3), groove makes you want to move to it (chapter 2.5). This chapter is about the moving. How does a body lock onto a beat, and how does it stay locked? Why is the comfortable beat about as fast as a walk? Why do motor areas of the brain light up when you're sitting still and listening? Why can a cockatoo dance and a dog can't? And what happens when a whole room locks onto the same beat at once?
+
+## Things that fall into step
+
+### Coupled oscillators
+
+An **oscillator**, in the physicist's sense, is anything that repeats on its own: a pendulum, a heart's pacemaker cells, a firefly's flash, a cricket's chirp. Each has a *natural* rate it settles into if left alone. **Coupled oscillators** are oscillators that can influence each other. Huygens's clocks were coupled through the beam: each swing rocked the beam very slightly, and the rocking pushed on the other pendulum.
+
+Coupling doesn't need to be strong to matter. Two things decide whether coupled oscillators fall into step:
+
+- **How different their natural rates are.** Two clocks that run at almost the same speed need only a tiny nudge each cycle to stay together. Two that differ a lot need a strong one.
+- **How strong the coupling is.** A light board on rollers transmits a lot of each swing; a heavy wall transmits almost none.
+
+When the coupling is strong enough to overcome the difference, the oscillators *lock*: they settle into a fixed relationship of <Term id="phase">phase</Term>, either together (in phase) or in some other steady relationship, such as Huygens's exact opposition. Below that point they drift past each other, sometimes almost lining up, then sliding apart.
+
+The classic modern demonstration is a row of metronomes on a light board that rests on two empty drink cans. Start them at random and within a minute or two they are ticking together, in phase. Take the board off the cans and put it on the table, and they drift apart again.
+
+<CouplingLab />
+
+<Callout kind="try">
+1. Press **Play** with **Coupling** at zero. Each metronome runs at its own natural tempo, a few percent apart. Listen to the ticks smear and regroup, and watch the dots on the circle spread around it. The synchrony value *r* wanders near zero.
+2. Raise **Coupling** slowly. Below the threshold (the readout says where it is), little happens: small groups form and break up. Somewhat above it, the dots gather into a clump, the arrow grows, and the ticks fuse into one. Where did it happen for you?
+3. Now increase **Spread** to ±8%. The metronomes fall apart again. Find out how much coupling it takes to lock them now.
+4. Press **Scatter them** while they're locked. How long do they take to find each other again?
+</Callout>
+
+This lab is the **Kuramoto model**, a mathematical caricature of coupled oscillators that Yoshiki Kuramoto devised in 1975. Each oscillator has only a phase and a natural rate, and the coupling pulls every oscillator toward the group's average phase. It's far simpler than real metronomes on a board (it ignores the board's own motion, which is why it can't produce Huygens's opposite-phase locking), but it captures the central fact: synchrony isn't gradual. Below a threshold it barely exists; above it, it appears quickly, and the threshold depends on the ratio of coupling to spread.
+
+<Callout kind="check">
+Two metronomes on a board are set to 120 and 121 ticks per minute. Two others are set to 120 and 135. On the same board, with the same coupling, which pair is more likely to lock? What could you do to make the other pair lock too?
+
+<Answer>
+The 120/121 pair: their natural rates differ by less than 1%, so a small nudge each cycle is enough. The 120/135 pair differs by more than 12%. To lock them you need stronger coupling: a lighter board, or smoother rollers, so that more of each swing is transmitted to the other metronome. In the lab, that's more **Coupling** relative to **Spread**.
+</Answer>
+</Callout>
+
+### From clocks to crowds
+
+The same mathematics turns up wherever many things repeat and can sense each other. Male fireflies of some Southeast Asian species gather in trees and flash in near-perfect unison. Pacemaker cells in the heart fire together. And so do audiences. Zoltán Néda and colleagues (2000) recorded theater and opera audiences in Romania and Hungary as their applause turned rhythmic. The rhythmic clapping was about half as fast as the chaotic clapping before it. Slowing down made people's natural rates more similar, and that made locking possible. Then, as enthusiasm rose, people clapped faster to make more noise, the spread grew, and the synchrony fell apart, only to re-form a little later.
+
+<Callout kind="verify" title="Huygens, metronomes, and applause">
+Check: Huygens's observation (February 1665, letters to his father and to the Royal Society; the clocks hung from a common beam and swung in anti-phase; "odd kind of sympathy" is the usual translation of "sympathie"). Bennett, Schatz, Rockwood & Wiesenfeld (2002) reproduced it and explained the anti-phase locking. Pantaleone (2002) on metronomes on a board on two cans (in-phase locking). Kuramoto (1975) for the model and its threshold behavior; Strogatz (2003) is the readable account. Néda et al. (2000): the audiences, the period-doubling (the synchronized clapping is about twice as slow), and the cycle of synchronizing and losing sync. Fireflies: Buck (1988), and which species (*Pteroptyx* in Southeast Asia).
+</Callout>
+
+### Is the brain an oscillator?
+
+The beat chapter described Edward Large and Mari Riess Jones's model of beat perception: the beat is an internal rhythm that locks onto the music the way a pendulum can be set swinging by regular pushes. Attention rises and falls with it (Jones's **dynamic attending**, from chapter 1.6). That is a coupled-oscillator theory of listening. Large has since developed it into **neural resonance theory**: populations of neurons that oscillate on their own, coupled to the sound and to each other, whose stable patterns of locking are the meters we feel.
+
+How good is the evidence? It helps to separate three levels.
+
+- **Behavior.** Solid. Events that arrive on an expected beat are perceived better than identical events slightly early or late (Jones and colleagues, 2002), and people keep a beat going through silence. Both are what an internal oscillator predicts.
+- **Brain rhythms that anticipate.** Fairly solid. Takako Fujioka and colleagues (2012) found that a rhythm in brain activity (beta-band, around 20 Hz) dips after each beat and recovers in time for the next, with the timing of the recovery adjusted to the tempo. The brain is preparing for the next beat, not just reacting to the last one.
+- **Brain oscillators literally locking to the beat.** Contested. The frequency-tagging debate from chapter 2.2 is about exactly this, and studies like Breska and Deouell's (2017) suggest that some of the "entrainment" seen in brain recordings may be prediction of *when* the next event comes, which doesn't need a true oscillator at all.
+
+There's a simple test of whether something is really an oscillator: take away the input and see whether the rhythm keeps going. A true oscillator continues at its own rate for a while; a system that only reacts stops. Human tappers pass this test: when a metronome stops, people keep tapping at roughly its tempo. That's the **Clicks stop** condition in the next lab. Whether that persistence lives in oscillating neurons or in some other kind of timer is the part that's unsettled.
+
+<Callout kind="verify" title="neural oscillation evidence">
+Check: Large & Jones (1999); Large, Herrera & Velasco (2015) as a statement of neural resonance theory; Jones, Moynihan, MacKenzie & Puente (2002) for on-time events being judged better; Fujioka, Trainor, Large & Ross (2012) for beta-band anticipation (the frequency range and the tempo dependence); Breska & Deouell (2017) for the "prediction without entrainment" result; Haegens & Zion Golumbic (2018) as a critical review of the whole area.
+</Callout>
+
+## Tapping along
+
+### The tapping experiment
+
+The workhorse experiment of this field is about as simple as experiments get: a person taps a finger along with a metronome, and a computer records exactly when each tap lands. Bruno Repp, who ran a great many of these studies, called the field **sensorimotor synchronization**: timing a movement (motor) to something sensed (sensory). Each tap is scored by its **asynchrony**, the time between the tap and the click it belongs to, negative if the tap came first.
+
+Run the experiment on yourself before reading on.
+
+<SyncLab condition="steady" conditions={['steady']} title="Tapping with a steady click" />
+
+<Callout kind="try">
+1. Start a trial and tap along for all 36 clicks. Try to land *exactly on* each click.
+2. Look at the dots. Where are most of them? What's your average asynchrony, and your spread?
+3. Run two more trials, one at a slow **Gap** (900 ms or so) and one fast (350 ms). Which tempo gives you the smallest spread? Which the largest asynchrony?
+</Callout>
+
+Three things usually come out.
+
+**You tap early.** The dots sit below the line: this is **negative mean asynchrony**, met in chapter 2.2. For people without musical training it's typically a few tens of milliseconds; for trained musicians it's smaller, and for some percussionists close to zero. Tapping *before* a click is impossible if you're reacting to it, so it's strong evidence that synchronization runs on prediction.
+
+Why early, rather than precisely on time? Nobody knows for certain. The leading ideas:
+
+- **Different travel times.** The tap's touch signal has to travel from the fingertip to the brain, which takes longer than the click's sound takes to travel from the ear. If the brain aims to make the two signals *arrive* together, the finger has to move early. Foot taps, with an even longer nerve path, tend to come earlier still, which fits this idea.
+- **Hearing the interval as shorter.** Some models put the cause in how the time between clicks is perceived or represented.
+- **A strategy.** Being a little early is safer than being late, and the brain may simply settle on it.
+
+The asynchrony gets smaller when your taps make a sound of their own, which fits the first idea: an extra sound gives the brain a second, faster signal of when the tap happened.
+
+**Your taps scatter.** Your spread (the standard deviation of your asynchronies) is probably a few percent of the gap between clicks, on the order of 3–5% for nonmusicians at moderate tempos, smaller for musicians. Fast tempos feel hardest, but in absolute terms the errors are smallest there; slow tempos make the errors larger, as you start to wait for each click and react to it (chapter 2.2's upper limit of the beat).
+
+**The errors don't add up.** Each tap is a little off, but you never drift away from the click. Something is correcting the errors. That's the next experiment.
+
+<Callout kind="verify" title="tapping basics">
+Check against Repp (2005) and Repp & Su (2013): the typical size of negative mean asynchrony for nonmusicians and musicians; tapping variability as a percentage of the gap; the travel-time hypothesis (often called the Paillard–Fraisse hypothesis) and Aschersleben's (2002) review of the explanations; that foot taps show larger negative asynchrony than finger taps; and that auditory feedback from the tap reduces it.
+</Callout>
+
+### Correcting the errors
+
+<SyncLab condition="shift" conditions={['shift', 'step']} title="When the click moves" />
+
+<Callout kind="try">
+1. Choose **Phase shift** with a 50 ms shift. Somewhere in the middle of the trial, one click comes early or late, and then the click carries on at its old tempo. Tap the whole trial. Did you notice the shift? Look at the dots after it: there's a jump, then a return.
+2. Repeat with a 10 ms shift. You almost certainly won't notice it. Does your plot still show a response?
+3. Now choose **Tempo change** at 8%. Somewhere in the middle, the click speeds up or slows down and stays that way. Compare the shape of your recovery with the phase shift.
+4. After each trial, move **Model α** (and **Model β** in the tempo trial) until the dashed line looks like your dots.
+</Callout>
+
+What you're seeing is error correction, and there are two kinds.
+
+**Phase correction** adjusts *when* the next tap happens. If a tap was 30 ms early, the next one is delayed by some fraction of that. In the simplest model (linear phase correction, from Dirk Vorberg and Alan Wing), the fraction is a constant, written α. With α = 0.5, half of each error is corrected on the next tap; after a phase shift, the asynchrony halves, then halves again, and is back to normal in a few taps. Typical estimates of α are somewhere between about 0.2 and 0.8, larger at slow tempos. The lab estimates yours from how your tap intervals depend on your last asynchrony; with 30-odd taps the estimate is rough.
+
+Phase correction is fast and largely automatic. Repp found that people correct for phase shifts too small to notice, on the order of 10 ms, and that telling them not to correct barely changes it.
+
+**Period correction** adjusts the tapper's own *tempo*. Phase correction alone can't follow a tempo change: it keeps pulling taps toward the click, but if its internal tempo stays the old one, every tap starts wrong again, and the asynchrony settles at a constant offset instead of returning to normal. To catch up properly the tapper has to change its internal period. That's slower, and Repp and Peter Keller (2004) found it's much more under conscious control: people can choose not to do it, and they do more of it when they're aware the tempo changed. In the lab's tempo-change trial, β is the period correction: with β at zero, the model never fully recovers.
+
+The **Clicks stop** condition tests the internal timekeeper on its own.
+
+<SyncLab condition="continue" conditions={['continue']} title="When the click stops" />
+
+<Callout kind="try">
+Tap along, and keep tapping at the same tempo when the clicks stop. Afterwards, look at **Without the click** and at the dots in the shaded region. Did you speed up or slow down? Did your spread change?
+</Callout>
+
+Without a click to correct against, errors accumulate. Most people drift (often speeding up, though it varies) and their taps get more variable. That's the signature of an internal timekeeper running free, the persistence test from earlier in this chapter. It's also why a band without a drummer, or a choir without a conductor, tends to rush: the corrections that kept everyone on the beat are gone, and only the internal timekeepers are left.
+
+<Callout kind="check">
+A drummer plays slightly behind a click track for a whole song, always about 15 ms late. A second drummer plays exactly on the click but every so often loses 30 ms and then recovers over the next three beats. In the language of this section, what is each drummer doing?
+
+<Answer>
+The first drummer has a steady mean asynchrony of +15 ms: a constant offset, the musical version of negative mean asynchrony with the sign reversed. It's a choice of where to sit relative to the beat (chapter 2.5's laid-back microtiming), not an error to correct. The second drummer has a phase error followed by phase correction: an α of roughly 0.3 to 0.5, removing a fraction of the error on each beat. Neither has a period problem; both are at the right tempo.
+</Answer>
+</Callout>
+
+<Callout kind="verify" title="error correction">
+Check: Vorberg & Wing (1996) for the linear phase correction model, and Wing & Kristofferson (1973) for the two-level (timekeeper plus motor delay) model it builds on; the typical range of α and its dependence on tempo (Repp 2005; Repp & Su 2013); Repp (2000, 2001) on correction of subliminal shifts and the size of the detection threshold; Repp & Keller (2004) on period correction being under intentional control and phase correction not; Mates (1994) for a model with both corrections; the claim that continuation tapping tends to drift faster (it's mixed; check Repp 2005 and Madison 2001).
+</Callout>
+
+<Callout kind="scrub" title="lab timing">
+The lab corrects for the output delay the browser reports and times each tap from the input event's timestamp, but it can't measure keyboard or touch-screen delay, or Bluetooth delay the system doesn't report. Before going public, test it on a few devices against a known reference (for instance, record the speaker and a tap sound on one microphone) and decide whether to add a calibration step.
+</Callout>
+
+## The tempo of the body
+
+The beat chapter found a preferred beat around 500–700 ms (roughly 100–120 BPM) and noted that it's close to a walking pace. Here's the evidence that the link is more than a coincidence, and where it gets thin.
+
+**People tap at about that rate when left alone.** Ask someone to tap steadily at whatever rate feels most natural, with nothing to follow, and the result is their **spontaneous motor tempo**. For adults it's typically around 600 ms between taps, roughly 2 per second. It changes over a life: Devin McAuley and colleagues (2006) found young children tap faster and older adults slower, and that the tempos people synchronize with most easily shift in the same direction.
+
+**People walk at about that rate.** Hamish MacDougall and Steven Moore (2005) recorded people's movement through whole ordinary days and found the main rate of stepping was close to 2 Hz, remarkably consistent across people. Frederik Styns and colleagues (2007) had people walk to music and to metronomes at many tempos; they synchronized best, and took their longest, most energetic strides, around 120 BPM.
+
+**Movement shapes what you hear.** Jessica Phillips-Silver and Laurel Trainor (2005) bounced seven-month-old babies to an ambiguous rhythm, on every second beat for some babies, every third for others. Afterwards the babies preferred to listen to a version of the rhythm with accents matching how they'd been bounced. Adults showed the same effect, and it worked when they were bounced but not when they only watched someone else bounce (2007). Trainor and colleagues (2009) then produced the same bias with no movement at all, by stimulating the balance organs of the inner ear (the vestibular system) electrically. So the body's sense of its own motion is one of the cues the brain uses to find a meter.
+
+<ListeningCue track="sousa-stars-and-stripes" start="0:00" end="1:00">
+A march is music designed to be walked to. Walk around the room with it, or march in place. Does the beat match a comfortable step without your adjusting it? Then try walking at the same pace with no music, and check your pace against the music when you turn it back on.
+</ListeningCue>
+
+The story is attractive, but it's worth being careful. The tempo of walking, the tempo people prefer for a beat, and the tempo dance music gathers around are all near 2 Hz. That doesn't establish which one caused which, or whether all three share a third cause (some general property of how the brain times things). Neil Todd proposed that the vestibular system is the link; the infant and vestibular-stimulation findings support a role for it, but not that it's the whole explanation. And a popular idea, that the preferred beat matches the heart rate, has little support: tempo preferences don't follow heart rate across people or across activities.
+
+<Callout kind="verify" title="the tempo of the body">
+Check: Fraisse (1982) on spontaneous tempo (~600 ms); McAuley, Jones, Holub, Johnston & Miller (2006) on how spontaneous motor tempo and preferred synchronization rate change across the lifespan (get the numbers for children and older adults); MacDougall & Moore (2005) for the ~2 Hz step rate; Styns et al. (2007) on walking to music; Phillips-Silver & Trainor (2005, 2007) and Trainor et al. (2009) (ages, conditions, and the "watching doesn't work" result); Todd (1999) for the vestibular hypothesis. Find a source for the heart-rate claim or drop it.
+</Callout>
+
+## The motor system listens
+
+The beat chapter reported Jessica Grahn and Matthew Brett's (2007) finding: rhythms with a clear beat activate motor areas of the brain even in listeners lying still. The most important of those areas are:
+
+- the **basal ganglia**, a group of structures deep in the brain involved in starting and sequencing movements (the putamen is the part that shows up most in beat studies);
+- the **supplementary motor area (SMA)**, on the top surface of the brain just in front of the main motor strip, involved in planning sequences of movement, especially self-timed ones;
+- the **premotor cortex**, alongside it, which links what you perceive to how you would act on it.
+
+Follow-up work narrowed down what these areas do.
+
+**Beat-based versus interval timing.** There are two ways to time a sound. You can measure each interval on its own (this one lasted 400 ms) or relate it to a beat (this one fell on beat 3). Sundeep Teki and colleagues (2011) found that these depend on partly different brain systems: the cerebellum is more involved in timing single intervals, the basal ganglia in timing relative to a beat.
+
+**The basal ganglia keep the beat going.** Grahn and James Rowe (2013) found the putamen was most active not when listeners were *finding* a beat but when they had found it and were *predicting* it. And people with Parkinson's disease, which damages the basal ganglia's dopamine supply, are worse than healthy people of the same age at distinguishing rhythms with a beat, though not at rhythms without one (Grahn & Brett 2009).
+
+**Listening as rehearsal.** Joyce Chen, Virginia Penhune, and Robert Zatorre (2008) found premotor areas active when people listened to rhythms they were about to tap, and also when they just listened. Aniruddh Patel and John Iversen's (2014) **ASAP hypothesis** (action simulation for auditory prediction) pulls this together: to predict the next beat, the brain uses its motor planning system to simulate moving with the rhythm, without actually moving. On this view, "hearing a beat" and "preparing to move to it" are partly the same process, which is one more reason groove (chapter 2.5) feels like an urge to move.
+
+The connection has a medical use. People with Parkinson's disease often walk with short, shuffling, irregular steps, and many walk better when they step to a strong external beat. Michael Thaut and colleagues reported this in the 1990s, and later meta-analyses find real improvements in walking speed and stride length with rhythmic cueing, though the studies are small and vary a lot. The beat seems to supply from outside the timing the damaged basal ganglia can no longer supply from inside.
+
+<Callout kind="verify" title="motor system">
+Check: the anatomy descriptions (basal ganglia, putamen, SMA, premotor cortex) against a textbook; Teki, Grube, Kumar & Griffiths (2011) for the duration-based versus beat-based dissociation; Grahn & Rowe (2009, 2013); Grahn & Brett (2009) on Parkinson's disease (which rhythms, and that the deficit was specific to beat-based rhythms); Chen, Penhune & Zatorre (2008); Patel & Iversen (2014). Thaut et al. (1996) and a recent meta-analysis (e.g. Ghai et al. 2018) for rhythmic cueing in Parkinson's gait, including effect sizes and study quality.
+</Callout>
+
+## Who else can dance?
+
+Here's a strange fact. Almost every human can move in time with music, and almost no other animal does. Dogs don't. Horses that seem to "dance" in dressage are following their riders' cues. Most of our closest relatives, the apes, show little or no sign of it. Why should something that comes so naturally to us be so rare?
+
+### Snowball and the vocal learning hypothesis
+
+In 2006, Aniruddh Patel proposed an answer: the **vocal learning** hypothesis. Vocal learning is the ability to learn new sounds by imitation. Humans have it; so do parrots, songbirds, hummingbirds, dolphins, some whales, elephants, bats, and seals. Most mammals, including the other apes, largely don't: their calls are inborn. Vocal learning needs unusually tight connections between the brain's hearing and movement systems, because you have to compare what you hear with what you produce and adjust your movements to match. Patel suggested that the same connections are what it takes to synchronize movement with a beat. If so, only vocal learners should be able to do it.
+
+Then came a sulphur-crested cockatoo called Snowball, whose owners posted videos of him bobbing his head and lifting his feet to the Backstreet Boys. Patel's group (2009) tested him properly: they played the same song sped up and slowed down, and found that Snowball's movements locked to the beat at many of the tempos, in bouts, not all the time. In the same issue of *Current Biology*, Adena Schachner and colleagues (2009) analyzed over a thousand YouTube videos of animals "dancing." The convincing cases of beat synchronization were all in vocal-learning species: many parrots, and one Asian elephant. None of the dogs passed.
+
+<ListeningCue track="bsb-everybody" start="0:00" end="1:00">
+The song Snowball danced to. Bob your head to it and notice how little effort it takes to stay with the beat; for nearly every other animal species, that would be an extraordinary feat. (Patel's 2009 paper includes video of Snowball; look it up and watch where his head lands against the backbeat.)
+</ListeningCue>
+
+### Ronan and the counterexamples
+
+The hypothesis made a clear prediction, and it was soon challenged. Ronan, a California sea lion at the University of California, Santa Cruz, was trained by Peter Cook and colleagues (2013) to bob her head in time with a metronome. Then she transferred the skill to music she had never heard, at new tempos, and later adjusted when the tempo changed within a piece. Sea lions aren't known vocal learners. Cook's group argued that beat synchronization needs only general-purpose learning and motor control, plus the right training, and modeled Ronan's timing as a coupled oscillator (Rouse et al. 2016).
+
+The evidence from primates is mixed. Rhesus macaques can learn to tap regularly, but in early studies their taps lagged the click, as if they were reacting rather than predicting (Zarco et al. 2009); with more training and visual cues, some later studies found more predictive tapping. One chimpanzee, Ai, spontaneously aligned her taps with a rhythm at one tempo (Hattori et al. 2013), and a bonobo matched a human drummer's tempo in a social, back-and-forth setting (Large & Gray 2015). A 2022 study reported that rats bob their heads in time with music, best around 120–140 BPM; that claim is new and has been questioned.
+
+Where does that leave things? Roughly here:
+
+<DataTable title="Who can keep a beat?" caption="A rough summary of a fast-moving and argumentative literature. 'Vocal learner' is the key variable in Patel's hypothesis.">
+
+| Animal | Vocal learner? | Evidence of moving to a beat | How it was shown |
+|---|---|---|---|
+| Humans | Yes | Strong, nearly universal | Spontaneous, from early childhood |
+| Parrots (Snowball and others) | Yes | Good, but intermittent | Spontaneous; tested at changed tempos |
+| Asian elephant | Yes | Suggestive | Videos |
+| California sea lion (Ronan) | Not known to be | Good | After training |
+| Chimpanzees, bonobos | No | Weak, a few individuals | Training or social settings |
+| Macaques | No | Weak; mostly reactive | Extensive training |
+| Rats | No | Claimed (2022), debated | Spontaneous head movement |
+| Dogs, cats, horses | No | None convincing | Videos |
+
+</DataTable>
+
+The current debate is less about whether vocal learning is *necessary* (Ronan suggests it isn't, at least with training) and more about whether it makes synchronization *spontaneous and flexible*, as it is in humans and parrots, and about whether beat-keeping evolved gradually across primates (Merchant and Honing's "gradual audiomotor evolution" hypothesis) or appeared in a few lineages that happened to evolve the right brain connections. Patel's own later version of the hypothesis is the weaker claim: vocal learning was a preadaptation, an earlier ability that made beat-keeping easier to evolve.
+
+<Callout kind="verify" title="animals">
+Check: Patel (2006) for the original hypothesis; Patel, Iversen, Bregman & Schulz (2009) (the tempo manipulations, and that synchronization occurred in bouts); Schachner, Brady, Pepperberg & Hauser (2009) (the number of videos, the species with evidence, the elephant, and the dogs); Cook, Rouse, Wilson & Reichmuth (2013) and Rouse et al. (2016) for Ronan (her sex, training, and transfer to new music and tempos); Zarco et al. (2009), Merchant & Honing (2014), and later Merchant-lab papers on predictive tapping in macaques; Hattori, Tomonaga & Matsuzawa (2013); Large & Gray (2015); Ito et al. (2022) on rats, and published criticism of it; Patel (2021) for the revised hypothesis. Check the list of vocal-learning groups.
+</Callout>
+
+## Growing into the beat
+
+If you've watched a toddler "dance," you've seen the developmental story in miniature: lots of enthusiastic rhythmic movement, not much of it on the beat.
+
+- **Infants move to music, but not with it.** Marcel Zentner and Tuomas Eerola (2010) found that infants from 5 to 24 months moved rhythmically more to music than to speech, and moved faster to faster music, but their movements weren't synchronized to the beat.
+- **Movement shapes infants' meter**, as the bouncing study above showed, and whether newborns already detect a beat is the contested question from chapter 2.2.
+- **Synchrony feels social, very early.** Laura Cirelli, Kate Einarson, and Laurel Trainor (2014) had an assistant bounce 14-month-olds to music while facing an experimenter who bounced either in time with the baby or out of time. Afterwards, the in-sync babies were more likely to help the experimenter pick up things she "accidentally" dropped.
+- **Synchronizing is easier with a partner.** Sebastian Kirschner and Michael Tomasello (2009) found that children of two and a half to four drummed in better time with a live adult drummer than with a drum machine or a recording playing the same beat.
+- **Precise tapping develops slowly.** Children's tapping gets steadier, and their synchronization better, through the preschool and school years; their spontaneous tempo slows down as they grow (Drake, Jones & Baruch 2000; McAuley et al. 2006). By around age four, many children can synchronize to a beat near their own preferred tempo, but adult-level flexibility across tempos comes years later.
+
+<Callout kind="verify" title="development">
+Check: Zentner & Eerola (2010) (ages, the music-versus-speech comparison, and the tempo result); Cirelli, Einarson & Trainor (2014) (age, design, and the helping measure); Kirschner & Tomasello (2009) (ages and conditions); Drake, Jones & Baruch (2000) and McAuley et al. (2006) for the age course; the "around age four" claim (also Provasi & Bobin-Bègue 2003; Eerola, Luck & Toiviainen 2006).
+</Callout>
+
+## Dancing the meter
+
+### The body holds several levels at once
+
+Watch people dancing freely and you'll see different parts of the body moving at different speeds: the head nodding on every beat, the weight shifting every two beats, the shoulders turning once a bar. Petri Toiviainen, Geoff Luck, and Marc Thompson (2010) captured this with motion capture. People moving freely to music embodied several levels of the <Term id="metrical-hierarchy">metrical hierarchy</Term> at once, in different movements: faster levels tended to appear in up-and-down movement, slower levels in side-to-side sway and rotation of the torso.
+
+<BodyMeter />
+
+This is the metrical hierarchy from chapter 2.2 turned into movement. A dancer doesn't need to count the bar: the torso's slow sway *is* the bar, and the bounce is the beat. It also explains why dancers can feel both a fast pulse and a slow one without confusion: different parts of the body are holding them.
+
+What in the music drives this? A few findings:
+
+- Music with a clearer beat produces more, and more regular, movement (Burger and colleagues 2013).
+- Turning up the kick drum makes dancers move more vigorously and lock to the beat more tightly (Van Dyck and colleagues 2013).
+- Low sounds seem to matter especially for timing. Michael Hove and colleagues (2014) found that the brain detects timing errors better in lower-pitched tones, which may be part of why bass instruments carry the rhythm in so many styles. And in a striking field study, Daniel Cameron and colleagues (2022) switched very-low-frequency speakers on and off during a live electronic music concert. The sound was too low to hear, but the audience moved about 12% more when it was on.
+
+<Callout kind="verify" title="dance and movement studies">
+Check: Toiviainen, Luck & Thompson (2010) (which movements carried which metrical levels: I've given the general pattern; get the details); Burger et al. (2013) on pulse clarity; Van Dyck et al. (2013) on bass-drum loudness; Hove, Marie, Bruce & Trainor (2014); Cameron et al. (2022) (the venue, the frequencies, "undetectable," and the 12% figure).
+</Callout>
+
+### Where the dance puts the beat
+
+The traditions chapter (2.6) found that in Ewe dance drumming the beat is given by the dancers' feet, while the bell <Term id="timeline-pattern">timeline</Term> lies across it. That's a general point: in many traditions, the dance doesn't just follow the beat, it *defines* which pulse counts as the beat.
+
+- **Salsa.** Dancers step on three beats of every four and pause on the fourth, and styles differ in which beat the pause falls on. "On 1" dancers break forward on the first beat; "on 2" dancers (the New York style associated with Eddie Torres) break on the second, which lines up with the conga's open tones in the <Term id="tumbao">tumbao</Term>. Same music, different beat foregrounded by the body.
+- **The waltz.** Three steps to the bar, and a full turn every two bars in the Viennese style. The rotation makes the bar, not the beat, the felt unit, which is why fast waltzes are felt "in one."
+- **Balkan dances.** In a 2 + 2 + 3 meter, dancers step on each of the three unequal beats, as chapter 2.3 described. The dance step is what makes the long beat feel like a beat rather than a hesitation.
+- **Club dancing.** With a kick on every beat, most dancers bounce on every beat; many also feel the offbeat hi-hat as an upward lift, so the body traces the beat and its half.
+
+<Callout kind="verify" title="dance traditions">
+Check: the salsa "on 1" and "on 2" descriptions (which beats are stepped, where the break falls, and the link between "on 2" and the conga's open tones; a dance-studies source such as Hutchinson 2013, *Salsa World*, or Schneider 2013); the Viennese waltz turn (one full rotation per two bars) and being felt "in one"; the Balkan step pattern for a 7/8 dance such as the *lesnoto* (which may actually be 3 + 2 + 2: check and pick a correct example).
+</Callout>
+
+### Music made for dancers
+
+When music is made for a particular dance, the dancers' bodies set the tempo, and the tempo becomes part of the style. Competitive ballroom dancing makes this explicit: the rules specify a tempo for each dance, in bars per minute.
+
+<DataTable title="Ballroom tempos" caption="Competition tempos as specified by the World DanceSport Federation, in bars per minute, converted to beats per minute using the meter shown. The conversion depends on what's counted as the beat: tango and paso doble are often counted at double the rate shown here.">
+
+| Dance | Meter | Bars per minute | Beats per minute |
+|---|---|---|---|
+| Waltz (slow) | 3/4 | 28–30 | 84–90 |
+| Viennese waltz | 3/4 | 58–60 | 174–180 |
+| Slow foxtrot | 4/4 | 28–30 | 112–120 |
+| Quickstep | 4/4 | 50–52 | 200–208 |
+| Tango | 2/4 | 31–33 | 62–66 |
+| Rumba | 4/4 | 25–27 | 100–108 |
+| Cha-cha | 4/4 | 30–32 | 120–128 |
+| Samba | 2/4 | 50–52 | 100–104 |
+| Paso doble | 2/4 | 60–62 | 120–124 |
+| Jive | 4/4 | 42–44 | 168–176 |
+
+</DataTable>
+
+Notice how many land at, or at a simple ratio to, the 100–130 BPM band: the step rate of a comfortable walk. The Viennese waltz and quickstep are fast at the beat level but stepped at a walking-to-running pace; the slow waltz and rumba are slow, and fill their beats with long, controlled movements.
+
+<ListeningCue track="strauss-blue-danube" start="0:00">
+The most famous Viennese waltz. Skip the slow introduction and wait for the waltz itself. Sway once per bar, not once per beat. Notice that this concert performance stretches and compresses time with <Term id="expressive-timing">rubato</Term> in a way a ballroom orchestra wouldn't: a waltz for listening and a waltz for dancing aren't quite the same music.
+</ListeningCue>
+
+Club music shows the same principle in a different way. House music has stayed close to 120–128 BPM for four decades. Part of the reason is practical. A DJ playing records continuously adjusts each incoming record's speed to line its beats up with the one playing, and the classic turntable for this (Technics's SL-1200) lets the speed move only about 8% either way. Records made within a narrow tempo band can be mixed into each other; records outside it can't. In the language of this chapter, the DJ is the coupling between two oscillators that would otherwise drift apart, and the 8% range is how much spread the coupling can overcome.
+
+<ListeningCue track="daft-punk-around-the-world" start="0:00" end="1:00">
+French house at about 121 BPM, a few beats a minute above the walking rate. Walk to it, then bounce to it. Then try a slower and a faster song from your own collection and notice which tempos make bouncing on every beat feel natural and which make you switch to every other beat.
+</ListeningCue>
+
+<Callout kind="verify" title="dance tempos">
+Check the ballroom table against the current WDSF Competition Rules (tempos are occasionally revised; the 2/4 versus 4/4 counting of tango, samba, and paso doble varies between sources). Check the house tempo range and the Technics SL-1200's pitch range (±8%, with a later ±16% option on some models). Check the tempo of "Around the World" (I believe about 121 BPM).
+</Callout>
+
+## Moving together
+
+### Spontaneous synchrony
+
+People fall into step with each other without trying. Pairs of people in rocking chairs side by side, told only to rock at a comfortable pace, drift toward rocking together (Richardson and colleagues 2007). Two people walking side by side often fall into step. And the applause study shows that a crowd can do it with nothing but sound to couple them. In the terms of this chapter, people are coupled oscillators, and seeing or hearing each other is the coupling. The term for coordination of this kind is **interpersonal synchrony**.
+
+### Does moving together bring people together?
+
+The historian William McNeill drilled as a soldier in 1941 and later wrote that the hours of marching in step gave him "a sense of pervasive well-being… a strange sense of personal enlargement." In *Keeping Together in Time* (1995) he argued that this feeling, which he called **muscular bonding**, was why armies drill, why so many religions use synchronized movement and chant, and why dance is everywhere.
+
+Psychologists have tested a narrower version of the claim: that moving in synchrony makes people like each other more and cooperate more.
+
+- Scott Wiltermuth and Chip Heath (2009) had groups walk in step, or sing or move together, and found they then cooperated more in economic games than groups who had done the same activities out of step.
+- Michael Hove and Jane Risen (2009) had people tap with an experimenter; those who tapped in sync rated the experimenter as more likable.
+- The infant helping study above (Cirelli and colleagues 2014) suggests the effect starts very early.
+
+How strong is this? Two meta-analyses (Rennung & Göritz 2016; Mogan, Fischer & Bulbulia 2017) pooled dozens of studies and found a real but modest average effect of synchrony on prosocial behavior and feelings of closeness. Both also found reasons for caution: many of the studies are small, effects vary a lot between designs, and there are signs that studies finding no effect were less likely to be published. Social psychology's replication crisis hit studies of exactly this kind (small samples, clever manipulations, effects on behavior in games), so it's reasonable to believe that synchrony has *some* social effect while doubting the size of any particular reported one.
+
+### Endorphins and the social bonding hypothesis
+
+Why would synchrony bond people? One proposal is chemical. Bronwyn Tarr, Robin Dunbar, and colleagues measured pain threshold (how long people could tolerate an uncomfortable cuff or a wall-sit) as a stand-in for endorphin release, since the brain's own opioids dull pain. Groups who danced in sync showed higher pain thresholds and felt closer to each other than groups who danced out of sync (Tarr et al. 2015, 2016); a similar earlier result came from rowers training in a crew versus alone (Cohen et al. 2010).
+
+This is suggestive, but the chain of inference is long. Pain threshold is an indirect measure of endorphins. Exertion raises pain thresholds by itself, so studies have to separate the effects of synchrony from the effects of effort. And when Tarr's group gave dancers a drug that blocks the opioid system (naltrexone), the results were mixed: pain thresholds behaved as expected, but feelings of closeness didn't clearly depend on the drug. The endorphin story is a hypothesis with some support, not an established mechanism.
+
+Dunbar, Patrick Savage, and others have built these findings into a broader **social bonding hypothesis**: that music, and especially synchronized music-making and dancing, evolved (biologically or culturally) because it bonds groups larger than grooming or conversation can hold together. It's one of the leading theories of why music exists at all, and also one of the most debated; a competing view holds that music evolved mainly as a signal (of a group's cohesion to outsiders, or of a parent's attention to an infant), with bonding a side effect. Chapter 5.9 returns to rhythmic entrainment as one route by which music produces emotion; here the point is narrower: moving in time with others is pleasurable and somewhat bonding, and nobody yet knows quite why.
+
+<Callout kind="verify" title="group synchrony">
+Check: McNeill (1995), the quotation and its page (from the introduction, I believe), and the term "muscular bonding"; Richardson et al. (2007) on rocking chairs; Wiltermuth & Heath (2009) (the experiments and measures); Hove & Risen (2009); the two meta-analyses (Rennung & Göritz 2016; Mogan, Fischer & Bulbulia 2017): their effect sizes and their comments on publication bias. Look for failed or registered replications of Wiltermuth & Heath specifically, and report what you find honestly. Tarr, Launay, Cohen & Dunbar (2015); Tarr, Launay & Dunbar (2016) ("silent disco" design); Cohen et al. (2010) on rowers; Tarr et al. (2017) on naltrexone (check exactly which outcomes the drug did and didn't affect); Savage et al. (2021) and Mehr et al. (2021) for the bonding and signaling hypotheses.
+</Callout>
+
+## Playing together
+
+Everything in the tapping section assumed a click that doesn't listen back. Musicians in an ensemble are different: each one is both the tapper and, for everyone else, the click. Ivana Konvalinka and colleagues (2010) had pairs of people tap together, each hearing only the other. When both could adjust, they became *mutually* adaptive, each correcting toward the other on every beat, and they stayed together better than when one of them was replaced by an unresponsive computer.
+
+Real ensembles mix leading and following. Alan Wing and colleagues (2014) measured the phase-correction gains in professional string quartets and found that the quartets differed: in one, the first violinist corrected less than the others (an "autocratic" leader); in another, all four corrected about equally ("democratic"). Both worked. And Peter Keller's work stresses that adaptation isn't enough at musical tempos: players also have to *anticipate*, predicting each other's expressive timing (chapter 2.1) rather than just correcting after the fact.
+
+<ListeningCue track="reich-clapping-music" start="0:00" end="1:30">
+Two performers clap the same pattern; at fixed points, one shifts the pattern by a pulse while the other holds still. To do it, each performer has to stay locked to a shared pulse while deliberately not locking to the other's pattern. Listen to how cleanly they stay together through each shift.
+</ListeningCue>
+
+Chapter 6.2 takes up performance and ensemble coordination in full: conducting, leading and following, how bands stay together without a click, and what goes wrong when they don't.
+
+<Callout kind="verify" title="ensemble timing">
+Check: Konvalinka, Vuust, Roepstorff & Frith (2010) (conditions and result); Wing, Endo, Bradbury & Vorberg (2014) (the two quartets and the "autocratic"/"democratic" characterization); van der Steen & Keller (2013) for the ADAM model of adaptation and anticipation; Keller, Novembre & Hove (2014) as a review.
+</Callout>
+
+## What we know, and how well
+
+<DataTable title="Rhythm and the body: the evidence" caption="A summary of this chapter's claims, sorted roughly from best to least established.">
+
+| Claim | Evidence | Strength |
+|---|---|---|
+| People tap slightly ahead of a steady beat | Hundreds of tapping studies | Very strong (the cause is debated) |
+| Phase correction is fast and automatic; period correction slower and more deliberate | Perturbation experiments | Strong |
+| Coupled oscillators lock when coupling outweighs their spread | Physics and mathematics | Strong |
+| Motor areas (basal ganglia, SMA, premotor) are involved in perceiving a beat | Brain imaging; Parkinson's patients | Strong |
+| Preferred beat, spontaneous tapping, and walking all sit near 2 Hz | Many measurements | Strong as a correlation; causes unclear |
+| Movement and balance shape which meter you hear | Bouncing and vestibular studies | Good, from a few labs |
+| Brain rhythms literally entrain to the beat | EEG and MEG studies | Contested |
+| Beat-keeping depends on vocal learning | Parrots versus other animals; Ronan | Contested; weaker forms survive |
+| Moving in sync increases cooperation and liking | Many small studies, two meta-analyses | Modest effect, some publication-bias concerns |
+| Synchrony bonds through endorphins | Pain-threshold studies | Suggestive, indirect |
+
+</DataTable>
+
+---
+
+<Callout kind="rewrite" title="What your version should be able to explain">
+1. Coupled oscillators: natural rate, coupling, the threshold where coupling beats spread; Huygens's clocks, metronomes on a board, applause.
+2. What it would mean for the brain to be an oscillator, and which parts of that are well supported (behavior, anticipation) and which are contested (literal neural entrainment). The persistence test.
+3. The tapping experiment: asynchrony, negative mean asynchrony and its candidate explanations, typical variability.
+4. Phase correction versus period correction, with what the perturbation experiments show (subliminal shifts, intention).
+5. The 2 Hz coincidence (spontaneous tempo, walking, preferred beat), the bouncing and vestibular findings, and why correlation isn't explanation here.
+6. Which motor areas are involved in listening, beat-based versus interval timing, Parkinson's disease, and the ASAP idea.
+7. The vocal learning hypothesis, Snowball, Ronan, and where the debate stands.
+8. How children develop synchronization, and why a partner helps.
+9. How dancing maps the metrical hierarchy onto the body, how a dance can define which pulse is the beat, and how dancers' needs shape tempos (ballroom, house).
+10. The group synchrony findings, the meta-analytic picture, and the endorphin and social bonding hypotheses, with their caveats.
+
+**Decisions for your rewrite:**
+
+- **The hook.** I opened with Huygens because it sets up the physics. Alternatives: Snowball (funny, and it raises the evolutionary question immediately), or the applause study (everyone has been in that audience).
+- **How much physics.** The coupling lab can carry the coupled-oscillator idea with very little math. You could drop the Kuramoto name entirely, or go further into why Huygens's clocks locked in opposite phase.
+- **How much brain.** The motor-system section overlaps with chapter 2.2's brain section. Decide which chapter owns Grahn and Brett, and cut the other to a pointer.
+- **Your tapping data.** Run the lab enough times to know your own numbers (your mean asynchrony, your α) and consider using them in the text. A personal result is more convincing than a quoted range.
+- **Your dancing.** If you dance anything (or used to), the "dancing the meter" section is the place for it.
+- **Tone on group synchrony.** It's easy to oversell (music bonds us!) or to dismiss (replication crisis!). Aim for the middle.
+
+**Misconceptions to watch for:**
+
+- "Entrainment means the brain's waves lock to the music." That's one hypothesis about mechanism, and it's contested. Behavioral entrainment (tapping and moving in time) is not in doubt.
+- "We tap early because we react fast." Reaction can't put a tap *before* the click; early taps show prediction.
+- "The preferred tempo matches the heartbeat." No good evidence.
+- "Only humans can keep a beat." Parrots and at least one sea lion can.
+- "Snowball proves the vocal learning hypothesis." It fits it, but Ronan and the debate since show it isn't proven.
+- "Synchrony makes people cooperate" as a settled fact. The average effect is modest, and individual studies are fragile.
+</Callout>
+
+## References
+
+<div class="refs">
+
+- Huygens, C. (1665). Letters to his father, 26 February 1665, and to the Royal Society. In *Oeuvres complètes de Christiaan Huygens*, vol. 5 (1893). Martinus Nijhoff.
+- Bennett, M., Schatz, M. F., Rockwood, H., & Wiesenfeld, K. (2002). Huygens's clocks. *Proceedings of the Royal Society A*, 458(2019), 563–579.
+- Pantaleone, J. (2002). Synchronization of metronomes. *American Journal of Physics*, 70(10), 992–1000.
+- Kuramoto, Y. (1975). Self-entrainment of a population of coupled non-linear oscillators. In H. Araki (Ed.), *International Symposium on Mathematical Problems in Theoretical Physics* (Lecture Notes in Physics 39, pp. 420–422). Springer.
+- Strogatz, S. (2003). *Sync: The Emerging Science of Spontaneous Order*. Hyperion.
+- Buck, J. (1988). Synchronous rhythmic flashing of fireflies. II. *Quarterly Review of Biology*, 63(3), 265–289.
+- Néda, Z., Ravasz, E., Brechet, Y., Vicsek, T., & Barabási, A.-L. (2000). The sound of many hands clapping. *Nature*, 403, 849–850.
+- Large, E. W., & Jones, M. R. (1999). The dynamics of attending: How people track time-varying events. *Psychological Review*, 106(1), 119–159.
+- Large, E. W., Herrera, J. A., & Velasco, M. J. (2015). Neural networks for beat perception in musical rhythm. *Frontiers in Systems Neuroscience*, 9, 159.
+- Jones, M. R., Moynihan, H., MacKenzie, N., & Puente, J. (2002). Temporal aspects of stimulus-driven attending in dynamic arrays. *Psychological Science*, 13(4), 313–319.
+- Fujioka, T., Trainor, L. J., Large, E. W., & Ross, B. (2012). Internalized timing of isochronous sounds is represented in neuromagnetic beta oscillations. *Journal of Neuroscience*, 32(5), 1791–1802.
+- Breska, A., & Deouell, L. Y. (2017). Neural mechanisms of rhythm-based temporal prediction: Delta phase-locking reflects temporal predictability but not rhythmic entrainment. *PLOS Biology*, 15(2), e2001665.
+- Haegens, S., & Zion Golumbic, E. (2018). Rhythmic facilitation of sensory processing: A critical review. *Neuroscience & Biobehavioral Reviews*, 86, 150–165.
+- Repp, B. H. (2005). Sensorimotor synchronization: A review of the tapping literature. *Psychonomic Bulletin & Review*, 12(6), 969–992.
+- Repp, B. H., & Su, Y.-H. (2013). Sensorimotor synchronization: A review of recent research (2006–2012). *Psychonomic Bulletin & Review*, 20(3), 403–452.
+- Aschersleben, G. (2002). Temporal control of movements in sensorimotor synchronization. *Brain and Cognition*, 48(1), 66–79.
+- Wing, A. M., & Kristofferson, A. B. (1973). Response delays and the timing of discrete motor responses. *Perception & Psychophysics*, 14(1), 5–12.
+- Vorberg, D., & Wing, A. (1996). Modeling variability and dependence in timing. In H. Heuer & S. W. Keele (Eds.), *Handbook of Perception and Action*, vol. 2 (pp. 181–262). Academic Press.
+- Mates, J. (1994). A model of synchronization of motor acts to a stimulus sequence. *Biological Cybernetics*, 70, 463–473 and 475–484.
+- Repp, B. H. (2000). Compensation for subliminal timing perturbations in perceptual-motor synchronization. *Psychological Research*, 63(2), 106–128.
+- Repp, B. H. (2001). Phase correction, phase resetting, and phase shifts after subliminal timing perturbations in sensorimotor synchronization. *Journal of Experimental Psychology: Human Perception and Performance*, 27(3), 600–621.
+- Repp, B. H., & Keller, P. E. (2004). Adaptation to tempo changes in sensorimotor synchronization: Effects of intention, attention, and awareness. *Quarterly Journal of Experimental Psychology A*, 57(3), 499–521.
+- Madison, G. (2001). Variability in isochronous tapping: Higher order dependencies as a function of intertap interval. *Journal of Experimental Psychology: Human Perception and Performance*, 27(2), 411–422.
+- Fraisse, P. (1982). Rhythm and tempo. In D. Deutsch (Ed.), *The Psychology of Music* (pp. 149–180). Academic Press.
+- McAuley, J. D., Jones, M. R., Holub, S., Johnston, H. M., & Miller, N. S. (2006). The time of our lives: Life span development of timing and event tracking. *Journal of Experimental Psychology: General*, 135(3), 348–367.
+- MacDougall, H. G., & Moore, S. T. (2005). Marching to the beat of the same drummer: The spontaneous tempo of human locomotion. *Journal of Applied Physiology*, 99(3), 1164–1173.
+- Styns, F., van Noorden, L., Moelants, D., & Leman, M. (2007). Walking on music. *Human Movement Science*, 26(5), 769–785.
+- Phillips-Silver, J., & Trainor, L. J. (2005). Feeling the beat: Movement influences infant rhythm perception. *Science*, 308(5727), 1430.
+- Phillips-Silver, J., & Trainor, L. J. (2007). Hearing what the body feels: Auditory encoding of rhythmic movement. *Cognition*, 105(3), 533–546.
+- Trainor, L. J., Gao, X., Lei, J., Lehtovaara, K., & Harris, L. R. (2009). The primal role of the vestibular system in determining musical rhythm. *Cortex*, 45(1), 35–43.
+- Todd, N. P. M. (1999). Motion in music: A neurobiological perspective. *Music Perception*, 17(1), 115–126.
+- Grahn, J. A., & Brett, M. (2007). Rhythm and beat perception in motor areas of the brain. *Journal of Cognitive Neuroscience*, 19(5), 893–906.
+- Grahn, J. A., & Brett, M. (2009). Impairment of beat-based rhythm discrimination in Parkinson's disease. *Cortex*, 45(1), 54–61.
+- Grahn, J. A., & Rowe, J. B. (2009). Feeling the beat: Premotor and striatal interactions in musicians and nonmusicians during beat perception. *Journal of Neuroscience*, 29(23), 7540–7548.
+- Grahn, J. A., & Rowe, J. B. (2013). Finding and feeling the musical beat: Striatal dissociations between detection and prediction of regularity. *Cerebral Cortex*, 23(4), 913–921.
+- Teki, S., Grube, M., Kumar, S., & Griffiths, T. D. (2011). Distinct neural substrates of duration-based and beat-based auditory timing. *Journal of Neuroscience*, 31(10), 3805–3812.
+- Chen, J. L., Penhune, V. B., & Zatorre, R. J. (2008). Listening to musical rhythms recruits motor regions of the brain. *Cerebral Cortex*, 18(12), 2844–2854.
+- Patel, A. D., & Iversen, J. R. (2014). The evolutionary neuroscience of musical beat perception: The Action Simulation for Auditory Prediction (ASAP) hypothesis. *Frontiers in Systems Neuroscience*, 8, 57.
+- Thaut, M. H., McIntosh, G. C., Rice, R. R., Miller, R. A., Rathbun, J., & Brault, J. M. (1996). Rhythmic auditory stimulation in gait training for Parkinson's disease patients. *Movement Disorders*, 11(2), 193–200.
+- Ghai, S., Ghai, I., Schmitz, G., & Effenberg, A. O. (2018). Effect of rhythmic auditory cueing on parkinsonian gait: A systematic review and meta-analysis. *Scientific Reports*, 8, 506.
+- Patel, A. D. (2006). Musical rhythm, linguistic rhythm, and human evolution. *Music Perception*, 24(1), 99–104.
+- Patel, A. D., Iversen, J. R., Bregman, M. R., & Schulz, I. (2009). Experimental evidence for synchronization to a musical beat in a nonhuman animal. *Current Biology*, 19(10), 827–830.
+- Schachner, A., Brady, T. F., Pepperberg, I. M., & Hauser, M. D. (2009). Spontaneous motor entrainment to music in multiple vocal mimicking species. *Current Biology*, 19(10), 831–836.
+- Cook, P., Rouse, A., Wilson, M., & Reichmuth, C. (2013). A California sea lion (*Zalophus californianus*) can keep the beat: Motor entrainment to rhythmic auditory stimuli in a non vocal mimic. *Journal of Comparative Psychology*, 127(4), 412–427.
+- Rouse, A. A., Cook, P. F., Large, E. W., & Reichmuth, C. (2016). Beat keeping in a sea lion as coupled oscillation: Implications for comparative understanding of human rhythm. *Frontiers in Neuroscience*, 10, 257.
+- Zarco, W., Merchant, H., Prado, L., & Mendez, J. C. (2009). Subsecond timing in primates: Comparison of interval production between human subjects and rhesus monkeys. *Journal of Neurophysiology*, 102(6), 3191–3202.
+- Merchant, H., & Honing, H. (2014). Are non-human primates capable of rhythmic entrainment? Evidence for the gradual audiomotor evolution hypothesis. *Frontiers in Neuroscience*, 7, 274.
+- Hattori, Y., Tomonaga, M., & Matsuzawa, T. (2013). Spontaneous synchronized tapping to an auditory rhythm in a chimpanzee. *Scientific Reports*, 3, 1566.
+- Large, E. W., & Gray, P. M. (2015). Spontaneous tempo and rhythmic entrainment in a bonobo (*Pan paniscus*). *Journal of Comparative Psychology*, 129(4), 317–328.
+- Ito, Y., Shiramatsu, T. I., Ishida, N., Oshima, K., Magami, K., & Takahashi, H. (2022). Spontaneous beat synchronization in rats: Neural dynamics and motor entrainment. *Science Advances*, 8(45), eabo7019.
+- Patel, A. D. (2021). Vocal learning as a preadaptation for the evolution of human beat perception and synchronization. *Philosophical Transactions of the Royal Society B*, 376(1835), 20200326.
+- Zentner, M., & Eerola, T. (2010). Rhythmic engagement with music in infancy. *Proceedings of the National Academy of Sciences*, 107(13), 5768–5773.
+- Cirelli, L. K., Einarson, K. M., & Trainor, L. J. (2014). Interpersonal synchrony increases prosocial behavior in infants. *Developmental Science*, 17(6), 1003–1011.
+- Kirschner, S., & Tomasello, M. (2009). Joint drumming: Social context facilitates synchronization in preschool children. *Journal of Experimental Child Psychology*, 102(3), 299–314.
+- Drake, C., Jones, M. R., & Baruch, C. (2000). The development of rhythmic attending in auditory sequences: Attunement, referent period, focal attending. *Cognition*, 77(3), 251–288.
+- Provasi, J., & Bobin-Bègue, A. (2003). Spontaneous motor tempo and rhythmical synchronisation in 2½- and 4-year-old children. *International Journal of Behavioral Development*, 27(3), 220–231.
+- Toiviainen, P., Luck, G., & Thompson, M. R. (2010). Embodied meter: Hierarchical eigenmodes in music-induced movement. *Music Perception*, 28(1), 59–70.
+- Burger, B., Thompson, M. R., Luck, G., Saarikallio, S., & Toiviainen, P. (2013). Influences of rhythm- and timbre-related musical features on characteristics of music-induced movement. *Frontiers in Psychology*, 4, 183.
+- Van Dyck, E., Moelants, D., Demey, M., Deweppe, A., Coussement, P., & Leman, M. (2013). The impact of the bass drum on human dance movement. *Music Perception*, 30(4), 349–359.
+- Hove, M. J., Marie, C., Bruce, I. C., & Trainor, L. J. (2014). Superior time perception for lower musical pitch explains why bass-ranged instruments lay down musical rhythms. *Proceedings of the National Academy of Sciences*, 111(28), 10383–10388.
+- Cameron, D. J., Dotov, D., Flaten, E., Bosnyak, D., Hove, M. J., & Trainor, L. J. (2022). Undetectable very-low frequency sound increases dancing at a live concert. *Current Biology*, 32(21), R1222–R1223.
+- Richardson, M. J., Marsh, K. L., Isenhower, R. W., Goodman, J. R. L., & Schmidt, R. C. (2007). Rocking together: Dynamics of intentional and unintentional interpersonal coordination. *Human Movement Science*, 26(6), 867–891.
+- McNeill, W. H. (1995). *Keeping Together in Time: Dance and Drill in Human History*. Harvard University Press.
+- Wiltermuth, S. S., & Heath, C. (2009). Synchrony and cooperation. *Psychological Science*, 20(1), 1–5.
+- Hove, M. J., & Risen, J. L. (2009). It's all in the timing: Interpersonal synchrony increases affiliation. *Social Cognition*, 27(6), 949–960.
+- Rennung, M., & Göritz, A. S. (2016). Prosocial consequences of interpersonal synchrony: A meta-analysis. *Zeitschrift für Psychologie*, 224(3), 168–189.
+- Mogan, R., Fischer, R., & Bulbulia, J. A. (2017). To be in synchrony or not? A meta-analysis of synchrony's effects on behavior, perception, cognition and affect. *Journal of Experimental Social Psychology*, 72, 13–20.
+- Tarr, B., Launay, J., Cohen, E., & Dunbar, R. (2015). Synchrony and exertion during dance independently raise pain threshold and encourage social bonding. *Biology Letters*, 11(10), 20150767.
+- Tarr, B., Launay, J., & Dunbar, R. I. M. (2016). Silent disco: Dancing in synchrony leads to elevated pain thresholds and social closeness. *Evolution and Human Behavior*, 37(5), 343–349.
+- Tarr, B., Launay, J., Benson, C., & Dunbar, R. I. M. (2017). Naltrexone blocks endorphins released when dancing in synchrony. *Adaptive Human Behavior and Physiology*, 3(3), 241–254.
+- Cohen, E. E. A., Ejsmond-Frey, R., Knight, N., & Dunbar, R. I. M. (2010). Rowers' high: Behavioural synchrony is correlated with elevated pain thresholds. *Biology Letters*, 6(1), 106–108.
+- Savage, P. E., Loui, P., Tarr, B., Schachner, A., Glowacki, L., Mithen, S., & Fitch, W. T. (2021). Music as a coevolved system for social bonding. *Behavioral and Brain Sciences*, 44, e59.
+- Mehr, S. A., Krasnow, M. M., Bryant, G. A., & Hagen, E. H. (2021). Origins of music in credible signaling. *Behavioral and Brain Sciences*, 44, e60.
+- Konvalinka, I., Vuust, P., Roepstorff, A., & Frith, C. D. (2010). Follow you, follow me: Continuous mutual prediction and adaptation in joint tapping. *Quarterly Journal of Experimental Psychology*, 63(11), 2220–2230.
+- Wing, A. M., Endo, S., Bradbury, A., & Vorberg, D. (2014). Optimal feedback correction in string quartet synchronization. *Journal of the Royal Society Interface*, 11(93), 20131125.
+- van der Steen, M. C., & Keller, P. E. (2013). The ADaptation and Anticipation Model (ADAM) of sensorimotor synchronization. *Frontiers in Human Neuroscience*, 7, 253.
+- Keller, P. E., Novembre, G., & Hove, M. J. (2014). Rhythm in joint action: Psychological and neurophysiological mechanisms for real-time interpersonal coordination. *Philosophical Transactions of the Royal Society B*, 369(1658), 20130394.
+
+</div>
+
+<Callout kind="verify" title="references">
+I'm confident of the papers and their main claims; less so of every volume, page range, and author list, which are from memory. Check each against the publisher's page, especially Huygens (which volume of the *Oeuvres*), Kuramoto 1975 (pages), Mates 1994 (two parts), Vorberg & Wing 1996 (pages), Rouse et al. 2016, Ito et al. 2022, Tarr et al. 2017, and the Cameron et al. 2022 page numbers.
+</Callout>

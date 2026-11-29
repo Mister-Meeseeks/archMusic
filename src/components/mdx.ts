@@ -122,6 +122,11 @@ import EnvelopeShapes from './figures/EnvelopeShapes.astro';
 import LayerLab from './embeds/LayerLab.astro';
 import TextureCurves from './figures/TextureCurves.astro';
 
+// v2-07
+import SyncLab from './embeds/SyncLab.astro';
+import CouplingLab from './embeds/CouplingLab.astro';
+import BodyMeter from './figures/BodyMeter.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -240,4 +245,9 @@ export const mdxComponents = {
   // v5-07
   LayerLab,
   TextureCurves,
+
+  // v2-07
+  SyncLab,
+  CouplingLab,
+  BodyMeter,
 };

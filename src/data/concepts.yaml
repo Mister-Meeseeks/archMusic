@@ -3936,3 +3936,84 @@
     that each one's part is full of gaps that the others fill. Named in
     medieval Europe; the same principle drives Balinese kotekan and much
     African ensemble music.
+
+
+# ---------- v2-07: rhythm and the body ----------
+- id: coupled-oscillators
+  term: Coupled oscillators
+  category: Rhythm
+  introducedIn: v2-07
+  aliases: [coupled oscillator, coupled oscillators, Kuramoto, Kuramoto model]
+  def: >-
+    Two or more things that each repeat on their own (pendulums, metronomes,
+    fireflies, people) and that can nudge each other's timing. With enough
+    coupling, small differences in their natural tempos are overcome and they
+    fall into step. The physical picture behind entrainment.
+
+- id: sensorimotor-synchronization
+  term: Sensorimotor synchronization
+  category: Rhythm
+  introducedIn: v2-07
+  aliases: [sensorimotor synchronization, sensorimotor synchronisation, synchronization-continuation, synchronization tapping]
+  def: >-
+    Timing a movement to an external rhythm, such as tapping along with a
+    metronome or stepping to music. Studied mainly with finger-tapping
+    experiments, which measure how far each tap lands from its target.
+
+- id: negative-mean-asynchrony
+  term: Negative mean asynchrony
+  category: Rhythm
+  introducedIn: v2-02
+  deepIn: v2-07
+  aliases: [negative mean asynchrony, negative asynchrony, mean asynchrony]
+  def: >-
+    The tendency to tap slightly before the beat when tapping along with a
+    steady click, typically by a few tens of milliseconds (less for trained
+    musicians). Evidence that synchronization runs on prediction, not
+    reaction; its cause is still debated.
+
+- id: phase-correction
+  term: Phase and period correction
+  category: Rhythm
+  introducedIn: v2-07
+  aliases: [phase correction, period correction, phase-correction, linear phase correction]
+  def: >-
+    The two ways a tapper stays with a beat. Phase correction shifts the next
+    tap to undo part of the last tap's error; it is fast and largely
+    automatic. Period correction changes the tapper's internal tempo; it is
+    slower and more deliberate, and is needed when the tempo itself changes.
+
+- id: spontaneous-motor-tempo
+  term: Spontaneous motor tempo
+  category: Rhythm
+  introducedIn: v2-07
+  aliases: [spontaneous motor tempo, spontaneous tapping rate, preferred tapping rate]
+  def: >-
+    The rate at which a person taps when asked simply to tap steadily at a
+    comfortable speed, with nothing to follow. In adults it's typically around
+    500–700 ms between taps (roughly 2 Hz), faster in young children and
+    slower in older adults.
+
+- id: vocal-learning
+  term: Vocal learning
+  category: Rhythm
+  introducedIn: v2-02
+  deepIn: v2-07
+  aliases: [vocal learning, vocal learner, vocal learners, vocal mimic, vocal mimics, vocal mimicry]
+  def: >-
+    The ability to learn new sounds by imitation, rather than producing only
+    an inborn repertoire of calls. Humans, parrots, songbirds, dolphins,
+    elephants, and a few others have it; most mammals, including the other
+    apes, largely don't. Patel's hypothesis links it to the ability to move in
+    time with a beat.
+
+- id: interpersonal-synchrony
+  term: Interpersonal synchrony
+  category: Rhythm
+  introducedIn: v2-07
+  aliases: [interpersonal synchrony, behavioral synchrony, behavioural synchrony, group synchrony, moving in synchrony]
+  def: >-
+    People moving in time with each other: marching, dancing, rowing,
+    clapping, playing in a band. Studied both as a coordination problem (how
+    two or more timekeepers stay together) and for its social effects, such
+    as the claim that moving together increases liking and cooperation.
