@@ -149,6 +149,10 @@ import SongFunctionQuiz from './embeds/SongFunctionQuiz.astro';
 import SpectralLab from './embeds/SpectralLab.astro';
 import TimbreSeqLab from './embeds/TimbreSeqLab.astro';
 
+// v6-05
+import RhythmPriorLab from './embeds/RhythmPriorLab.astro';
+import TresilloRoutes from './figures/TresilloRoutes.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -294,4 +298,8 @@ export const mdxComponents = {
   // v4-09
   SpectralLab,
   TimbreSeqLab,
+
+  // v6-05
+  RhythmPriorLab,
+  TresilloRoutes,
 };

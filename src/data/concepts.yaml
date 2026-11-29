@@ -4722,3 +4722,139 @@
     A bass sound whose filter cutoff (and often other settings) is swept by an
     LFO locked to the tempo, so that a held note pulses "wub-wub" at a
     rhythmic rate the producer automates. The signature sound of dubstep.
+
+
+# ---------- v6-05: musical cultures ----------
+- id: enculturation
+  term: Enculturation
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [musical enculturation, enculturated, perceptual narrowing]
+  def: >-
+    Learning the musical system of the culture around you by exposure, the way
+    a child learns the sounds of a first language. Infants start out able to
+    hear distinctions in many musics; with exposure, perception specializes
+    toward the local system and becomes less flexible about others.
+
+- id: rhythm-prior
+  term: Rhythm prior
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [rhythm prior, rhythm priors, rhythm categories, rhythm category, integer-ratio categories]
+  def: >-
+    The set of rhythms a listener's perception is biased toward, measured by
+    iterated reproduction (Jacoby & McDermott). Every group tested so far
+    shows peaks at small-integer ratios such as 1:1:1 and 1:1:2; which other
+    ratios have peaks (2:2:3, 3:3:2, even 7:2:3) depends on the local music.
+
+- id: cantometrics
+  term: Cantometrics
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [cantometrics, cantometric]
+  def: >-
+    Alan Lomax's project (from the 1960s) to code thousands of song recordings
+    from around the world on a fixed set of style features (vocal tension,
+    group coordination, text density, and so on) and correlate them with
+    features of the societies that sang them. Ambitious and widely criticized
+    for its sampling and coding; its data were released and reanalyzed in 2022.
+
+- id: syncretism
+  term: Syncretism
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [syncretism, syncretic, syncretize, syncretized]
+  def: >-
+    The blending of elements from two traditions into a new one, often where
+    the traditions already share something that lets the parts fit. Richard
+    Waterman used it in 1952 to explain why African and European music mixed
+    so readily in the Americas.
+
+- id: creolization
+  term: Creolization
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [creolization, creolisation, creolized, creolised]
+  def: >-
+    The making of a new, local culture from several imported ones, by people
+    thrown together (often by force) in a new place, named after creole
+    languages. Unlike "mixture", it stresses that the result is a new system
+    with its own rules, not a blend of its sources.
+
+- id: hybridity
+  term: Hybridity
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [hybridity, hybridities, musical hybrid, musical hybrids]
+  def: >-
+    The idea that a music combines elements from more than one tradition.
+    Critics point out that the word assumes the sources were once "pure",
+    when every tradition is already the product of earlier mixing, and that
+    it can hide who had the power and who got paid.
+
+- id: westernization
+  term: Westernization and modernization
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [westernization, westernisation, westernized, westernised]
+  def: >-
+    Bruno Nettl's distinction between two responses of a musical tradition to
+    Western influence: Westernization adopts central traits of Western music
+    (functional harmony, equal temperament), while modernization adopts
+    peripheral ones (new instruments, concerts, recording, notation) to keep
+    the core of the tradition alive in new conditions.
+
+- id: world-music-category
+  term: "World music (the category)"
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [world music category, worldbeat, world beat]
+  def: >-
+    A record-shop and marketing label agreed by a group of small British
+    labels in 1987 for popular and traditional music from outside the
+    Anglo-American mainstream. Useful for selling records, and criticized for
+    lumping the rest of the world together as "other".
+
+- id: schizophonia
+  term: Schizophonia and schizophonic mimesis
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [schizophonia, schizophonic, schizophonic mimesis]
+  def: >-
+    R. Murray Schafer's word for the split between a sound and its source
+    that recording makes possible. Steven Feld extended it to the way
+    recorded music from one culture is copied, sampled, and recirculated in
+    another, far from the people who made it ("schizophonic mimesis").
+
+- id: cultural-appropriation
+  term: Cultural appropriation
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [cultural appropriation, appropriation, appropriations]
+  def: >-
+    Taking music (or other culture) from a group one is not part of, usually
+    where the taker has more power or money. The arguments are about credit,
+    payment, consent, and context; critics of the idea answer that all music
+    is borrowed and that influence can't be fenced off.
+
+- id: folklorization
+  term: Folklorization
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [folklorization, folklorisation, folklorized, folklore ensemble, folklore ensembles]
+  def: >-
+    Turning a living local tradition into a staged, standardized "folk" art:
+    arranged for a professional ensemble, taught in schools, and presented as
+    national heritage. Common in twentieth-century nation-building, from
+    Soviet and Bulgarian state ensembles to many postcolonial states.
+
+- id: intangible-heritage
+  term: Intangible cultural heritage
+  category: Culture & technology
+  introducedIn: v6-05
+  aliases: [intangible cultural heritage, intangible heritage, safeguarding convention]
+  def: >-
+    UNESCO's term (Convention of 2003) for living practices, including music,
+    that communities recognize as their heritage. The Convention lists
+    traditions and funds their transmission; critics worry that listing can
+    freeze a tradition or hand control of it to the state.

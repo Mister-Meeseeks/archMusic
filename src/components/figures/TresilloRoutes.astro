@@ -1,0 +1,113 @@
+---
+// One rhythm's routes around the Atlantic (v6-05). The 3 + 3 + 2 figure
+// (tresillo) traced through a few well-documented stops. Columns are eras,
+// rows are regions; solid arrows are documented transmission, dashed ones
+// are plausible but indirect or debated. Deliberately sparse: each stop is
+// a whole tradition, and every arrow hides people, records, and decades.
+// Sources and doubts are in the chapter's verify callout.
+import Figure from '../ui/Figure.astro';
+
+type Node = { id: string; col: number; row: number; t: string; s: string };
+type Edge = { from: string; to: string; dashed?: boolean };
+
+const nodes: Node[] = [
+  { id: 'af', col: 0, row: 0, t: 'Timeline patterns', s: '3+3+2 in many traditions' },
+  { id: 'hab', col: 1, row: 1, t: 'Contradanza, habanera', s: 'Cuba, 19th century' },
+  { id: 'son', col: 2, row: 1, t: 'Son', s: 'eastern Cuba, c. 1900–20' },
+  { id: 'nola', col: 2, row: 2, t: '“Spanish tinge”', s: 'New Orleans, 1900s–10s' },
+  { id: 'rumba', col: 3, row: 0, t: 'Congolese rumba', s: 'from Cuban records' },
+  { id: 'baiao', col: 3, row: 1, t: 'Baião', s: 'northeast Brazil, 1940s' },
+  { id: 'jazz', col: 3, row: 2, t: 'Afro-Cuban jazz; R&B', s: 'US, 1940s–50s' },
+  { id: 'dem', col: 4, row: 1, t: 'Dancehall, reggaeton', s: '“Dem Bow” riddim, 1990s' },
+];
+const edges: Edge[] = [
+  { from: 'af', to: 'hab' },
+  { from: 'af', to: 'son' },
+  { from: 'hab', to: 'nola' },
+  { from: 'son', to: 'jazz' },
+  { from: 'son', to: 'rumba' },
+  { from: 'af', to: 'baiao', dashed: true },
+  { from: 'nola', to: 'jazz' },
+  { from: 'jazz', to: 'dem', dashed: true },
+];
+
+const r = (v: number) => Math.round(v * 10) / 10;
+const W = 680;
+const LW = 70; // row-label column
+const COLS = ['before 1800', '1800s', '1900–1930', '1940s–50s', '1990s'];
+const ROWS = ['West and Central Africa', 'Caribbean and South America', 'North America'];
+const CW = (W - LW - 6) / COLS.length;
+const BW = CW - 14;
+const BH = 46;
+const TOP = 34;
+const RH = 92;
+const H = TOP + ROWS.length * RH + 8;
+const cx = (c: number) => r(LW + c * CW + CW / 2);
+const cy = (row: number) => r(TOP + row * RH + RH / 2);
+const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
+
+// arrow from the edge of one box to the edge of another
+function edgePath(a: Node, b: Node) {
+  const x0 = cx(a.col);
+  const y0 = cy(a.row);
+  const x1 = cx(b.col);
+  const y1 = cy(b.row);
+  const clip = (dx: number, dy: number) => {
+    const sx = dx === 0 ? Infinity : BW / 2 / Math.abs(dx);
+    const sy = dy === 0 ? Infinity : BH / 2 / Math.abs(dy);
+    return Math.min(sx, sy);
+  };
+  const dx = x1 - x0;
+  const dy = y1 - y0;
+  const s0 = clip(dx, dy);
+  const ax = r(x0 + dx * s0);
+  const ay = r(y0 + dy * s0);
+  const bx = r(x1 - dx * s0 - (dx / Math.hypot(dx, dy)) * 4);
+  const by = r(y1 - dy * s0 - (dy / Math.hypot(dx, dy)) * 4);
+  return { d: `M${ax},${ay} L${bx},${by}`, bx, by, ang: Math.atan2(dy, dx) };
+}
+const arrows = edges.map((e) => ({ ...e, ...edgePath(byId[e.from], byId[e.to]) }));
+const head = (x: number, y: number, a: number) => {
+  const L = 7;
+  const p1 = [x + Math.cos(a) * 3, y + Math.sin(a) * 3];
+  const p2 = [x - Math.cos(a - 0.45) * L, y - Math.sin(a - 0.45) * L];
+  const p3 = [x - Math.cos(a + 0.45) * L, y - Math.sin(a + 0.45) * L];
+  return [p1, p2, p3].map((p) => p.map(r).join(',')).join(' ');
+};
+---
+
+<Figure
+  title="One rhythm around the Atlantic"
+  caption="The 3 + 3 + 2 figure (the tresillo; the 3:3:2 rhythm of the lab above) through a few well-documented stops. Columns are eras and rows are regions. <strong>Solid arrows</strong>: transmission historians document (people, sheet music, records). <strong>Dashed</strong>: plausible but indirect or debated. Honestly simplified: each box is a whole tradition with its own history, and the same figure arises independently in many musics, so a shared rhythm is not by itself proof of descent."
+>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Diagram: the 3+3+2 rhythm travelling from West and Central Africa through Cuba, New Orleans, Brazil, the Congo, and Jamaica">
+    {COLS.map((c, i) => (
+      <text x={cx(i)} y="16" text-anchor="middle" class="fig-h">{c}</text>
+    ))}
+    {ROWS.map((name, i) => (
+      <g>
+        <line x1={LW - 4} x2={W - 2} y1={r(TOP + i * RH)} y2={r(TOP + i * RH)} class="fig-grid" />
+        {name.split(' and ').map((part, k, all) => (
+          <text x={LW - 8} y={r(cy(i) - (all.length - 1) * 7 + k * 14 + 4)} text-anchor="end" class="fig-s">
+            {k < all.length - 1 ? part + ' and' : part}
+          </text>
+        ))}
+      </g>
+    ))}
+
+    {arrows.map((a) => (
+      <g>
+        <path d={a.d} class={'fig-line' + (a.dashed ? ' is-ctl' : '')} />
+        <polygon points={head(a.bx, a.by, a.ang)} class={'fig-head' + (a.dashed ? ' is-ctl' : '')} />
+      </g>
+    ))}
+
+    {nodes.map((n) => (
+      <g>
+        <rect x={r(cx(n.col) - BW / 2)} y={r(cy(n.row) - BH / 2)} width={r(BW)} height={BH} rx="6" class={'fig-box' + (n.id === 'af' ? ' is-b' : '')} />
+        <text x={cx(n.col)} y={r(cy(n.row) - 3)} text-anchor="middle" class="fig-t tr-t">{n.t}</text>
+        <text x={cx(n.col)} y={r(cy(n.row) + 13)} text-anchor="middle" class="fig-s tr-s">{n.s}</text>
+      </g>
+    ))}
+  </svg>
+</Figure>
