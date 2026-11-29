@@ -1494,3 +1494,48 @@ main { padding: 0 1rem 6rem; }
 .xp-db { fill: color-mix(in srgb, var(--tone-b) 55%, transparent); }
 .xp-blurbs { padding-left: 1.1rem; color: var(--muted); }
 .xp-blurbs li { margin: 0.1rem 0; }
+
+/* v5-07: ImprovLab */
+.im-row { fill: var(--surface); stroke: var(--rule); stroke-width: 0.6; }
+.w-plot .im-guide { stroke: color-mix(in srgb, var(--tone-a) 30%, transparent); stroke-width: 1; stroke-dasharray: 3 3; }
+.w-plot .im-guide.is-root { stroke: color-mix(in srgb, var(--tone-a) 50%, transparent); stroke-dasharray: none; }
+.w-plot .im-bar { stroke: var(--grid); stroke-width: 1; }
+.w-plot .im-bar.is-sec { stroke: var(--muted); stroke-width: 1.6; }
+.w-plot .im-ceil { stroke: var(--accent); stroke-width: 1.2; stroke-dasharray: 5 3; }
+.w-plot .im-head { stroke: var(--rough); stroke-width: 1.5; }
+.w-plot .im-lick { stroke: var(--accent); stroke-width: 1; }
+.im-chord { font: 600 11px var(--sans); fill: var(--ink); }
+.im-sec { font: 600 9px var(--sans); fill: var(--muted); letter-spacing: 0.04em; }
+.im-lick-t { font: italic 9px var(--sans); fill: var(--accent); }
+.im-phrase { fill: color-mix(in srgb, var(--accent) 16%, transparent); }
+.im-n { stroke: none; }
+.im-n.is-lick { stroke: var(--accent); stroke-width: 1.4; }
+.im-n.is-ghost { opacity: 0.3; }
+.im-anchor { fill: var(--tone-a); background: var(--tone-a); }
+.im-scale { fill: color-mix(in srgb, var(--ink) 45%, transparent); background: color-mix(in srgb, var(--ink) 45%, transparent); }
+.im-blue { fill: var(--tone-b); background: var(--tone-b); }
+.im-outside { fill: var(--rough); background: var(--rough); }
+.im-legend { font: 0.78rem var(--sans); color: var(--muted); gap: 0.3rem 1rem; }
+.im-key-chip { display: inline-flex; align-items: center; gap: 0.35rem; }
+.im-sw { display: inline-block; width: 1.1rem; height: 0.45rem; border-radius: 2px; }
+.im-sw.is-lick { outline: 1.5px solid var(--accent); outline-offset: 1px; }
+.im-keys-wrap { display: grid; gap: 0.3rem; }
+.im-keys { width: 100%; height: auto; display: block; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.im-kg { cursor: pointer; }
+.im-k { stroke: #8f8a80; stroke-width: 1; transition: fill 0.12s; }
+.im-k.is-white { fill: #f6f3ec; }
+.im-k.is-black { fill: #23211d; stroke: #23211d; }
+.im-k.is-white.k-anchor { fill: #9fc1ea; }
+.im-k.is-black.k-anchor { fill: #2f6db5; stroke: #2f6db5; }
+.im-k.is-white.k-blue { fill: #f4bd8c; }
+.im-k.is-black.k-blue { fill: #c2601a; stroke: #c2601a; }
+.im-k.is-white.k-outside { fill: #d6d0c4; }
+.im-k.is-black.k-outside { fill: #4a463f; stroke: #4a463f; }
+.im-k.is-down { stroke: var(--rough); stroke-width: 3; }
+.im-k-role { font: 600 11px var(--sans); fill: #3d3a34; pointer-events: none; }
+.im-k-role.is-on-black { fill: #f6f3ec; font-size: 9px; }
+.im-k-key { font: 9px var(--mono); fill: #8f8a80; pointer-events: none; }
+.im-keys-wrap.is-idle .im-keys { opacity: 0.85; }
+.im-hint { color: var(--muted); }
+.im-fig-n { fill: var(--muted); }
+.fig-t.im-fig-l { font-weight: 500; font-size: 12.5px; }

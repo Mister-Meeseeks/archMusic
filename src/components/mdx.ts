@@ -158,6 +158,10 @@ import EnsembleLab from './embeds/EnsembleLab.astro';
 import ExpressionLab from './embeds/ExpressionLab.astro';
 import BeatPattern from './figures/BeatPattern.astro';
 
+// v5-07
+import ImprovLab from './embeds/ImprovLab.astro';
+import ImprovMap from './figures/ImprovMap.astro';
+
 export const mdxComponents = {
   Answer,
   Callout,
@@ -312,4 +316,8 @@ export const mdxComponents = {
   EnsembleLab,
   ExpressionLab,
   BeatPattern,
+
+  // v5-07
+  ImprovLab,
+  ImprovMap,
 };

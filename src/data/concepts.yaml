@@ -4993,3 +4993,124 @@
     Fear and its physical symptoms (trembling, racing heart, dry mouth)
     before and during performance. Common among professional musicians;
     some use beta blockers to blunt the symptoms.
+
+
+# ---------- v5-07: Improvisation and open forms ----------
+
+- id: referent
+  term: Referent (in improvisation)
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [the referent, a referent, referents]
+  def: >-
+    Jeff Pressing's term for the framework an improviser works from and
+    against: a tune's chord changes and form, a rāg or maqām, a groove, a
+    poem's metre. It fixes some things in advance (the harmony, the length of
+    a chorus, the allowed notes) so that everything else can be decided in
+    the moment, and it lets listeners and other players follow along.
+
+- id: idiomatic-improvisation
+  term: Idiomatic and non-idiomatic improvisation
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [idiomatic improvisation, non-idiomatic improvisation, non-idiomatic]
+  def: >-
+    The guitarist Derek Bailey's distinction (1980). Idiomatic improvisation
+    works inside a style and is judged by its rules: a jazz chorus, a rāg
+    ālāp, a flamenco falseta. Non-idiomatic ("free") improvisation tries to
+    belong to no style at all, as in the British free-improvisation scene
+    Bailey came from.
+
+- id: lick
+  term: Lick
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [licks]
+  def: >-
+    A short melodic figure an improviser has learned and stores ready to
+    use, transposed to fit the chord or key of the moment: an arpeggio, an
+    enclosure of a chord tone, a blues phrase. A player's licks are part of
+    their vocabulary; recombining and varying them is a large part of real-
+    time composing.
+
+- id: head-solos
+  term: Head, solos, head
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [head–solos–head, head-solos-head]
+  def: >-
+    The usual plan of a small-group jazz performance: the band plays the tune
+    (the head), each soloist improvises one or more choruses over its chord
+    changes and form, soloists and the drummer often alternate four- or
+    eight-bar turns (trading fours or eights), and the head returns to end.
+
+- id: figured-bass
+  term: Figured bass
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [figured bass, thoroughbass, basso continuo]
+  def: >-
+    The Baroque practice of writing only a bass line, with small numbers
+    ("figures") showing the intervals of the chords above it. A keyboard or
+    lute player (the continuo) improvised the actual chords, voicing, and
+    figuration from that shorthand.
+
+- id: cadenza
+  term: Cadenza
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [cadenza, cadenzas]
+  def: >-
+    A passage near the end of a concerto movement (or before a cadence in an
+    aria) where the orchestra stops and the soloist plays alone, originally
+    improvised to show off invention and technique. From the nineteenth
+    century cadenzas were usually written out by the composer or the
+    performer.
+
+- id: galant-schema
+  term: Galant schema
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [galant schema, galant schemata, partimento, partimenti, Prinner, Romanesca]
+  def: >-
+    One of the stock two-voice patterns (with names like the Romanesca, the
+    Prinner, the Monte) from which eighteenth-century composers built
+    phrases, as described by Robert Gjerdingen (2007). Apprentices learned
+    them by realizing and improvising on bass lines called partimenti, so
+    the schemata were both a composer's toolkit and an improviser's
+    vocabulary.
+
+- id: aleatory
+  term: Aleatory music
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [aleatory, aleatoric, chance music, chance operations, controlled aleatorism, indeterminacy, indeterminate]
+  def: >-
+    Music in which some element is left to chance or to the performer's
+    choice. It can enter at composition (John Cage tossing coins to choose
+    the notes of Music of Changes, whose result is then fixed) or at
+    performance (players choosing order, timing, or pitches). Lutosławski's
+    "controlled aleatorism" fixes the pitches and frees only the
+    coordination between players.
+
+- id: open-form
+  term: Open form
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [open form, open forms, mobile form]
+  def: >-
+    A composed piece whose order or overall shape is decided in performance:
+    the player chooses which fragment comes next (Stockhausen's
+    Klavierstück XI) or when to move on (Riley's In C). The material is
+    composed; the form is not fixed.
+
+- id: game-piece
+  term: Game piece
+  category: Form & tension
+  introducedIn: v5-07
+  aliases: [game piece, game pieces]
+  def: >-
+    A composition that consists of rules for interaction rather than notes:
+    who may play, when, and how players cue changes, as in John Zorn's Cobra
+    (1984), where a prompter holds up cards that the players call for with
+    hand signals.

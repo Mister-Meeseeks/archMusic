@@ -1,0 +1,74 @@
+---
+// A two-axis map of improvised and open-form practices. Horizontal: how much
+// of the music is fixed before the performance (left) versus made during it
+// (right). Vertical: whether the music works inside a shared idiom (top) or
+// sets out to avoid one (Derek Bailey's "non-idiomatic", bottom). Positions
+// are judgments for discussion, not measurements; the point is the shape:
+// improvising traditions fill the top, composed open forms come in from the
+// lower left, and they meet toward the free end.
+import Figure from '../ui/Figure.astro';
+
+type Kind = 'a' | 'b' | 'n';
+type Item = { x: number; y: number; label: string[]; kind: Kind; left?: boolean };
+const items: Item[] = [
+  { x: 0.03, y: 0.06, label: ['A sonata played as written'], kind: 'n' },
+  { x: 0.13, y: 0.18, label: ['Ornamenting a Baroque adagio'], kind: 'a' },
+  { x: 0.2, y: 0.3, label: ['Figured bass'], kind: 'a' },
+  { x: 0.33, y: 0.12, label: ['Cadenza'], kind: 'a' },
+  { x: 0.42, y: 0.04, label: ['Blues or rock solo'], kind: 'a' },
+  { x: 0.48, y: 0.2, label: ['Jazz solo over the changes'], kind: 'a' },
+  { x: 0.66, y: 0.08, label: ['Taqsīm'], kind: 'a' },
+  { x: 0.7, y: 0.22, label: ['Rāg ālāp'], kind: 'a' },
+  { x: 0.36, y: 0.36, label: ['DJ set'], kind: 'a' },
+  { x: 0.54, y: 0.32, label: ['Freestyle rap'], kind: 'a' },
+  { x: 0.6, y: 0.45, label: ['Jam band'], kind: 'a' },
+  { x: 0.76, y: 0.53, label: ['Free jazz (1960)'], kind: 'a' },
+  { x: 0.95, y: 0.88, label: ['Free improvisation'], kind: 'a', left: true },
+  { x: 0.04, y: 0.76, label: ['Chance-composed score', '(fixed once composed)'], kind: 'b' },
+  { x: 0.2, y: 0.62, label: ['Klavierstück XI'], kind: 'b' },
+  { x: 0.3, y: 0.5, label: ['Lutosławski, aleatory'], kind: 'b' },
+  { x: 0.42, y: 0.41, label: ['In C'], kind: 'b' },
+  { x: 0.72, y: 0.69, label: ['Cobra'], kind: 'b' },
+  { x: 0.86, y: 0.77, label: ['December 1952'], kind: 'b', left: true },
+];
+
+const X0 = 70, X1 = 670, Y0 = 52, Y1 = 342;
+const r = (v: number) => Math.round(v * 10) / 10;
+const px = (x: number) => r(X0 + x * (X1 - X0));
+const py = (y: number) => r(Y0 + y * (Y1 - Y0));
+const cls: Record<Kind, string> = { a: 'fig-a', b: 'fig-b', n: 'im-fig-n' };
+---
+
+<Figure
+  title="Fixed and free, idiomatic and not"
+  caption="Where some improvised and open-form practices sit on two axes. Left to right: how much of the music is settled before the performance begins, from a score played as written to free improvisation, where almost nothing is. Top to bottom: whether the music works inside a shared idiom (a style with its own vocabulary and rules) or sets out to avoid one, Derek Bailey's &ldquo;non-idiomatic&rdquo; improvisation. <strong style='color:var(--tone-a)'>Blue</strong>: improvising traditions. <strong style='color:var(--tone-b)'>Orange</strong>: composed open forms, which leave choices to the players. A chance-composed score sits at the far left: chance chose the notes, but once chosen they are fixed. Positions are judgments for discussion, not measurements."
+>
+  <svg viewBox="0 0 690 392" role="img" aria-label="A map with 'more fixed before the performance' to 'more made during it' across, and 'inside a shared idiom' to 'avoiding any idiom' down. Improvising traditions cluster near the top; composed open forms sit lower; both reach free improvisation at the lower right.">
+    <rect x={X0} y={Y0 - 14} width={X1 - X0} height={Y1 - Y0 + 28} rx="8" class="fig-box" />
+    <line x1={X0 + 8} x2={X1 - 8} y1={(Y0 + Y1) / 2} y2={(Y0 + Y1) / 2} class="fig-grid" stroke-dasharray="3 5" />
+    <line x1={(X0 + X1) / 2} x2={(X0 + X1) / 2} y1={Y0 - 6} y2={Y1 + 6} class="fig-grid" stroke-dasharray="3 5" />
+
+    <text x={X0} y="22" class="fig-h">Inside a shared idiom</text>
+    <text x={X0} y="386" class="fig-h">Avoiding any idiom</text>
+    <text x={X1} y="22" text-anchor="end" class="fig-s">
+      <tspan class="fig-a">●</tspan> improvising traditions  <tspan class="fig-b">●</tspan> composed open forms
+    </text>
+    <path d={`M${X0 + 150},381 H${X1 - 8}`} class="fig-thin" />
+    <path d={`M${X1 - 14},377 L${X1 - 6},381 L${X1 - 14},385`} class="fig-thin" />
+    <text x={X1 - 8} y="374" text-anchor="end" class="fig-s">more made up during the performance</text>
+    <text x={X0 + 150} y="374" class="fig-s">more fixed beforehand</text>
+
+    {items.map((it) => {
+      const x = px(it.x);
+      const y = py(it.y);
+      return (
+        <g>
+          <circle cx={x} cy={y} r="5" class={cls[it.kind]} />
+          {it.label.map((l, i) => (
+            <text x={it.left ? x - 9 : x + 9} y={y + 4 + i * 13} text-anchor={it.left ? 'end' : 'start'} class={i === 0 ? 'fig-t im-fig-l fig-halo' : 'fig-s fig-halo'}>{l}</text>
+          ))}
+        </g>
+      );
+    })}
+  </svg>
+</Figure>
